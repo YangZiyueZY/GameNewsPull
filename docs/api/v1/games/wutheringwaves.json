@@ -1,8 +1,8 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-11-28T17:12:42+08:00",
-  "generated_at_utc": "2026-11-28T09:12:42.000Z",
+  "generated_at": "2026-11-29T17:07:13+08:00",
+  "generated_at_utc": "2026-11-29T09:07:13.000Z",
   "count": 1,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
@@ -39,7 +39,7 @@
         "status": "进行中",
         "start_at": "2026-11-19T04:00:00+08:00",
         "end_at": "2026-12-03T03:59:00+08:00",
-        "days_remaining": 5,
+        "days_remaining": 4,
         "note": "官方活动说明：每日开放新关卡，完成目标领取星声等奖励",
         "url": "https://www.bilibili.com/opus/1271866964588888065",
         "source": "curated"
@@ -77,11 +77,11 @@
       "#鸣潮# #鸣潮3.8版本# [回音盈域]养成材料限时双倍活动",
       "#鸣潮# #鸣潮3.8版本# 你知道，梦终有一天会醒，但回忆中的事物会一直闪耀。"
     ],
-    "current_version_days": 16,
+    "current_version_days": 17,
     "next_version": "4.0版本",
     "next_version_kind": "version",
     "next_content": [],
-    "days_to_next_version": 5,
+    "days_to_next_version": 4,
     "preview_status": "已发布",
     "preview_title": "《鸣潮》3.8版本前瞻通讯 | 回顾影像",
     "preview_start_at": "2026-11-06T19:40:01+08:00",
@@ -102,14 +102,14 @@
         "start_at": null,
         "end_at": "2026-12-03T09:59:00+08:00",
         "status": "进行中",
-        "days_remaining": 5,
+        "days_remaining": 4,
         "confidence": "high",
         "sources": [
           {
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1269283956235173890",
-            "fetched_at": "2026-11-28T17:12:42+08:00"
+            "fetched_at": "2026-11-29T17:07:13+08:00"
           }
         ],
         "version": "3.8",
@@ -126,45 +126,45 @@
         "url": "https://www.bilibili.com/opus/1275357948372058131",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-11-28T17:12:42+08:00"
+        "checked_at": "2026-11-29T17:07:13+08:00"
       },
       {
         "title": "#鸣潮# #鸣潮永明的烬焰# #鸣潮露希尔#互动抽奖",
         "url": "https://www.bilibili.com/opus/1275357944104353817",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-11-28T17:12:42+08:00"
+        "checked_at": "2026-11-29T17:07:13+08:00"
       },
       {
         "title": "#鸣潮# #鸣潮永明的烬焰# #鸣潮安娜#互动抽奖",
         "url": "https://www.bilibili.com/opus/1275357935469330497",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-11-28T17:12:42+08:00"
+        "checked_at": "2026-11-29T17:07:13+08:00"
       },
       {
         "title": "#鸣潮# #鸣潮永明的烬焰# #鸣潮露希尔#互动抽奖",
         "url": "https://www.bilibili.com/opus/1275357931220500489",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-11-28T17:12:42+08:00"
+        "checked_at": "2026-11-29T17:07:13+08:00"
       },
       {
         "title": "#鸣潮# #鸣潮3.8版本# #鸣潮莉莉# 过往的痛苦随风消散，唯有这缕花香，在她的明日芬芳依旧。",
         "url": "https://www.bilibili.com/opus/1275326975223791619",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-11-28T17:12:42+08:00"
+        "checked_at": "2026-11-29T17:07:13+08:00"
       },
       {
         "title": "#鸣潮# #鸣潮3.8版本# 各位漂泊者好~欢迎收看MetaGames开发组播报喵！",
         "url": "https://www.bilibili.com/opus/1275241934836727826",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-11-28T17:12:42+08:00"
+        "checked_at": "2026-11-29T17:07:13+08:00"
       }
     ],
-    "facts_checked_at": "2026-11-28T17:12:42+08:00",
+    "facts_checked_at": "2026-11-29T17:07:13+08:00",
     "pact_banners": [],
     "next_node_at": "2026-12-03T09:59:00+08:00",
     "next_node_label": "本期卡池结束（盛放于昨日梦土的花朵）",

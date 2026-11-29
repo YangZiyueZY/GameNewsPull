@@ -1,14 +1,392 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-11-28T17:12:42+08:00",
-  "generated_at_utc": "2026-11-28T09:12:42.000Z",
+  "generated_at": "2026-11-29T17:07:13+08:00",
+  "generated_at_utc": "2026-11-29T09:07:13.000Z",
   "count": 500,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "1276053681524965449",
+      "game_key": "arknights",
+      "game_name": "明日方舟",
+      "title": "界面配置优化内容前瞻",
+      "summary": "大家好\n这里是明日方舟项目组。\n在即将到来的版本更新中，【界面配置优化】也将随之上线。助理设置的界面和操作流程将会得到优化，界面的随机轮换功能也将得到升级。\n主界面看板设置优化\n[图片]\n◆ 本次更新后，看板设置界面可以直接看到当前界面配置的已选装扮、主题和场景，并且可以快捷更换助理形象。\n◆ 界面配置队列的干员装扮上限也将提升。每组界面配置中，至多可包含30种干员装扮。\n[图片]\n◆ 干员列表选择界面将进行简化，博士可以更便捷地选择心仪干员及皮肤；新增【更新时间】排序页签，方便博士快捷筛选。\n...",
+      "url": "https://www.bilibili.com/opus/1276053681524965449",
+      "published_at": "2026-11-29T17:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/caef5441d9419604e5e25f4fb8322cbb161775300.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/caef5441d9419604e5e25f4fb8322cbb161775300.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/caef5441d9419604e5e25f4fb8322cbb161775300.png"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1276038221815349266",
+      "game_key": "arknights",
+      "game_name": "明日方舟",
+      "title": "【新增服饰】",
+      "summary": "【新增服饰】\n//严霜之下 - 赫拉格\n赫拉格在节日期间的特别穿着/严霜之下。色彩并不明艳的大衣，配有数枚由孩子们提供的饰品。赫拉格守在矮松前，为大家看管着尚未拆开的节日礼物。\n\n_____________\n如果这时去讨要他手中温热的“饮料”，他只会笑着递来一颗同样味道的糖果，没有例外。",
+      "url": "https://www.bilibili.com/opus/1276038221815349266",
+      "published_at": "2026-11-29T16:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/b2318418cb70d5a16a11fe8fe2398cb8161775300.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/b2318418cb70d5a16a11fe8fe2398cb8161775300.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/b2318418cb70d5a16a11fe8fe2398cb8161775300.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/d118d79533ca8ea34969c7197c606505161775300.gif",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/d118d79533ca8ea34969c7197c606505161775300.gif",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/d118d79533ca8ea34969c7197c606505161775300.gif"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/2f6b6c95a927e8fc401e15e131867443161775300.gif",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/2f6b6c95a927e8fc401e15e131867443161775300.gif",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/2f6b6c95a927e8fc401e15e131867443161775300.gif"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/ecb53aaeda458d46f0482b9510204783161775300.gif",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/ecb53aaeda458d46f0482b9510204783161775300.gif",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/ecb53aaeda458d46f0482b9510204783161775300.gif"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/f8e80292ab05a445a05a771fc3a1f091161775300.gif",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/f8e80292ab05a445a05a771fc3a1f091161775300.gif",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/f8e80292ab05a445a05a771fc3a1f091161775300.gif"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/a7e49d33ecf4666ac524f526b9ea096f161775300.gif",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/a7e49d33ecf4666ac524f526b9ea096f161775300.gif",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/a7e49d33ecf4666ac524f526b9ea096f161775300.gif"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/824bedc96b8f02ab765d7c115845592e161775300.gif",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/824bedc96b8f02ab765d7c115845592e161775300.gif",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/824bedc96b8f02ab765d7c115845592e161775300.gif"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1276007298000486400",
+      "game_key": "azurpromilia",
+      "game_name": "蓝色星原：旅谣",
+      "title": "✦ 抓到啦！涂山小玉悄悄加餐 ✦",
+      "summary": "✦ 抓到啦！涂山小玉悄悄加餐 ✦\n\n「吧唧吧唧吧唧……」\n「什么声音！有贼！」\n「诶？是我是我！芃芃快把拳头收回去！」 \n\n———————————————————\n《蓝色星原：旅谣》11/26正式公测！\n顶级美术！海量福利！各种美少女角色、全新载具、灵子、星彩奇波等奖励等你拿！ \n✦《蓝色星原：旅谣》下载地址：https://www.biligame.com/detail/?id=111392&spm_id_from=333.1369.0.0\n#蓝色星原旅谣# #蓝色星原旅谣公测# #涂山小玉#",
+      "url": "https://www.bilibili.com/opus/1276007298000486400",
+      "published_at": "2026-11-29T14:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/7fe2af15eb7a36d2f32c8b5ebaf424873546569016085336.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/7fe2af15eb7a36d2f32c8b5ebaf424873546569016085336.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/7fe2af15eb7a36d2f32c8b5ebaf424873546569016085336.png"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1275991851163189272",
+      "game_key": "endfield",
+      "game_name": "明日方舟：终末地",
+      "title": "「2027明日方舟：终末地终末回响专场演出-镌宇留声」主题曲制作幕后专访：汉斯·季默｜“星空”与“工业”",
+      "summary": "“即使身处大型共同体之中，\n也要铭记，我们只是拥有灵魂的人类，可以去拥抱宇宙的奇妙，\n连接并团结这个破碎世界的每一个碎片。”",
+      "url": "https://www.bilibili.com/video/BV1Rs13z9ECY",
+      "published_at": "2026-11-29T13:00:04+08:00",
+      "type": "video",
+      "images": [],
+      "cover": {
+        "url": "https://i1.hdslb.com/bfs/archive/3f39d153a2983a2035be463706e43c6b93406807.jpg",
+        "fallback": "https://i1.hdslb.com/bfs/archive/3f39d153a2983a2035be463706e43c6b93406807.jpg",
+        "local": "https://i1.hdslb.com/bfs/archive/3f39d153a2983a2035be463706e43c6b93406807.jpg"
+      }
+    },
+    {
+      "id": "1275991836143386643",
+      "game_key": "zzz",
+      "game_name": "绝区零",
+      "title": "#绝区零# #长日终尽# 丽都修葺漫谈Vol.16丨回归丽都篇",
+      "summary": "#绝区零# #长日终尽# \n丽都修葺漫谈Vol.16丨回归丽都篇\n  \n绳匠们好！本期为大家带来的是回归丽都特别篇，其中包含了诸多养成、体验优化内容，以及海量回归福利，一起来看看吧！\n  \n—— 欢迎来到罗斯凯利法！——\n▼《绝区零》3.4版本「长日终尽」将于12月2日上线！\n3.4版本「决战于黎明之前」预约活动现已开启，参与版本预约&签到活动，可领取640菲林！\n版本期间，登录即领联动限定S级代理人「知更鸟」及其养成材料，参与签到即可领取加密母带×10、菲林×1840、配饰：「帕姆」趴趴等奖励，参与活动还可免费领取邦布「帕姆」。\nbilibili安卓端下载地址：https://www.biligame.com/detail/?id=108434\nbilibiliPC端下载地址：https://www.biligame.com/detail/?id=111210",
+      "url": "https://www.bilibili.com/opus/1275991836143386643",
+      "published_at": "2026-11-29T13:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/18cc484875cee922d0e49f42091f98c81636034895.gif",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/18cc484875cee922d0e49f42091f98c81636034895.gif",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/18cc484875cee922d0e49f42091f98c81636034895.gif"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/9ac3a42f403bbb6535e8ac3561c1ad5f1636034895.gif",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/9ac3a42f403bbb6535e8ac3561c1ad5f1636034895.gif",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/9ac3a42f403bbb6535e8ac3561c1ad5f1636034895.gif"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/d8aac3dbded7a34b7bb7f6590e4e81801636034895.gif",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/d8aac3dbded7a34b7bb7f6590e4e81801636034895.gif",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/d8aac3dbded7a34b7bb7f6590e4e81801636034895.gif"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/d21ea5ad68a5a849117144f5a6bd0b191636034895.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/d21ea5ad68a5a849117144f5a6bd0b191636034895.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/d21ea5ad68a5a849117144f5a6bd0b191636034895.jpg"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1275991836179038208",
+      "game_key": "azurlane",
+      "game_name": "碧蓝航线",
+      "title": "#碧蓝航线# ◆活动时间注意◆",
+      "summary": "#碧蓝航线#\n◆活动时间注意◆\n「港区时尚特刊：美丽水世界」限时活动将于11月29日（今日）23:59结束\n※还请指挥官注意活动奖励的领取；\n\n◆相关限时上架注意◆\n※以下限时上架角色换装将于11月29日（今日）23:59从换装商城下架：\n莫洛托夫-「水上微醺」【Live2D+】\n克利奥佩特拉-「清凉的祝福试炼」【特殊动态立绘】\n锡诺普-「沉溺妄想」【动态立绘】\n玛丽亚皇后-「摇曳风情」\n\n※限时上架换装抵扣礼包「换装抵扣礼包（水上微醺）」「换装抵扣礼包（清凉的祝福试炼）」「换装抵扣礼包（沉溺妄想）」将于11月29日（今日）23:59结束贩售；\n\n以上信息还请指挥官注意(`・ω・´)ゞ",
+      "url": "https://www.bilibili.com/opus/1275991836179038208",
+      "published_at": "2026-11-29T13:00:00+08:00",
+      "type": "dynamic",
+      "images": [],
+      "cover": null
+    },
+    {
+      "id": "1275984105192816647",
+      "game_key": "azurlane",
+      "game_name": "碧蓝航线",
+      "title": "#碧蓝航线# 大型活动OST Vol.7「开幕！天使们的碧蓝舞台」已上线！",
+      "summary": "#碧蓝航线#\n大型活动OST Vol.7「开幕！天使们的碧蓝舞台」已上线！\n欢迎指挥官前往收听~\n\n〓「开幕！天使们的碧蓝舞台」OST专辑链接〓\n网易云音乐收听地址：https://music.163.com/#/album?id=412048732\nQQ音乐收听地址：https://y.qq.com/w/album.html?albumId=108206152&ADTAG=hz_wb_sf&channelId=10081987 \n酷狗音乐收听地址：https://www.kugou.com/album/216591301.html\n酷我音乐收听地址：https://m.kuwo.cn/newh5app/album_detail/108495864\n\n〓「开幕！天使们的碧蓝舞台」OST专辑曲目信息〓\n1.开幕！天使们的碧蓝舞台\n2.镜头下的流光",
+      "url": "https://www.bilibili.com/opus/1275984105192816647",
+      "published_at": "2026-11-29T12:30:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/306006aaca95e714c3a24e938ad28707233114659.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/306006aaca95e714c3a24e938ad28707233114659.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/306006aaca95e714c3a24e938ad28707233114659.jpg"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1275976406511124529",
+      "game_key": "zzz",
+      "game_name": "绝区零",
+      "title": "ZTALK | 挽昼设计幕后",
+      "summary": "首位结使代理人、虚狩「挽昼」即将登场！ \n项目组的开发同学将在节目中为大家揭秘三位「挽昼」的设计历程，分享制作过程中的挑战与趣事。 \n欢迎各位绳匠观看~\n \n—— 欢迎来到罗斯凯利法！——\n▼《绝区零》3.4版本「长日终尽」将于12月2日上线！\n3.4版本「决战于黎明之前」预约活动现已开启，参与版本预约&签到活动，可领取640菲林！\n版本期间，登录即领联动限定S级代理人「知更鸟」及其养成材料，参与签到即可领取加密母带×10、菲林×1840、配饰：「帕姆」趴趴等奖励，参与活动还可免费领取邦布「帕姆」。\nbi",
+      "url": "https://www.bilibili.com/video/BV1U5yozNEFb",
+      "published_at": "2026-11-29T12:00:08+08:00",
+      "type": "video",
+      "images": [],
+      "cover": {
+        "url": "https://i1.hdslb.com/bfs/archive/6aae2f621b82bb13bd67775eb3e2b68923217519.jpg",
+        "fallback": "https://i1.hdslb.com/bfs/archive/6aae2f621b82bb13bd67775eb3e2b68923217519.jpg",
+        "local": "https://i1.hdslb.com/bfs/archive/6aae2f621b82bb13bd67775eb3e2b68923217519.jpg"
+      }
+    },
+    {
+      "id": "1275976374287335448",
+      "game_key": "hsr",
+      "game_name": "崩坏：星穹铁道",
+      "title": "#崩坏星穹铁道# #此刻将群星付之一笑# 「帕姆展览馆 | 此刻，将群星付之一笑•其二」",
+      "summary": "#崩坏星穹铁道# #此刻将群星付之一笑# 「帕姆展览馆 | 此刻，将群星付之一笑•其二」\n\n「出发吧。用我们的声音，去改写银河的未来。」",
+      "url": "https://www.bilibili.com/opus/1275976374287335448",
+      "published_at": "2026-11-29T12:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/cbcd7d07afc9938b3d78ce299f049ed01340190821.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/cbcd7d07afc9938b3d78ce299f049ed01340190821.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/cbcd7d07afc9938b3d78ce299f049ed01340190821.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/191144702dd1cfac4bc257f5ad8d84a81340190821.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/191144702dd1cfac4bc257f5ad8d84a81340190821.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/191144702dd1cfac4bc257f5ad8d84a81340190821.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/acd9df96bd3b01f5f07a4270ab2e43d51340190821.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/acd9df96bd3b01f5f07a4270ab2e43d51340190821.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/acd9df96bd3b01f5f07a4270ab2e43d51340190821.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/7631d2fc297bf40d730811ff54d732b61340190821.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/7631d2fc297bf40d730811ff54d732b61340190821.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/7631d2fc297bf40d730811ff54d732b61340190821.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/8790d830185958f3f8bd719312ed53e01340190821.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/8790d830185958f3f8bd719312ed53e01340190821.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/8790d830185958f3f8bd719312ed53e01340190821.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/edc062ba48e22812b601a88c39512e101340190821.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/edc062ba48e22812b601a88c39512e101340190821.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/edc062ba48e22812b601a88c39512e101340190821.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/8035c84d28587c99ec41574b57ccbc8f1340190821.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/8035c84d28587c99ec41574b57ccbc8f1340190821.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/8035c84d28587c99ec41574b57ccbc8f1340190821.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/c84855f94010257f476ede99800b76581340190821.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/c84855f94010257f476ede99800b76581340190821.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/c84855f94010257f476ede99800b76581340190821.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/bca338bad0b5e2dee706dbb5ca8d50181340190821.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/bca338bad0b5e2dee706dbb5ca8d50181340190821.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/bca338bad0b5e2dee706dbb5ca8d50181340190821.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/4971f8637d2ab60eeb56b0e0982be4711340190821.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/4971f8637d2ab60eeb56b0e0982be4711340190821.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/4971f8637d2ab60eeb56b0e0982be4711340190821.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/83a4bd5b39dec2158a8d94e8bf31acdc1340190821.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/83a4bd5b39dec2158a8d94e8bf31acdc1340190821.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/83a4bd5b39dec2158a8d94e8bf31acdc1340190821.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/6ea9115efe0d4b6770cff222fc740aed1340190821.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/6ea9115efe0d4b6770cff222fc740aed1340190821.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/6ea9115efe0d4b6770cff222fc740aed1340190821.jpg"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1275976374256926743",
+      "game_key": "arknights",
+      "game_name": "明日方舟",
+      "title": "【新增干员】",
+      "summary": "【新增干员】\n//罗兰\n梦城堡的引路人，罗兰，向您问好。那几个孩子承蒙您关照了。若您有兴趣，我很乐意带您前往童话中做客——我保证，您绝不会失望。\n\n____________\n“只见小妖精挥动手中的法杖，眨眼间，每一个角落都变得一尘不染，闪闪发光。”\n扫帚需要换新的了，拖把的替换头也要买些备着了。上次那个牌子的地板清洁液效果不是很好，这次换一款试试看。\n\n“孩子们跟着小妖精穿过走廊，阳光从漂亮的雕花玻璃窗外洒进来，花园中开满了鲜花。”\n回去之后要清理一下杂草和落叶，再把水仙花和风信子种下去，这样来年春天就能看到它们开花了。\n\n“小妖精将孩子们引至空无一物的餐桌前，‘啪！’地打了一个响指，叫人食指大动的各式甜品立刻摆满了桌子。”\n最近城里有一家创意甜品店大排长龙，味道确实不错，回去之后可以试试能不能复刻出来。\n\n“就这样，孩子们在小妖精的魔法的帮助下，每天都过着无忧无虑的生活。”\n——不过有几种原料要买一下。卡特斯青年合上手中的笔记本，抬起头看了看一旁的日历。\n\n“很好，正好能赶上骑士桥百货烘焙节的优惠活动。”",
+      "url": "https://www.bilibili.com/opus/1275976374256926743",
+      "published_at": "2026-11-29T12:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/c42dfb5a805c7fb8777781e96d9a1eac161775300.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/c42dfb5a805c7fb8777781e96d9a1eac161775300.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/c42dfb5a805c7fb8777781e96d9a1eac161775300.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/a5c026eacd8df64832b9d32e27dcd284161775300.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/a5c026eacd8df64832b9d32e27dcd284161775300.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/a5c026eacd8df64832b9d32e27dcd284161775300.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/d57c17aca6167e47f768f05788e43b37161775300.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/d57c17aca6167e47f768f05788e43b37161775300.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/d57c17aca6167e47f768f05788e43b37161775300.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/8522e130854d56519d26cd250138d6ef161775300.gif",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/8522e130854d56519d26cd250138d6ef161775300.gif",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/8522e130854d56519d26cd250138d6ef161775300.gif"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/3d4a212c99377e5df96be11c9ab9aa5e161775300.gif",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/3d4a212c99377e5df96be11c9ab9aa5e161775300.gif",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/3d4a212c99377e5df96be11c9ab9aa5e161775300.gif"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/fdb8a44a57e230b4578b05087cb24ed7161775300.gif",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/fdb8a44a57e230b4578b05087cb24ed7161775300.gif",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/fdb8a44a57e230b4578b05087cb24ed7161775300.gif"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/ec8aa5ac0bd86c408531a1a03b2aeff2161775300.gif",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/ec8aa5ac0bd86c408531a1a03b2aeff2161775300.gif",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/ec8aa5ac0bd86c408531a1a03b2aeff2161775300.gif"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1275976374249586710",
+      "game_key": "azurlane",
+      "game_name": "碧蓝航线",
+      "title": "#碧蓝航线# 优可可洛换装「小恶魔女仆的限定芭菲」参上~",
+      "summary": "#碧蓝航线#\n优可可洛换装「小恶魔女仆的限定芭菲」参上~\n可于限时活动「世界巡游」-「特许巡游奖励」中获取！ \n“欢迎回来，指挥官！趁你不在，我偷偷给芭菲施加了魔法……是‘吃了就会想起我’的魔法！会美味到让你吃一口就忘不掉呢~”\n※实装效果以游戏内为准",
+      "url": "https://www.bilibili.com/opus/1275976374249586710",
+      "published_at": "2026-11-29T12:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/e45cc26bd03014baceb61ff98aafe04a233114659.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/e45cc26bd03014baceb61ff98aafe04a233114659.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/e45cc26bd03014baceb61ff98aafe04a233114659.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/5b27b5583b7269ffa37b5a2cf9954a34233114659.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/5b27b5583b7269ffa37b5a2cf9954a34233114659.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/5b27b5583b7269ffa37b5a2cf9954a34233114659.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/192011db6eacbad0be23d4e77ca4d0d0233114659.gif",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/192011db6eacbad0be23d4e77ca4d0d0233114659.gif",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/192011db6eacbad0be23d4e77ca4d0d0233114659.gif"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1275970552442388504",
+      "game_key": "silverpalace",
+      "game_name": "白银之城",
+      "title": "隐藏的书页丨「异鳞漂泊之谜」",
+      "summary": "隐藏的书页 Hidden Pages\n\n—— 异鳞漂泊之谜 ——\n\n长久的奔逃流亡之后，昔日的贵胄早已折陨。只剩一个披着新鳞的怪物，自死亡阴翳下狼狈脱身。\n耻辱也好，荣光也罢，便让它如海市蜃楼般遗留在沙尘深处。\n\n命运的小球将他推到这里，他便在此重获一身体面衣装，谋算着下一次出击。\n\n----------------------------------\n《白银之城》全球公测正式定档2026年12月14日！\n▍「疑案开幕」预抽卡活动开启中\n参与网页活动邀请好友预约，即可领取专属游戏道具、更有机会抽5080显",
+      "url": "https://www.bilibili.com/video/BV18D1MzgEu4",
+      "published_at": "2026-11-29T11:37:25+08:00",
+      "type": "video",
+      "images": [],
+      "cover": {
+        "url": "https://i1.hdslb.com/bfs/archive/878e360fc763ac25c43fec955fe8945807d71e19.jpg",
+        "fallback": "https://i1.hdslb.com/bfs/archive/878e360fc763ac25c43fec955fe8945807d71e19.jpg",
+        "local": "https://i1.hdslb.com/bfs/archive/878e360fc763ac25c43fec955fe8945807d71e19.jpg"
+      }
+    },
+    {
+      "id": "1275960914501173302",
+      "game_key": "azurpromilia",
+      "game_name": "蓝色星原：旅谣",
+      "title": "星临者，一起来探寻这世间的因缘吧！",
+      "summary": "结缘的红线指引我来到你的身边，接下来是桃花的季节！\n无论是想了结因果，还是守护缘分，通通都交给我涂山小玉吧！\n\n✦《蓝色星原：旅谣》下载地址：https://www.biligame.com/detail/?id=111392&spm_id_from=333.1369.0.0",
+      "url": "https://www.bilibili.com/video/BV12h1NzxEM6",
+      "published_at": "2026-11-29T11:00:01+08:00",
+      "type": "video",
+      "images": [],
+      "cover": {
+        "url": "https://i1.hdslb.com/bfs/archive/2dc6831c7ae5620ccb88fc6f69a9800f84c6d451.jpg",
+        "fallback": "https://i1.hdslb.com/bfs/archive/2dc6831c7ae5620ccb88fc6f69a9800f84c6d451.jpg",
+        "local": "https://i1.hdslb.com/bfs/archive/2dc6831c7ae5620ccb88fc6f69a9800f84c6d451.jpg"
+      }
+    },
+    {
+      "id": "1275698060411797506",
+      "game_key": "endfield",
+      "game_name": "明日方舟：终末地",
+      "title": "#明日方舟终末地##穿越甚大蘑境与你相逢# 「危机合约 浸蓝测试作战」全球战况回顾",
+      "summary": "#明日方舟终末地##穿越甚大蘑境与你相逢#\n「危机合约 浸蓝测试作战」全球战况回顾\n每一次选择都在改写战局，让险境退却，让污秽褪色。\n管理员，浸蓝的战场已留下您的印记，重燃之火将永不熄灭。\n————————\n▼//「穿越甚大蘑境与你相逢」版本现已开启！\n新干员【小刻】登场，全新区域「旧水坝」开放！全新活动「阵列建设：旧伤弥合」现已开启！\n前往下载：https://www.biligame.com/detail?id=108406",
+      "url": "https://www.bilibili.com/opus/1275698060411797506",
+      "published_at": "2026-11-28T18:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/1a4b585cf70f208e3e0ae270767f47f31265652806.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/1a4b585cf70f208e3e0ae270767f47f31265652806.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/1a4b585cf70f208e3e0ae270767f47f31265652806.jpg"
+        }
+      ],
+      "cover": null
+    },
     {
       "id": "1275667136646217768",
       "game_key": "arknights",
@@ -10971,251 +11349,6 @@
         "url": "https://i1.hdslb.com/bfs/archive/9d57d3ef228885c3325936be30d34763bfd5a5eb.jpg",
         "fallback": "https://i1.hdslb.com/bfs/archive/9d57d3ef228885c3325936be30d34763bfd5a5eb.jpg",
         "local": "https://i1.hdslb.com/bfs/archive/9d57d3ef228885c3325936be30d34763bfd5a5eb.jpg"
-      }
-    },
-    {
-      "id": "1264596362351083526",
-      "game_key": "bluearchive",
-      "game_name": "蔚蓝档案",
-      "title": "#蔚蓝档案# “欢迎连接【什亭之箱】，老师。”",
-      "summary": "#蔚蓝档案#\n“欢迎连接【什亭之箱】，老师。” \n\n在10月29日维护更新结束后 ，我们收到部分老师发来的异常反馈，内容如下：\n1、在“商店”内更新商店可购买次数后，会出现购买次数上限异常重置的问题。\n2、在“制造-物质生成/物质合成”中，当投入战术教育光盘（狂猎）、技术笔记（狂猎）等材料时出现无法填充进度槽位的问题。\n当前我们已经对商店功能进行了临时禁用处理措施，当进行商店内道具购买与可购买次数刷新时，将提示“该功能暂时无法使用”。\n\n我们正在紧急进行异常问题修复工作，针对上述异常问题的具体处理方案将于后续通过官方社媒账号及公告公布。\n\n对于本次异常问题给老师带来的不便，我们深感歉意。\n《蔚蓝档案》运营团队",
-      "url": "https://www.bilibili.com/opus/1264596362351083526",
-      "published_at": "2026-10-29T19:59:45+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/bfdec8b7e554ae81e521d304f1bc15563493265644980448.gif",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/bfdec8b7e554ae81e521d304f1bc15563493265644980448.gif",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/bfdec8b7e554ae81e521d304f1bc15563493265644980448.gif"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1264569370624917520",
-      "game_key": "bluearchive",
-      "game_name": "蔚蓝档案",
-      "title": "#蔚蓝档案# 老师，维护更新已结束",
-      "summary": "#蔚蓝档案#\n老师，维护更新已结束\n限时活动【我等乃神秘学研究会！~学院之谜与古老咒文~】现已开启！\n\n艺术之乡——狂猎艺术学院。来到这里的老师，在神秘学研究会成员们的带领下，遭遇了种种离奇的现象……\n\n■ 魔法礼赠（1/3）：来自神秘学研究会的礼物\n初级战术教育光盘选择券×8、中级战术教育光盘选择券×8、高级活动报告书×50、特级活动报告书×15\n可领取时间：10月29日 维护结束后 ~ 11月12日 13:59\n\n魔法礼赠（2/3）：来自神秘学研究会的礼物\nT7装备设计图选择券×40、T8装备设计图选择券×40、T9装备设计图选择券×35、高级强化珠×50、特级强化珠×10\n可领取时间：10月30日 11:00 ~ 11月12日 13:59\n\n魔法礼赠（3/3）：来自神秘学研究会的礼物\n神秘古物选择券1×18、神秘古物选择券2×15、神秘古物选择券3×3、青辉石×600 \n可领取时间：10月31日 11:00 ~ 11月12日 13:59",
-      "url": "https://www.bilibili.com/opus/1264569370624917520",
-      "published_at": "2026-10-29T18:15:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/8e04aad6f1d495572eb7d49483962c923493265644980448.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/8e04aad6f1d495572eb7d49483962c923493265644980448.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/8e04aad6f1d495572eb7d49483962c923493265644980448.png"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1264565623246028873",
-      "game_key": "arknights",
-      "game_name": "明日方舟",
-      "title": "《明日方舟》EP - A Necessary Message",
-      "summary": "10 月 29 日 A Necessary Message 正式上架各音乐平台\n\n【专辑介绍】\n你对我说的话，我没有忘。\n我对自己说的话，不会再改变。\n我带你们去春天。\n\n【歌曲列表】\nA Necessary Message\nA Necessary Message (Instrumental)",
-      "url": "https://www.bilibili.com/video/BV16fsf6PEBH",
-      "published_at": "2026-10-29T18:00:28+08:00",
-      "type": "video",
-      "images": [],
-      "cover": {
-        "url": "https://i2.hdslb.com/bfs/archive/64475cdff161dd884e788cac8b116438de478d39.jpg",
-        "fallback": "https://i2.hdslb.com/bfs/archive/64475cdff161dd884e788cac8b116438de478d39.jpg",
-        "local": "https://i2.hdslb.com/bfs/archive/64475cdff161dd884e788cac8b116438de478d39.jpg"
-      }
-    },
-    {
-      "id": "1264565537341440000",
-      "game_key": "genshin",
-      "game_name": "原神",
-      "title": "#原神# #派蒙的更新施工笔记# 亲爱的旅行者：",
-      "summary": "#原神# #派蒙的更新施工笔记# \n\n亲爱的旅行者：\n7.2版本即将于11月4日更新，本次更新中，除了新角色、新剧情等内容，游戏还将带来特产追踪、臻冰造物推送等一系列体验优化。一起来和派蒙看看吧~",
-      "url": "https://www.bilibili.com/opus/1264565537341440000",
-      "published_at": "2026-10-29T18:00:08+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/194d7b2c08b16291197ec34d4693880a401742377.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/194d7b2c08b16291197ec34d4693880a401742377.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/194d7b2c08b16291197ec34d4693880a401742377.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/93f35298427d8d0fef2b09422fd41807401742377.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/93f35298427d8d0fef2b09422fd41807401742377.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/93f35298427d8d0fef2b09422fd41807401742377.jpg"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1264550058282450944",
-      "game_key": "arknights",
-      "game_name": "明日方舟",
-      "title": "新手系统优化内容前瞻",
-      "summary": "大家好\n这里是明日方舟项目组。\n在即将到来的版本更新中，【新手系统优化】也将随之上线。【开始熟悉罗德岛】系统将进行升级，提供更丰富的新手奖励及玩法内容推荐；部分前期的主题曲关卡中增加了【紧急部署信标】，主动激活信标能获得特定干员的援助。\n【开始熟悉罗德岛】系统全面升级\n本次版本更新后，将对【开始熟悉罗德岛】系统进行全面升级，整合新博士体验途中所需关注的全部核心信息。\n◆新手奖励扩充\n升级后的系统将对累计签到和见习任务的奖励进行扩充，提供更丰富的奖励资源，协助博士更快成长。\n...",
-      "url": "https://www.bilibili.com/opus/1264550058282450944",
-      "published_at": "2026-10-29T17:00:04+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/d7ea1574e655f05a67ecd82d64b039ef161775300.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/d7ea1574e655f05a67ecd82d64b039ef161775300.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/d7ea1574e655f05a67ecd82d64b039ef161775300.png"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1264472821921218612",
-      "game_key": "hsr",
-      "game_name": "崩坏：星穹铁道",
-      "title": "《崩坏：星穹铁道》千星纪游PV：「有关星空的寓言集•其三」",
-      "summary": "狩猎贪饕的号角已然吹响！\n漫长的琥珀纪之后，诸神再度相会，祂将愚戏献予银河，点燃列神之战新的高潮。\n无人能知这场死斗的结局，可末日已然绽开裂隙——\n窥视银河的视线从未来投向现在，带着已死之神自地狱归来。\n也许你们终将相逢，但在此刻，祂向宇宙宣告——\n「开拓」没有终点，一如「欢愉」要有笑声。\n \n中文CV：\n星神★阿哈——子音\n \n日文CV：\n星神★阿哈——户松遥\n \n英文CV：\n星神★阿哈——Amber Lee Connors\n \n韩文CV：\n星神★阿哈——권다예",
-      "url": "https://www.bilibili.com/video/BV1JYsd6sE4k",
-      "published_at": "2026-10-29T12:00:21+08:00",
-      "type": "video",
-      "images": [],
-      "cover": {
-        "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/0e9d7290c9f01fe6.jpg",
-        "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/0e9d7290c9f01fe6.jpg",
-        "local": "img/0e9d7290c9f01fe6.jpg"
-      }
-    },
-    {
-      "id": "1264472774634635264",
-      "game_key": "genshin",
-      "game_name": "原神",
-      "title": "《原神》米提亚角色PV——「小小伎俩」",
-      "summary": "在劫后余生后的某个清晨，米提亚决定逃避监督，并趁机给忙碌的朋友们带些礼物。\n只不过是丰富生活乐趣的小伎俩罢了，不用客气。\n\n中文CV：\n米提亚——苏尚卿\n瓦列里——淦子齐\n奥黛塔——潘丹妮\n沃雅妮莎——苏婉\n阿罗夏——王辅平\n\n日文CV：\n米提亚——小林裕介\n瓦列里——古川慎\n奥黛塔——上坂堇\n沃雅妮莎——伊藤加奈惠\n阿罗夏——佐藤元\n\n《原神》bilibili服下载地址： https://www.biligame.com/detail/?id=103496",
-      "url": "https://www.bilibili.com/video/BV1dAxE6VErW",
-      "published_at": "2026-10-29T12:00:10+08:00",
-      "type": "video",
-      "images": [],
-      "cover": {
-        "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/041b6e88d46ce4d9.jpg",
-        "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/041b6e88d46ce4d9.jpg",
-        "local": "img/041b6e88d46ce4d9.jpg"
-      }
-    },
-    {
-      "id": "1264472733873340419",
-      "game_key": "genshin",
-      "game_name": "原神",
-      "title": "#原神# #枫原万叶# #生日快乐# 果然，每次相约，你总会比预定时间早到一点。",
-      "summary": "#原神# #枫原万叶# #生日快乐# \n\n果然，每次相约，你总会比预定时间早到一点。\n实在抱歉，浪人的衣装样式穿戴起来要繁琐些。\n茶已经温好了，请稍等一会。\n噢，桌上那份是我最近在读的诗集。要是感到无聊，你可以随意翻看。",
-      "url": "https://www.bilibili.com/opus/1264472733873340419",
-      "published_at": "2026-10-29T12:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/02d50291fef048c550449b817203bd8c401742377.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/02d50291fef048c550449b817203bd8c401742377.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/02d50291fef048c550449b817203bd8c401742377.png"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1264472733861806084",
-      "game_key": "yh",
-      "game_name": "异环",
-      "title": "轨外之境「飞芒环线」特别路线即将开启",
-      "summary": "#致电空想迷数# #异环# 亲爱的乘客，欢迎乘坐海特洛市异象列车「幽灵号」。特别路线「飞芒环线」即将开放，列车即将启程，祝您旅途愉快。\n▸活动时间：2026/10/30 5:00:00 - 2026/11/13 4:59:59\n▸活动奖励：「飞芒环线」特别路线开启期间，完成挑战即有机会获得[环石] [方斯] [行车日志]等奖励！\n▸参与条件：完成正篇任务「序章 - 全新的目的地 - 前往『伊波恩古董店』」。\n*更多信息请点击游戏内活动详情查看。 \n\n超自然都市开放世界RPG《异环》全新版本「致电，空想迷数」将于11月5日更新后正式开启！立刻下载>>>https://www.biligame.com/detail/?id=111795",
-      "url": "https://www.bilibili.com/opus/1264472733861806084",
-      "published_at": "2026-10-29T12:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/c9e4f3849aeaf1e47e7bb55c33bd09af3546636978489848.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/c9e4f3849aeaf1e47e7bb55c33bd09af3546636978489848.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/c9e4f3849aeaf1e47e7bb55c33bd09af3546636978489848.jpg"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1264457287007731761",
-      "game_key": "arknights",
-      "game_name": "明日方舟",
-      "title": "《明日方舟》限定干员「塔露拉」前瞻PV",
-      "summary": "人的一生，未必只为了短暂地照亮大地。\n有时候，留下一个火种，比草率地烧尽自己更有意义。",
-      "url": "https://www.bilibili.com/video/BV1eZsX66EfW",
-      "published_at": "2026-10-29T11:00:04+08:00",
-      "type": "video",
-      "images": [],
-      "cover": {
-        "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/9cec8a9ec1de8fed.jpg",
-        "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/9cec8a9ec1de8fed.jpg",
-        "local": "img/9cec8a9ec1de8fed.jpg"
-      }
-    },
-    {
-      "id": "1264457274131218436",
-      "game_key": "yh",
-      "game_name": "异环",
-      "title": "《异环》1.5版本PV丨致电，空想迷数",
-      "summary": "一份稍微有点儿不可思议的存档。它是真实的。它是虚构的。\n煲个电话粥来长聊如何？\n\n超自然都市开放世界RPG《异环》全新版本「致电，空想迷数」将于11月5日更新后正式开启！立刻下载>>>https://www.biligame.com/detail/?id=111795",
-      "url": "https://www.bilibili.com/video/BV1TExT6eEsF",
-      "published_at": "2026-10-29T11:00:01+08:00",
-      "type": "video",
-      "images": [],
-      "cover": {
-        "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/190bbb517ed1b9b6.jpg",
-        "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/190bbb517ed1b9b6.jpg",
-        "local": "img/190bbb517ed1b9b6.jpg"
-      }
-    },
-    {
-      "id": "1264457271998414854",
-      "game_key": "hsr",
-      "game_name": "崩坏：星穹铁道",
-      "title": "#崩坏星穹铁道# #月升之前与兽共舞# 「花藏繁生」活动说明",
-      "summary": "#崩坏星穹铁道# #月升之前与兽共舞# 「花藏繁生」活动说明 \n\n亲爱的开拓者：\n本期「花藏繁生」活动时间为 2026/10/30 04:00 - 2026/11/11 03:59。\n活动期间将获得一定的双倍奖励次数，挑战并通关「拟造花萼（金）」或「拟造花萼（赤）」时，可获得双倍奖励。\n\n※详情可前往游戏内公告查看。",
-      "url": "https://www.bilibili.com/opus/1264457271998414854",
-      "published_at": "2026-10-29T11:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/78a84769bd38b5678498052d0cb55dce1340190821.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/78a84769bd38b5678498052d0cb55dce1340190821.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/78a84769bd38b5678498052d0cb55dce1340190821.png"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1264457271987929112",
-      "game_key": "bluearchive",
-      "game_name": "蔚蓝档案",
-      "title": "#蔚蓝档案# 无限制决战\"获刻玛\"即将开启，参与活动即可获得礼物选择盒、合成石、辅导手册及其他各类养成素材",
-      "summary": "#蔚蓝档案# \n无限制决战\"获刻玛\"即将开启，参与活动即可获得礼物选择盒、合成石、辅导手册及其他各类养成素材\n\n■ 活动时间\n• 赛季持续时间：10月30日 14:00 ~ 11月26日 03:59\n\n■ 首领\"获刻玛\"的信息\n• 地形：野外战\n• 难度：分为124层共5个组别（1~24、25~49、50~74、75~99、100~124）\n• 防御类型：特殊装甲\n\n■ 参加条件\n• 通关任务（普通难度）5-1\n\n■关于挑战奖励\n• 首次通关阶段时，可以获得首次通关奖励，如信用积分，强化珠，以及【能力解放】所需的各类辅导手册。\n• 当老师通关更高阶段后，比已通关的阶段更低的阶段，将自动视为已通关，并会同时发放首次通关奖励。\n详细奖励请老师在游戏内查看吧。",
-      "url": "https://www.bilibili.com/opus/1264457271987929112",
-      "published_at": "2026-10-29T11:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/fb20b1d7337f21f491882a815c5e1d833493265644980448.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/fb20b1d7337f21f491882a815c5e1d833493265644980448.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/fb20b1d7337f21f491882a815c5e1d833493265644980448.png"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1264226634398957568",
-      "game_key": "yh",
-      "game_name": "异环",
-      "title": "《异环》1.5版本前瞻特别节目回顾",
-      "summary": "《异环》1.5版本「致电，空想迷数」将于11月5日版本更新后开启！\n1.5版本前瞻特别节目现已结束，感谢各位鉴定师的收看~",
-      "url": "https://www.bilibili.com/video/BV1AtxT6tETW",
-      "published_at": "2026-10-28T20:05:01+08:00",
-      "type": "video",
-      "images": [],
-      "cover": {
-        "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/9dcffaa31bb48599.jpg",
-        "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/9dcffaa31bb48599.jpg",
-        "local": "img/9dcffaa31bb48599.jpg"
       }
     }
   ]

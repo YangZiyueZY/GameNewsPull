@@ -1,7 +1,7 @@
 {
   "status": "ok",
-  "checked_at": "2026-11-28T17:13:22+08:00",
-  "checked_at_utc": "2026-11-28T09:13:22.388Z",
+  "checked_at": "2026-11-29T17:07:55+08:00",
+  "checked_at_utc": "2026-11-29T09:07:55.259Z",
   "stale_since": null,
   "reason": null,
   "games": [
@@ -21,29 +21,29 @@
       "pages": 2,
       "fetched": 24,
       "parsed": 24,
-      "inserted": 8,
+      "inserted": 5,
       "coverage": 100,
-      "opus": "13/13"
+      "opus": "12/12"
     },
     {
       "name": "崩坏：星穹铁道",
       "mid": "1340190821",
-      "pages": 1,
-      "fetched": 13,
-      "parsed": 13,
-      "inserted": 0,
-      "coverage": 100,
-      "opus": "5/5"
-    },
-    {
-      "name": "崩坏：因缘精灵",
-      "mid": "3546886017387331",
       "pages": 2,
       "fetched": 25,
       "parsed": 25,
       "inserted": 1,
       "coverage": 100,
-      "opus": "17/17"
+      "opus": "11/11"
+    },
+    {
+      "name": "崩坏：因缘精灵",
+      "mid": "3546886017387331",
+      "pages": 1,
+      "fetched": 13,
+      "parsed": 13,
+      "inserted": 0,
+      "coverage": 100,
+      "opus": "10/10"
     },
     {
       "name": "明日方舟",
@@ -51,7 +51,7 @@
       "pages": 2,
       "fetched": 24,
       "parsed": 24,
-      "inserted": 4,
+      "inserted": 3,
       "coverage": 100,
       "opus": "20/20"
     },
@@ -61,19 +61,19 @@
       "pages": 2,
       "fetched": 25,
       "parsed": 25,
-      "inserted": 4,
+      "inserted": 5,
       "coverage": 100,
-      "opus": "20/20"
+      "opus": "19/19"
     },
     {
       "name": "鸣潮",
       "mid": "1955897084",
-      "pages": 2,
-      "fetched": 25,
-      "parsed": 25,
-      "inserted": 5,
+      "pages": 1,
+      "fetched": 13,
+      "parsed": 13,
+      "inserted": 0,
       "coverage": 100,
-      "opus": "8/8"
+      "opus": "2/2"
     },
     {
       "name": "蔚蓝档案",
@@ -91,9 +91,9 @@
       "pages": 2,
       "fetched": 24,
       "parsed": 24,
-      "inserted": 6,
+      "inserted": 5,
       "coverage": 100,
-      "opus": "15/15"
+      "opus": "13/13"
     },
     {
       "name": "白银之城",
@@ -111,25 +111,25 @@
       "pages": 2,
       "fetched": 24,
       "parsed": 24,
-      "inserted": 1,
+      "inserted": 3,
       "coverage": 100,
-      "opus": "19/19"
+      "opus": "21/21"
     },
     {
       "name": "异环",
       "mid": "3546636978489848",
-      "pages": 2,
-      "fetched": 24,
-      "parsed": 24,
-      "inserted": 1,
+      "pages": 1,
+      "fetched": 12,
+      "parsed": 12,
+      "inserted": 0,
       "coverage": 100,
-      "opus": "17/17"
+      "opus": "9/9"
     }
   ],
   "failed_games": [],
   "endpoint_check": {},
-  "store_count": 1141,
-  "feed_generated_at": "2026-11-28T17:12:42+08:00",
+  "store_count": 1165,
+  "feed_generated_at": "2026-11-29T17:07:13+08:00",
   "banner_warnings": [
     "[azurpromilia] 角色字典覆盖不足(3 条)，已跳过名单校验并降级置信度",
     "[yh] 「离线的算式」字典未收录（官方源，已保留）: Exe",
@@ -180,8 +180,7 @@
     "[arknights] 丢弃无 UP 角色的卡池: 常驻标准寻访 191 期",
     "[endfield] 丢弃无起止时间的卡池: 重构寻访1",
     "[wutheringwaves] 丢弃无 UP 角色的卡池: 第一期",
-    "[wutheringwaves] 丢弃无 UP 角色的卡池: 第一期",
-    "[信源告警] kuro-site 本轮 0 条（上轮 16 条），可能失效"
+    "[wutheringwaves] 丢弃无 UP 角色的卡池: 第一期"
   ],
   "banner_sources": [
     {
