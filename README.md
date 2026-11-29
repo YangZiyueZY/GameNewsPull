@@ -149,7 +149,7 @@ npm test                    # 离线回归测试（当前 139 个用例）
 
 ### 嵌入 API（给第三方站点/脚本用）
 
-`docs/api/v1/` 提供公开**只读**静态 JSON：`index`（端点总览）、`news` / `news/latest`（资讯）、`games` / `games/<key>`（游戏状态与卡池）、`media`、`birthdays`、`feed`（全量镜像）。主入口是 jsDelivr（自带 `Access-Control-Allow-Origin: *`），回退 raw.githubusercontent；Pages 上是人类可读入口。**不提供服务端 API、不设鉴权**；统一响应信封（含 `api_version` / `schema_version` / `generated_at` / `generated_at_utc` / `count` / `cdn` / `items`）与图片对象结构详见 [docs/api/README.md](docs/api/README.md)，这里不重复。镜像同步写在 `apps/web/public/api/v1/`。
+`docs/api/v1/` 提供公开**只读**静态 JSON：`index`（端点总览）、`news` / `news/latest`（资讯）、`games` / `games/<key>`（游戏状态与卡池）、`games/<key>/news` / `games/<key>/media`（按游戏切片的资讯与影像）、`media`、`images`（全站图片三地址索引）、`birthdays`、`feed`（全量镜像）。游戏对象新增 `current_version_started_at` / `next_version_at`，**版本更新时间可以直接取用**，不必自己按天数反推。主入口是 jsDelivr（自带 `Access-Control-Allow-Origin: *`），回退 raw.githubusercontent；Pages 上是人类可读入口。**不提供服务端 API、不设鉴权**；统一响应信封（含 `api_version` / `schema_version` / `generated_at` / `generated_at_utc` / `count` / `cdn` / `items`）、完整字段表、UI 区块 ↔ API 对照与图片对象结构详见 [docs/api/README.md](docs/api/README.md)，这里不重复。镜像同步写在 `apps/web/public/api/v1/`。
 
 ## 目录
 
@@ -278,7 +278,7 @@ docs/                           构建产物（Pages 托管源）
 
 ### 站内 API 文档
 
-页面右上角的 **「API 文档」** 按钮会打开本项目「拉取 API」的速查面板：基址（CDN / raw / 站点）、端点表（读 `api/v1/index.json` 自描述）、响应信封、图片三地址、卡池字段与可直接复制的调用示例。
+页面右上角的 **「API 文档」** 按钮会打开完整的 API 文档页：左侧目录 + 右侧长文，覆盖基址、全部端点（读 `api/v1/index.json` 自描述）、**实时数据覆盖表**（逐款核对版本 / 更新时间 / 卡池角色 / 资讯 / 影像是否都有数据）、游戏 / 卡池 / 活动 / 生日字段表、版本更新时间口径、静态图片三地址与 `images.json`、界面区块 ↔ API 对照、可复制示例与缓存限制。
 信源侧接口（Akasha、鹰角 CMS、PRTS、库洛、悠星、蛮啾、异环等）的端点与字段口径见 [plans/multi-source-banner-contract.md](plans/multi-source-banner-contract.md) 第 4 节「信源适配器」。
 
 ## 每日抓取的信源清单（Actions 实际调用）

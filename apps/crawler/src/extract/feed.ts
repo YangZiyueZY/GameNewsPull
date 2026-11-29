@@ -325,7 +325,9 @@ function buildFallbackGame(game: GameConfig, icons: Record<string, string>, gene
     current_version: prelaunch ? '尚未上线' : '版本资讯更新中',
     current_content: [],
     current_version_days: 0,
+    current_version_started_at: null,
     next_version: prelaunch ? '待定档' : '暂未公布',
+    next_version_at: null,
     next_version_kind: null,
     next_content: [],
     days_to_next_version: null,
@@ -409,7 +411,11 @@ export function buildFeed(
       current_version: prelaunch ? '尚未上线' : (current ? current.label : '版本资讯更新中'),
       current_content: contentItems.slice(0, 4).map(i => (i.title.replace(/^《[^》]+》/, '').trim() || i.title)),
       current_version_days: prelaunch ? 0 : (versionStart ? Math.max(0, cstDayDiff(versionStart, now)) : 0),
+      // 版本更新时间：优先官方「X 版本将于…上线」公告时刻，其次同期卡池开池时间，最后版本话题首次出现；
+      // 这是「本版本开始」的最佳可得锚点，非官方精确开服秒级时刻。
+      current_version_started_at: prelaunch || versionStart === null ? null : toCstIso(versionStart),
       next_version: prelaunch ? '待定档' : (next ? next.label : '暂未公布'),
+      next_version_at: prelaunch || nextStart === null ? null : toCstIso(nextStart),
       next_version_kind: prelaunch ? null : nextKind,
       next_content: prelaunch ? [] : (next ? next.posts.slice(0, 3).map(p => p.title) : []),
       days_to_next_version: prelaunch ? null : (nextStart ? Math.max(0, cstDayDiff(now, nextStart)) : null),

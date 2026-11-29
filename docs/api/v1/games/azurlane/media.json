@@ -1,0 +1,59 @@
+{
+  "api_version": "v1",
+  "schema_version": 4,
+  "generated_at": "2026-11-29T22:08:13+08:00",
+  "generated_at_utc": "2026-11-29T14:08:13.000Z",
+  "count": 2,
+  "cdn": {
+    "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
+    "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
+  },
+  "items": [
+    {
+      "id": "azurlane:BV14QynzPEUj",
+      "game_name": "碧蓝航线",
+      "game_key": "azurlane",
+      "category": "preview_program",
+      "category_label": "版本前瞻",
+      "title": "《碧蓝航线》「真理学院的转校生」活动前瞻",
+      "description": "11月24日维护后~12月10日维护，大型活动「真理学院的转校生」开启。详情可查阅维护公告。\n更多信息可前往：https://game.bilibili.com/blhx/blzlxydzxs/h5/\n\n>>全新角色登场<<\n莫洛托夫-超稀有\n锡诺普-超稀有\n玛丽亚皇后-精锐\n\n>>全新换装限时登场<<\n时间：11月24日维护后~11月29日23:59\n莫洛托夫-「水上微醺」【Live2D+】\n克利奥佩特拉-「清凉的祝福试炼」【特殊动态立绘】\n锡诺普-「沉溺妄想」【动态立绘】\n玛丽亚皇后-「摇曳风情」\n\n",
+      "version": null,
+      "bvid": "BV14QynzPEUj",
+      "published_at": "2026-11-23T16:00:48+08:00",
+      "duration": "01:31",
+      "url": "https://www.bilibili.com/video/BV14QynzPEUj",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV14QynzPEUj",
+      "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/8bf2aca13724b9f8.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "233114659",
+        "dynamic_url": "https://www.bilibili.com/video/BV14QynzPEUj"
+      },
+      "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/8bf2aca13724b9f8.jpg",
+      "poster_url_local": "img/8bf2aca13724b9f8.jpg"
+    },
+    {
+      "id": "azurlane:BV14Bnz6GExo",
+      "game_name": "碧蓝航线",
+      "game_key": "azurlane",
+      "category": "preview_program",
+      "category_label": "版本前瞻",
+      "title": "《碧蓝航线》「飓风与雾霭回廊」活动前瞻",
+      "description": "10月22日维护后~11月5日维护，大型活动「飓风与雾霭回廊」开启。详情可查阅维护公告。\n更多信息可前往：https://game.bilibili.com/blhx/jfywahlbb/h5/\n\n>>全新角色登场<<\n水星号-超稀有\n塞利米耶号-超稀有\n铁角号-超稀有\n长蛇号-精锐\n雷伊尔·贝号-精锐\n\n>>全新换装限时登场<<\n时间：10月22日维护后~10月28日23:59\n水星号-「天使降临之日」【Live2D+】\n塞利米耶号-「自投罗网的预言家？」【Live2D+】\n约克公爵-「魅惑的夜之猎手」",
+      "version": null,
+      "bvid": "BV14Bnz6GExo",
+      "published_at": "2026-10-21T18:01:26+08:00",
+      "duration": "01:52",
+      "url": "https://www.bilibili.com/video/BV14Bnz6GExo",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV14Bnz6GExo",
+      "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/52cfe311f83ea757.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "233114659",
+        "dynamic_url": "https://www.bilibili.com/video/BV14Bnz6GExo"
+      },
+      "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/52cfe311f83ea757.jpg",
+      "poster_url_local": "img/52cfe311f83ea757.jpg"
+    }
+  ]
+}

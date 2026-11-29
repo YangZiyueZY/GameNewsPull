@@ -96,6 +96,9 @@ export interface GameConfig {
   release: { label: string; date: string | null; days_until: number | null };
   events: EventItem[];      // 最多 3 条
   birthdays: BirthdayItem[]; // 最多 4 条；没有数据必须是 []
+  // 2026-11-29 追加（可选，缺失时前端按 null 降级）：
+  current_version_started_at: string | null; // 当前版本更新时间锚点（东八区 ISO）
+  next_version_at: string | null;            // 下个版本/期次的预计时间
 }
 ```
 

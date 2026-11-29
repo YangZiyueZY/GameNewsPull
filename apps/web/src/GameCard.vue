@@ -74,7 +74,10 @@ const nextNodeText = computed(() => {
 const nextNodeDate = computed(() => {
   const version = (props.game.next_version || '').trim();
   const usable = version && version !== '暂未公布' && version !== '待定档' && version !== '—';
-  const at = usable ? null : props.game.next_node_at;
+  // 已公布下个版本时优先用它自己的时间；未公布时退回卡池排期推导的节点
+  const at = usable
+    ? (props.game.next_version_at || props.game.next_node_at)
+    : props.game.next_node_at;
   return at ? fmtDate(at) : '';
 });
 const releaseDays = computed(() => props.game.release?.days_until ?? null);
@@ -128,7 +131,10 @@ function bannerSourcesTitle(b: { sources?: Array<{ id?: string; title?: string; 
 
       <!-- 正式游戏：三项统计 -->
       <div v-if="!isPrelaunch" class="stats">
-        <div class="stat">
+        <div
+          class="stat"
+          :title="game.current_version_started_at ? '版本更新于 ' + fmtDate(game.current_version_started_at) + '（北京时间）' : ''"
+        >
           <div class="stat-label">当前版本</div>
           <div class="stat-value">{{ game.current_version || '—' }}</div>
         </div>

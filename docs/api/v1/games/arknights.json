@@ -1,8 +1,8 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-11-29T17:07:13+08:00",
-  "generated_at_utc": "2026-11-29T09:07:13.000Z",
+  "generated_at": "2026-11-29T22:08:13+08:00",
+  "generated_at_utc": "2026-11-29T14:08:13.000Z",
   "count": 1,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
@@ -72,13 +72,15 @@
     "birthdays": [],
     "current_version": "「雪山降临1101」版本",
     "current_content": [
-      "界面配置优化内容前瞻",
-      "【新增服饰】",
-      "【新增干员】",
-      "【新增服饰】"
+      "SideStory「雪山降临1101」复刻即将于11月22日04:00开启！",
+      "#123罗德岛！？##明日方舟# 明日方舟官方四格漫画《123罗德岛！？》",
+      "《乌萨斯人那些事》",
+      "【常驻标准寻访】"
     ],
     "current_version_days": 7,
+    "current_version_started_at": "2026-11-22T12:00:00+08:00",
     "next_version": "暂未公布",
+    "next_version_at": null,
     "next_version_kind": null,
     "next_content": [],
     "days_to_next_version": 4,
@@ -110,7 +112,7 @@
             "id": "hypergryph-cms",
             "tier": "L0",
             "url": "https://ak.hypergryph.com/news/4916",
-            "fetched_at": "2026-11-29T17:07:13+08:00"
+            "fetched_at": "2026-11-29T22:08:13+08:00"
           }
         ],
         "version": null,
@@ -137,7 +139,7 @@
             "id": "prts-smw",
             "tier": "L2",
             "url": "https://prts.wiki/w/%E5%8D%A1%E6%B1%A0%E4%B8%80%E8%A7%88%2F%E5%B8%B8%E9%A9%BB%E6%A0%87%E5%87%86%E5%AF%BB%E8%AE%BF%2F2026",
-            "fetched_at": "2026-11-29T17:07:13+08:00"
+            "fetched_at": "2026-11-29T22:08:13+08:00"
           }
         ],
         "version": null,
@@ -164,7 +166,7 @@
             "id": "prts-smw",
             "tier": "L2",
             "url": "https://prts.wiki/w/%E5%8D%A1%E6%B1%A0%E4%B8%80%E8%A7%88%2F%E5%B8%B8%E9%A9%BB%E6%A0%87%E5%87%86%E5%AF%BB%E8%AE%BF%2F2026",
-            "fetched_at": "2026-11-29T17:07:13+08:00"
+            "fetched_at": "2026-11-29T22:08:13+08:00"
           }
         ],
         "version": null,
@@ -178,49 +180,49 @@
     ],
     "sources": [
       {
-        "title": "界面配置优化内容前瞻",
-        "url": "https://www.bilibili.com/opus/1276053681524965449",
+        "title": "互动抽奖 《明日方舟》× 名创优品「秋意茶话会」合作宣传PV 现已发布",
+        "url": "https://www.bilibili.com/opus/1274136425281880082",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-11-29T17:07:13+08:00"
+        "checked_at": "2026-11-29T22:08:13+08:00"
       },
       {
-        "title": "【新增服饰】",
-        "url": "https://www.bilibili.com/opus/1276038221815349266",
+        "title": "SideStory「雪山降临1101」复刻即将于11月22日04:00开启！",
+        "url": "https://www.bilibili.com/opus/1273100464188030994",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-11-29T17:07:13+08:00"
-      },
-      {
-        "title": "【新增干员】",
-        "url": "https://www.bilibili.com/opus/1275976374256926743",
-        "type": "official_community",
-        "claims": [],
-        "checked_at": "2026-11-29T17:07:13+08:00"
-      },
-      {
-        "title": "【新增服饰】",
-        "url": "https://www.bilibili.com/opus/1275667136646217768",
-        "type": "official_community",
-        "claims": [],
-        "checked_at": "2026-11-29T17:07:13+08:00"
-      },
-      {
-        "title": "【活动奖励干员】",
-        "url": "https://www.bilibili.com/opus/1275605289107718160",
-        "type": "official_community",
-        "claims": [],
-        "checked_at": "2026-11-29T17:07:13+08:00"
+        "checked_at": "2026-11-29T22:08:13+08:00"
       },
       {
         "title": "#123罗德岛！？##明日方舟# 明日方舟官方四格漫画《123罗德岛！？》",
-        "url": "https://www.bilibili.com/opus/1275589827182460935",
+        "url": "https://www.bilibili.com/opus/1272992231006928896",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-11-29T17:07:13+08:00"
+        "checked_at": "2026-11-29T22:08:13+08:00"
+      },
+      {
+        "title": "《乌萨斯人那些事》",
+        "url": "https://www.bilibili.com/opus/1272713917107273761",
+        "type": "official_community",
+        "claims": [],
+        "checked_at": "2026-11-29T22:08:13+08:00"
+      },
+      {
+        "title": "【常驻标准寻访】",
+        "url": "https://www.bilibili.com/opus/1271956284886745094",
+        "type": "official_community",
+        "claims": [],
+        "checked_at": "2026-11-29T22:08:13+08:00"
+      },
+      {
+        "title": "【新增服饰】",
+        "url": "https://www.bilibili.com/opus/1271940823012868096",
+        "type": "official_community",
+        "claims": [],
+        "checked_at": "2026-11-29T22:08:13+08:00"
       }
     ],
-    "facts_checked_at": "2026-11-29T17:07:13+08:00",
+    "facts_checked_at": "2026-11-29T22:08:13+08:00",
     "pact_banners": [],
     "next_node_at": "2026-12-03T03:59:00+08:00",
     "next_node_label": "本期卡池结束（常驻标准寻访）",

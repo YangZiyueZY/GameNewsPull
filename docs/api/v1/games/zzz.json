@@ -1,8 +1,8 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-11-29T17:07:13+08:00",
-  "generated_at_utc": "2026-11-29T09:07:13.000Z",
+  "generated_at": "2026-11-29T22:08:13+08:00",
+  "generated_at_utc": "2026-11-29T14:08:13.000Z",
   "count": 1,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
@@ -72,13 +72,15 @@
     "birthdays": [],
     "current_version": "3.3版本「重返天空的旅程」",
     "current_content": [
-      "#绝区零# #长日终尽# 丽都修葺漫谈Vol.16丨回归丽都篇",
-      "ZTALK | 挽昼设计幕后",
-      "#绝区零# #长日终尽# #绝区零挽昼# 《绝区零》挽昼EP《Triple Threat》现已上架音乐平台",
-      "挽昼EP | Triple Threat"
+      "第三季纪念回顾 | 新世界前夜",
+      "3.4版本PV | 长日终尽",
+      "#绝区零# #重返天空的旅程# 「数据悬赏-实战模拟」活动说明",
+      "#绝区零# #长日终尽# #绝区零挽昼# 🎁决战于黎明之前丨薪火之影挑战现已开启"
     ],
     "current_version_days": 39,
+    "current_version_started_at": "2026-10-21T12:00:00+08:00",
     "next_version": "3.4版本「长日终尽」",
+    "next_version_at": "2026-12-02T12:00:00+08:00",
     "next_version_kind": "version",
     "next_content": [],
     "days_to_next_version": 3,
@@ -110,13 +112,13 @@
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1268925755981561865",
-            "fetched_at": "2026-11-29T17:07:13+08:00"
+            "fetched_at": "2026-11-29T22:08:13+08:00"
           },
           {
             "id": "akasha",
             "tier": "L2",
             "url": "https://www.miyoushe.com/zzz/article/79004828",
-            "fetched_at": "2026-11-29T17:07:13+08:00"
+            "fetched_at": "2026-11-29T22:08:13+08:00"
           }
         ],
         "version": "3.3",
@@ -143,13 +145,13 @@
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1271894437347196948",
-            "fetched_at": "2026-11-29T17:07:13+08:00"
+            "fetched_at": "2026-11-29T22:08:13+08:00"
           },
           {
             "id": "akasha",
             "tier": "L2",
             "url": "https://www.miyoushe.com/zzz/article/79450581",
-            "fetched_at": "2026-11-29T17:07:13+08:00"
+            "fetched_at": "2026-11-29T22:08:13+08:00"
           }
         ],
         "version": "3.3",
@@ -163,49 +165,49 @@
     ],
     "sources": [
       {
-        "title": "#绝区零# #长日终尽# 丽都修葺漫谈Vol.16丨回归丽都篇",
-        "url": "https://www.bilibili.com/opus/1275991836143386643",
+        "title": "《绝区零》第三季纪念回顾 | 新世界前夜",
+        "url": "https://www.bilibili.com/video/BV1S4yhzcEgW",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-11-29T17:07:13+08:00"
+        "checked_at": "2026-11-29T22:08:13+08:00"
       },
       {
-        "title": "ZTALK | 挽昼设计幕后",
-        "url": "https://www.bilibili.com/video/BV1U5yozNEFb",
+        "title": "《绝区零》3.4 版本「长日终尽」前瞻特别节目",
+        "url": "https://www.bilibili.com/video/BV1WwyWzNEXz",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-11-29T17:07:13+08:00"
+        "checked_at": "2026-11-29T22:08:13+08:00"
       },
       {
-        "title": "互动抽奖 #绝区零# #长日终尽# #绝区零挽昼#",
-        "url": "https://www.bilibili.com/opus/1275976380692037684",
+        "title": "《绝区零》3.4版本PV | 长日终尽",
+        "url": "https://www.bilibili.com/video/BV1nuyWz8Eji",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-11-29T17:07:13+08:00"
+        "checked_at": "2026-11-29T22:08:13+08:00"
       },
       {
-        "title": "互动抽奖 #绝区零# #绝区零席德# #生日快乐席德#",
-        "url": "https://www.bilibili.com/opus/1275960927429066790",
+        "title": "​#绝区零# #长日终尽#",
+        "url": "https://www.bilibili.com/opus/1272636670003380229",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-11-29T17:07:13+08:00"
+        "checked_at": "2026-11-29T22:08:13+08:00"
       },
       {
-        "title": "​互动抽奖  #绝区零# #长日终尽# #绝区零挽昼# #丽都有丽事# #绝区零FES#",
-        "url": "https://www.bilibili.com/opus/1275702748360212517",
+        "title": "互动抽奖  #绝区零#",
+        "url": "https://www.bilibili.com/opus/1272250079986581657",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-11-29T17:07:13+08:00"
+        "checked_at": "2026-11-29T22:08:13+08:00"
       },
       {
-        "title": "互动抽奖 #绝区零# #长日终尽# #绝区零星穹铁道联动# #绝区零知更鸟#",
-        "url": "https://www.bilibili.com/opus/1275646364012773379",
+        "title": "互动抽奖 #绝区零# #绝区零妮可# #生日快乐妮可#",
+        "url": "https://www.bilibili.com/opus/1271878994776555603",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-11-29T17:07:13+08:00"
+        "checked_at": "2026-11-29T22:08:13+08:00"
       }
     ],
-    "facts_checked_at": "2026-11-29T17:07:13+08:00",
+    "facts_checked_at": "2026-11-29T22:08:13+08:00",
     "pact_banners": [],
     "next_node_at": "2026-12-01T14:59:00+08:00",
     "next_node_label": "本期卡池结束（代理人调频）",

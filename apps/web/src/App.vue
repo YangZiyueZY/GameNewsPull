@@ -16,7 +16,9 @@ const sourcesFor = ref<Game | null>(null);
 const activeTab = ref('mihoyo');
 const isDemo = ref(false);
 // 本项目 API 文档面板（信源整理在 README，这里只讲本站自己的拉取 API）
-const showApi = ref(false);
+// 支持 #api / ?api=1 直接打开，便于把文档链接发给别人。
+const showApi = ref(typeof location !== 'undefined'
+  && (location.hash.startsWith('#api') || new URLSearchParams(location.search).has('api')));
 
 const demoMode = new URLSearchParams(location.search).get('demo') === 'v3';
 

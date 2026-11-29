@@ -191,7 +191,7 @@ test('index.json 自描述完整：版本号、双时间、条数、端点清单
   assert.ok(index.generated_at_utc.endsWith('Z'));
   assert.equal(Date.parse(index.generated_at), Date.parse(index.generated_at_utc));
 
-  assert.deepEqual(index.counts, { games: 2, news: 60, media: 2 });
+  assert.deepEqual(index.counts, { games: 2, news: 60, media: 2, images: 9 });
   assert.ok(index.note.length > 0 && index.rate_limit_note.length > 0);
 
   // cdn 由 config/site.ts 生成，不硬编码域名
@@ -215,7 +215,12 @@ test('index.json 自描述完整：版本号、双时间、条数、端点清单
   assert.equal(countOf('news/latest.json'), LATEST_NEWS_LIMIT);
   assert.equal(countOf('games.json'), 2);
   assert.equal(countOf('games/endfield.json'), 1);
+  assert.equal(countOf('games/endfield/news.json'), 31);
+  assert.equal(countOf('games/endfield/media.json'), 1);
+  assert.equal(countOf('games/genshin/news.json'), 29);
+  assert.equal(countOf('games/genshin/media.json'), 1);
   assert.equal(countOf('media.json'), 2);
+  assert.equal(countOf('images.json'), 9);
   assert.equal(countOf('birthdays.json'), 1);
   assert.equal(countOf('feed.json'), null);
 });
@@ -342,6 +347,59 @@ test('media.json / birthdays.json：影像条目与按游戏聚合的生日', ()
   assert.ok(!birthdays.items.some((g: any) => g.game_key === 'genshin'));
 });
 
+test('games/<key>/news.json、games/<key>/media.json：按游戏切片，不串味', () => {
+  const endNews = json(bundle, 'games/endfield/news.json');
+  const genNews = json(bundle, 'games/genshin/news.json');
+  const endMedia = json(bundle, 'games/endfield/media.json');
+  const genMedia = json(bundle, 'games/genshin/media.json');
+
+  assert.equal(endNews.count, 31);
+  assert.ok(endNews.items.length > 0);
+  assert.ok(endNews.items.every((n: any) => n.game_key === 'endfield'));
+  assert.ok(genNews.items.every((n: any) => n.game_key === 'genshin'));
+  assert.deepEqual(endNews.items.map((n: any) => n.id), json(bundle, 'news.json').items
+    .filter((n: any) => n.game_key === 'endfield').map((n: any) => n.id));
+
+  assert.deepEqual(endMedia.items.map((m: any) => m.id), ['endfield:BV1xx']);
+  assert.deepEqual(genMedia.items.map((m: any) => m.id), ['genshin:BV1yy']);
+  assert.deepEqual(Object.keys(endNews), [
+    'api_version', 'schema_version', 'generated_at', 'generated_at_utc', 'count', 'cdn', 'items',
+  ]);
+});
+
+test('images.json：站点图片三地址索引，按用途去重并带使用位置', () => {
+  const images = json(bundle, 'images.json');
+  assert.equal(images.count, 9);
+  assert.equal(images.items.length, images.count);
+  assert.deepEqual(Object.keys(images), [
+    'api_version', 'schema_version', 'generated_at', 'generated_at_utc', 'count', 'cdn', 'items',
+  ]);
+
+  for (const img of images.items) {
+    assert.deepEqual(Object.keys(img), ['url', 'fallback', 'local', 'kind', 'game_key', 'game_name', 'usages']);
+    assert.ok(img.url);
+    assert.ok(Array.isArray(img.usages) && img.usages.length > 0);
+  }
+
+  const icon = images.items.find((i: any) => i.kind === 'game_icon' && i.game_key === 'endfield');
+  assert.equal(icon.url, 'https://cdn.jsdelivr.net/gh/o/r@main/docs/img/icon-endfield.png');
+  assert.deepEqual(icon.usages, [{ type: 'game', id: 'endfield', title: '明日方舟：终末地' }]);
+
+  const poster = images.items.find((i: any) => i.kind === 'media_poster' && i.game_key === 'genshin');
+  assert.equal(poster.url, `${CDN_ROOT}/docs/img/q.jpg`, '未 cdnize 的封面也要补成绝对地址');
+  assert.deepEqual(poster.usages, [{ type: 'media', id: 'genshin:BV1yy', title: '《原神》角色 PV' }]);
+
+  const newsImg = images.items.find((i: any) => i.kind === 'news_image');
+  assert.equal(newsImg.fallback, 'https://yangziyuezy.github.io/GameNewsPull/img/a.jpg');
+  assert.equal(newsImg.local, 'img/a.jpg');
+
+  // 排序稳定：先按 kind（图标 → 前瞻 → 封面 → 资讯图 → 资讯封面），再按游戏与 url
+  const kinds = images.items.map((i: any) => i.kind);
+  const order = ['game_icon', 'game_preview', 'media_poster', 'news_image', 'news_cover'];
+  const idx = kinds.map((k: string) => order.indexOf(k));
+  assert.deepEqual(idx, [...idx].sort((a, b) => a - b));
+});
+
 test('feed.json 与输入 feed 同构（不加信封、不重排）', () => {
   const mirror = json(bundle, 'feed.json');
   assert.deepEqual(mirror, JSON.parse(JSON.stringify(feed)));
@@ -375,7 +433,7 @@ test('generated_at 统一为 +08:00（Z / 已是 +08:00 / 缺失三种输入）'
   );
   const index = json(empty, 'index.json');
   assert.equal(index.generated_at, GEN_CST);
-  assert.deepEqual(index.counts, { games: 0, news: 0, media: 0 });
+  assert.deepEqual(index.counts, { games: 0, news: 0, media: 0, images: 0 });
   assert.deepEqual(json(empty, 'news/latest.json').items, []);
   assert.deepEqual(json(empty, 'birthdays.json').items, []);
   assert.ok(empty.files.some((f) => f.path === 'index.json'));

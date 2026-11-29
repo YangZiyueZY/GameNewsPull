@@ -49,6 +49,31 @@ export interface ApiNewsItem {
   cover: ApiImageRef | null;
 }
 
+/** 图片使用位置：同一张图可能被游戏图标、影像封面、资讯正文多处引用 */
+export interface ApiImageUsage {
+  type: 'game' | 'media' | 'news';
+  /** 游戏 key / 影像 id / 资讯 id */
+  id: string;
+  /** 可读标题（资讯与影像有，游戏为 null） */
+  title: string | null;
+}
+
+/** images.json 的一条：站点渲染用到的静态图片 + 三地址 + 使用位置 */
+export interface ApiImageRecord {
+  /** 主地址（优先 jsDelivr；未本地化时为原始外链） */
+  url: string;
+  /** 回退地址（Pages 站内绝对地址），无则为 null */
+  fallback: string | null;
+  /** 站内相对路径（img/xxx.jpg），未本地化则为 null */
+  local: string | null;
+  /** 用途：游戏图标 / 版本前瞻图 / 影像封面 / 资讯图 / 资讯封面 */
+  kind: 'game_icon' | 'game_preview' | 'media_poster' | 'news_image' | 'news_cover';
+  game_key: string | null;
+  game_name: string | null;
+  /** 该图在站点中出现的位置（去重后按 type+id 排序） */
+  usages: ApiImageUsage[];
+}
+
 /** 生日按游戏聚合的一段（只为有生日的游戏生成，避免端点里全是空数组） */
 export interface ApiGameBirthdays {
   game_key: string;
@@ -85,7 +110,7 @@ export interface ApiIndex {
   schema_version: number;
   generated_at: string;
   generated_at_utc: string;
-  counts: { games: number; news: number; media: number };
+  counts: { games: number; news: number; media: number; images: number };
   endpoints: ApiEndpointMeta[];
   cdn: ApiCdn;
   note: string;
@@ -239,6 +264,94 @@ function projectMediaItem(item: any): any {
   return { ...item, poster_url: absAsset(item?.poster_url) };
 }
 
+const IMAGE_KIND_ORDER: Record<ApiImageRecord['kind'], number> = {
+  game_icon: 0,
+  game_preview: 1,
+  media_poster: 2,
+  news_image: 3,
+  news_cover: 4,
+};
+
+/** 取数组第 i 项并清洗成字符串（图片回退/本地地址按下标与主地址对齐） */
+function at(arr: unknown, i: number): string | null {
+  return Array.isArray(arr) ? str(arr[i]) : null;
+}
+
+/** 图片索引收集器：按 url 去重，合并同一张图的多处使用位置 */
+function imageCollector() {
+  const map = new Map<string, ApiImageRecord>();
+  const push = (
+    ref: { url?: unknown; fallback?: unknown; local?: unknown } | null | undefined,
+    kind: ApiImageRecord['kind'],
+    gameKey: string | null,
+    gameName: string | null,
+    usage: ApiImageUsage,
+  ): void => {
+    const url = str(ref?.url);
+    if (!url) return;   // 没有主地址就不进索引，绝不凭空造图
+    let rec = map.get(url);
+    if (!rec) {
+      rec = {
+        url,
+        fallback: str(ref?.fallback),
+        local: str(ref?.local),
+        kind,
+        game_key: gameKey,
+        game_name: gameName,
+        usages: [],
+      };
+      map.set(url, rec);
+    } else {
+      // 同一地址被多处引用时，回退/本地地址取第一个非空值（三地址由同一上游写入，必然一致）
+      rec.fallback = rec.fallback ?? str(ref?.fallback);
+      rec.local = rec.local ?? str(ref?.local);
+    }
+    if (!rec.usages.some((u) => u.type === usage.type && u.id === usage.id)) rec.usages.push(usage);
+  };
+  const list = (): ApiImageRecord[] => [...map.values()]
+    .map((rec) => ({ ...rec, usages: rec.usages.sort((a, b) => a.type.localeCompare(b.type) || a.id.localeCompare(b.id)) }))
+    .sort((a, b) => IMAGE_KIND_ORDER[a.kind] - IMAGE_KIND_ORDER[b.kind]
+      || String(a.game_key ?? '').localeCompare(String(b.game_key ?? ''))
+      || a.url.localeCompare(b.url));
+  return { push, list };
+}
+
+/** 站点渲染用到的全部图片：游戏图标 / 版本前瞻图 / 影像封面 / 资讯图与封面 */
+function collectImages(games: any[], news: ApiNewsItem[], media: any[]): ApiImageRecord[] {
+  const c = imageCollector();
+  for (const g of games) {
+    const key = str(g?.key);
+    const name = str(g?.game_name);
+    if (!key) continue;
+    c.push(
+      { url: g?.icon_url, fallback: g?.icon_url_fallback, local: g?.icon_url_local },
+      'game_icon', key, name, { type: 'game', id: key, title: name },
+    );
+    const preview = Array.isArray(g?.preview_images) ? g.preview_images : [];
+    for (let i = 0; i < preview.length; i++) {
+      c.push(
+        { url: preview[i], fallback: at(g?.preview_images_fallback, i), local: at(g?.preview_images_local, i) },
+        'game_preview', key, name, { type: 'game', id: key, title: name },
+      );
+    }
+  }
+  for (const m of media) {
+    const id = str(m?.id);
+    if (!id) continue;
+    const usage: ApiImageUsage = { type: 'media', id, title: str(m?.title) };
+    c.push(
+      { url: m?.poster_url, fallback: m?.poster_url_fallback, local: m?.poster_url_local },
+      'media_poster', str(m?.game_key), str(m?.game_name), usage,
+    );
+  }
+  for (const n of news) {
+    const usage: ApiImageUsage = { type: 'news', id: n.id, title: n.title };
+    for (const img of n.images) c.push(img, 'news_image', n.game_key || null, n.game_name || null, usage);
+    if (n.cover) c.push(n.cover, 'news_cover', n.game_key || null, n.game_name || null, usage);
+  }
+  return c.list();
+}
+
 /** 生日按游戏聚合：只为确实有生日的游戏出条目（前端隐藏空块，端点也不留噪音） */
 function groupBirthdays(games: any[]): ApiGameBirthdays[] {
   const out: ApiGameBirthdays[] = [];
@@ -276,6 +389,24 @@ export function buildApiBundle(feed: any, opts: BuildApiOptions = {}): ApiBundle
   const news: ApiNewsItem[] = (Array.isArray(feed?.news) ? feed.news : []).map(toNewsItem).sort(byPublishedDesc);
   const media: any[] = (Array.isArray(feed?.media?.items) ? feed.media.items : []).map(projectMediaItem);
   const birthdays = groupBirthdays(games);
+  const images = collectImages(games, news, media);
+
+  // 分游戏索引：卡片上的「最新动态 / 官方影像」各自有独立端点，调用方不用拉全量再筛
+  const newsByGame = new Map<string, ApiNewsItem[]>();
+  for (const n of news) {
+    if (!n.game_key) continue;
+    const arr = newsByGame.get(n.game_key) ?? [];
+    arr.push(n);
+    newsByGame.set(n.game_key, arr);
+  }
+  const mediaByGame = new Map<string, any[]>();
+  for (const m of media) {
+    const gk = str(m?.game_key);
+    if (!gk) continue;
+    const arr = mediaByGame.get(gk) ?? [];
+    arr.push(m);
+    mediaByGame.set(gk, arr);
+  }
 
   const dataFiles: ApiFile[] = [];
   const dataEndpoints: ApiEndpointMeta[] = [];
@@ -291,14 +422,30 @@ export function buildApiBundle(feed: any, opts: BuildApiOptions = {}): ApiBundle
   for (const game of games) {
     const key = str(game?.key);
     if (!key) continue;
+    const name = String(game?.game_name ?? key);
     add(
       `games/${key}.json`,
       { ...envelopeHead(meta, 1), game },
-      `单款游戏状态：${String(game?.game_name ?? key)}`,
+      `单款游戏状态：${name}`,
       1,
+    );
+    const gNews = newsByGame.get(key) ?? [];
+    add(
+      `games/${key}/news.json`,
+      envelope(gNews, meta),
+      `${name} 的全部资讯（按 published_at 倒序）`,
+      gNews.length,
+    );
+    const gMedia = mediaByGame.get(key) ?? [];
+    add(
+      `games/${key}/media.json`,
+      envelope(gMedia, meta),
+      `${name} 的官方影像（PV / 前瞻 / 短片）`,
+      gMedia.length,
     );
   }
   add('media.json', envelope(media, meta), '版本 PV / 角色 PV 等影像条目', media.length);
+  add('images.json', envelope(images, meta), '静态图片索引：游戏图标 / 前瞻图 / 影像封面 / 资讯图，含三地址与使用位置', images.length);
   add('birthdays.json', envelope(birthdays, meta), '角色生日（按游戏聚合，只含有生日的游戏）', birthdays.length);
   // feed.json 是「全量镜像」：刻意不加信封，保持与站点 docs/feed.json 完全同构，便于同构校验/替换
   add('feed.json', feed, '全量镜像：与站点 docs/feed.json 同构（需要 ui/data 全量字段时用它）', null);
@@ -308,7 +455,7 @@ export function buildApiBundle(feed: any, opts: BuildApiOptions = {}): ApiBundle
     schema_version: API_SCHEMA_VERSION,
     generated_at: meta.generated_at,
     generated_at_utc: meta.generated_at_utc,
-    counts: { games: games.length, news: news.length, media: media.length },
+    counts: { games: games.length, news: news.length, media: media.length, images: images.length },
     endpoints: [
       endpointMeta('index.json', '端点总览（自描述：地址、条数、更新时刻）', null, meta.generated_at),
       ...dataEndpoints,

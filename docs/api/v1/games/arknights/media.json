@@ -1,0 +1,220 @@
+{
+  "api_version": "v1",
+  "schema_version": 4,
+  "generated_at": "2026-11-29T22:08:13+08:00",
+  "generated_at_utc": "2026-11-29T14:08:13.000Z",
+  "count": 9,
+  "cdn": {
+    "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
+    "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
+  },
+  "items": [
+    {
+      "id": "arknights:BV19k1Jz5Ea8",
+      "game_name": "明日方舟",
+      "game_key": "arknights",
+      "category": "promotional_pv",
+      "category_label": "宣传影像",
+      "title": "《明日方舟》SideStory「星星不愿入睡」活动宣传PV",
+      "description": "《明日方舟》SideStory「星星不愿入睡」活动即将开启\n\n在那个不可思议的夜晚，梦与现实不再泾渭分明。\n\n————————————\n详细活动内容敬请关注《明日方舟》游戏内相关公告。",
+      "version": null,
+      "bvid": "BV19k1Jz5Ea8",
+      "published_at": "2026-11-27T11:00:05+08:00",
+      "duration": "06:04",
+      "url": "https://www.bilibili.com/video/BV19k1Jz5Ea8",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV19k1Jz5Ea8",
+      "poster_url": "https://i1.hdslb.com/bfs/archive/87874efad17dc24ec116c4dcdb6db5f04f25ea1d.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "161775300",
+        "dynamic_url": "https://www.bilibili.com/video/BV19k1Jz5Ea8"
+      },
+      "poster_url_fallback": "https://i1.hdslb.com/bfs/archive/87874efad17dc24ec116c4dcdb6db5f04f25ea1d.jpg",
+      "poster_url_local": "https://i1.hdslb.com/bfs/archive/87874efad17dc24ec116c4dcdb6db5f04f25ea1d.jpg"
+    },
+    {
+      "id": "arknights:BV19H4c6cEXi",
+      "game_name": "明日方舟",
+      "game_key": "arknights",
+      "category": "promotional_pv",
+      "category_label": "宣传影像",
+      "title": "《明日方舟》「卫戍协议：规程」宣传PV",
+      "description": "《明日方舟》「卫戍协议：规程」宣传PV\n\n在模拟中，有无数种可能的境遇，即便身处最恶劣的那一种，您也从未放弃过对胜利的追求。\n\n———————————— \n详细活动内容敬请关注《明日方舟》游戏内相关公告。",
+      "version": null,
+      "bvid": "BV19H4c6cEXi",
+      "published_at": "2026-11-02T12:00:20+08:00",
+      "duration": "01:28",
+      "url": "https://www.bilibili.com/video/BV19H4c6cEXi",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV19H4c6cEXi",
+      "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/2d1cd70313f0882e.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "161775300",
+        "dynamic_url": "https://www.bilibili.com/video/BV19H4c6cEXi"
+      },
+      "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/2d1cd70313f0882e.jpg",
+      "poster_url_local": "img/2d1cd70313f0882e.jpg"
+    },
+    {
+      "id": "arknights:BV1Znxh6JEFw",
+      "game_name": "明日方舟",
+      "game_key": "arknights",
+      "category": "promotional_pv",
+      "category_label": "宣传影像",
+      "title": "《明日方舟》EP -  [classified]entity.dominion.turmoil",
+      "description": "11 月 2 日 [classified]entity.dominion.turmoil 正式上架各音乐平台\n\n【专辑介绍】\n收录于收容档案中的机密音频文件，系亚空间坍缩渗透实体“国度”表现出类似挣扎的行为时，所发出的声音。\n “……你能从里面听出词句和旋律？”\n\n【歌曲列表】\n[classified]entity.dominion.turmoil",
+      "version": null,
+      "bvid": "BV1Znxh6JEFw",
+      "published_at": "2026-11-02T11:00:10+08:00",
+      "duration": "03:43",
+      "url": "https://www.bilibili.com/video/BV1Znxh6JEFw",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV1Znxh6JEFw",
+      "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/b2d2bf81583cab47.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "161775300",
+        "dynamic_url": "https://www.bilibili.com/video/BV1Znxh6JEFw"
+      },
+      "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/b2d2bf81583cab47.jpg",
+      "poster_url_local": "img/b2d2bf81583cab47.jpg"
+    },
+    {
+      "id": "arknights:BV1eZsX66EfW",
+      "game_name": "明日方舟",
+      "game_key": "arknights",
+      "category": "preview_program",
+      "category_label": "版本前瞻",
+      "title": "《明日方舟》限定干员「塔露拉」前瞻PV",
+      "description": "人的一生，未必只为了短暂地照亮大地。\n有时候，留下一个火种，比草率地烧尽自己更有意义。",
+      "version": null,
+      "bvid": "BV1eZsX66EfW",
+      "published_at": "2026-10-29T11:00:04+08:00",
+      "duration": "03:44",
+      "url": "https://www.bilibili.com/video/BV1eZsX66EfW",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV1eZsX66EfW",
+      "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/9cec8a9ec1de8fed.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "161775300",
+        "dynamic_url": "https://www.bilibili.com/video/BV1eZsX66EfW"
+      },
+      "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/9cec8a9ec1de8fed.jpg",
+      "poster_url_local": "img/9cec8a9ec1de8fed.jpg"
+    },
+    {
+      "id": "arknights:BV1Y8xg6XESs",
+      "game_name": "明日方舟",
+      "game_key": "arknights",
+      "category": "preview_program",
+      "category_label": "版本前瞻",
+      "title": "《明日方舟》2026「感谢庆典」前瞻特别直播节目（附字幕）",
+      "description": "再次感谢大家的支持，关于《明日方舟》2026「感谢庆典」更多活动详情详见游戏内公告。",
+      "version": null,
+      "bvid": "BV1Y8xg6XESs",
+      "published_at": "2026-10-27T19:30:04+08:00",
+      "duration": "01:15:23",
+      "url": "https://www.bilibili.com/video/BV1Y8xg6XESs",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV1Y8xg6XESs",
+      "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/8b191be7dc095629.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "161775300",
+        "dynamic_url": "https://www.bilibili.com/video/BV1Y8xg6XESs"
+      },
+      "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/8b191be7dc095629.jpg",
+      "poster_url_local": "img/8b191be7dc095629.jpg"
+    },
+    {
+      "id": "arknights:BV1RbHK6AEei",
+      "game_name": "明日方舟",
+      "game_key": "arknights",
+      "category": "promotional_pv",
+      "category_label": "宣传影像",
+      "title": "《罗德岛学院》PV",
+      "description": "10月25日12:00，记得来学校喔！\n更多内容，欢迎博士们持续关注《明日方舟》官方自媒体账号。",
+      "version": null,
+      "bvid": "BV1RbHK6AEei",
+      "published_at": "2026-10-24T21:20:01+08:00",
+      "duration": "02:50",
+      "url": "https://www.bilibili.com/video/BV1RbHK6AEei",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV1RbHK6AEei",
+      "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/3b16b992a8bbe331.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "161775300",
+        "dynamic_url": "https://www.bilibili.com/video/BV1RbHK6AEei"
+      },
+      "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/3b16b992a8bbe331.jpg",
+      "poster_url_local": "img/3b16b992a8bbe331.jpg"
+    },
+    {
+      "id": "arknights:BV16QHP6zEDa",
+      "game_name": "明日方舟",
+      "game_key": "arknights",
+      "category": "promotional_pv",
+      "category_label": "宣传影像",
+      "title": "《明日方舟》× 名创优品「秋意茶话会」合作宣传PV",
+      "description": "暖光浸木，落叶叩窗。\n明日方舟携手@MINISO名创优品  ，邀博士共赴茶会，叙一杯焦糖色的午后。\n\n更多活动详情，请关注名创优品官方自媒体账号。",
+      "version": null,
+      "bvid": "BV16QHP6zEDa",
+      "published_at": "2026-10-24T20:35:01+08:00",
+      "duration": "01:11",
+      "url": "https://www.bilibili.com/video/BV16QHP6zEDa",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV16QHP6zEDa",
+      "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/8358cd2b2b819ead.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "161775300",
+        "dynamic_url": "https://www.bilibili.com/video/BV16QHP6zEDa"
+      },
+      "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/8358cd2b2b819ead.jpg",
+      "poster_url_local": "img/8358cd2b2b819ead.jpg"
+    },
+    {
+      "id": "arknights:BV1fjHP6eECY",
+      "game_name": "明日方舟",
+      "game_key": "arknights",
+      "category": "promotional_pv",
+      "category_label": "宣传影像",
+      "title": "《明日方舟》2026「感谢庆典」活动宣传PV",
+      "description": "《明日方舟》2026「感谢庆典」活动宣传PV\n\n至此，我们理应相信：新时代必不辜负至死都渴盼它到来的人们。\n\n———————————— \n详细活动内容敬请关注《明日方舟》游戏内相关公告。",
+      "version": null,
+      "bvid": "BV1fjHP6eECY",
+      "published_at": "2026-10-24T19:40:01+08:00",
+      "duration": "13:12",
+      "url": "https://www.bilibili.com/video/BV1fjHP6eECY",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV1fjHP6eECY",
+      "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/ff3bbb45f459af7e.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "161775300",
+        "dynamic_url": "https://www.bilibili.com/video/BV1fjHP6eECY"
+      },
+      "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/ff3bbb45f459af7e.jpg",
+      "poster_url_local": "img/ff3bbb45f459af7e.jpg"
+    },
+    {
+      "id": "arknights:BV1PmHP6VEcv",
+      "game_name": "明日方舟",
+      "game_key": "arknights",
+      "category": "promotional_pv",
+      "category_label": "宣传影像",
+      "title": "《明日方舟》SideStory「时间啊，向前！」活动先导PV",
+      "description": "《明日方舟》SideStory「时间啊，向前！」活动先导PV\n\n此后不必再特别提起谁的名字，人们只会永远记住那团火。\n\n————————————\n详细活动内容敬请关注《明日方舟》游戏内相关公告。",
+      "version": null,
+      "bvid": "BV1PmHP6VEcv",
+      "published_at": "2026-10-24T19:35:01+08:00",
+      "duration": "03:23",
+      "url": "https://www.bilibili.com/video/BV1PmHP6VEcv",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV1PmHP6VEcv",
+      "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/d20680ea6acdaac5.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "161775300",
+        "dynamic_url": "https://www.bilibili.com/video/BV1PmHP6VEcv"
+      },
+      "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/d20680ea6acdaac5.jpg",
+      "poster_url_local": "img/d20680ea6acdaac5.jpg"
+    }
+  ]
+}

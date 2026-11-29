@@ -1,0 +1,59 @@
+{
+  "api_version": "v1",
+  "schema_version": 4,
+  "generated_at": "2026-11-29T22:08:13+08:00",
+  "generated_at_utc": "2026-11-29T14:08:13.000Z",
+  "count": 2,
+  "cdn": {
+    "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
+    "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
+  },
+  "items": [
+    {
+      "id": "bluearchive:BV1kTs36eEaL",
+      "game_name": "蔚蓝档案",
+      "game_key": "bluearchive",
+      "category": "promotional_pv",
+      "category_label": "宣传影像",
+      "title": "《蔚蓝档案》限时活动【为谁而存的艺术~赝品与美学的归宿~】介绍PV",
+      "description": "特殊交易部接到了一项奇怪的委托：从美术馆的藏品库中取出赝品，再将其调换成真品。行动看似准备得十分顺利，然而，随着“慈爱的怪盗”的预告函飞来，一切都开始乱了套……\n限时活动【为谁而存的艺术~赝品与美学的归宿~】将于11月26日开启！\n\n点击链接即可前往bilibili游戏中心下载：https://www.biligame.com/detail/?id=109864\n相关更多游戏内容详见后续《蔚蓝档案》官方账号及游戏内公告资讯推送！",
+      "version": null,
+      "bvid": "BV1kTs36eEaL",
+      "published_at": "2026-11-19T11:00:01+08:00",
+      "duration": "02:37",
+      "url": "https://www.bilibili.com/video/BV1kTs36eEaL",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV1kTs36eEaL",
+      "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/b0dda776941fd39d.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "3493265644980448",
+        "dynamic_url": "https://www.bilibili.com/video/BV1kTs36eEaL"
+      },
+      "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/b0dda776941fd39d.jpg",
+      "poster_url_local": "img/b0dda776941fd39d.jpg"
+    },
+    {
+      "id": "bluearchive:BV1vAnJ6vEqm",
+      "game_name": "蔚蓝档案",
+      "game_key": "bluearchive",
+      "category": "promotional_pv",
+      "category_label": "宣传影像",
+      "title": "《蔚蓝档案》限时活动【我等乃神秘学研究会！~学院之谜与古老咒文~】介绍PV",
+      "description": "艺术之乡——狂猎艺术学院。来到这里的老师，在神秘学研究会成员们的带领下，遭遇了种种离奇的现象……\n\n限时活动【我等乃神秘学研究会！~学院之谜与古老咒文~】将于10月29日开启！\n\n点击链接即可前往bilibili游戏中心下载：https://www.biligame.com/detail/?id=109864\n相关更多游戏内容详见后续《蔚蓝档案》官方账号及游戏内公告资讯推送！",
+      "version": null,
+      "bvid": "BV1vAnJ6vEqm",
+      "published_at": "2026-10-23T11:00:01+08:00",
+      "duration": "02:16",
+      "url": "https://www.bilibili.com/video/BV1vAnJ6vEqm",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV1vAnJ6vEqm",
+      "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/77e274bfd702d4a4.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "3493265644980448",
+        "dynamic_url": "https://www.bilibili.com/video/BV1vAnJ6vEqm"
+      },
+      "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/77e274bfd702d4a4.jpg",
+      "poster_url_local": "img/77e274bfd702d4a4.jpg"
+    }
+  ]
+}

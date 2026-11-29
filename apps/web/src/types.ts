@@ -167,7 +167,11 @@ export interface Game {
   current_version?: string | null;
   current_content?: string[];
   current_version_days?: number | null;
+  /** 当前版本开始时刻（更新时间的锚点，东八区 ISO；可能为 null） */
+  current_version_started_at?: string | null;
   next_version?: string | null;
+  /** 下个版本/期次的预计时间（东八区 ISO） */
+  next_version_at?: string | null;
   next_version_kind?: string | null;
   /** 由卡池排期推导的下个节点（版本未公布时的兜底） */
   next_node_at?: string | null;

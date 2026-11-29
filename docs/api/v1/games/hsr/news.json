@@ -1,0 +1,1137 @@
+{
+  "api_version": "v1",
+  "schema_version": 4,
+  "generated_at": "2026-11-29T22:08:13+08:00",
+  "generated_at_utc": "2026-11-29T14:08:13.000Z",
+  "count": 34,
+  "cdn": {
+    "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
+    "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
+  },
+  "items": [
+    {
+      "id": "1275976374287335448",
+      "game_key": "hsr",
+      "game_name": "崩坏：星穹铁道",
+      "title": "#崩坏星穹铁道# #此刻将群星付之一笑# 「帕姆展览馆 | 此刻，将群星付之一笑•其二」",
+      "summary": "#崩坏星穹铁道# #此刻将群星付之一笑# 「帕姆展览馆 | 此刻，将群星付之一笑•其二」\n\n「出发吧。用我们的声音，去改写银河的未来。」",
+      "url": "https://www.bilibili.com/opus/1275976374287335448",
+      "published_at": "2026-11-29T12:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/cbcd7d07afc9938b3d78ce299f049ed01340190821.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/cbcd7d07afc9938b3d78ce299f049ed01340190821.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/cbcd7d07afc9938b3d78ce299f049ed01340190821.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/191144702dd1cfac4bc257f5ad8d84a81340190821.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/191144702dd1cfac4bc257f5ad8d84a81340190821.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/191144702dd1cfac4bc257f5ad8d84a81340190821.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/acd9df96bd3b01f5f07a4270ab2e43d51340190821.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/acd9df96bd3b01f5f07a4270ab2e43d51340190821.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/acd9df96bd3b01f5f07a4270ab2e43d51340190821.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/7631d2fc297bf40d730811ff54d732b61340190821.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/7631d2fc297bf40d730811ff54d732b61340190821.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/7631d2fc297bf40d730811ff54d732b61340190821.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/8790d830185958f3f8bd719312ed53e01340190821.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/8790d830185958f3f8bd719312ed53e01340190821.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/8790d830185958f3f8bd719312ed53e01340190821.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/edc062ba48e22812b601a88c39512e101340190821.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/edc062ba48e22812b601a88c39512e101340190821.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/edc062ba48e22812b601a88c39512e101340190821.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/8035c84d28587c99ec41574b57ccbc8f1340190821.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/8035c84d28587c99ec41574b57ccbc8f1340190821.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/8035c84d28587c99ec41574b57ccbc8f1340190821.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/c84855f94010257f476ede99800b76581340190821.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/c84855f94010257f476ede99800b76581340190821.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/c84855f94010257f476ede99800b76581340190821.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/bca338bad0b5e2dee706dbb5ca8d50181340190821.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/bca338bad0b5e2dee706dbb5ca8d50181340190821.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/bca338bad0b5e2dee706dbb5ca8d50181340190821.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/4971f8637d2ab60eeb56b0e0982be4711340190821.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/4971f8637d2ab60eeb56b0e0982be4711340190821.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/4971f8637d2ab60eeb56b0e0982be4711340190821.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/83a4bd5b39dec2158a8d94e8bf31acdc1340190821.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/83a4bd5b39dec2158a8d94e8bf31acdc1340190821.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/83a4bd5b39dec2158a8d94e8bf31acdc1340190821.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/6ea9115efe0d4b6770cff222fc740aed1340190821.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/6ea9115efe0d4b6770cff222fc740aed1340190821.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/6ea9115efe0d4b6770cff222fc740aed1340190821.jpg"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1274492033569914949",
+      "game_key": "hsr",
+      "game_name": "崩坏：星穹铁道",
+      "title": "#崩坏星穹铁道# #此刻将群星付之一笑# 「帕姆展览馆 | 此刻，将群星付之一笑•其一」",
+      "summary": "#崩坏星穹铁道# #此刻将群星付之一笑# 「帕姆展览馆 | 此刻，将群星付之一笑•其一」\n\n「今天过后，全银河都会知道，星穹列车背后，是两位再度启程，再次携手的神明。」",
+      "url": "https://www.bilibili.com/opus/1274492033569914949",
+      "published_at": "2026-11-25T12:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/995f66333f87ea55.jpg",
+          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/995f66333f87ea55.jpg",
+          "local": "img/995f66333f87ea55.jpg"
+        },
+        {
+          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/b791f6d84a255eef.jpg",
+          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/b791f6d84a255eef.jpg",
+          "local": "img/b791f6d84a255eef.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/61939264b5edea59101959e92f65a1d81340190821.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/61939264b5edea59101959e92f65a1d81340190821.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/61939264b5edea59101959e92f65a1d81340190821.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/7781b49f3a1752c3264bd25e365b8ce81340190821.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/7781b49f3a1752c3264bd25e365b8ce81340190821.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/7781b49f3a1752c3264bd25e365b8ce81340190821.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/402db1469706a16c6325a6a03ebf35631340190821.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/402db1469706a16c6325a6a03ebf35631340190821.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/402db1469706a16c6325a6a03ebf35631340190821.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/f85624a94f6411879fcb0a4afc8cdccc1340190821.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/f85624a94f6411879fcb0a4afc8cdccc1340190821.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/f85624a94f6411879fcb0a4afc8cdccc1340190821.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/ab3e381c2a4156c01155bbb469e1b7261340190821.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/ab3e381c2a4156c01155bbb469e1b7261340190821.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/ab3e381c2a4156c01155bbb469e1b7261340190821.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/051a0845d5bc2cf0af8fa2e330a600561340190821.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/051a0845d5bc2cf0af8fa2e330a600561340190821.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/051a0845d5bc2cf0af8fa2e330a600561340190821.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/fff985e0f33cf18d3c05d854f2d2ec6d1340190821.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/fff985e0f33cf18d3c05d854f2d2ec6d1340190821.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/fff985e0f33cf18d3c05d854f2d2ec6d1340190821.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/2cf9c269cecfb9abe1a0e76cb73d183e1340190821.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/2cf9c269cecfb9abe1a0e76cb73d183e1340190821.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/2cf9c269cecfb9abe1a0e76cb73d183e1340190821.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/af9489676a33067b8e654d38648946ad1340190821.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/af9489676a33067b8e654d38648946ad1340190821.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/af9489676a33067b8e654d38648946ad1340190821.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/b65abf009693175e35841b8b1a31d6881340190821.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/b65abf009693175e35841b8b1a31d6881340190821.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/b65abf009693175e35841b8b1a31d6881340190821.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/26e065a394e1bd9764901a05de07b78a1340190821.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/26e065a394e1bd9764901a05de07b78a1340190821.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/26e065a394e1bd9764901a05de07b78a1340190821.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/628e84bd78d3ff12903bf2b2e80909851340190821.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/628e84bd78d3ff12903bf2b2e80909851340190821.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/628e84bd78d3ff12903bf2b2e80909851340190821.jpg"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1273378778045743111",
+      "game_key": "hsr",
+      "game_name": "崩坏：星穹铁道",
+      "title": "#崩坏星穹铁道# #此刻将群星付之一笑# 「位面分裂」活动说明",
+      "summary": "#崩坏星穹铁道# #此刻将群星付之一笑# 「位面分裂」活动说明 \n\n亲爱的开拓者：\n\n本期「位面分裂」活动时间为 2026/11/23 04:00 - 2026/12/07 03:59。\n活动期间将获得一定的双倍奖励次数，在「模拟宇宙」中获取沉浸奖励或进行「饰品提取」时，可获得双倍奖励。\n\n※详情可前往游戏内公告查看。",
+      "url": "https://www.bilibili.com/opus/1273378778045743111",
+      "published_at": "2026-11-22T12:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/6578fe945988ce2dedb98506077f0b2b1340190821.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/6578fe945988ce2dedb98506077f0b2b1340190821.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/6578fe945988ce2dedb98506077f0b2b1340190821.png"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1270410096682205192",
+      "game_key": "hsr",
+      "game_name": "崩坏：星穹铁道",
+      "title": "#崩坏星穹铁道# #此刻将群星付之一笑# 欢迎来到乐园 | 来自点星船的邀请函",
+      "summary": "#崩坏星穹铁道# #此刻将群星付之一笑# 欢迎来到乐园 | 来自点星船的邀请函 \n\n社长大人！黑心社长寄来了请柬，说是要邀请全报社的狸猫都去参观点星船呶~\n狸猫们已经洗得香喷喷，就等社长大人发话呶！",
+      "url": "https://www.bilibili.com/opus/1270410096682205192",
+      "published_at": "2026-11-14T12:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/8b07c5c050b5cc7d87f2a54716a5a5451340190821.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/8b07c5c050b5cc7d87f2a54716a5a5451340190821.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/8b07c5c050b5cc7d87f2a54716a5a5451340190821.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/08c81dc38142208f16b14f4cb1ffebab1340190821.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/08c81dc38142208f16b14f4cb1ffebab1340190821.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/08c81dc38142208f16b14f4cb1ffebab1340190821.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/8531454e6fe284a9847ce0b8cb64d4d51340190821.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/8531454e6fe284a9847ce0b8cb64d4d51340190821.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/8531454e6fe284a9847ce0b8cb64d4d51340190821.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/d496dbc189761f2b877bf1c3ac7d9be51340190821.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/d496dbc189761f2b877bf1c3ac7d9be51340190821.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/d496dbc189761f2b877bf1c3ac7d9be51340190821.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/7f02192c8260d8e9d99304614f46c1961340190821.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/7f02192c8260d8e9d99304614f46c1961340190821.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/7f02192c8260d8e9d99304614f46c1961340190821.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/9ad2566d4f53a8280311c74594967da61340190821.gif",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/9ad2566d4f53a8280311c74594967da61340190821.gif",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/9ad2566d4f53a8280311c74594967da61340190821.gif"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/ae976815b84cf4580f7a4353d1d05dda1340190821.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/ae976815b84cf4580f7a4353d1d05dda1340190821.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/ae976815b84cf4580f7a4353d1d05dda1340190821.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/a1fa4625a4e8efab61b77138df9b08531340190821.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/a1fa4625a4e8efab61b77138df9b08531340190821.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/a1fa4625a4e8efab61b77138df9b08531340190821.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/8619ff6b1f542d3a2fc6c5c83131886a1340190821.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/8619ff6b1f542d3a2fc6c5c83131886a1340190821.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/8619ff6b1f542d3a2fc6c5c83131886a1340190821.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/49b0fe2f6f3cc7d6a48dc72000dd57a01340190821.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/49b0fe2f6f3cc7d6a48dc72000dd57a01340190821.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/49b0fe2f6f3cc7d6a48dc72000dd57a01340190821.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/8fe4b5cd069b14015ee5c0910cd9071d1340190821.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/8fe4b5cd069b14015ee5c0910cd9071d1340190821.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/8fe4b5cd069b14015ee5c0910cd9071d1340190821.png"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1270039011488956416",
+      "game_key": "hsr",
+      "game_name": "崩坏：星穹铁道",
+      "title": "#崩坏星穹铁道# #此刻将群星付之一笑# 命运的魔术",
+      "summary": "#崩坏星穹铁道# #此刻将群星付之一笑# 命运的魔术\n\n一副记述了命运的魔术卡牌。\n\n你也可以把它们当做一位朋友的祝福，愿你在未来漫长的旅途中，永远有欢愉相伴。",
+      "url": "https://www.bilibili.com/opus/1270039011488956416",
+      "published_at": "2026-11-13T12:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/eec50cbcf7385a674815281746d912881340190821.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/eec50cbcf7385a674815281746d912881340190821.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/eec50cbcf7385a674815281746d912881340190821.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/b52d8564bf8d21f20547cebbc16016fb1340190821.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/b52d8564bf8d21f20547cebbc16016fb1340190821.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/b52d8564bf8d21f20547cebbc16016fb1340190821.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/5a12db03f2ed027f429462970cb9dfcd1340190821.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/5a12db03f2ed027f429462970cb9dfcd1340190821.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/5a12db03f2ed027f429462970cb9dfcd1340190821.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/dd33032b73afb05da99275e292a96b761340190821.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/dd33032b73afb05da99275e292a96b761340190821.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/dd33032b73afb05da99275e292a96b761340190821.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/d861e5e171abeb27cdaaee7fc75b21061340190821.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/d861e5e171abeb27cdaaee7fc75b21061340190821.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/d861e5e171abeb27cdaaee7fc75b21061340190821.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/7d5f76d2f72416e46960123076d563371340190821.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/7d5f76d2f72416e46960123076d563371340190821.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/7d5f76d2f72416e46960123076d563371340190821.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/66d6f085f0389dde839428a78538b8361340190821.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/66d6f085f0389dde839428a78538b8361340190821.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/66d6f085f0389dde839428a78538b8361340190821.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/a0cb3a75530d91d9e01dbf02cfa200291340190821.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/a0cb3a75530d91d9e01dbf02cfa200291340190821.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/a0cb3a75530d91d9e01dbf02cfa200291340190821.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/25c1aa00284cb31ddebf723049f90e0c1340190821.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/25c1aa00284cb31ddebf723049f90e0c1340190821.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/25c1aa00284cb31ddebf723049f90e0c1340190821.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/d92e504898e46d5c0c2f1ee3e0f70f761340190821.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/d92e504898e46d5c0c2f1ee3e0f70f761340190821.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/d92e504898e46d5c0c2f1ee3e0f70f761340190821.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/994ae9b3a7f1a6beb2352bf0ced5c98e1340190821.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/994ae9b3a7f1a6beb2352bf0ced5c98e1340190821.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/994ae9b3a7f1a6beb2352bf0ced5c98e1340190821.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/4fb635318c202a8b0c674b1581d680421340190821.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/4fb635318c202a8b0c674b1581d680421340190821.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/4fb635318c202a8b0c674b1581d680421340190821.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/2d93151920308e998e54c19faf74ca301340190821.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/2d93151920308e998e54c19faf74ca301340190821.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/2d93151920308e998e54c19faf74ca301340190821.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/7315315763f5d410fa77f03a2c99f4ec1340190821.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/7315315763f5d410fa77f03a2c99f4ec1340190821.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/7315315763f5d410fa77f03a2c99f4ec1340190821.png"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1270023549626613761",
+      "game_key": "hsr",
+      "game_name": "崩坏：星穹铁道",
+      "title": "#崩坏星穹铁道# #此刻将群星付之一笑# 强敌侦察狸记 | 贪欢的神颅",
+      "summary": "#崩坏星穹铁道# #此刻将群星付之一笑# 强敌侦察狸记 | 贪欢的神颅\n\n你问幻太子去哪儿了？\n哈？你让它去打贪饕？真的假的！\n哼哼，这期嘛，就让《狸狸周刊》的前任社长、「欢愉」星神本神（也就是我）亲自上场吧！\n\n✧ 最终解释权归阿哈所有 ✧\n✧ 如有雷同，狸狸报社全责 ✧",
+      "url": "https://www.bilibili.com/opus/1270023549626613761",
+      "published_at": "2026-11-13T11:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/6f318a5f153d2e8545d0d43a7da2cbc71340190821.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/6f318a5f153d2e8545d0d43a7da2cbc71340190821.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/6f318a5f153d2e8545d0d43a7da2cbc71340190821.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/2a90a1c2f41fe017670d0625dbbe2bdd1340190821.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/2a90a1c2f41fe017670d0625dbbe2bdd1340190821.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/2a90a1c2f41fe017670d0625dbbe2bdd1340190821.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/c1875039937b5c2494cbff67f29918621340190821.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/c1875039937b5c2494cbff67f29918621340190821.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/c1875039937b5c2494cbff67f29918621340190821.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/4cafda928457b1986ea8fc33a83ef0d91340190821.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/4cafda928457b1986ea8fc33a83ef0d91340190821.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/4cafda928457b1986ea8fc33a83ef0d91340190821.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/abb2f6998cabbde0aceb5939a4ab82b41340190821.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/abb2f6998cabbde0aceb5939a4ab82b41340190821.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/abb2f6998cabbde0aceb5939a4ab82b41340190821.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/6e97c6e486abb55bc53d5e7584cd8f2d1340190821.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/6e97c6e486abb55bc53d5e7584cd8f2d1340190821.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/6e97c6e486abb55bc53d5e7584cd8f2d1340190821.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/0804dafc622b2748ccacf710d050d3c11340190821.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/0804dafc622b2748ccacf710d050d3c11340190821.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/0804dafc622b2748ccacf710d050d3c11340190821.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/e3f8ecf09a622a0a30f492ec3dc93ea31340190821.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/e3f8ecf09a622a0a30f492ec3dc93ea31340190821.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/e3f8ecf09a622a0a30f492ec3dc93ea31340190821.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/c12313113426673550ecc7afde0b66d01340190821.gif",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/c12313113426673550ecc7afde0b66d01340190821.gif",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/c12313113426673550ecc7afde0b66d01340190821.gif"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/bc1a4317f1c295663c4054bc4bf197c21340190821.gif",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/bc1a4317f1c295663c4054bc4bf197c21340190821.gif",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/bc1a4317f1c295663c4054bc4bf197c21340190821.gif"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/5b7ac04b7e39571599ac7432bcb2b40b1340190821.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/5b7ac04b7e39571599ac7432bcb2b40b1340190821.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/5b7ac04b7e39571599ac7432bcb2b40b1340190821.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/d98e0b3a4aec8855fde14d9223be29c11340190821.gif",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/d98e0b3a4aec8855fde14d9223be29c11340190821.gif",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/d98e0b3a4aec8855fde14d9223be29c11340190821.gif"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/f25aec7825b817042fc8e83f81e581e51340190821.gif",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/f25aec7825b817042fc8e83f81e581e51340190821.gif",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/f25aec7825b817042fc8e83f81e581e51340190821.gif"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1269667949910687785",
+      "game_key": "hsr",
+      "game_name": "崩坏：星穹铁道",
+      "title": "《崩坏：星穹铁道》EP：「无中生有」",
+      "summary": "当第一声「阿哈」响起，「欢愉」将再度诞生。\n在虚与实的边缘起舞吧，今夜，奇迹将由众生缔造！",
+      "url": "https://www.bilibili.com/video/BV1nEWu6xEyq",
+      "published_at": "2026-11-12T12:00:06+08:00",
+      "type": "video",
+      "images": [],
+      "cover": {
+        "url": "https://i0.hdslb.com/bfs/archive/e846ede98eb27b98a77c8746591e4be4b2a9b993.jpg",
+        "fallback": "https://i0.hdslb.com/bfs/archive/e846ede98eb27b98a77c8746591e4be4b2a9b993.jpg",
+        "local": "https://i0.hdslb.com/bfs/archive/e846ede98eb27b98a77c8746591e4be4b2a9b993.jpg"
+      }
+    },
+    {
+      "id": "1269655556771020803",
+      "game_key": "hsr",
+      "game_name": "崩坏：星穹铁道",
+      "title": "#崩坏星穹铁道# 5.5版本 | 故事之外，有谁还在",
+      "summary": "#崩坏星穹铁道# 5.5版本 | 故事之外，有谁还在 \n\n翁法罗斯，续写「开拓」……\n然后，人们从昨日走向明天。",
+      "url": "https://www.bilibili.com/opus/1269655556771020803",
+      "published_at": "2026-11-12T11:12:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/2c500b82612cf3ac28fa790da3622c851340190821.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/2c500b82612cf3ac28fa790da3622c851340190821.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/2c500b82612cf3ac28fa790da3622c851340190821.png"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1269637666125643779",
+      "game_key": "hsr",
+      "game_name": "崩坏：星穹铁道",
+      "title": "#崩坏星穹铁道# #星穹铁道音乐# #歌曲无中生有# 歌曲《无中生有 Ex Nihilo》即将上线",
+      "summary": "#崩坏星穹铁道# #歌曲无中生有# #星穹铁道音乐# \n「二相乐园」全新音乐专辑「神说要有笑（下篇）」现已正式上线。专辑包含与「贪欢的神颅」的战斗背景音乐《无中生有 Ex Nihilo》。\n各位开拓者前往音乐平台搜索「无中生有」即可收听~\n#崩坏星穹铁道# #星穹铁道音乐# #歌曲无中生有# 歌曲《无中生有 Ex Nihilo》即将上线 \n\n嗨，开拓者：\n\n《崩坏：星穹铁道》二相乐园主题OST《神说要有笑（下篇） Let There Be Laughter (Part 3)》将于11月12日00:00正式上线，收录了48首由HOYO-MiX音乐团队为《崩坏：星穹铁道》创作的原声音乐。\n\n同时专辑包含与「贪欢的神颅」的战斗背景音乐《无中生有 Ex Nihilo》。 \n\n欢迎开拓者前往音乐平台预约。",
+      "url": "https://www.bilibili.com/opus/1269637666125643779",
+      "published_at": "2026-11-12T10:02:35+08:00",
+      "type": "forward",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/35b01ca54b0573eda399a6ae762d09cd1340190821.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/35b01ca54b0573eda399a6ae762d09cd1340190821.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/35b01ca54b0573eda399a6ae762d09cd1340190821.jpg"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1269390091331043337",
+      "game_key": "hsr",
+      "game_name": "崩坏：星穹铁道",
+      "title": "《崩坏：星穹铁道》星旅一瞬：「皆大欢喜！」",
+      "summary": "「欢愉」的即兴巡演，无处不在[崩坏：星穹铁道_打招呼]\n#崩坏星穹铁道# #星穹铁道星神阿哈# 《崩坏：星穹铁道》星旅一瞬：「皆大欢喜！」\n\n全宇宙是一个舞台，\n每个人不过都是演员，\n他们有时下场，有时上场，\n有时扮演多个角色，\n直到演出结束，然后\n像你期待的那样宣布——\n「欢愉」——永不谢幕！\n全宇宙是一个舞台，\n每个人不过都是演员，\n他们有时下场，有时上场，\n有时扮演多个角色，\n直到演出结束，然后\n像你期待的那样宣布——\n「欢愉」——永不谢幕！",
+      "url": "https://www.bilibili.com/video/BV1gyW16VE28",
+      "published_at": "2026-11-11T18:01:52+08:00",
+      "type": "forward",
+      "images": [],
+      "cover": {
+        "url": "https://i2.hdslb.com/bfs/archive/842bf0054c038790d00c1cde7deee67a71738eb4.jpg",
+        "fallback": "https://i2.hdslb.com/bfs/archive/842bf0054c038790d00c1cde7deee67a71738eb4.jpg",
+        "local": "https://i2.hdslb.com/bfs/archive/842bf0054c038790d00c1cde7deee67a71738eb4.jpg"
+      }
+    },
+    {
+      "id": "1269296890535477319",
+      "game_key": "hsr",
+      "game_name": "崩坏：星穹铁道",
+      "title": "《崩坏：星穹铁道》动画短片：「月下的欢快葬礼」",
+      "summary": "遥遥致意，远道而来的客人，\n \n「何不尝试，再次开始一场游戏，再次品味其中痛苦，再次为其无情而颤动，再次在内心的地狱徘徊，往返多次，然后你终将会将这游戏玩得更好，也终将学会笑。」\n \n不欢迎你的，阿哈\n \n※建议体验4.7版本开拓任务后观看本视频。\n \n中文CV：\n星神★阿哈——子音\n另一个开拓者——秦且歌、陈婷婷\n \n日文CV：\n星神★阿哈——户松遥\n另一个开拓者——榎木淳弥、石川由依\n \n英文CV：\n星神★阿哈——Amber Lee Connors\n另一个开拓者——Shaun Mendum、Chloe",
+      "url": "https://www.bilibili.com/video/BV1gHWg6GEqj",
+      "published_at": "2026-11-11T12:00:12+08:00",
+      "type": "video",
+      "images": [],
+      "cover": {
+        "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/770951d8f37d9c5b.jpg",
+        "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/770951d8f37d9c5b.jpg",
+        "local": "img/770951d8f37d9c5b.jpg"
+      }
+    },
+    {
+      "id": "1269281379227533315",
+      "game_key": "hsr",
+      "game_name": "崩坏：星穹铁道",
+      "title": "#崩坏星穹铁道# #此刻将群星付之一笑# 4.7版本「此刻，将群星付之一笑」已开启",
+      "summary": "#崩坏星穹铁道# #此刻将群星付之一笑# 4.7版本「此刻，将群星付之一笑」已开启 \n\n亲爱的开拓者：\n\n欢迎来到4.7版本「此刻，将群星付之一笑」！限定5星角色「星神★阿哈（欢愉•量子）」跃迁成功概率限时提升！\n\n登录游戏，可领取特定限定5星角色，奇缘星魂，旅伴金灵，星轨专票*20等奖励！\n\n「货币战争」迎来超大型更新，全新赛季「入画奇航」现已上线！\n\n「剧场版绒绒号：欢闹厨房」「星际和平盛典：成名之路」「奇库寻遗」等活动也已开放！开拓者快登录游戏体验吧！",
+      "url": "https://www.bilibili.com/opus/1269281379227533315",
+      "published_at": "2026-11-11T11:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/41170aa24ed145f186cbe715f62f8d9a1340190821.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/41170aa24ed145f186cbe715f62f8d9a1340190821.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/41170aa24ed145f186cbe715f62f8d9a1340190821.jpg"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1269219551040503816",
+      "game_key": "hsr",
+      "game_name": "崩坏：星穹铁道",
+      "title": "4.7版本「此刻，将群星付之一笑」版本更新说明",
+      "summary": "疯狂的寂静中，有声音说：「笑吧，让祂听见你的存在。」于是，群星不再沉默，他们将所有的光明付于一声欢笑。\n亲爱的开拓者：\n欢迎来到4.7版本「此刻，将群星付之一笑」！\n▌更新及补偿说明\n4.7版本的持续时间为 2026/11/11 4.7版本更新后 - 2026/12/23 06:00。\n■更新时间\n2026/11/11 06:00开始，预计5个小时完成。\n■补偿说明\n●停服更新补偿\n补偿内容：星琼*300\n补偿对象：2026/11/11 06:00前，开拓等级≥4级的开拓者\n...",
+      "url": "https://www.bilibili.com/opus/1269219551040503816",
+      "published_at": "2026-11-11T07:00:05+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/e165ccf0bf838f150398647058e8158a1340190821.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/e165ccf0bf838f150398647058e8158a1340190821.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/e165ccf0bf838f150398647058e8158a1340190821.jpg"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1269010796278448136",
+      "game_key": "hsr",
+      "game_name": "崩坏：星穹铁道",
+      "title": "#崩坏星穹铁道# #星穹铁道音乐# #歌曲无中生有# 歌曲《无中生有 Ex Nihilo》即将上线",
+      "summary": "#崩坏星穹铁道# #星穹铁道音乐# #歌曲无中生有# 歌曲《无中生有 Ex Nihilo》即将上线 \n\n嗨，开拓者：\n\n《崩坏：星穹铁道》二相乐园主题OST《神说要有笑（下篇） Let There Be Laughter (Part 3)》将于11月12日00:00正式上线，收录了48首由HOYO-MiX音乐团队为《崩坏：星穹铁道》创作的原声音乐。\n\n同时专辑包含与「贪欢的神颅」的战斗背景音乐《无中生有 Ex Nihilo》。 \n\n欢迎开拓者前往音乐平台预约。",
+      "url": "https://www.bilibili.com/opus/1269010796278448136",
+      "published_at": "2026-11-10T17:30:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/35b01ca54b0573eda399a6ae762d09cd1340190821.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/35b01ca54b0573eda399a6ae762d09cd1340190821.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/35b01ca54b0573eda399a6ae762d09cd1340190821.jpg"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1268972141624164360",
+      "game_key": "hsr",
+      "game_name": "崩坏：星穹铁道",
+      "title": "#崩坏星穹铁道# #此刻将群星付之一笑# 「星际和平盛典：成名之路」活动介绍",
+      "summary": "#崩坏星穹铁道# #此刻将群星付之一笑# 「星际和平盛典：成名之路」活动介绍 \n\n想成为万众瞩目的秀场新星吗？登上舞台，击败强敌，用你的出色表现赢得欢呼与掌声吧！\n\n※详情可前往游戏内公告查看。",
+      "url": "https://www.bilibili.com/opus/1268972141624164360",
+      "published_at": "2026-11-10T15:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/50e9b13011c16b83bb12f0f2200f777d1340190821.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/50e9b13011c16b83bb12f0f2200f777d1340190821.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/50e9b13011c16b83bb12f0f2200f777d1340190821.jpg"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1268956679711490056",
+      "game_key": "hsr",
+      "game_name": "崩坏：星穹铁道",
+      "title": "#崩坏星穹铁道# #此刻将群星付之一笑# 您有一份「模糊二维马」的遗产请查收（备注：不动产）",
+      "summary": "#崩坏星穹铁道# #此刻将群星付之一笑# 您有一份「模糊二维马」的遗产请查收（备注：不动产） \n\n让《苍天航路绒绒号》烂尾？抱歉，最富责任心的伟大漫画家「模糊二维马」非但做不到，还要画出个美食剧场版！\n她给你留下了一笔亟待继承的遗产，想要得到它，就得先完成这篇旷世奇作，不过，「画」漫画可没有你想象中那么简单……\n\n※详情可前往游戏内公告查看。",
+      "url": "https://www.bilibili.com/opus/1268956679711490056",
+      "published_at": "2026-11-10T14:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/5f5914aa56a059b5fad7c72ee66df2cd1340190821.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/5f5914aa56a059b5fad7c72ee66df2cd1340190821.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/5f5914aa56a059b5fad7c72ee66df2cd1340190821.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/857c09bfde62b55a7775e7bde98a3b211340190821.gif",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/857c09bfde62b55a7775e7bde98a3b211340190821.gif",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/857c09bfde62b55a7775e7bde98a3b211340190821.gif"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/83920810a24016b10a9a865e883740a11340190821.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/83920810a24016b10a9a865e883740a11340190821.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/83920810a24016b10a9a865e883740a11340190821.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/b1e14e76a4b2542da30d289e32f9affd1340190821.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/b1e14e76a4b2542da30d289e32f9affd1340190821.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/b1e14e76a4b2542da30d289e32f9affd1340190821.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/ff5371433968fe00ae0f2de6283d136b1340190821.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/ff5371433968fe00ae0f2de6283d136b1340190821.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/ff5371433968fe00ae0f2de6283d136b1340190821.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/9e6f0c11d37935da196b65fb5a95b4c61340190821.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/9e6f0c11d37935da196b65fb5a95b4c61340190821.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/9e6f0c11d37935da196b65fb5a95b4c61340190821.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/e5b76f372a6e39dd2a8f0088836a1ac91340190821.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/e5b76f372a6e39dd2a8f0088836a1ac91340190821.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/e5b76f372a6e39dd2a8f0088836a1ac91340190821.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/090b5b23b522494a18e04cc56aafdfa61340190821.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/090b5b23b522494a18e04cc56aafdfa61340190821.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/090b5b23b522494a18e04cc56aafdfa61340190821.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/6b506751cb866e7d3ba58009f532ab0e1340190821.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/6b506751cb866e7d3ba58009f532ab0e1340190821.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/6b506751cb866e7d3ba58009f532ab0e1340190821.png"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1268925809630904345",
+      "game_key": "hsr",
+      "game_name": "崩坏：星穹铁道",
+      "title": "《崩坏：星穹铁道》走近星穹——「货币战争•入画奇航」特别节目",
+      "summary": "号外号外！「苍天航路绒绒号」即将与「货币战争」展开深度合作！\n绒绒号伙伴强势加入「货币战争」，搭配全新「主角光环」与全新调整的角色、装备与羁绊，带来全新的游玩体验！\n欲知更多详情，还请关注本期的《走近星穹》特别节目！\n \n※画面演示具体数值与机制仅供参考，请开拓者以上线版本为准。\n \n中文CV：\n叽米——刘北辰\n真珠——苏婉\n虚照——子音\n绯英——溯浔",
+      "url": "https://www.bilibili.com/video/BV1ShWx6nEp8",
+      "published_at": "2026-11-10T12:00:13+08:00",
+      "type": "video",
+      "images": [],
+      "cover": {
+        "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/3338aaf10a8f4a44.jpg",
+        "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/3338aaf10a8f4a44.jpg",
+        "local": "img/3338aaf10a8f4a44.jpg"
+      }
+    },
+    {
+      "id": "1268910294088810533",
+      "game_key": "hsr",
+      "game_name": "崩坏：星穹铁道",
+      "title": "#崩坏星穹铁道# #此刻将群星付之一笑# 4.7版本活动跃迁（其一）",
+      "summary": "#崩坏星穹铁道# #此刻将群星付之一笑# 4.7版本活动跃迁（其一） \n\n亲爱的开拓者： \n\n限定5星角色「星神★阿哈（欢愉•量子）」与限定5星光锥「当第一声『阿哈』响起（欢愉）」跃迁成功概率限时提升，4星角色「艾丝妲（同谐•火）」「玲可（丰饶•量子）」「驭空（同谐•虚数）」与4星光锥「宇宙市场趋势（存护）」「天才们的休憩（智识）」「黑夜如影随行（巡猎）」跃迁成功概率限时提升，跃迁时间为 2026/11/11 4.7版本更新后 - 2026/12/22 15:00。 \n限定5星角色「银狼LV.999（欢愉•虚数）」「火花（欢愉•火）」「爻光（欢愉•物理）」与限定5星光锥「欢迎来到银河城（欢愉）」「花花世界迷人眼（欢愉）」「当她决定看见（欢愉）」将会返场，跃迁时间为 2026/11/11 4.7版本更新后 - 2026/12/02 11:59。 \n\n※4.7版本活动跃迁第一期、第二期中，跃迁成功概率限时提升的4星角色、4星光锥不会更替。\n※详情可前往游戏内公告及跃迁系统查看。",
+      "url": "https://www.bilibili.com/opus/1268910294088810533",
+      "published_at": "2026-11-10T11:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/17af75ff546074abc5447d94ced446b91340190821.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/17af75ff546074abc5447d94ced446b91340190821.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/17af75ff546074abc5447d94ced446b91340190821.png"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1268585594526629895",
+      "game_key": "hsr",
+      "game_name": "崩坏：星穹铁道",
+      "title": "#崩坏星穹铁道# #此刻将群星付之一笑# 4.7版本预下载&更新预告",
+      "summary": "#崩坏星穹铁道# #此刻将群星付之一笑# 4.7版本预下载&更新预告\n\n亲爱的开拓者：\n4.7版本预下载于2026/11/09 14:00开启，开拓者可提前下载部分资源，在版本更新维护结束后可更快进入游戏。\n此外，列车组预计于2026/11/11 06:00进行版本更新维护，维护完成后将更新至4.7版本「此刻，将群星付之一笑」。\n维护期间无法登录游戏，请开拓者注意合理安排游戏时间。维护完成后需要更新客户端，游戏资源较大，建议开拓者在Wi-Fi环境下升级。\n\n▌更新时间\n2026/11/11 06:00 开始，预计需要5个小时。\n\n▌补偿说明\n■停服更新补偿\n补偿内容：星琼*300\n补偿对象：2026/11/11 06:00 前，开拓等级≥4级的开拓者\n※列车组将在更新完成后的5小时内，以游戏内邮件的形式为开拓者发放补偿。领取时间截至4.7版本结束前，请开拓者及时领取补偿。\n\n▌版本内容前瞻\n开拓者可前往游戏内查看4.7版本「此刻，将群星付之一笑」专题展示页了解详情。详细的版本更新、系统优化、问题修复及补偿等内容，请查看后续发布的版本更新说明。\n\n▌预下载指引\n■PC端\n打开米哈游启动器",
+      "url": "https://www.bilibili.com/opus/1268585594526629895",
+      "published_at": "2026-11-09T14:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/2235922513eca2d6e38d894b599d1f1a1340190821.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/2235922513eca2d6e38d894b599d1f1a1340190821.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/2235922513eca2d6e38d894b599d1f1a1340190821.jpg"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1268577863595982853",
+      "game_key": "hsr",
+      "game_name": "崩坏：星穹铁道",
+      "title": "#崩坏星穹铁道# #此刻将群星付之一笑# 奇库寻遗 | 参与活动获取+15五星遗器",
+      "summary": "#崩坏星穹铁道# #此刻将群星付之一笑# 奇库寻遗 | 参与活动获取+15五星遗器 \n\n4.7版本更新后，奇库寻遗活动开启！可通过完成一系列任务获得道具「权限卡」，消耗「权限卡」获取五星遗器！\n最多可获取6件不同部位、初始副属性为4条的+15五星遗器。\n\n※详情可前往游戏内公告查看。",
+      "url": "https://www.bilibili.com/opus/1268577863595982853",
+      "published_at": "2026-11-09T13:30:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/a559fdebf0d3f0ba1eff611eca5870331340190821.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/a559fdebf0d3f0ba1eff611eca5870331340190821.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/a559fdebf0d3f0ba1eff611eca5870331340190821.jpg"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1268183639307321496",
+      "game_key": "hsr",
+      "game_name": "崩坏：星穹铁道",
+      "title": "《崩坏：星穹铁道》星神★阿哈角色PV——「让骰子飞」",
+      "summary": "「你这妙计叫什么名字？」\n「打BOSS，直接用BOSS打——此计名为BOSS直拼。」\n \n中文CV：\n星神★阿哈——子音\n男开拓者——秦且歌\n来古士——赵君毅\n银狼——Hanser\n黄泉——菊花花\n ‌\n日文CV：\n星神★阿哈——户松遥\n男开拓者——榎木淳弥\n来古士——唐户俊太郎\n银狼——阿澄佳奈\n黄泉——泽城美雪\n ‌\n英文CV：\n星神★阿哈——Amber Lee Connors\n男开拓者——Shaun Mendum\n来古士——Blythe Melin\n银狼——Melissa Fahn\n黄泉——Alle",
+      "url": "https://www.bilibili.com/video/BV1tS4n6CEoJ",
+      "published_at": "2026-11-08T12:00:13+08:00",
+      "type": "video",
+      "images": [],
+      "cover": {
+        "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/750222c346c7aae4.jpg",
+        "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/750222c346c7aae4.jpg",
+        "local": "img/750222c346c7aae4.jpg"
+      }
+    },
+    {
+      "id": "1267812500462632968",
+      "game_key": "hsr",
+      "game_name": "崩坏：星穹铁道",
+      "title": "#崩坏星穹铁道# #此刻将群星付之一笑# 「此刻，将群星付之一笑」4.7版本速览",
+      "summary": "#崩坏星穹铁道# #此刻将群星付之一笑# 「此刻，将群星付之一笑」4.7版本速览 \n\n开拓者好呀！帕姆带来了4.7版本中的新内容速览帕~快来看看都有什么帕！",
+      "url": "https://www.bilibili.com/opus/1267812500462632968",
+      "published_at": "2026-11-07T12:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/039cb1125b0f3fc0b3eaa781cebe18dd1340190821.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/039cb1125b0f3fc0b3eaa781cebe18dd1340190821.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/039cb1125b0f3fc0b3eaa781cebe18dd1340190821.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/c9e8a3037fcc273819f881ba560673e11340190821.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/c9e8a3037fcc273819f881ba560673e11340190821.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/c9e8a3037fcc273819f881ba560673e11340190821.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/87cb2d618229f8dc070dc9fc7e28bc521340190821.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/87cb2d618229f8dc070dc9fc7e28bc521340190821.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/87cb2d618229f8dc070dc9fc7e28bc521340190821.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/19a62ef3ee370215b71445ff7adee17a1340190821.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/19a62ef3ee370215b71445ff7adee17a1340190821.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/19a62ef3ee370215b71445ff7adee17a1340190821.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/139a048dcbbdff93b2f816b4d75fc93f1340190821.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/139a048dcbbdff93b2f816b4d75fc93f1340190821.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/139a048dcbbdff93b2f816b4d75fc93f1340190821.jpg"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1267441529082871929",
+      "game_key": "hsr",
+      "game_name": "崩坏：星穹铁道",
+      "title": "《崩坏：星穹铁道》公益第三卷：「抵达彩色的彼方」",
+      "summary": "「齐乐绒绒大冒险」是《崩坏：星穹铁道》发起的一项公益行动。在行动的第三站，项目组以开拓者的名义向北京尚善公益基金会捐赠100万元，持续投入公益心理咨询、心理健康科普等预防性工作；并联合全国10余家民间抗郁组织，开展600场艺术、运动疗愈等心理关爱服务与活动，预计累计服务12000人次，为参与者提供温暖、专业、无压力的疏导与陪伴。\n ‌\n愿所有深陷心灵难关的人都能被看见，重新找回生活里的色彩和欢愉。\n「齐乐绒绒大冒险」的旅程仍在遥远蓝星中继续前行，温暖和善意也将持续传递。",
+      "url": "https://www.bilibili.com/video/BV1Ly4i6AE5b",
+      "published_at": "2026-11-06T12:00:27+08:00",
+      "type": "video",
+      "images": [],
+      "cover": {
+        "url": "https://i0.hdslb.com/bfs/archive/1c3af10b6a96352fa8fa3cdee87840b0f66b7ef7.jpg",
+        "fallback": "https://i0.hdslb.com/bfs/archive/1c3af10b6a96352fa8fa3cdee87840b0f66b7ef7.jpg",
+        "local": "https://i0.hdslb.com/bfs/archive/1c3af10b6a96352fa8fa3cdee87840b0f66b7ef7.jpg"
+      }
+    },
+    {
+      "id": "1266792016175431682",
+      "game_key": "hsr",
+      "game_name": "崩坏：星穹铁道",
+      "title": "#开启阿哈时刻# #崩坏星穹铁道# #星穹铁道星神阿哈# #此刻将群星付之一笑# 星神★阿哈特别展览活动即将开启！",
+      "summary": "#开启阿哈时刻# #崩坏星穹铁道# #星穹铁道星神阿哈# #此刻将群星付之一笑# 星神★阿哈特别展览活动即将开启！ \n\n亲爱的开拓者，星神★阿哈特别展览活动将于11月11日正式开启！欢迎开拓者前往打卡，共赴阿哈时刻！\n \n▌听着，是「miHAYo」\n「米哈游的哈，其实是阿哈的哈。」\n \n▌看好，是「阿哈镜」\n「铛铛，尽请欣赏——变高变矮变宽变窄的球棒浣熊！」\n \n▌没错，阿哈也要上班\n「小浣熊，看在我努力工作的份上，列车账单的事……」\n \n———————————————————\n点击下方图片查看更多活动详情。",
+      "url": "https://www.bilibili.com/opus/1266792016175431682",
+      "published_at": "2026-11-04T18:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/80272fc1f43f6670ab7d75dafce6a4e51340190821.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/80272fc1f43f6670ab7d75dafce6a4e51340190821.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/80272fc1f43f6670ab7d75dafce6a4e51340190821.png"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1266714706813386808",
+      "game_key": "hsr",
+      "game_name": "崩坏：星穹铁道",
+      "title": "#崩坏星穹铁道# #此刻将群星付之一笑# 光锥前瞻 | 4.7版本「此刻，将群星付之一笑」",
+      "summary": "#崩坏星穹铁道# #此刻将群星付之一笑# 光锥前瞻 | 4.7版本「此刻，将群星付之一笑」\n\n开拓者好呀，一起来看看4.7版本「此刻，将群星付之一笑」新增的光锥「在世界尽头相会吧！（欢愉）」~",
+      "url": "https://www.bilibili.com/opus/1266714706813386808",
+      "published_at": "2026-11-04T13:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/a603fafa0cc83338c4643acacff6a1631340190821.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/a603fafa0cc83338c4643acacff6a1631340190821.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/a603fafa0cc83338c4643acacff6a1631340190821.jpg"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1266699298577317938",
+      "game_key": "hsr",
+      "game_name": "崩坏：星穹铁道",
+      "title": "《崩坏：星穹铁道》即兴巡演PV——「当阿哈来敲门」",
+      "summary": "假如生活欺骗了你，不要悲伤，不要心急——\n在每一个沮丧的时刻，阿哈都在注视着你。\n \n中文CV：\n星神★阿哈——子音\n ‌\n日文CV：\n星神★阿哈——户松遥\n ‌\n英文CV：\n星神★阿哈——Amber Lee Connors\n ‌\n韩文CV：\n星神★阿哈——권다예",
+      "url": "https://www.bilibili.com/video/BV1XJ4g6WEyL",
+      "published_at": "2026-11-04T12:00:13+08:00",
+      "type": "video",
+      "images": [],
+      "cover": {
+        "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/b62a97b905724dcf.jpg",
+        "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/b62a97b905724dcf.jpg",
+        "local": "img/b62a97b905724dcf.jpg"
+      }
+    },
+    {
+      "id": "1266683783048855572",
+      "game_key": "hsr",
+      "game_name": "崩坏：星穹铁道",
+      "title": "#崩坏星穹铁道# #此刻将群星付之一笑# 星神前瞻 | 星神★阿哈",
+      "summary": "#崩坏星穹铁道# #此刻将群星付之一笑# 星神前瞻 | 星神★阿哈\n\n开拓者好呀~今天为大家带来星神「星神★阿哈（欢愉•量子）」与光锥「当第一声『阿哈』响起（欢愉）」的前瞻！",
+      "url": "https://www.bilibili.com/opus/1266683783048855572",
+      "published_at": "2026-11-04T11:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/13dac80f882ab3b49e604f149999498e1340190821.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/13dac80f882ab3b49e604f149999498e1340190821.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/13dac80f882ab3b49e604f149999498e1340190821.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/b4e85bb292bca9f808c400afee95be991340190821.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/b4e85bb292bca9f808c400afee95be991340190821.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/b4e85bb292bca9f808c400afee95be991340190821.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/7c29d2f540928e8dab8f31ae6b3ab2da1340190821.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/7c29d2f540928e8dab8f31ae6b3ab2da1340190821.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/7c29d2f540928e8dab8f31ae6b3ab2da1340190821.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/657c04bda0145dae711e18b87abebf3c1340190821.gif",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/657c04bda0145dae711e18b87abebf3c1340190821.gif",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/657c04bda0145dae711e18b87abebf3c1340190821.gif"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/695467f15059cdcd245b92a6b48cabdc1340190821.gif",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/695467f15059cdcd245b92a6b48cabdc1340190821.gif",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/695467f15059cdcd245b92a6b48cabdc1340190821.gif"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/1c88f03f8b07f61a61d14467856ead8a1340190821.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/1c88f03f8b07f61a61d14467856ead8a1340190821.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/1c88f03f8b07f61a61d14467856ead8a1340190821.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/3147775d9a2e506cd12b1a64065cb56a1340190821.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/3147775d9a2e506cd12b1a64065cb56a1340190821.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/3147775d9a2e506cd12b1a64065cb56a1340190821.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/495018226a5f4a0653cd41d4fa8d5ab11340190821.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/495018226a5f4a0653cd41d4fa8d5ab11340190821.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/495018226a5f4a0653cd41d4fa8d5ab11340190821.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/dccbc43e240bc519a7c264e15165da601340190821.gif",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/dccbc43e240bc519a7c264e15165da601340190821.gif",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/dccbc43e240bc519a7c264e15165da601340190821.gif"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/1f87cd33ac5bddeb36e5774da12940d71340190821.gif",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/1f87cd33ac5bddeb36e5774da12940d71340190821.gif",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/1f87cd33ac5bddeb36e5774da12940d71340190821.gif"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/06bd4fe0ae1cf91c21235d334a3cdec71340190821.gif",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/06bd4fe0ae1cf91c21235d334a3cdec71340190821.gif",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/06bd4fe0ae1cf91c21235d334a3cdec71340190821.gif"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/27d996557229bc056f0da504af2803f21340190821.gif",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/27d996557229bc056f0da504af2803f21340190821.gif",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/27d996557229bc056f0da504af2803f21340190821.gif"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/c5e098cefc57cfef987f9621600545fa1340190821.gif",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/c5e098cefc57cfef987f9621600545fa1340190821.gif",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/c5e098cefc57cfef987f9621600545fa1340190821.gif"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/a2651bb784a97de74dc9c0c72d98bf0b1340190821.gif",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/a2651bb784a97de74dc9c0c72d98bf0b1340190821.gif",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/a2651bb784a97de74dc9c0c72d98bf0b1340190821.gif"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/c5b5fa388ca917af62f18e05024fe7861340190821.gif",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/c5b5fa388ca917af62f18e05024fe7861340190821.gif",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/c5b5fa388ca917af62f18e05024fe7861340190821.gif"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/09a7fbf9efaa4aca91d61e3f928dd9761340190821.gif",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/09a7fbf9efaa4aca91d61e3f928dd9761340190821.gif",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/09a7fbf9efaa4aca91d61e3f928dd9761340190821.gif"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/43a44314afbffc3489851314ccb7b28b1340190821.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/43a44314afbffc3489851314ccb7b28b1340190821.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/43a44314afbffc3489851314ccb7b28b1340190821.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/0e1800aff86a7d55dca47d78ba538d941340190821.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/0e1800aff86a7d55dca47d78ba538d941340190821.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/0e1800aff86a7d55dca47d78ba538d941340190821.jpg"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1266328247776313380",
+      "game_key": "hsr",
+      "game_name": "崩坏：星穹铁道",
+      "title": "《崩坏：星穹铁道》走近星穹——「星神★阿哈：为了拖稿竟说自己是星神？」",
+      "summary": "《苍天航路绒绒号•第一部》宣告完结后，我们特别寻访了一些社会知名人士，听听他们对此事的看法。\n「首席催稿官」真小珠：「提问：何时连载第二部？我在二相乐园城郊买了一块田地，种了很多豆橛子，连载重启之日，希望能邀请马老师品尝。」\n「七休日」周天鸽：「你是什么人？偷偷潜入列车有什么目的？」\n「乐园第一吃货」朽叶：「你是怎么找到我的？」\n「仙舟第一杀手」芝麻酥：「你到底怎么进我家的？」\n「寰宇第一黑客」狼尊：「回答我叔的问题，不然我开枪了。」\n「宠物」不死途：「你到底怎么进我家的？」\n「最严厉的旁白」猴：「你为什",
+      "url": "https://www.bilibili.com/video/BV1mU4u6yEz5",
+      "published_at": "2026-11-03T12:00:21+08:00",
+      "type": "video",
+      "images": [],
+      "cover": {
+        "url": "https://i2.hdslb.com/bfs/archive/4215ac500f63db50a8db80ab9bd888d4f38b7639.jpg",
+        "fallback": "https://i2.hdslb.com/bfs/archive/4215ac500f63db50a8db80ab9bd888d4f38b7639.jpg",
+        "local": "https://i2.hdslb.com/bfs/archive/4215ac500f63db50a8db80ab9bd888d4f38b7639.jpg"
+      }
+    },
+    {
+      "id": "1265585989396463617",
+      "game_key": "hsr",
+      "game_name": "崩坏：星穹铁道",
+      "title": "#崩坏星穹铁道# #此刻将群星付之一笑# 「货币战争•入画奇航」全新赛季来袭！",
+      "summary": "#崩坏星穹铁道# #此刻将群星付之一笑# 「货币战争•入画奇航」全新赛季来袭！\n\n4.7版本更新后，公司和绒绒号漫画的版权所有人达成了合作，将推出全新赛季「货币战争•入画奇航」！快来体验不一样的游玩策略吧！",
+      "url": "https://www.bilibili.com/opus/1265585989396463617",
+      "published_at": "2026-11-01T12:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/0ed9947723c04451f86afb9ee27f2cf21340190821.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/0ed9947723c04451f86afb9ee27f2cf21340190821.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/0ed9947723c04451f86afb9ee27f2cf21340190821.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/fe78a1bfb40b2a273f497923e75b344e1340190821.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/fe78a1bfb40b2a273f497923e75b344e1340190821.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/fe78a1bfb40b2a273f497923e75b344e1340190821.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/b4c32606edb4517d41c2c9c2139e2c551340190821.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/b4c32606edb4517d41c2c9c2139e2c551340190821.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/b4c32606edb4517d41c2c9c2139e2c551340190821.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/93ee3efcc7ee880912ab88c8732b79e41340190821.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/93ee3efcc7ee880912ab88c8732b79e41340190821.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/93ee3efcc7ee880912ab88c8732b79e41340190821.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/28d9356a08e27b7c571343c013e47f981340190821.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/28d9356a08e27b7c571343c013e47f981340190821.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/28d9356a08e27b7c571343c013e47f981340190821.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/5c62e92d13995eb31acbb000dea486fd1340190821.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/5c62e92d13995eb31acbb000dea486fd1340190821.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/5c62e92d13995eb31acbb000dea486fd1340190821.png"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1264981687486382103",
+      "game_key": "hsr",
+      "game_name": "崩坏：星穹铁道",
+      "title": "#崩坏星穹铁道# #此刻将群星付之一笑# 「奇缘星魂」即将上线！",
+      "summary": "#崩坏星穹铁道# #此刻将群星付之一笑# 「奇缘星魂」即将上线！ \n\n开拓者好呀，「奇缘星魂」即将于4.7版本更新后上线！\n本期将为开拓者带来「奇缘星魂」的介绍，以及「黄泉」「丹恒•饮月」「景元」在激活「奇缘星魂」后的新能力速览，和帕姆一起看看帕~\n\n※更多详细信息，请于4.7版本更新后前往游戏内查看。",
+      "url": "https://www.bilibili.com/opus/1264981687486382103",
+      "published_at": "2026-10-30T20:55:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/f829d65385bcf4a29d43dcb2c1a7d7a11340190821.gif",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/f829d65385bcf4a29d43dcb2c1a7d7a11340190821.gif",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/f829d65385bcf4a29d43dcb2c1a7d7a11340190821.gif"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/a958c84a2673662caeb501313a48abd41340190821.gif",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/a958c84a2673662caeb501313a48abd41340190821.gif",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/a958c84a2673662caeb501313a48abd41340190821.gif"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/c047610a438422735d75b73a8909486d1340190821.gif",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/c047610a438422735d75b73a8909486d1340190821.gif",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/c047610a438422735d75b73a8909486d1340190821.gif"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/b9fdc954b1576fec5a625d5f66acc8f51340190821.gif",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/b9fdc954b1576fec5a625d5f66acc8f51340190821.gif",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/b9fdc954b1576fec5a625d5f66acc8f51340190821.gif"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/580c142a3431ddd71e97dd5fdff976131340190821.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/580c142a3431ddd71e97dd5fdff976131340190821.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/580c142a3431ddd71e97dd5fdff976131340190821.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/43720330640c8996815ccbd25f45ccde1340190821.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/43720330640c8996815ccbd25f45ccde1340190821.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/43720330640c8996815ccbd25f45ccde1340190821.png"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1264979110487130129",
+      "game_key": "hsr",
+      "game_name": "崩坏：星穹铁道",
+      "title": "#崩坏星穹铁道# #此刻将群星付之一笑# 群星乐透 | 「星神★阿哈」全新时装",
+      "summary": "#崩坏星穹铁道# #此刻将群星付之一笑# 群星乐透 | 「星神★阿哈」全新时装 \n\n星月流光为饰，点缀大乐透女神的定制套装。4.7版本中，参与「幻乐秀场」时装抽取活动可获取「星神★阿哈」全新时装「群星乐透」，及开拓穿搭-背部「幻月星轨」、名片「狂欢时刻」、聊天气泡「银河乐透」等奖品。\n\n※详情可前往游戏内公告查看。",
+      "url": "https://www.bilibili.com/opus/1264979110487130129",
+      "published_at": "2026-10-30T20:45:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/0b85905a32a5904f17100e69b6bf3cc61340190821.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/0b85905a32a5904f17100e69b6bf3cc61340190821.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/0b85905a32a5904f17100e69b6bf3cc61340190821.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/ff3696141b15d81636d8c0f0b49bbc381340190821.gif",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/ff3696141b15d81636d8c0f0b49bbc381340190821.gif",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/ff3696141b15d81636d8c0f0b49bbc381340190821.gif"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/89e5d759bcbcd0e3d743c4d5a02ef51b1340190821.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/89e5d759bcbcd0e3d743c4d5a02ef51b1340190821.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/89e5d759bcbcd0e3d743c4d5a02ef51b1340190821.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/fc84b382d72ffb1a7bfc015c61271cbd1340190821.gif",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/fc84b382d72ffb1a7bfc015c61271cbd1340190821.gif",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/fc84b382d72ffb1a7bfc015c61271cbd1340190821.gif"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/0c7195c71b56179644e6271ad7cffdc61340190821.gif",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/0c7195c71b56179644e6271ad7cffdc61340190821.gif",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/0c7195c71b56179644e6271ad7cffdc61340190821.gif"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/019a08c33d9fec3147fa3f9ec3ca0d0f1340190821.gif",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/019a08c33d9fec3147fa3f9ec3ca0d0f1340190821.gif",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/019a08c33d9fec3147fa3f9ec3ca0d0f1340190821.gif"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/33bf545e685d8c449d2a22f714fa1cb61340190821.gif",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/33bf545e685d8c449d2a22f714fa1cb61340190821.gif",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/33bf545e685d8c449d2a22f714fa1cb61340190821.gif"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/840f36d320cfcac4b44afbcfb69d597b1340190821.gif",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/840f36d320cfcac4b44afbcfb69d597b1340190821.gif",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/840f36d320cfcac4b44afbcfb69d597b1340190821.gif"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/868b0a2296680d53f4a63f8cd3d4debf1340190821.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/868b0a2296680d53f4a63f8cd3d4debf1340190821.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/868b0a2296680d53f4a63f8cd3d4debf1340190821.png"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1264976533541355525",
+      "game_key": "hsr",
+      "game_name": "崩坏：星穹铁道",
+      "title": "#崩坏星穹铁道# #此刻将群星付之一笑# 4.7版本「此刻，将群星付之一笑」专题展示页",
+      "summary": "#崩坏星穹铁道# #此刻将群星付之一笑# 4.7版本「此刻，将群星付之一笑」专题展示页\n\n亲爱的开拓者，4.7版本「此刻，将群星付之一笑」专题展示页现已上线！\n欢迎开拓者前往专题展示页， 一起看看新版本都有哪些内容吧~\n\n疯狂的寂静中，有声音说：「笑吧，让祂听见你的存在。」于是，群星不再沉默，他们将所有的光明付于一声欢笑。",
+      "url": "https://www.bilibili.com/opus/1264976533541355525",
+      "published_at": "2026-10-30T20:35:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/118f720aea63e116a1e8b10e9b76a73f1340190821.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/118f720aea63e116a1e8b10e9b76a73f1340190821.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/118f720aea63e116a1e8b10e9b76a73f1340190821.jpg"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1264971377447796759",
+      "game_key": "hsr",
+      "game_name": "崩坏：星穹铁道",
+      "title": "《崩坏：星穹铁道》4.7版本PV：「此刻，将群星付之一笑」",
+      "summary": "疯狂的寂静中，有声音说：「笑吧，让祂听见你的存在。」于是，群星不再沉默，他们将所有的光明付于一声欢笑。\n \n※本视频包含部分开发中内容，实际内容请以正式上线为准\n \n中文CV：\n星神★阿哈——子音\n火花——赵爽\n归寂——张胡子\n男开拓者——秦且歌\n \n日文CV：\n星神★阿哈——户松遥\n火花——上田丽奈\n归寂——花轮英司\n男开拓者——榎木淳弥\n ‌\n英文CV：\n星神★阿哈——Amber Lee Connors\n火花——Lizzie Freeman\n归寂——Joe Hernandez\n男开拓者——Shaun ",
+      "url": "https://www.bilibili.com/video/BV1XBxv6WExn",
+      "published_at": "2026-10-30T20:15:00+08:00",
+      "type": "video",
+      "images": [],
+      "cover": {
+        "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/32714ce68cfa0a47.jpg",
+        "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/32714ce68cfa0a47.jpg",
+        "local": "img/32714ce68cfa0a47.jpg"
+      }
+    },
+    {
+      "id": "1264952144575856712",
+      "game_key": "hsr",
+      "game_name": "崩坏：星穹铁道",
+      "title": "#崩坏星穹铁道# #此刻将群星付之一笑# 疯狂的寂静中，有声音说：「笑吧，让祂听见你的存在。」于是，群星不再沉默，他们…",
+      "summary": "#崩坏星穹铁道# 节目马上就要开始啦，请各位开拓者准时前往指定站点帕！http://live.bilibili.com/27263119\n#崩坏星穹铁道# #此刻将群星付之一笑#\n\n疯狂的寂静中，有声音说：「笑吧，让祂听见你的存在。」于是，群星不再沉默，他们将所有的光明付于一声欢笑。\n\n寰宇的乐子人们，戴上你最欢愉的面具~ \n从米哈游归来的乐子神，将上演直播首秀！祂会为我们带来怎样的情报？\n\n2026年10月30日19:30，锁定官方直播间，《阿哈之夜》等你参演！\n\n点击预约直播间：http://live.bilibili.com/27263119",
+      "url": "https://www.bilibili.com/opus/1264952144575856712",
+      "published_at": "2026-10-30T19:00:22+08:00",
+      "type": "forward",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/39f5ce8d71361e5932c833d8c48bd7011340190821.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/39f5ce8d71361e5932c833d8c48bd7011340190821.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/39f5ce8d71361e5932c833d8c48bd7011340190821.jpg"
+        }
+      ],
+      "cover": null
+    }
+  ]
+}

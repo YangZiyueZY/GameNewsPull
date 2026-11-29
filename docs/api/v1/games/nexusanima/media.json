@@ -1,0 +1,36 @@
+{
+  "api_version": "v1",
+  "schema_version": 4,
+  "generated_at": "2026-11-29T22:08:13+08:00",
+  "generated_at_utc": "2026-11-29T14:08:13.000Z",
+  "count": 1,
+  "cdn": {
+    "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
+    "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
+  },
+  "items": [
+    {
+      "id": "nexusanima:BV1nm4g6NE71",
+      "game_name": "崩坏：因缘精灵",
+      "game_key": "nexusanima",
+      "category": "promotional_pv",
+      "category_label": "宣传影像",
+      "title": "《崩坏：因缘精灵》幸福PV：缘汽一下",
+      "description": "本片由弗莱明共同体独家呈现，特别鸣谢路易斯·弗莱明·Y女士的鼎力支持。\n\n*游戏研发中，非最终品质。\n\n-------------------\n「幸福测试」 将于11月25日开启，快来填写问卷参与招募吧！\n关注《崩坏：因缘精灵》官方账号与社区动态，测试资格持续掉落中~\n\n因缘的丝线已将我们连结，春天见！《崩坏：因缘精灵》公测定档2027年春季，App Store现已开放预约！",
+      "version": null,
+      "bvid": "BV1nm4g6NE71",
+      "published_at": "2026-11-05T12:00:04+08:00",
+      "duration": "05:46",
+      "url": "https://www.bilibili.com/video/BV1nm4g6NE71",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV1nm4g6NE71",
+      "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/f9b35be1723e0a22.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "3546886017387331",
+        "dynamic_url": "https://www.bilibili.com/video/BV1nm4g6NE71"
+      },
+      "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/f9b35be1723e0a22.jpg",
+      "poster_url_local": "img/f9b35be1723e0a22.jpg"
+    }
+  ]
+}
