@@ -1,14 +1,62 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-11-29T22:08:13+08:00",
-  "generated_at_utc": "2026-11-29T14:08:13.000Z",
-  "count": 55,
+  "generated_at": "2026-11-30T18:17:34+08:00",
+  "generated_at_utc": "2026-11-30T10:17:34.000Z",
+  "count": 53,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "1276440230717554694",
+      "game_key": "wutheringwaves",
+      "game_name": "鸣潮",
+      "title": "#鸣潮# #鸣潮3.8版本# #鸣潮秧秧# #鸣潮秧秧玄翎# 档案回顾 | 苍翎响远音——秧秧·玄翎",
+      "summary": "#鸣潮# #鸣潮3.8版本# #鸣潮秧秧# #鸣潮秧秧玄翎#\n档案回顾 | 苍翎响远音——秧秧·玄翎\n\n明庭出身的音乐世家二小姐，温柔坚强、纯粹浪漫，仗剑行义。能与流息沟通的“祀声之人”。\n原今州夜归踏白，现暂代玄方城后玄骑使。清风骀荡，侠思飞扬，此身、此剑皆为守护。\n——————————————————\n《鸣潮》3.8版本「旧梦凋零的百合」已开启！\n下载游戏：https://www.biligame.com/detail/?id=108820",
+      "url": "https://www.bilibili.com/opus/1276440230717554694",
+      "published_at": "2026-11-30T18:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/69af264350536144fbf9df89531442041955897084.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/69af264350536144fbf9df89531442041955897084.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/69af264350536144fbf9df89531442041955897084.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/24bcb6a4642d787e2d7e8665acd667231955897084.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/24bcb6a4642d787e2d7e8665acd667231955897084.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/24bcb6a4642d787e2d7e8665acd667231955897084.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/b41fc2280844013f91fd968514b28f7b1955897084.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/b41fc2280844013f91fd968514b28f7b1955897084.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/b41fc2280844013f91fd968514b28f7b1955897084.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/7ccdb750fd8c48c58bd83037cb890b401955897084.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/7ccdb750fd8c48c58bd83037cb890b401955897084.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/7ccdb750fd8c48c58bd83037cb890b401955897084.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/b5658e050eb6b3325a22a008347325fa1955897084.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/b5658e050eb6b3325a22a008347325fa1955897084.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/b5658e050eb6b3325a22a008347325fa1955897084.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/2e649beaa9b3c95da04b299720a1883a1955897084.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/2e649beaa9b3c95da04b299720a1883a1955897084.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/2e649beaa9b3c95da04b299720a1883a1955897084.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/73ed4266b09034d6e99d4f88c80588701955897084.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/73ed4266b09034d6e99d4f88c80588701955897084.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/73ed4266b09034d6e99d4f88c80588701955897084.png"
+        }
+      ],
+      "cover": null
+    },
     {
       "id": "1275326975223791619",
       "game_key": "wutheringwaves",
@@ -1219,58 +1267,6 @@
           "url": "https://i0.hdslb.com/bfs/new_dyn/590312ecc888600e3708ea18a93b1c3c1955897084.jpg",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/590312ecc888600e3708ea18a93b1c3c1955897084.jpg",
           "local": "https://i0.hdslb.com/bfs/new_dyn/590312ecc888600e3708ea18a93b1c3c1955897084.jpg"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1264874742779740160",
-      "game_key": "wutheringwaves",
-      "game_name": "鸣潮",
-      "title": "#鸣潮# #鸣潮3.8版本# ✨「第二索拉」✨系列，全新文字冒险游戏《第二索拉：未名之梦》，📢📢📢预约正式开启！",
-      "summary": "#鸣潮# #鸣潮3.8版本# \n✨「第二索拉」✨系列，全新文字冒险游戏《第二索拉：未名之梦》，📢📢📢预约正式开启！\n游戏现已正式上架MGP平台并开启预约，戳这里了解更多：\nhttps://diersuola.kurogames-global.com/?source=bilibili \n快来转校进入「第二索拉学院」🏫，开启全新的校园生活吧📖！\n💥现加入心愿单，还能获得星声✨奖励！💥\n\n✨愿你在新的故事中，邂逅属于自己的那份答案。✨\n\n更多相关信息，请关注我们11月6日的前瞻通讯，敬请期待喵！！！🐱\nhttps://www.bilibili.com/opus/1264828410820034598 \n——————————————————\n下载游戏：https://www.biligame.com/detail/?id=108820",
-      "url": "https://www.bilibili.com/opus/1264874742779740160",
-      "published_at": "2026-10-30T14:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/e6a7cbc7e3ebad0a5611aef6967de1a51955897084.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/e6a7cbc7e3ebad0a5611aef6967de1a51955897084.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/e6a7cbc7e3ebad0a5611aef6967de1a51955897084.jpg"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1264830635637211138",
-      "game_key": "wutheringwaves",
-      "game_name": "鸣潮",
-      "title": "「第二索拉：未名之梦」OP公开 ：✨JUST WITH YOU~与你一起的放学后~",
-      "summary": "✨「第二索拉」✨系列全新游戏，让你体验与索拉里斯截然不同的人生——\n\n接下来的日子里，「你」将借住在父母的朋友「阿布叔叔」家🏠，\n转校进入「第二索拉学院」🏫，开启全新的校园生活📖！\n\n更多相关信息，请关注我们11月6日的前瞻通讯，敬请期待喵！！！🐱",
-      "url": "https://www.bilibili.com/video/BV1Dpxe61ELe",
-      "published_at": "2026-10-30T11:08:51+08:00",
-      "type": "video",
-      "images": [],
-      "cover": {
-        "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/69d2be80740eb7a5.jpg",
-        "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/69d2be80740eb7a5.jpg",
-        "local": "img/69d2be80740eb7a5.jpg"
-      }
-    },
-    {
-      "id": "1264828410820034598",
-      "game_key": "wutheringwaves",
-      "game_name": "鸣潮",
-      "title": "#鸣潮# #鸣潮3.8版本# 《鸣潮》3.8版本前瞻通讯将于2026年11月6日19:00正式播出。",
-      "summary": "#鸣潮# #鸣潮3.8版本#\n《鸣潮》3.8版本前瞻通讯将于2026年11月6日19:00正式播出。\n本次通讯将在《鸣潮》官方直播间播出，欢迎漂泊者准时收看！\n\n直播间地址：https://live.bilibili.com/27354807\n——————————————————\n下载游戏：https://www.biligame.com/detail/?id=108820",
-      "url": "https://www.bilibili.com/opus/1264828410820034598",
-      "published_at": "2026-10-30T11:00:13+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/0952602defb0fabdc0424983054586ea1955897084.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/0952602defb0fabdc0424983054586ea1955897084.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/0952602defb0fabdc0424983054586ea1955897084.jpg"
         }
       ],
       "cover": null

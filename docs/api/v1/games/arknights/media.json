@@ -1,14 +1,37 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-11-29T22:08:13+08:00",
-  "generated_at_utc": "2026-11-29T14:08:13.000Z",
-  "count": 9,
+  "generated_at": "2026-11-30T18:17:34+08:00",
+  "generated_at_utc": "2026-11-30T10:17:34.000Z",
+  "count": 10,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "arknights:BV1wJ1SzkESP",
+      "game_name": "明日方舟",
+      "game_key": "arknights",
+      "category": "promotional_pv",
+      "category_label": "宣传影像",
+      "title": "《明日方舟》干员「莫菲丝」技能展示PV",
+      "description": "《明日方舟》干员「莫菲丝」技能展示PV\n\n————————————\n《明日方舟》SideStory「星星不愿入睡」活动即将开启\n\n更多活动详情内容详见游戏内公告。",
+      "version": null,
+      "bvid": "BV1wJ1SzkESP",
+      "published_at": "2026-11-30T11:00:10+08:00",
+      "duration": "03:08",
+      "url": "https://www.bilibili.com/video/BV1wJ1SzkESP",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV1wJ1SzkESP",
+      "poster_url": "https://i1.hdslb.com/bfs/archive/4bcdb4b274eab90666b69768b2e8b7e1b68e76f5.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "161775300",
+        "dynamic_url": "https://www.bilibili.com/video/BV1wJ1SzkESP"
+      },
+      "poster_url_fallback": "https://i1.hdslb.com/bfs/archive/4bcdb4b274eab90666b69768b2e8b7e1b68e76f5.jpg",
+      "poster_url_local": "https://i1.hdslb.com/bfs/archive/4bcdb4b274eab90666b69768b2e8b7e1b68e76f5.jpg"
+    },
     {
       "id": "arknights:BV19k1Jz5Ea8",
       "game_name": "明日方舟",

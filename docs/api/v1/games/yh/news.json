@@ -1,9 +1,9 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-11-29T22:08:13+08:00",
-  "generated_at_utc": "2026-11-29T14:08:13.000Z",
-  "count": 42,
+  "generated_at": "2026-11-30T18:17:34+08:00",
+  "generated_at_utc": "2026-11-30T10:17:34.000Z",
+  "count": 41,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
@@ -373,9 +373,9 @@
       "type": "video",
       "images": [],
       "cover": {
-        "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/c1fa5089c9525667.jpg",
-        "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/c1fa5089c9525667.jpg",
-        "local": "img/c1fa5089c9525667.jpg"
+        "url": "https://i2.hdslb.com/bfs/archive/c032b98bf4ce82836ac72519de0e68bb7b2bdb6a.jpg",
+        "fallback": "https://i2.hdslb.com/bfs/archive/c032b98bf4ce82836ac72519de0e68bb7b2bdb6a.jpg",
+        "local": "https://i2.hdslb.com/bfs/archive/c032b98bf4ce82836ac72519de0e68bb7b2bdb6a.jpg"
       }
     },
     {
@@ -942,24 +942,6 @@
         "fallback": "https://i0.hdslb.com/bfs/archive/056b499282059f9dbde5cc67b42114cc7b40b2ca.jpg",
         "local": "https://i0.hdslb.com/bfs/archive/056b499282059f9dbde5cc67b42114cc7b40b2ca.jpg"
       }
-    },
-    {
-      "id": "1264828357136089090",
-      "game_key": "yh",
-      "game_name": "异环",
-      "title": "海特洛档案丨曳尔沐",
-      "summary": "#异环曳尔沐# #致电空想迷数# #异环#\n「即使是非常非常遥远的、信号之外的地方，也能够一下拨通过去的感觉啊~」\n\n超自然都市开放世界RPG《异环》全新版本「致电，空想迷数」将于11月5日更新后正式开启！立刻下载>>>https://www.biligame.com/detail/?id=111795",
-      "url": "https://www.bilibili.com/opus/1264828357136089090",
-      "published_at": "2026-10-30T11:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/9aaf97811d1f1dea6181c234818da8643546636978489848.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/9aaf97811d1f1dea6181c234818da8643546636978489848.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/9aaf97811d1f1dea6181c234818da8643546636978489848.jpg"
-        }
-      ],
-      "cover": null
     }
   ]
 }

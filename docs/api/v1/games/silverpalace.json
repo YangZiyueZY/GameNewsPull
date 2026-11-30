@@ -1,8 +1,8 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-11-29T22:08:13+08:00",
-  "generated_at_utc": "2026-11-29T14:08:13.000Z",
+  "generated_at": "2026-11-30T18:17:34+08:00",
+  "generated_at_utc": "2026-11-30T10:17:34.000Z",
   "count": 1,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
@@ -29,7 +29,7 @@
     "release": {
       "label": "全球公测定档 2026 年 12 月 14 日",
       "date": "2026-12-14T00:00:00+08:00",
-      "days_until": 15
+      "days_until": 14
     },
     "events": [
       {
@@ -72,10 +72,10 @@
     "birthdays": [],
     "current_version": "尚未上线",
     "current_content": [
-      "隐藏的书页丨「小聪明之谜」",
-      "隐藏的书页丨「青春期之谜」",
-      "角色PV - 馨西亚二世：到月下的城邦去",
-      "隐藏的书页丨「午间梦之谜」"
+      "隐藏的书页丨「隐秘齿轮之谜」",
+      "隐藏的书页丨「异鳞漂泊之谜」",
+      "公测前瞻特别节目 直播预告",
+      "世界观PV | 童话的起笔"
     ],
     "current_version_days": 0,
     "current_version_started_at": null,
@@ -93,49 +93,49 @@
     "current_up_characters": [],
     "sources": [
       {
-        "title": "互动抽奖 #白银之城##白银之城突袭上线##白银之城预抽卡送5080##馨西亚二世#",
-        "url": "https://www.bilibili.com/opus/1274151917234159616",
-        "type": "official_community",
-        "claims": [],
-        "checked_at": "2026-11-29T22:08:13+08:00"
-      },
-      {
-        "title": "角色扉页 |「汀思黎·优等生」",
-        "url": "https://www.bilibili.com/opus/1274151895813849095",
-        "type": "official_community",
-        "claims": [],
-        "checked_at": "2026-11-29T22:08:13+08:00"
-      },
-      {
-        "title": "隐藏的书页丨「小聪明之谜」",
-        "url": "https://www.bilibili.com/video/BV1ScyXztEMY",
-        "type": "official_community",
-        "claims": [],
-        "checked_at": "2026-11-29T22:08:13+08:00"
-      },
-      {
         "title": "同谋情报 |「菲斯·招待」",
-        "url": "https://www.bilibili.com/opus/1274105492954677251",
+        "url": "https://www.bilibili.com/opus/1276378406857998352",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-11-29T22:08:13+08:00"
+        "checked_at": "2026-11-30T18:17:34+08:00"
       },
       {
-        "title": "角色扉页 |「蓝舌·军师」",
-        "url": "https://www.bilibili.com/opus/1273409729740144645",
+        "title": "隐藏的书页丨「隐秘齿轮之谜」",
+        "url": "https://www.bilibili.com/video/BV1eN1yz2EnH",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-11-29T22:08:13+08:00"
+        "checked_at": "2026-11-30T18:17:34+08:00"
       },
       {
-        "title": "隐藏的书页丨「青春期之谜」",
-        "url": "https://www.bilibili.com/video/BV1rByhzXEZm",
+        "title": "同谋情报 |「汀思黎·优等生」",
+        "url": "https://www.bilibili.com/opus/1276332004018749472",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-11-29T22:08:13+08:00"
+        "checked_at": "2026-11-30T18:17:34+08:00"
+      },
+      {
+        "title": "隐藏的书页丨「异鳞漂泊之谜」",
+        "url": "https://www.bilibili.com/video/BV18D1MzgEu4",
+        "type": "official_community",
+        "claims": [],
+        "checked_at": "2026-11-30T18:17:34+08:00"
+      },
+      {
+        "title": "同谋情报 |「蓝舌·军师」",
+        "url": "https://www.bilibili.com/opus/1275960918835986464",
+        "type": "official_community",
+        "claims": [],
+        "checked_at": "2026-11-30T18:17:34+08:00"
+      },
+      {
+        "title": "同谋情报 |「考狄莱·坏学生」",
+        "url": "https://www.bilibili.com/opus/1275636232156610624",
+        "type": "official_community",
+        "claims": [],
+        "checked_at": "2026-11-30T18:17:34+08:00"
       }
     ],
-    "facts_checked_at": "2026-11-29T22:08:13+08:00",
+    "facts_checked_at": "2026-11-30T18:17:34+08:00",
     "pact_banners": [],
     "icon_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/d46b90c7d46dfe05.jpg",
     "icon_url_local": "img/d46b90c7d46dfe05.jpg"

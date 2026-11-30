@@ -1,14 +1,63 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-11-29T22:08:13+08:00",
-  "generated_at_utc": "2026-11-29T14:08:13.000Z",
-  "count": 70,
+  "generated_at": "2026-11-30T18:17:34+08:00",
+  "generated_at_utc": "2026-11-30T10:17:34.000Z",
+  "count": 71,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "1276347459456466949",
+      "game_key": "endfield",
+      "game_name": "明日方舟：终末地",
+      "title": "#明日方舟终末地##穿越甚大蘑境与你相逢# 武陵城外蘑菇暴发？",
+      "summary": "#明日方舟终末地##穿越甚大蘑境与你相逢#\n武陵城外蘑菇暴发？\n别怕，小刻的观察手册来了！\n————————\n▼//「穿越甚大蘑境与你相逢」版本现已开启！\n新干员【小刻】登场，全新区域「旧水坝」开放！全新活动「阵列建设：旧伤弥合」现已开启！\n前往下载：https://www.biligame.com/detail?id=108406",
+      "url": "https://www.bilibili.com/opus/1276347459456466949",
+      "published_at": "2026-11-30T12:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/faf516083a6c1863da185b4e244e780d1265652806.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/faf516083a6c1863da185b4e244e780d1265652806.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/faf516083a6c1863da185b4e244e780d1265652806.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/823e052528814fdb9a48c11c9d35c6b51265652806.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/823e052528814fdb9a48c11c9d35c6b51265652806.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/823e052528814fdb9a48c11c9d35c6b51265652806.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/e60df915e4aac067ce269119176ada2b1265652806.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/e60df915e4aac067ce269119176ada2b1265652806.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/e60df915e4aac067ce269119176ada2b1265652806.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/9d2c0df48a36026b3572d74a8b6e43e11265652806.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/9d2c0df48a36026b3572d74a8b6e43e11265652806.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/9d2c0df48a36026b3572d74a8b6e43e11265652806.png"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1276332021184987190",
+      "game_key": "endfield",
+      "game_name": "明日方舟：终末地",
+      "title": "《明日方舟：终末地》过场动画 - 蘑境奇遇",
+      "summary": "好不容易才找到你，怎么能让奇奇怪怪的家伙乱猜你的心意？\n快醒醒。快醒醒！快醒醒啊——！",
+      "url": "https://www.bilibili.com/video/BV12B1uzTEkk",
+      "published_at": "2026-11-30T11:00:06+08:00",
+      "type": "video",
+      "images": [],
+      "cover": {
+        "url": "https://i2.hdslb.com/bfs/archive/8c71c3ca8d3dba1d7ebfe6b8f597167a7dd2a0bb.jpg",
+        "fallback": "https://i2.hdslb.com/bfs/archive/8c71c3ca8d3dba1d7ebfe6b8f597167a7dd2a0bb.jpg",
+        "local": "https://i2.hdslb.com/bfs/archive/8c71c3ca8d3dba1d7ebfe6b8f597167a7dd2a0bb.jpg"
+      }
+    },
     {
       "id": "1275991851163189272",
       "game_key": "endfield",
@@ -560,9 +609,9 @@
       "type": "dynamic",
       "images": [
         {
-          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/f2e67aa3b0bf9f73.jpg",
-          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/f2e67aa3b0bf9f73.jpg",
-          "local": "img/f2e67aa3b0bf9f73.jpg"
+          "url": "https://i0.hdslb.com/bfs/new_dyn/5bc06681caa7f7580946ff960aaa76a81265652806.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/5bc06681caa7f7580946ff960aaa76a81265652806.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/5bc06681caa7f7580946ff960aaa76a81265652806.jpg"
         }
       ],
       "cover": null
@@ -1367,24 +1416,6 @@
           "url": "https://i0.hdslb.com/bfs/new_dyn/379a581b9f68282494a97263a6bdef1b1265652806.jpg",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/379a581b9f68282494a97263a6bdef1b1265652806.jpg",
           "local": "https://i0.hdslb.com/bfs/new_dyn/379a581b9f68282494a97263a6bdef1b1265652806.jpg"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1264843819063443459",
-      "game_key": "endfield",
-      "game_name": "明日方舟：终末地",
-      "title": "#明日方舟终末地##丹青渡# 后勤备忘 - 独家揭秘! | 汤汤",
-      "summary": "#明日方舟终末地##丹青渡#\n后勤备忘 - 独家揭秘! | 汤汤\n[当前资料状态：已入库]\n\n>>>干员综合情报已完成上传！管理员，请查阅~\n————————\n▼ 「丹青渡」核心章节版本现已开启！\n新干员「祀」「明河」依次登场，全新区域「祀的画」开放！全新活动「烟火生缘」现已开启！\n前往下载：https://www.biligame.com/detail?id=108406",
-      "url": "https://www.bilibili.com/opus/1264843819063443459",
-      "published_at": "2026-10-30T12:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/dbc92097ab65209f4060d11ec5c703361265652806.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/dbc92097ab65209f4060d11ec5c703361265652806.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/dbc92097ab65209f4060d11ec5c703361265652806.png"
         }
       ],
       "cover": null

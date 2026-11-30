@@ -1,14 +1,83 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-11-29T22:08:13+08:00",
-  "generated_at_utc": "2026-11-29T14:08:13.000Z",
-  "count": 69,
+  "generated_at": "2026-11-30T18:17:34+08:00",
+  "generated_at_utc": "2026-11-30T10:17:34.000Z",
+  "count": 72,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "zzz:BV1oa1SzYESK",
+      "game_name": "绝区零",
+      "game_key": "zzz",
+      "category": "character_pv",
+      "category_label": "角色 PV",
+      "title": "《绝区零》知更鸟角色展示 | 幕间飞行",
+      "description": "喜怒哀惧，梦幻泡影。\n在光暗交错之间，坠入下一幕故事——不必再做准备，且随心声前行。\n \n知更鸟CV\n中：钱琛 / 歌：Chevy\n日：名冢佳织 / 歌：Chevy\n \n铃CV\n中：侯小菲\n日：千本木彩花\n \n耀嘉音歌：于梓贝\n\n—— 欢迎来到罗斯凯利法！——\n▼《绝区零》3.4版本「长日终尽」将于12月2日上线！\n3.4版本「决战于黎明之前」预约活动现已开启，参与版本预约&签到活动，可领取640菲林！\n版本期间，登录即领联动限定S级代理人「知更鸟」及其养成材料，参与签到即可领取加密母带×10、菲林×18",
+      "version": null,
+      "bvid": "BV1oa1SzYESK",
+      "published_at": "2026-11-30T12:00:23+08:00",
+      "duration": "10:55",
+      "url": "https://www.bilibili.com/video/BV1oa1SzYESK",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV1oa1SzYESK",
+      "poster_url": "https://i1.hdslb.com/bfs/archive/dd39e719c9797f8737fa053a74a6663a7aefa649.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "1636034895",
+        "dynamic_url": "https://www.bilibili.com/video/BV1oa1SzYESK"
+      },
+      "poster_url_fallback": "https://i1.hdslb.com/bfs/archive/dd39e719c9797f8737fa053a74a6663a7aefa649.jpg",
+      "poster_url_local": "https://i1.hdslb.com/bfs/archive/dd39e719c9797f8737fa053a74a6663a7aefa649.jpg"
+    },
+    {
+      "id": "arknights:BV1wJ1SzkESP",
+      "game_name": "明日方舟",
+      "game_key": "arknights",
+      "category": "promotional_pv",
+      "category_label": "宣传影像",
+      "title": "《明日方舟》干员「莫菲丝」技能展示PV",
+      "description": "《明日方舟》干员「莫菲丝」技能展示PV\n\n————————————\n《明日方舟》SideStory「星星不愿入睡」活动即将开启\n\n更多活动详情内容详见游戏内公告。",
+      "version": null,
+      "bvid": "BV1wJ1SzkESP",
+      "published_at": "2026-11-30T11:00:10+08:00",
+      "duration": "03:08",
+      "url": "https://www.bilibili.com/video/BV1wJ1SzkESP",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV1wJ1SzkESP",
+      "poster_url": "https://i1.hdslb.com/bfs/archive/4bcdb4b274eab90666b69768b2e8b7e1b68e76f5.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "161775300",
+        "dynamic_url": "https://www.bilibili.com/video/BV1wJ1SzkESP"
+      },
+      "poster_url_fallback": "https://i1.hdslb.com/bfs/archive/4bcdb4b274eab90666b69768b2e8b7e1b68e76f5.jpg",
+      "poster_url_local": "https://i1.hdslb.com/bfs/archive/4bcdb4b274eab90666b69768b2e8b7e1b68e76f5.jpg"
+    },
+    {
+      "id": "endfield:BV12B1uzTEkk",
+      "game_name": "明日方舟：终末地",
+      "game_key": "endfield",
+      "category": "short_film",
+      "category_label": "动画短片",
+      "title": "《明日方舟：终末地》过场动画 - 蘑境奇遇",
+      "description": "好不容易才找到你，怎么能让奇奇怪怪的家伙乱猜你的心意？\n快醒醒。快醒醒！快醒醒啊——！",
+      "version": null,
+      "bvid": "BV12B1uzTEkk",
+      "published_at": "2026-11-30T11:00:06+08:00",
+      "duration": "28:34",
+      "url": "https://www.bilibili.com/video/BV12B1uzTEkk",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV12B1uzTEkk",
+      "poster_url": "https://i2.hdslb.com/bfs/archive/8c71c3ca8d3dba1d7ebfe6b8f597167a7dd2a0bb.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "1265652806",
+        "dynamic_url": "https://www.bilibili.com/video/BV12B1uzTEkk"
+      },
+      "poster_url_fallback": "https://i2.hdslb.com/bfs/archive/8c71c3ca8d3dba1d7ebfe6b8f597167a7dd2a0bb.jpg",
+      "poster_url_local": "https://i2.hdslb.com/bfs/archive/8c71c3ca8d3dba1d7ebfe6b8f597167a7dd2a0bb.jpg"
+    },
     {
       "id": "zzz:BV1or1HzXEi1",
       "game_name": "绝区零",

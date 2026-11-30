@@ -1,8 +1,8 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-11-29T22:08:13+08:00",
-  "generated_at_utc": "2026-11-29T14:08:13.000Z",
+  "generated_at": "2026-11-30T18:17:34+08:00",
+  "generated_at_utc": "2026-11-30T10:17:34.000Z",
   "count": 1,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
@@ -71,11 +71,21 @@
     ],
     "birthdays": [
       {
+        "character": "凯亚",
+        "month_day": "11-30",
+        "next_at": "2026-11-30T00:00:00+08:00",
+        "days_until": 0,
+        "days_since": 0,
+        "state": "today",
+        "url": "https://www.bilibili.com/opus/1276347459459612676",
+        "source": "official"
+      },
+      {
         "character": "砂糖",
         "month_day": "11-26",
         "next_at": "2027-11-26T00:00:00+08:00",
-        "days_until": 362,
-        "days_since": 3,
+        "days_until": 361,
+        "days_since": 4,
         "state": "recent",
         "url": "https://www.bilibili.com/opus/1274863118730657797",
         "source": "official"
@@ -84,8 +94,8 @@
         "character": "莱欧斯利",
         "month_day": "11-23",
         "next_at": "2027-11-23T00:00:00+08:00",
-        "days_until": 359,
-        "days_since": 6,
+        "days_until": 358,
+        "days_since": 7,
         "state": "recent",
         "url": "https://www.bilibili.com/opus/1273749863246331908",
         "source": "official"
@@ -94,37 +104,27 @@
         "character": "刻晴",
         "month_day": "11-20",
         "next_at": "2027-11-20T00:00:00+08:00",
-        "days_until": 356,
-        "days_since": 9,
+        "days_until": 355,
+        "days_since": 10,
         "state": "recent",
         "url": "https://www.bilibili.com/opus/1272636607710625801",
-        "source": "official"
-      },
-      {
-        "character": "布伦妮",
-        "month_day": "11-20",
-        "next_at": "2027-11-20T00:00:00+08:00",
-        "days_until": 356,
-        "days_since": 9,
-        "state": "recent",
-        "url": "https://www.bilibili.com/opus/1272636607701188631",
         "source": "official"
       }
     ],
     "current_version": "7.2版本",
     "current_content": [
-      "剧情PV-「被赋予的慈爱」",
-      "过场动画-「高天的门扉」",
-      "过场动画-「雷与永恒」",
-      "过场动画-「岩与契约」"
+      "#原神# #原神千星奇域# #奇域拾光季# 亲爱的旅行者，「奇域拾光季」网页活动限时开启，参与必得奇偶动作、重现晶簇等…",
+      "#原神# #原神7.2版本# 旅行者好呀~",
+      "#原神# #原神7.2版本# 旅行者好呀~",
+      "#原神# #兹白# 为守护故土，兹白曾以身对抗天罚。幸而，她最终还是循着月光，回到了她所珍爱的故土。"
     ],
-    "current_version_days": 37,
+    "current_version_days": 38,
     "current_version_started_at": "2026-10-23T12:00:00+08:00",
     "next_version": "暂未公布",
     "next_version_at": null,
     "next_version_kind": null,
     "next_content": [],
-    "days_to_next_version": 16,
+    "days_to_next_version": 15,
     "preview_status": "已发布",
     "preview_title": "《原神》7.2版本「坏灭肇始之时」前瞻特别节目",
     "preview_start_at": "2026-10-23T20:50:01+08:00",
@@ -152,13 +152,13 @@
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1257794489195429889",
-            "fetched_at": "2026-11-29T22:08:13+08:00"
+            "fetched_at": "2026-11-30T18:17:34+08:00"
           },
           {
             "id": "akasha",
             "tier": "L2",
             "url": "https://www.miyoushe.com/ys/article/78782590",
-            "fetched_at": "2026-11-29T22:08:13+08:00"
+            "fetched_at": "2026-11-30T18:17:34+08:00"
           }
         ],
         "version": "7.1",
@@ -185,7 +185,7 @@
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1258536659570393096",
-            "fetched_at": "2026-11-29T22:08:13+08:00"
+            "fetched_at": "2026-11-30T18:17:34+08:00"
           }
         ],
         "version": null,
@@ -205,14 +205,14 @@
         "start_at": "2026-11-24T18:00:00+08:00",
         "end_at": "2026-12-15T14:59:00+08:00",
         "status": "进行中",
-        "days_remaining": 16,
+        "days_remaining": 15,
         "confidence": "high",
         "sources": [
           {
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1273842634488545282",
-            "fetched_at": "2026-11-29T22:08:13+08:00"
+            "fetched_at": "2026-11-30T18:17:34+08:00"
           }
         ],
         "version": "7.2",
@@ -231,20 +231,20 @@
         "start_at": "2026-11-24T18:00:00+08:00",
         "end_at": "2026-12-15T14:59:00+08:00",
         "status": "进行中",
-        "days_remaining": 16,
+        "days_remaining": 15,
         "confidence": "high",
         "sources": [
           {
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1273378778045743106",
-            "fetched_at": "2026-11-29T22:08:13+08:00"
+            "fetched_at": "2026-11-30T18:17:34+08:00"
           },
           {
             "id": "akasha",
             "tier": "L2",
             "url": "https://www.miyoushe.com/ys/article/79660850",
-            "fetched_at": "2026-11-29T22:08:13+08:00"
+            "fetched_at": "2026-11-30T18:17:34+08:00"
           }
         ],
         "version": "7.2",
@@ -258,49 +258,49 @@
     ],
     "sources": [
       {
-        "title": "《原神》剧情PV-「被赋予的慈爱」",
-        "url": "https://www.bilibili.com/video/BV1jiWi6dEQg",
+        "title": "#原神# #凯亚# #生日快乐# 这一桌菜肴未免太过丰盛了，该不会是你知道我要来，提前准备的吧？",
+        "url": "https://www.bilibili.com/opus/1276347459459612676",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-11-29T22:08:13+08:00"
+        "checked_at": "2026-11-30T18:17:34+08:00"
       },
       {
-        "title": "《原神》过场动画-「高天的门扉」",
-        "url": "https://www.bilibili.com/video/BV1oiWi6oEqR",
+        "title": "#原神# #原神千星奇域# #奇域拾光季# 亲爱的旅行者，「奇域拾光季」网页活动限时开启，参与必得奇偶动作、重现晶簇等…",
+        "url": "https://www.bilibili.com/opus/1275234203899789346",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-11-29T22:08:13+08:00"
+        "checked_at": "2026-11-30T18:17:34+08:00"
       },
       {
-        "title": "互动抽奖 #原神# #达妮卡# #冬宫侍影#",
-        "url": "https://www.bilibili.com/opus/1270441069821034503",
+        "title": "#原神# #砂糖# #生日快乐# 今天天气很好，阳光暖洋洋的，洒在脸上很舒服。",
+        "url": "https://www.bilibili.com/opus/1274863118730657797",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-11-29T22:08:13+08:00"
+        "checked_at": "2026-11-30T18:17:34+08:00"
       },
       {
-        "title": "互动抽奖 #原神# #安娜丝塔夏# #霜冕昭苏#",
-        "url": "https://www.bilibili.com/opus/1270069971733446680",
+        "title": "#原神# #原神7.2版本# 旅行者好呀~",
+        "url": "https://www.bilibili.com/opus/1274214112706953219",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-11-29T22:08:13+08:00"
+        "checked_at": "2026-11-30T18:17:34+08:00"
       },
       {
-        "title": "《原神》过场动画-「雷与永恒」",
-        "url": "https://www.bilibili.com/video/BV1zTWd6EE6o",
+        "title": "#原神# #原神7.2版本# 旅行者好呀~",
+        "url": "https://www.bilibili.com/opus/1273842634488545282",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-11-29T22:08:13+08:00"
+        "checked_at": "2026-11-30T18:17:34+08:00"
       },
       {
-        "title": "互动抽奖 #原神# #原神千星奇域# #千星奇域沪上奇景#",
-        "url": "https://www.bilibili.com/opus/1270024586800398375",
+        "title": "#原神# #莱欧斯利# #生日快乐# 每份礼物都贴着不一样的贴纸啊，还有独家定制的糖霜饼干？",
+        "url": "https://www.bilibili.com/opus/1273749863246331908",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-11-29T22:08:13+08:00"
+        "checked_at": "2026-11-30T18:17:34+08:00"
       }
     ],
-    "facts_checked_at": "2026-11-29T22:08:13+08:00",
+    "facts_checked_at": "2026-11-30T18:17:34+08:00",
     "pact_banners": [],
     "next_node_at": "2026-12-15T14:59:00+08:00",
     "next_node_label": "本期卡池结束（活动祈愿）",

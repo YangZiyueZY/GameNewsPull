@@ -1,14 +1,37 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-11-29T22:08:13+08:00",
-  "generated_at_utc": "2026-11-29T14:08:13.000Z",
-  "count": 9,
+  "generated_at": "2026-11-30T18:17:34+08:00",
+  "generated_at_utc": "2026-11-30T10:17:34.000Z",
+  "count": 10,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "endfield:BV12B1uzTEkk",
+      "game_name": "明日方舟：终末地",
+      "game_key": "endfield",
+      "category": "short_film",
+      "category_label": "动画短片",
+      "title": "《明日方舟：终末地》过场动画 - 蘑境奇遇",
+      "description": "好不容易才找到你，怎么能让奇奇怪怪的家伙乱猜你的心意？\n快醒醒。快醒醒！快醒醒啊——！",
+      "version": null,
+      "bvid": "BV12B1uzTEkk",
+      "published_at": "2026-11-30T11:00:06+08:00",
+      "duration": "28:34",
+      "url": "https://www.bilibili.com/video/BV12B1uzTEkk",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV12B1uzTEkk",
+      "poster_url": "https://i2.hdslb.com/bfs/archive/8c71c3ca8d3dba1d7ebfe6b8f597167a7dd2a0bb.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "1265652806",
+        "dynamic_url": "https://www.bilibili.com/video/BV12B1uzTEkk"
+      },
+      "poster_url_fallback": "https://i2.hdslb.com/bfs/archive/8c71c3ca8d3dba1d7ebfe6b8f597167a7dd2a0bb.jpg",
+      "poster_url_local": "https://i2.hdslb.com/bfs/archive/8c71c3ca8d3dba1d7ebfe6b8f597167a7dd2a0bb.jpg"
+    },
     {
       "id": "endfield:BV1GF17zKEiP",
       "game_name": "明日方舟：终末地",

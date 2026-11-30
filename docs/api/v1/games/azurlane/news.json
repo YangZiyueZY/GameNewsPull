@@ -1,14 +1,68 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-11-29T22:08:13+08:00",
-  "generated_at_utc": "2026-11-29T14:08:13.000Z",
-  "count": 51,
+  "generated_at": "2026-11-30T18:17:34+08:00",
+  "generated_at_utc": "2026-11-30T10:17:34.000Z",
+  "count": 54,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "1276424768884572184",
+      "game_key": "azurlane",
+      "game_name": "碧蓝航线",
+      "title": "#碧蓝航线# ◆活动预告◆",
+      "summary": "#碧蓝航线#\n◆活动预告◆\n前方最新情报——\n限时活动「复刻：响彻于天穹之音」将于下次维护后加入「自选轻量复刻」~！活动期间，可以任选一个此前未完成的活动，开启轻量化复刻！(≧∀≦)ゞ\n※本次活动中的复刻为轻量化复刻，将针对建造、100%通关次数等多方面进行优化，以便指挥官可以更轻松、便捷地进行复刻活动；\n※活动关卡开启后，相关配套活动及商店也将同期开启；\n \n战斗即将来临，还请指挥官做好作战准备！(`・ω・´)ゞ",
+      "url": "https://www.bilibili.com/opus/1276424768884572184",
+      "published_at": "2026-11-30T17:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/4570bba6a578e0fd1704b3f75885be88233114659.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/4570bba6a578e0fd1704b3f75885be88233114659.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/4570bba6a578e0fd1704b3f75885be88233114659.jpg"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1276362921292595235",
+      "game_key": "azurlane",
+      "game_name": "碧蓝航线",
+      "title": "#碧蓝航线# ◆【世界巡游】小贴士◆",
+      "summary": "#碧蓝航线#\n◆【世界巡游】小贴士◆\n全新「世界巡游」即将开放！开放时间2026年12月1日00:00 ~2027年1月31日23:59。\n\n🌊活动期间，当巡游达到指定进度时，指挥官可以直接免费领取包含凯尔圣·META、特装型布里MKIII等奖励在内的基础巡游奖励。\n🌊购买「特许巡游凭证」的指挥官巡游达到指定进度时可领取包含优可可洛换装「小恶魔女仆的限定芭菲」、战斗界面主题（爵士流光）、钻石等奖励在内的特许巡游奖励。\n※「特许巡游凭证」将于活动结束一个小时前停止售卖，即2027年1月31日22:59停止售卖，还请指挥官注意购买时间~ヾ(=･ω･=)o\n\n同时，本期「世界巡游」将于11月30日23:59结束，还请指挥官注意相关巡游任务的完成。\n※本期「特许巡游凭证」将于11月30日22:59停止售卖，还请指挥官注意购买时间~\n※未领取的奖励将通过「补偿」进行发放。\n\n以上信息还请指挥官注意~ (๑•̀ㅂ•́)و✧",
+      "url": "https://www.bilibili.com/opus/1276362921292595235",
+      "published_at": "2026-11-30T13:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/86264b94969a6c4a181ad3aa56797055233114659.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/86264b94969a6c4a181ad3aa56797055233114659.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/86264b94969a6c4a181ad3aa56797055233114659.jpg"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1276347459444932609",
+      "game_key": "azurlane",
+      "game_name": "碧蓝航线",
+      "title": "#碧蓝航线# ◆「限界挑战」小贴士◆",
+      "summary": "#碧蓝航线#\n◆「限界挑战」小贴士◆\n限时复刻活动「限界挑战：射手座」即将开启！活动时间：12月1日00:00~12月31日23:59\n完成窥探、审视、洞察三种难度的挑战可对应获得头像框「限界的挑战者Ⅶ」、星座聊天气泡「限界的挑战者·射手座」、星座头像框「限界的挑战者·射手座」奖励~\n\n※指挥官等级达到80级以后可进行「限界挑战」挑战，完成前一难度挑战方可解锁后续难度挑战；\n※「限界挑战」以12个月为周期轮换开放，关卡再次开放时，以往错过奖励的指挥官仍能够获取奖励；\n※重复获取头像框、聊天气泡将自动折算为物资；\n以上信息还请指挥官注意！(`・ω・´)ゞ",
+      "url": "https://www.bilibili.com/opus/1276347459444932609",
+      "published_at": "2026-11-30T12:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/169108d0bc0a882557e4481bd7753ee9233114659.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/169108d0bc0a882557e4481bd7753ee9233114659.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/169108d0bc0a882557e4481bd7753ee9233114659.jpg"
+        }
+      ],
+      "cover": null
+    },
     {
       "id": "1275991836179038208",
       "game_key": "azurlane",
@@ -450,9 +504,9 @@
       "type": "dynamic",
       "images": [
         {
-          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/e18ec8103972990c.jpg",
-          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/e18ec8103972990c.jpg",
-          "local": "img/e18ec8103972990c.jpg"
+          "url": "https://i0.hdslb.com/bfs/new_dyn/bd966f63ce2e4039c73b8b509c6987ae233114659.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/bd966f63ce2e4039c73b8b509c6987ae233114659.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/bd966f63ce2e4039c73b8b509c6987ae233114659.jpg"
         }
       ],
       "cover": null
