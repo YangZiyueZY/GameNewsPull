@@ -1,9 +1,9 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-11-30T18:17:34+08:00",
-  "generated_at_utc": "2026-11-30T10:17:34.000Z",
-  "count": 49,
+  "generated_at": "2026-12-02T01:52:26+08:00",
+  "generated_at_utc": "2026-12-01T17:52:26.000Z",
+  "count": 46,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
@@ -110,9 +110,9 @@
       "type": "dynamic",
       "images": [
         {
-          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/6d2d13929b8f361f.jpg",
-          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/6d2d13929b8f361f.jpg",
-          "local": "img/6d2d13929b8f361f.jpg"
+          "url": "https://i0.hdslb.com/bfs/new_dyn/887df6c1954787763bd73aff73269fe9401742377.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/887df6c1954787763bd73aff73269fe9401742377.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/887df6c1954787763bd73aff73269fe9401742377.jpg"
         }
       ],
       "cover": null
@@ -128,14 +128,14 @@
       "type": "dynamic",
       "images": [
         {
-          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/a8b1b1f3cb46b750.jpg",
-          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/a8b1b1f3cb46b750.jpg",
-          "local": "img/a8b1b1f3cb46b750.jpg"
+          "url": "https://i0.hdslb.com/bfs/new_dyn/3d635f591555e0293169d7c266fe57a3401742377.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/3d635f591555e0293169d7c266fe57a3401742377.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/3d635f591555e0293169d7c266fe57a3401742377.jpg"
         },
         {
-          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/f3b186332cf53263.jpg",
-          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/f3b186332cf53263.jpg",
-          "local": "img/f3b186332cf53263.jpg"
+          "url": "https://i0.hdslb.com/bfs/new_dyn/a51acfdf617e0be6e076c23bd8d3b1f4401742377.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/a51acfdf617e0be6e076c23bd8d3b1f4401742377.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/a51acfdf617e0be6e076c23bd8d3b1f4401742377.jpg"
         },
         {
           "url": "https://i0.hdslb.com/bfs/new_dyn/701e4c5252e074c30ca62f573d644dac401742377.jpg",
@@ -994,130 +994,6 @@
           "url": "https://i0.hdslb.com/bfs/new_dyn/66928eaad34d06ef26cbf6b4c887142f401742377.png",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/66928eaad34d06ef26cbf6b4c887142f401742377.png",
           "local": "https://i0.hdslb.com/bfs/new_dyn/66928eaad34d06ef26cbf6b4c887142f401742377.png"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1265216192725909509",
-      "game_key": "genshin",
-      "game_name": "原神",
-      "title": "#原神# #芙宁娜# 旅行者好呀！「众水的颂诗」祈愿将于11月4日7.2版本更新后开启，届时，芙宁娜的祈愿获取概率将大…",
-      "summary": "#原神# #芙宁娜# \n\n旅行者好呀！「众水的颂诗」祈愿将于11月4日7.2版本更新后开启，届时，芙宁娜的祈愿获取概率将大幅提升。\n最近各地均有异象出现，芙宁娜也在为此而担忧…",
-      "url": "https://www.bilibili.com/opus/1265216192725909509",
-      "published_at": "2026-10-31T12:05:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/bbfe8e96aeaaaecbe82783f1b3d5c6bf401742377.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/bbfe8e96aeaaaecbe82783f1b3d5c6bf401742377.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/bbfe8e96aeaaaecbe82783f1b3d5c6bf401742377.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/2273ce6e9c00e4879be197718334290c401742377.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/2273ce6e9c00e4879be197718334290c401742377.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/2273ce6e9c00e4879be197718334290c401742377.jpg"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1265214904208457746",
-      "game_key": "genshin",
-      "game_name": "原神",
-      "title": "#原神# #菲林斯# #生日快乐# 晚上好，我正想着，如果是你的话，或许会愿意看看我收集的这些小东西。",
-      "summary": "#原神# #菲林斯# #生日快乐# \n\n晚上好，我正想着，如果是你的话，或许会愿意看看我收集的这些小东西。\n有些物件在白昼之下平平无奇，只有到夜晚才能发现它的流光溢彩。\n不过今夜，它的光芒似乎比往常更亮了一些，想来，是与你有缘。\n若不嫌弃，回程的时候顺手带上吧，夜里赶路时，这点零星微光，可以替你辨明方向。",
-      "url": "https://www.bilibili.com/opus/1265214904208457746",
-      "published_at": "2026-10-31T12:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/85c0c156c05c697e77821119d776ab42401742377.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/85c0c156c05c697e77821119d776ab42401742377.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/85c0c156c05c697e77821119d776ab42401742377.jpg"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1264936858796687368",
-      "game_key": "genshin",
-      "game_name": "原神",
-      "title": "#原神# #原神千星奇域# #覆音赛季# 旅行者好呀，欢迎来到「千星奇域」。",
-      "summary": "旅行者好呀！一起来看看「千星奇域」即将上线的内容吧~\n#原神# #原神千星奇域# #覆音赛季#\n\n旅行者好呀，欢迎来到「千星奇域」。\n「覆音赛季」即将开启，一起来看看新版本中有哪些福利和活动吧！",
-      "url": "https://www.bilibili.com/opus/1264936858796687368",
-      "published_at": "2026-10-30T18:01:03+08:00",
-      "type": "forward",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/c0206b9ec4eb11ac1e0e80a6d6d56ee33546889200863460.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/c0206b9ec4eb11ac1e0e80a6d6d56ee33546889200863460.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/c0206b9ec4eb11ac1e0e80a6d6d56ee33546889200863460.png"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/5c77d86c3f08e06a757dca4a1b37b87d3546889200863460.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/5c77d86c3f08e06a757dca4a1b37b87d3546889200863460.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/5c77d86c3f08e06a757dca4a1b37b87d3546889200863460.png"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/29fcda82f084a0eecdfe03eee1b165793546889200863460.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/29fcda82f084a0eecdfe03eee1b165793546889200863460.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/29fcda82f084a0eecdfe03eee1b165793546889200863460.png"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/cb4a3adfcb91e096b182129924c96b013546889200863460.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/cb4a3adfcb91e096b182129924c96b013546889200863460.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/cb4a3adfcb91e096b182129924c96b013546889200863460.png"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/97d0b0a6a47b7acb831dd88b3ffdb3513546889200863460.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/97d0b0a6a47b7acb831dd88b3ffdb3513546889200863460.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/97d0b0a6a47b7acb831dd88b3ffdb3513546889200863460.png"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/bf5d0c4ed01a75ea23b1ddfa1a17833a3546889200863460.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/bf5d0c4ed01a75ea23b1ddfa1a17833a3546889200863460.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/bf5d0c4ed01a75ea23b1ddfa1a17833a3546889200863460.png"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/922bcff94b3e6e188204f2ac57de933d3546889200863460.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/922bcff94b3e6e188204f2ac57de933d3546889200863460.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/922bcff94b3e6e188204f2ac57de933d3546889200863460.png"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/0b57e4b655cc7a6af258c877dca18e8b3546889200863460.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/0b57e4b655cc7a6af258c877dca18e8b3546889200863460.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/0b57e4b655cc7a6af258c877dca18e8b3546889200863460.png"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/f9527eb7935fd012af7f1b17ba937fad3546889200863460.gif",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/f9527eb7935fd012af7f1b17ba937fad3546889200863460.gif",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/f9527eb7935fd012af7f1b17ba937fad3546889200863460.gif"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/1f3070f797bdb28d240097fc5fc542443546889200863460.gif",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/1f3070f797bdb28d240097fc5fc542443546889200863460.gif",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/1f3070f797bdb28d240097fc5fc542443546889200863460.gif"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/e4f805058a12b75c1c6536f50f93fb663546889200863460.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/e4f805058a12b75c1c6536f50f93fb663546889200863460.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/e4f805058a12b75c1c6536f50f93fb663546889200863460.png"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/795c6920680baa8eda5dfc5ea256da2c3546889200863460.gif",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/795c6920680baa8eda5dfc5ea256da2c3546889200863460.gif",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/795c6920680baa8eda5dfc5ea256da2c3546889200863460.gif"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/1571849677af303dc5214cdeabc30d523546889200863460.gif",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/1571849677af303dc5214cdeabc30d523546889200863460.gif",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/1571849677af303dc5214cdeabc30d523546889200863460.gif"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/b184b6993955854b807bd99cbe1938493546889200863460.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/b184b6993955854b807bd99cbe1938493546889200863460.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/b184b6993955854b807bd99cbe1938493546889200863460.png"
         }
       ],
       "cover": null

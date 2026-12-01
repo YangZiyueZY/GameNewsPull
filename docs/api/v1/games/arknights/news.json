@@ -1,14 +1,108 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-11-30T18:17:34+08:00",
-  "generated_at_utc": "2026-11-30T10:17:34.000Z",
-  "count": 56,
+  "generated_at": "2026-12-02T01:52:26+08:00",
+  "generated_at_utc": "2026-12-01T17:52:26.000Z",
+  "count": 57,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "1276795854044266502",
+      "game_key": "arknights",
+      "game_name": "明日方舟",
+      "title": "「罗德岛动态频道」功能介绍",
+      "summary": "「罗德岛动态频道」功能介绍",
+      "url": "https://www.bilibili.com/opus/1276795854044266502",
+      "published_at": "2026-12-01T17:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/c1db95470f5682ee3ae0ab39c4f606f4161775300.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/c1db95470f5682ee3ae0ab39c4f606f4161775300.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/c1db95470f5682ee3ae0ab39c4f606f4161775300.png"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1276780392116912137",
+      "game_key": "arknights",
+      "game_name": "明日方舟",
+      "title": "◤模组升级效果前瞻◢",
+      "summary": "◤模组升级效果前瞻◢",
+      "url": "https://www.bilibili.com/opus/1276780392116912137",
+      "published_at": "2026-12-01T16:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/84c87e81f55efc393c268b77fac69b33161775300.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/84c87e81f55efc393c268b77fac69b33161775300.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/84c87e81f55efc393c268b77fac69b33161775300.jpg"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1276764930241986579",
+      "game_key": "arknights",
+      "game_name": "明日方舟",
+      "title": "古老的帝国翻开新的篇章，人们拾起旧日的碎片，重绘生活的轮廓。",
+      "summary": "古老的帝国翻开新的篇章，人们拾起旧日的碎片，重绘生活的轮廓。\n他们行色匆匆，以至于对近在咫尺的秘密一无所觉。\n嘘！别被发现了，悄悄从窗口翻出去吧。\n只有在万籁俱寂时，通往另一片天地的大门才会开启。\n那时千万亿束星光会从梦中溜进现实，洒满伦蒂尼姆的每一个角落。",
+      "url": "https://www.bilibili.com/opus/1276764930241986579",
+      "published_at": "2026-12-01T15:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/bf17d6d0fa389c01a9c0e5d41af6c3a8161775300.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/bf17d6d0fa389c01a9c0e5d41af6c3a8161775300.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/bf17d6d0fa389c01a9c0e5d41af6c3a8161775300.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/ab0b6981932f71e605dc7da5277e0aaf161775300.gif",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/ab0b6981932f71e605dc7da5277e0aaf161775300.gif",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/ab0b6981932f71e605dc7da5277e0aaf161775300.gif"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/4f65f39367a57dfd770210929c6313b3161775300.gif",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/4f65f39367a57dfd770210929c6313b3161775300.gif",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/4f65f39367a57dfd770210929c6313b3161775300.gif"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/1e5b4195ae57f46a4da6e7c497f15527161775300.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/1e5b4195ae57f46a4da6e7c497f15527161775300.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/1e5b4195ae57f46a4da6e7c497f15527161775300.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/07cc37767f504c1c1ee9595ab6b86fec161775300.gif",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/07cc37767f504c1c1ee9595ab6b86fec161775300.gif",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/07cc37767f504c1c1ee9595ab6b86fec161775300.gif"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/2a5fb6b9eca02452b7d55c43c27841ce161775300.gif",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/2a5fb6b9eca02452b7d55c43c27841ce161775300.gif",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/2a5fb6b9eca02452b7d55c43c27841ce161775300.gif"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/6d5aaa469eaaa707545134a675a9892d161775300.gif",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/6d5aaa469eaaa707545134a675a9892d161775300.gif",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/6d5aaa469eaaa707545134a675a9892d161775300.gif"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/a3f12169ad652b1e845cb37f220113f9161775300.gif",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/a3f12169ad652b1e845cb37f220113f9161775300.gif",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/a3f12169ad652b1e845cb37f220113f9161775300.gif"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/5fa2a641fd07c530fb435c29268bde2c161775300.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/5fa2a641fd07c530fb435c29268bde2c161775300.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/5fa2a641fd07c530fb435c29268bde2c161775300.png"
+        }
+      ],
+      "cover": null
+    },
     {
       "id": "1276424779612553332",
       "game_key": "arknights",
@@ -1450,62 +1544,6 @@
           "url": "https://i0.hdslb.com/bfs/new_dyn/6d5b2191d0a00795c28af30c2fac8901161775300.png",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/6d5b2191d0a00795c28af30c2fac8901161775300.png",
           "local": "https://i0.hdslb.com/bfs/new_dyn/6d5b2191d0a00795c28af30c2fac8901161775300.png"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1265199442337726481",
-      "game_key": "arknights",
-      "game_name": "明日方舟",
-      "title": "#序言组曲：孤行之人##明日方舟# 明日方舟官方漫画《序言组曲：火与路》现已更新——",
-      "summary": "#序言组曲：孤行之人##明日方舟#\n明日方舟官方漫画《序言组曲：火与路》现已更新——\n下篇\n\n哔哩哔哩漫画阅读：https://manga.bilibili.com/detail/mc33526",
-      "url": "https://www.bilibili.com/opus/1265199442337726481",
-      "published_at": "2026-10-31T11:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/7a8351fcf92f1c3b2e34c71ffdabdb71161775300.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/7a8351fcf92f1c3b2e34c71ffdabdb71161775300.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/7a8351fcf92f1c3b2e34c71ffdabdb71161775300.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/8f39e223c46f5e2b4ff29cd29e750c10161775300.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/8f39e223c46f5e2b4ff29cd29e750c10161775300.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/8f39e223c46f5e2b4ff29cd29e750c10161775300.jpg"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1265191711417565186",
-      "game_key": "arknights",
-      "game_name": "明日方舟",
-      "title": "#123罗德岛！？##明日方舟# 明日方舟官方四格漫画《123罗德岛！？》",
-      "summary": "#123罗德岛！？##明日方舟#\n明日方舟官方四格漫画《123罗德岛！？》\n——「帕拉斯」篇",
-      "url": "https://www.bilibili.com/opus/1265191711417565186",
-      "published_at": "2026-10-31T10:30:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/a40be2ba86ce4b9880c1b04aa6cf3f52161775300.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/a40be2ba86ce4b9880c1b04aa6cf3f52161775300.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/a40be2ba86ce4b9880c1b04aa6cf3f52161775300.png"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/cda6aabfe0226878f97a495be51b7e6f161775300.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/cda6aabfe0226878f97a495be51b7e6f161775300.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/cda6aabfe0226878f97a495be51b7e6f161775300.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/79ad1d61ea963e613467bea97b864653161775300.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/79ad1d61ea963e613467bea97b864653161775300.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/79ad1d61ea963e613467bea97b864653161775300.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/4d9f0ac09e0e14c098888c7fa6d7a1b8161775300.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/4d9f0ac09e0e14c098888c7fa6d7a1b8161775300.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/4d9f0ac09e0e14c098888c7fa6d7a1b8161775300.jpg"
         }
       ],
       "cover": null

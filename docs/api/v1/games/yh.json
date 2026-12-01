@@ -1,8 +1,8 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-11-30T18:17:34+08:00",
-  "generated_at_utc": "2026-11-30T10:17:34.000Z",
+  "generated_at": "2026-12-02T01:52:26+08:00",
+  "generated_at_utc": "2026-12-01T17:52:26.000Z",
   "count": 1,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
@@ -60,18 +60,18 @@
     "birthdays": [],
     "current_version": "1.5版本",
     "current_content": [
+      "Exe Blue light现已上架音乐平台！",
       "同人绘画展示 | Hello World",
       "轨外之境「云集环线」特别路线即将开启",
-      "Exe EP丨Blue light",
-      "闲趣时光丨Exe"
+      "Exe EP丨Blue light"
     ],
-    "current_version_days": 25,
+    "current_version_days": 27,
     "current_version_started_at": "2026-11-05T12:00:00+08:00",
     "next_version": "暂未公布",
     "next_version_at": null,
     "next_version_kind": null,
     "next_content": [],
-    "days_to_next_version": 17,
+    "days_to_next_version": 0,
     "preview_status": "已发布",
     "preview_title": "《异环》1.5版本前瞻特别节目回顾",
     "preview_start_at": "2026-10-28T20:05:01+08:00",
@@ -81,55 +81,113 @@
     ],
     "up_banners": [],
     "current_up_characters": [
-      "卡厄斯",
-      "Exe"
+      "曳尔沐",
+      "真红"
     ],
     "sources": [
+      {
+        "title": "《异环》Exe Blue light现已上架音乐平台！",
+        "url": "https://www.bilibili.com/opus/1276710596756111385",
+        "type": "official_community",
+        "claims": [],
+        "checked_at": "2026-12-02T01:52:26+08:00"
+      },
       {
         "title": "同人绘画展示 | Hello World",
         "url": "https://www.bilibili.com/opus/1275614495373262854",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-11-30T18:17:34+08:00"
+        "checked_at": "2026-12-02T01:52:26+08:00"
       },
       {
         "title": "轨外之境「云集环线」特别路线即将开启",
         "url": "https://www.bilibili.com/opus/1274894985278259222",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-11-30T18:17:34+08:00"
+        "checked_at": "2026-12-02T01:52:26+08:00"
       },
       {
         "title": "《异环》ExeEP丨Blue light",
         "url": "https://www.bilibili.com/opus/1274857378502672392",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-11-30T18:17:34+08:00"
+        "checked_at": "2026-12-02T01:52:26+08:00"
       },
       {
         "title": "《异环》Exe EP丨Blue light",
         "url": "https://www.bilibili.com/video/BV1AYsq6kE5v",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-11-30T18:17:34+08:00"
+        "checked_at": "2026-12-02T01:52:26+08:00"
       },
       {
         "title": "闲趣时光丨Exe",
         "url": "https://www.bilibili.com/opus/1274522976684867604",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-11-30T18:17:34+08:00"
-      },
-      {
-        "title": "《异环》11月26日停服维护公告",
-        "url": "https://www.bilibili.com/opus/1274492117307097144",
-        "type": "official_community",
-        "claims": [],
-        "checked_at": "2026-11-30T18:17:34+08:00"
+        "checked_at": "2026-12-02T01:52:26+08:00"
       }
     ],
-    "facts_checked_at": "2026-11-30T18:17:34+08:00",
+    "facts_checked_at": "2026-12-02T01:52:26+08:00",
     "pact_banners": [
+      {
+        "label": "1.4 久梦初醒时",
+        "phase": null,
+        "pool_name": "久梦初醒时",
+        "pool_type": "pact",
+        "pool_type_label": "协定",
+        "characters": [
+          "安魂曲"
+        ],
+        "start_at": "2026-09-30T11:00:00+08:00",
+        "end_at": "2026-10-21T05:59:00+08:00",
+        "status": "已结束",
+        "days_remaining": null,
+        "confidence": "high",
+        "sources": [
+          {
+            "id": "nte-site",
+            "tier": "L0",
+            "url": "https://nte.perfectworld.com/cn/article/news/gamenews/20260929/264407.html",
+            "fetched_at": "2026-12-02T01:52:26+08:00"
+          }
+        ],
+        "version": "1.4",
+        "note": "官网公告 264407；返场/复刻（官方原文含「返场」）；start 由同篇维护结束时刻锚定（更新维护时间：2026年9月30日06:00 - 11:00）；end 取原文绝对时间「10月21日05:59」；原文开放时间「9月30日版本更新后-10月21日05:59(UTC+8)」",
+        "source": "nte-site"
+      },
+      {
+        "label": "灿烂的星",
+        "phase": null,
+        "pool_name": "灿烂的星",
+        "pool_type": "pact",
+        "pool_type_label": "协定",
+        "characters": [
+          "明音凛"
+        ],
+        "start_at": "2026-10-21T11:00:00+08:00",
+        "end_at": "2026-11-11T05:59:00+08:00",
+        "status": "已结束",
+        "days_remaining": null,
+        "confidence": "high",
+        "sources": [
+          {
+            "id": "bili-dynamics",
+            "tier": "L0",
+            "url": "https://www.bilibili.com/opus/1258535371080204288",
+            "fetched_at": "2026-12-02T01:52:26+08:00"
+          },
+          {
+            "id": "nte-site",
+            "tier": "L0",
+            "url": "https://nte.perfectworld.com/cn/article/news/gamenews/20261019/264673.html",
+            "fetched_at": "2026-12-02T01:52:26+08:00"
+          }
+        ],
+        "version": null,
+        "note": "异环限定棋盘（官方措辞）；起点按版更日 05:00 近似（原文：版本更新后）",
+        "source": "bili-dynamics"
+      },
       {
         "label": "1.5 电子人之梦",
         "phase": null,
@@ -140,26 +198,26 @@
           "曳尔沐"
         ],
         "start_at": "2026-11-11T11:00:00+08:00",
-        "end_at": "2026-11-26T05:00:00+08:00",
-        "status": "已结束",
-        "days_remaining": null,
+        "end_at": "2026-12-02T05:59:00+08:00",
+        "status": "进行中",
+        "days_remaining": 0,
         "confidence": "high",
         "sources": [
           {
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1274492117307097144",
-            "fetched_at": "2026-11-30T18:17:34+08:00"
+            "fetched_at": "2026-12-02T01:52:26+08:00"
           },
           {
             "id": "nte-site",
             "tier": "L0",
             "url": "https://nte.perfectworld.com/cn/article/news/gamenews/20261109/264946.html",
-            "fetched_at": "2026-11-30T18:17:34+08:00"
+            "fetched_at": "2026-12-02T01:52:26+08:00"
           }
         ],
         "version": "1.5",
-        "note": "异环限定棋盘（官方措辞）；结束时间按下一期棋盘开池时间截断",
+        "note": "异环限定棋盘（官方措辞）",
         "source": "bili-dynamics"
       },
       {
@@ -172,26 +230,26 @@
           "真红"
         ],
         "start_at": "2026-11-11T11:00:00+08:00",
-        "end_at": "2026-11-26T05:00:00+08:00",
-        "status": "已结束",
-        "days_remaining": null,
+        "end_at": "2026-12-02T05:59:00+08:00",
+        "status": "进行中",
+        "days_remaining": 0,
         "confidence": "high",
         "sources": [
           {
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1266374545351114759",
-            "fetched_at": "2026-11-30T18:17:34+08:00"
+            "fetched_at": "2026-12-02T01:52:26+08:00"
           },
           {
             "id": "nte-site",
             "tier": "L0",
             "url": "https://nte.perfectworld.com/cn/article/news/gamenews/20261109/264946.html",
-            "fetched_at": "2026-11-30T18:17:34+08:00"
+            "fetched_at": "2026-12-02T01:52:26+08:00"
           }
         ],
         "version": "1.5",
-        "note": "异环限定棋盘（官方措辞）；返场/复刻；起点按版更日 05:00 近似（原文：版本更新后）；结束时间按下一期棋盘开池时间截断",
+        "note": "异环限定棋盘（官方措辞）；返场/复刻；起点按版更日 05:00 近似（原文：版本更新后）",
         "source": "bili-dynamics"
       },
       {
@@ -203,17 +261,23 @@
         "characters": [
           "卡厄斯"
         ],
-        "start_at": "2026-11-26T05:00:00+08:00",
-        "end_at": "2026-12-17T05:59:00+08:00",
-        "status": "进行中",
-        "days_remaining": 17,
+        "start_at": "2026-12-02T11:00:00+08:00",
+        "end_at": "2026-12-23T05:59:00+08:00",
+        "status": "未开始",
+        "days_remaining": null,
         "confidence": "high",
         "sources": [
           {
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1274182795947671576",
-            "fetched_at": "2026-11-30T18:17:34+08:00"
+            "fetched_at": "2026-12-02T01:52:26+08:00"
+          },
+          {
+            "id": "nte-site",
+            "tier": "L0",
+            "url": "https://nte.perfectworld.com/cn/article/news/gamenews/20261201/265319.html",
+            "fetched_at": "2026-12-02T01:52:26+08:00"
           }
         ],
         "version": null,
@@ -229,17 +293,23 @@
         "characters": [
           "Exe"
         ],
-        "start_at": "2026-11-26T05:00:00+08:00",
-        "end_at": "2026-12-17T05:59:00+08:00",
-        "status": "进行中",
-        "days_remaining": 17,
+        "start_at": "2026-12-02T11:00:00+08:00",
+        "end_at": "2026-12-23T05:59:00+08:00",
+        "status": "未开始",
+        "days_remaining": null,
         "confidence": "high",
         "sources": [
           {
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1274120948395540484",
-            "fetched_at": "2026-11-30T18:17:34+08:00"
+            "fetched_at": "2026-12-02T01:52:26+08:00"
+          },
+          {
+            "id": "nte-site",
+            "tier": "L0",
+            "url": "https://nte.perfectworld.com/cn/article/news/gamenews/20261201/265319.html",
+            "fetched_at": "2026-12-02T01:52:26+08:00"
           }
         ],
         "version": null,
@@ -247,9 +317,9 @@
         "source": "bili-dynamics"
       }
     ],
-    "next_node_at": "2026-12-17T05:59:00+08:00",
-    "next_node_label": "本期卡池结束（无归路）",
-    "next_node_kind": "pool_end",
+    "next_node_at": "2026-12-02T11:00:00+08:00",
+    "next_node_label": "无归路 开启",
+    "next_node_kind": "pool_start",
     "next_node_source": "bili-dynamics",
     "icon_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/633672ebf3738e81.jpg",
     "icon_url_local": "img/633672ebf3738e81.jpg",

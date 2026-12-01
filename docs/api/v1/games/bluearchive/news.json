@@ -1,14 +1,32 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-11-30T18:17:34+08:00",
-  "generated_at_utc": "2026-11-30T10:17:34.000Z",
-  "count": 25,
+  "generated_at": "2026-12-02T01:52:26+08:00",
+  "generated_at_utc": "2026-12-01T17:52:26.000Z",
+  "count": 26,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "1276703082745430016",
+      "game_key": "bluearchive",
+      "game_name": "蔚蓝档案",
+      "title": "#蔚蓝档案# 许久之前因财政困难而停止营业的游乐园【斯兰匹亚】发生了原因不明的诡异现象。",
+      "summary": "#蔚蓝档案# \n许久之前因财政困难而停止营业的游乐园【斯兰匹亚】发生了原因不明的诡异现象。\n原本已停止运行的娱乐玩偶和各种娱乐设备竟在夜晚自行启动并开始袭击市民。\n娱乐玩偶白和黑自行启动的原因尚未查明，但至少可以明确一点，它们想要重现游乐园昔日华丽的庆典。\n\n■ 活动时间\n• 赛季持续时间：12月03日 14:00 ~ 12月10日 03:59\n• 排名奖励结算时间：12月10日 04:00 ~ 12月10日 23:59\n• 排名奖励领取时间：12月11日 00:00 ~ 12月31日 13:59\n\n■ 首领\"白&黑\"的信息\n• 地形：室内战\n• 难度：分为7种（NORMAL、HARD、VERYHARD、HARDCORE、EXTREME、INSANE、TORMENT）\n• 攻击类型：贯穿（INSANE/TORMENT）\n*大决战说明：白&黑（轻装甲 / 弹力装甲）将开放NORMAL~TORMENT难度，其余防御类型的首领将仅开放至INSANE难度。\n\n■ 参加条件\n• 通关任务（普通难度）4-5\n\n■ 关于排名奖励\n• 赛季结束时，将根据排名获得相应的排名奖励。\n• 获得的排名越高，可",
+      "url": "https://www.bilibili.com/opus/1276703082745430016",
+      "published_at": "2026-12-01T11:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/24e51d305b23368ac5cd731003071a033493265644980448.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/24e51d305b23368ac5cd731003071a033493265644980448.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/24e51d305b23368ac5cd731003071a033493265644980448.png"
+        }
+      ],
+      "cover": null
+    },
     {
       "id": "1274940428170297413",
       "game_key": "bluearchive",
@@ -169,9 +187,9 @@
       "type": "dynamic",
       "images": [
         {
-          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/502d5ac7ef22f1cd.png",
-          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/502d5ac7ef22f1cd.png",
-          "local": "img/502d5ac7ef22f1cd.png"
+          "url": "https://i0.hdslb.com/bfs/new_dyn/e5992a43a194f6d2e7039dbe7889ed313493265644980448.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/e5992a43a194f6d2e7039dbe7889ed313493265644980448.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/e5992a43a194f6d2e7039dbe7889ed313493265644980448.png"
         }
       ],
       "cover": null
