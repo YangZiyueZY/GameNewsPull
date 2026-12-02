@@ -1,14 +1,32 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-02T22:59:26+08:00",
-  "generated_at_utc": "2026-12-02T14:59:26.000Z",
-  "count": 26,
+  "generated_at": "2026-12-03T07:07:00+08:00",
+  "generated_at_utc": "2026-12-02T23:07:00.000Z",
+  "count": 27,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "1277074167918755845",
+      "game_key": "bluearchive",
+      "game_name": "蔚蓝档案",
+      "title": "#蔚蓝档案# 限时活动：沙勒总决算即将开启！完成活动可获得秘仪之书碎片等奖励。",
+      "summary": "#蔚蓝档案# \n限时活动：沙勒总决算即将开启！完成活动可获得秘仪之书碎片等奖励。\n\n■ 活动时间\n• 活动持续时间：12月03日 04:00 ~ 12月17日 13:59\n• 商店兑换时间：12月03日 04:00 ~ 12月24日 13:59\n\n■ 参加条件\n• 通关任务 2-3（普通难度）\n\n■ 活动详情\n• 活动期间，在“任务”、“特别委托”、“活动”等内容中消耗行动点时，可以获得与消耗的行动点相同数量的活动限定道具“财务计算器”。 \n• 使用“财务计算器”可以在活动商店内抽取奖励",
+      "url": "https://www.bilibili.com/opus/1277074167918755845",
+      "published_at": "2026-12-02T11:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/3f242c13ce932afcc3cb71af85cd38743493265644980448.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/3f242c13ce932afcc3cb71af85cd38743493265644980448.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/3f242c13ce932afcc3cb71af85cd38743493265644980448.jpg"
+        }
+      ],
+      "cover": null
+    },
     {
       "id": "1276703082745430016",
       "game_key": "bluearchive",
@@ -164,14 +182,14 @@
       "type": "dynamic",
       "images": [
         {
-          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/010fd2481c409c43.png",
-          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/010fd2481c409c43.png",
-          "local": "img/010fd2481c409c43.png"
+          "url": "https://i0.hdslb.com/bfs/new_dyn/7c590c323fe029475f83a8efb5d1d5f53493265644980448.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/7c590c323fe029475f83a8efb5d1d5f53493265644980448.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/7c590c323fe029475f83a8efb5d1d5f53493265644980448.png"
         },
         {
-          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/f7c7cdc9f1f5a261.png",
-          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/f7c7cdc9f1f5a261.png",
-          "local": "img/f7c7cdc9f1f5a261.png"
+          "url": "https://i0.hdslb.com/bfs/new_dyn/a9667f05876ed3fee3d3e12e05e4375d3493265644980448.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/a9667f05876ed3fee3d3e12e05e4375d3493265644980448.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/a9667f05876ed3fee3d3e12e05e4375d3493265644980448.png"
         }
       ],
       "cover": null
@@ -187,9 +205,9 @@
       "type": "dynamic",
       "images": [
         {
-          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/502d5ac7ef22f1cd.png",
-          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/502d5ac7ef22f1cd.png",
-          "local": "img/502d5ac7ef22f1cd.png"
+          "url": "https://i0.hdslb.com/bfs/new_dyn/e5992a43a194f6d2e7039dbe7889ed313493265644980448.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/e5992a43a194f6d2e7039dbe7889ed313493265644980448.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/e5992a43a194f6d2e7039dbe7889ed313493265644980448.png"
         }
       ],
       "cover": null

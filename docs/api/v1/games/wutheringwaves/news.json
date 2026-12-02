@@ -1,14 +1,154 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-02T22:59:26+08:00",
-  "generated_at_utc": "2026-12-02T14:59:26.000Z",
-  "count": 53,
+  "generated_at": "2026-12-03T07:07:00+08:00",
+  "generated_at_utc": "2026-12-02T23:07:00.000Z",
+  "count": 58,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "1277182401069449224",
+      "game_key": "wutheringwaves",
+      "game_name": "鸣潮",
+      "title": "#鸣潮# #鸣潮3.8版本# 《鸣潮》3.8版本近期活动汇总",
+      "summary": "#鸣潮# #鸣潮3.8版本#\n《鸣潮》3.8版本近期活动汇总\n为漂泊者带来3.8版本即将开启的活动资讯，欢迎漂泊者查看！\n——————————————————\n《鸣潮》3.8版本「旧梦凋零的百合」已开启！\n下载游戏：https://www.biligame.com/detail/?id=108820",
+      "url": "https://www.bilibili.com/opus/1277182401069449224",
+      "published_at": "2026-12-02T18:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/1f8f34aceb880c0bd344d5294724160d1955897084.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/1f8f34aceb880c0bd344d5294724160d1955897084.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/1f8f34aceb880c0bd344d5294724160d1955897084.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/f104cbc732a40eb023abf487330bef721955897084.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/f104cbc732a40eb023abf487330bef721955897084.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/f104cbc732a40eb023abf487330bef721955897084.jpg"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1277166939205009416",
+      "game_key": "wutheringwaves",
+      "game_name": "鸣潮",
+      "title": "#鸣潮# #鸣潮3.8版本# [梦野寻奇]战斗活动",
+      "summary": "#鸣潮# #鸣潮3.8版本# \n[梦野寻奇]战斗活动 \n一扇新出现的门扉通向了心之集域一处不为人知的区域，白色守门人希望你探索这处被它称为“荒寂梦野”的区域，并找到门扉出现的原因。\n\n✦活动时间✦\n2026年12月3日10:00 ~ 2026年12月21日03:59（服务器时间）\n\n✦奖励内容✦\n星声*300、「穿越梦野之旅」*1（活动称号）、特级调谐器*400、特级密音筒*31、凝素特级物资箱・拉海洛*24、特级拾遗封装箱・玄方地界*42、贝币*520000，以及其他养成材料等。\n\n✦开放条件✦\n联觉等级达到14级。\n\n✦活动说明✦\n- 在此活动中，可选择1个主要角色以及2个助力角色连续进行挑战，挑战分为数个【界碑】，每个【界碑】包含数个【节点】。在每个【界碑】开始时，可选择携带不同的梦境沉淀物。\n- 在挑战过程中，剩余时间会不断流逝。击败敌人或进行部分战斗内操作可获取更多时间，在完成挑战时剩余的时间越多，评价就越高。\n- 完成挑战并达成探索任务中【个人之旅】、【集体意识】的任务目标，即可获得对应的任务奖励，累计完成任务数量至对应要求可获得星声奖励以及活动称号「穿越梦野之旅」。\n\n✦",
+      "url": "https://www.bilibili.com/opus/1277166939205009416",
+      "published_at": "2026-12-02T17:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/f760decdf1cb6385f10b702d540eef351955897084.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/f760decdf1cb6385f10b702d540eef351955897084.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/f760decdf1cb6385f10b702d540eef351955897084.jpg"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1277153601198751748",
+      "game_key": "wutheringwaves",
+      "game_name": "鸣潮",
+      "title": "#鸣潮# #鸣潮3.8版本# [呜呜企划・整备]限时委托活动",
+      "summary": "#鸣潮# #鸣潮3.8版本# \n[呜呜企划・整备]限时委托活动 \n听说呜呜物流的马计正在为一场远行进行整备——当然，在整备的间隙他也没有忘记自己的老朋友，并准备了全新的赞助企划。\n活动期间，完成每日任务即可获得呜呜物流的谢礼——「呜呜邮币」。「呜呜邮币」可用于兑换呜呜物流回赠的「助呜为乐」特别邮递。\n\n✦活动时间✦\n2026年12月3日10:00 ~ 2026年12月17日03:59（服务器时间）\n\n✦奖励内容✦\n星声*400、唤声涡纹*5、特级调谐器*40、特级拾遗封装箱・玄方地界*5、凝素特级物资箱・拉海洛*10、结晶溶剂*5、贝币*340000，以及其他养成材料等。\n\n✦开放条件✦\n联觉等级达到14级。\n\n✦活动说明✦\n- 活动期间，漂泊者每天通过完成活动目标，可获得一定数目的呜呜邮币。\n- 每次消耗一枚呜呜邮币，可随机获赠一份「助呜为乐」特别邮递。\n- 「助呜为乐」特别邮递总计三轮库存，获得前序库存内的全部邮递后，将开启下一库存。\n- 若于本轮中抽取到「呜闪达」专送服务，即可获得当前库存内的全部邮递。\n\n※活动结束时，将无法继续参与「呜呜企划」相关活动，并统一回收未被使用的呜呜",
+      "url": "https://www.bilibili.com/opus/1277153601198751748",
+      "published_at": "2026-12-02T16:08:15+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/96f9344a1540f5044656324b9901ed951955897084.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/96f9344a1540f5044656324b9901ed951955897084.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/96f9344a1540f5044656324b9901ed951955897084.jpg"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1277089629788438533",
+      "game_key": "wutheringwaves",
+      "game_name": "鸣潮",
+      "title": "#鸣潮# #鸣潮3.8版本# #鸣潮绯雪# 档案回顾 | 预求身——绯雪",
+      "summary": "#鸣潮# #鸣潮3.8版本# #鸣潮绯雪#\n档案回顾 | 预求身——绯雪\n来自苇原的灼樱巫女，现今以特别对策组唯一成员的身份在拉海洛停留。\n——————————————————\n《鸣潮》3.8版本「旧梦凋零的百合」已开启！\n下载游戏：https://www.biligame.com/detail/?id=108820",
+      "url": "https://www.bilibili.com/opus/1277089629788438533",
+      "published_at": "2026-12-02T12:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/bf2a598b00e19aad85ff5f7904e048681955897084.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/bf2a598b00e19aad85ff5f7904e048681955897084.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/bf2a598b00e19aad85ff5f7904e048681955897084.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/6c740f98fbc64cbbb8281fb40cfa18d51955897084.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/6c740f98fbc64cbbb8281fb40cfa18d51955897084.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/6c740f98fbc64cbbb8281fb40cfa18d51955897084.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/b1038a6064e45e7909a362bc5336e91b1955897084.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/b1038a6064e45e7909a362bc5336e91b1955897084.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/b1038a6064e45e7909a362bc5336e91b1955897084.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/1159b2d3d720e5ad5934b3dd5e597d501955897084.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/1159b2d3d720e5ad5934b3dd5e597d501955897084.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/1159b2d3d720e5ad5934b3dd5e597d501955897084.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/c3e8d3d3a4ef4cc077d9772ea974870c1955897084.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/c3e8d3d3a4ef4cc077d9772ea974870c1955897084.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/c3e8d3d3a4ef4cc077d9772ea974870c1955897084.png"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1277074167887298592",
+      "game_key": "wutheringwaves",
+      "game_name": "鸣潮",
+      "title": "#鸣潮# #鸣潮3.8版本# 【3.8版本】[角色/武器活动唤取・第二期]",
+      "summary": "#鸣潮# #鸣潮3.8版本# \n【3.8版本】[角色/武器活动唤取・第二期]\n[牵翎祈万声]、[斟雨祝荷风]、[雪色所映千般未来]角色活动唤取，「天之苍苍」、「栖霞饮露」、「灼霜」武器活动唤取限时开启！\n✦活动时间：2026年12月3日10:00 ~ 2026年12月21日11:59（服务器时间）\n✦更多活动详细说明，请前往游戏内【唤取】界面查看。\n——————————————————\n《鸣潮》3.8版本「旧梦凋零的百合」已开启！\n下载游戏：https://www.biligame.com/detail/?id=108820",
+      "url": "https://www.bilibili.com/opus/1277074167887298592",
+      "published_at": "2026-12-02T11:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/fedda4a6b21b08b186cb5b7d919adae01955897084.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/fedda4a6b21b08b186cb5b7d919adae01955897084.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/fedda4a6b21b08b186cb5b7d919adae01955897084.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/33ffe25357664714080b7aec8c9e2b171955897084.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/33ffe25357664714080b7aec8c9e2b171955897084.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/33ffe25357664714080b7aec8c9e2b171955897084.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/e06e280255eae7decc737d093d31c0071955897084.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/e06e280255eae7decc737d093d31c0071955897084.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/e06e280255eae7decc737d093d31c0071955897084.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/78ae2df723ca845f6dcdd54c975afd591955897084.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/78ae2df723ca845f6dcdd54c975afd591955897084.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/78ae2df723ca845f6dcdd54c975afd591955897084.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/d26d0e26f2658603bedabef0906379691955897084.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/d26d0e26f2658603bedabef0906379691955897084.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/d26d0e26f2658603bedabef0906379691955897084.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/933a3cb73e46e15eb11df4961c50d0d41955897084.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/933a3cb73e46e15eb11df4961c50d0d41955897084.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/933a3cb73e46e15eb11df4961c50d0d41955897084.jpg"
+        }
+      ],
+      "cover": null
+    },
     {
       "id": "1276811315912900615",
       "game_key": "wutheringwaves",
@@ -190,14 +330,14 @@
       "type": "dynamic",
       "images": [
         {
-          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/f7b725ef4da2d9ca.png",
-          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/f7b725ef4da2d9ca.png",
-          "local": "img/f7b725ef4da2d9ca.png"
+          "url": "https://i0.hdslb.com/bfs/new_dyn/d3e65664655eb767f89086ff3c816e281955897084.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/d3e65664655eb767f89086ff3c816e281955897084.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/d3e65664655eb767f89086ff3c816e281955897084.png"
         },
         {
-          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/28031a176235e866.png",
-          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/28031a176235e866.png",
-          "local": "img/28031a176235e866.png"
+          "url": "https://i0.hdslb.com/bfs/new_dyn/9b7b94cfc354e9c0b0fb7d150f73e61e1955897084.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/9b7b94cfc354e9c0b0fb7d150f73e61e1955897084.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/9b7b94cfc354e9c0b0fb7d150f73e61e1955897084.png"
         },
         {
           "url": "https://i0.hdslb.com/bfs/new_dyn/17b9af677fcb3de672c5289819b6c35f1955897084.png",

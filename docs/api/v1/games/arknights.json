@@ -1,8 +1,8 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-02T22:59:26+08:00",
-  "generated_at_utc": "2026-12-02T14:59:26.000Z",
+  "generated_at": "2026-12-03T07:07:00+08:00",
+  "generated_at_utc": "2026-12-02T23:07:00.000Z",
   "count": 1,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
@@ -72,18 +72,18 @@
     "birthdays": [],
     "current_version": "「雪山降临1101」版本",
     "current_content": [
-      "SideStory「雪山降临1101」复刻即将于11月22日04:00开启！",
-      "#123罗德岛！？##明日方舟# 明日方舟官方四格漫画《123罗德岛！？》",
-      "《乌萨斯人那些事》",
-      "【常驻标准寻访】"
+      "【常驻标准寻访】",
+      "UP主应援计划 - 星星不愿入睡 正式开启，投稿直播双赛道，丰厚奖励等你拿！",
+      "SideStory「星星不愿入睡」现已开启！",
+      "EP - 午夜钟敲十三下"
     ],
-    "current_version_days": 10,
+    "current_version_days": 11,
     "current_version_started_at": "2026-11-22T12:00:00+08:00",
     "next_version": "暂未公布",
     "next_version_at": null,
     "next_version_kind": null,
     "next_content": [],
-    "days_to_next_version": 1,
+    "days_to_next_version": null,
     "preview_status": "已发布",
     "preview_title": "《明日方舟》限定干员「塔露拉」前瞻PV",
     "preview_start_at": "2026-10-29T11:00:04+08:00",
@@ -92,33 +92,6 @@
       "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/9cec8a9ec1de8fed.jpg"
     ],
     "up_banners": [
-      {
-        "label": "限定寻访·庆典",
-        "phase": null,
-        "pool_name": "将雪投火",
-        "pool_type": "fes",
-        "pool_type_label": "庆典",
-        "characters": [
-          "塔露拉",
-          "冻河"
-        ],
-        "start_at": "2026-11-01T12:00:00+08:00",
-        "end_at": "2026-11-15T03:59:00+08:00",
-        "status": "已结束",
-        "days_remaining": null,
-        "confidence": "high",
-        "sources": [
-          {
-            "id": "hypergryph-cms",
-            "tier": "L0",
-            "url": "https://ak.hypergryph.com/news/4916",
-            "fetched_at": "2026-12-02T22:59:26+08:00"
-          }
-        ],
-        "version": null,
-        "note": "系列：限定寻访·庆典；5 倍权值：凛御银灰、新约能天使、荒芜拉普兰德",
-        "source": "hypergryph-cms"
-      },
       {
         "label": "常驻标准寻访 197 期",
         "phase": null,
@@ -139,7 +112,7 @@
             "id": "prts-smw",
             "tier": "L2",
             "url": "https://prts.wiki/w/%E5%8D%A1%E6%B1%A0%E4%B8%80%E8%A7%88%2F%E5%B8%B8%E9%A9%BB%E6%A0%87%E5%87%86%E5%AF%BB%E8%AE%BF%2F2026",
-            "fetched_at": "2026-12-02T22:59:26+08:00"
+            "fetched_at": "2026-12-03T07:07:00+08:00"
           }
         ],
         "version": null,
@@ -158,15 +131,15 @@
         ],
         "start_at": "2026-11-19T04:00:00+08:00",
         "end_at": "2026-12-03T03:59:00+08:00",
-        "status": "进行中",
-        "days_remaining": 1,
+        "status": "已结束",
+        "days_remaining": null,
         "confidence": "low",
         "sources": [
           {
             "id": "prts-smw",
             "tier": "L2",
             "url": "https://prts.wiki/w/%E5%8D%A1%E6%B1%A0%E4%B8%80%E8%A7%88%2F%E5%B8%B8%E9%A9%BB%E6%A0%87%E5%87%86%E5%AF%BB%E8%AE%BF%2F2026",
-            "fetched_at": "2026-12-02T22:59:26+08:00"
+            "fetched_at": "2026-12-03T07:07:00+08:00"
           }
         ],
         "version": null,
@@ -174,60 +147,57 @@
         "source": "prts-smw"
       }
     ],
-    "current_up_characters": [
-      "娜仁图亚",
-      "霍尔海雅"
-    ],
+    "current_up_characters": [],
     "sources": [
       {
-        "title": "互动抽奖 《明日方舟》× 名创优品「秋意茶话会」合作宣传PV 现已发布",
-        "url": "https://www.bilibili.com/opus/1274136425281880082",
-        "type": "official_community",
-        "claims": [],
-        "checked_at": "2026-12-02T22:59:26+08:00"
-      },
-      {
-        "title": "SideStory「雪山降临1101」复刻即将于11月22日04:00开启！",
-        "url": "https://www.bilibili.com/opus/1273100464188030994",
-        "type": "official_community",
-        "claims": [],
-        "checked_at": "2026-12-02T22:59:26+08:00"
-      },
-      {
-        "title": "#123罗德岛！？##明日方舟# 明日方舟官方四格漫画《123罗德岛！？》",
-        "url": "https://www.bilibili.com/opus/1272992231006928896",
-        "type": "official_community",
-        "claims": [],
-        "checked_at": "2026-12-02T22:59:26+08:00"
-      },
-      {
-        "title": "《乌萨斯人那些事》",
-        "url": "https://www.bilibili.com/opus/1272713917107273761",
-        "type": "official_community",
-        "claims": [],
-        "checked_at": "2026-12-02T22:59:26+08:00"
-      },
-      {
         "title": "【常驻标准寻访】",
-        "url": "https://www.bilibili.com/opus/1271956284886745094",
+        "url": "https://www.bilibili.com/opus/1277151477346861077",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-02T22:59:26+08:00"
+        "checked_at": "2026-12-03T07:07:00+08:00"
       },
       {
-        "title": "【新增服饰】",
-        "url": "https://www.bilibili.com/opus/1271940823012868096",
+        "title": "《明日方舟》UP主应援计划 - 星星不愿入睡 正式开启，投稿直播双赛道，丰厚奖励等你拿！",
+        "url": "https://www.bilibili.com/opus/1277105091676995591",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-02T22:59:26+08:00"
+        "checked_at": "2026-12-03T07:07:00+08:00"
+      },
+      {
+        "title": "SideStory「星星不愿入睡」现已开启！",
+        "url": "https://www.bilibili.com/opus/1277089629815701539",
+        "type": "official_community",
+        "claims": [],
+        "checked_at": "2026-12-03T07:07:00+08:00"
+      },
+      {
+        "title": "《明日方舟》EP - 午夜钟敲十三下",
+        "url": "https://www.bilibili.com/video/BV16f1izBEZq",
+        "type": "official_community",
+        "claims": [],
+        "checked_at": "2026-12-03T07:07:00+08:00"
+      },
+      {
+        "title": "「罗德岛动态频道」功能介绍",
+        "url": "https://www.bilibili.com/opus/1276795854044266502",
+        "type": "official_community",
+        "claims": [],
+        "checked_at": "2026-12-03T07:07:00+08:00"
+      },
+      {
+        "title": "◤模组升级效果前瞻◢",
+        "url": "https://www.bilibili.com/opus/1276780392116912137",
+        "type": "official_community",
+        "claims": [],
+        "checked_at": "2026-12-03T07:07:00+08:00"
       }
     ],
-    "facts_checked_at": "2026-12-02T22:59:26+08:00",
+    "facts_checked_at": "2026-12-03T07:07:00+08:00",
     "pact_banners": [],
-    "next_node_at": "2026-12-03T03:59:00+08:00",
-    "next_node_label": "本期卡池结束（常驻标准寻访）",
-    "next_node_kind": "pool_end",
-    "next_node_source": "prts-smw",
+    "next_node_at": null,
+    "next_node_label": null,
+    "next_node_kind": null,
+    "next_node_source": null,
     "icon_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/7b9eaa62e6d43d44.jpg",
     "icon_url_local": "img/7b9eaa62e6d43d44.jpg",
     "preview_images_fallback": [

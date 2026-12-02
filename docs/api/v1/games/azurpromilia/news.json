@@ -1,14 +1,60 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-02T22:59:26+08:00",
-  "generated_at_utc": "2026-12-02T14:59:26.000Z",
-  "count": 48,
+  "generated_at": "2026-12-03T07:07:00+08:00",
+  "generated_at_utc": "2026-12-02T23:07:00.000Z",
+  "count": 49,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "1277190132006387717",
+      "game_key": "azurpromilia",
+      "game_name": "蓝色星原：旅谣",
+      "title": "星旅指南 | Vol.08",
+      "summary": "星旅指南 | Vol.08\n\n“日渡尘影”\n\n循环高难副本「日渡尘影」等待着星临者的挑战：通关常驻关卡「塑流圜影」、「恒溯圜影」后，在高难度轮替关卡「汐变圜影」中赢取丰厚周期奖励。 \n\n———————————————————\n《蓝色星原：旅谣》11/26正式公测！\n顶级美术！海量福利！各种美少女角色、全新载具、灵子、星彩奇波等奖励等你拿！ \n✦《蓝色星原：旅谣》下载地址：https://www.biligame.com/detail/?id=111392&spm_id_from=333.1369.0.0\n#蓝色星原旅谣# #蓝色星原旅谣公测#",
+      "url": "https://www.bilibili.com/opus/1277190132006387717",
+      "published_at": "2026-12-02T18:30:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/fa9161f5aee3fc5966b157204a34f72b3546569016085336.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/fa9161f5aee3fc5966b157204a34f72b3546569016085336.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/fa9161f5aee3fc5966b157204a34f72b3546569016085336.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/2fe13f18b6642d2089fdbbcb68572a333546569016085336.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/2fe13f18b6642d2089fdbbcb68572a333546569016085336.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/2fe13f18b6642d2089fdbbcb68572a333546569016085336.png"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1277182401066303489",
+      "game_key": "azurpromilia",
+      "game_name": "蓝色星原：旅谣",
+      "title": "✦ 奇波图鉴 | 柯瑞夏 ✦",
+      "summary": "✦ 奇波图鉴 | 柯瑞夏 ✦\n\n▘ 种族：幻生类-精怪族\n▘ 属性：木·光\n\n作为象征「黄金」与「丰饶」的神秘奇波，柯瑞夏大部分时候都保持着高高在上的端庄姿态。它只把丰收的祝福，赐给那些懂得踏实积累、敬畏法则的人。\n\n「多亏了我辛勤劳作，咱们村今年才有大丰收！」\n「是是是，要不是柯瑞夏大人在暗地里帮忙，你那几亩地连草都长不齐。」 \n\n———————————————————\n《蓝色星原：旅谣》11/26正式公测！\n顶级美术！海量福利！各种美少女角色、全新载具、灵子、星彩奇波等奖励等你拿！ \n✦《蓝色星原：旅谣》下载地址：https://www.biligame.com/detail/?id=111392&spm_id_from=333.1369.0.0\n#蓝色星原旅谣# #蓝色星原旅谣公测# #柯瑞夏#",
+      "url": "https://www.bilibili.com/opus/1277182401066303489",
+      "published_at": "2026-12-02T18:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/26a1b7472df5020f9b417f86e53222d23546569016085336.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/26a1b7472df5020f9b417f86e53222d23546569016085336.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/26a1b7472df5020f9b417f86e53222d23546569016085336.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/848ba23491f716a28bf7c14a79084cf33546569016085336.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/848ba23491f716a28bf7c14a79084cf33546569016085336.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/848ba23491f716a28bf7c14a79084cf33546569016085336.jpg"
+        }
+      ],
+      "cover": null
+    },
     {
       "id": "1276447961657638916",
       "game_key": "azurpromilia",
@@ -374,9 +420,9 @@
       "type": "dynamic",
       "images": [
         {
-          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/4332279187f6390d.png",
-          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/4332279187f6390d.png",
-          "local": "img/4332279187f6390d.png"
+          "url": "https://i0.hdslb.com/bfs/new_dyn/5a782b17372f3c73ac5464a7f0e997363546569016085336.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/5a782b17372f3c73ac5464a7f0e997363546569016085336.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/5a782b17372f3c73ac5464a7f0e997363546569016085336.png"
         }
       ],
       "cover": null
@@ -392,9 +438,9 @@
       "type": "dynamic",
       "images": [
         {
-          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/454af65d4604cdf5.png",
-          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/454af65d4604cdf5.png",
-          "local": "img/454af65d4604cdf5.png"
+          "url": "https://i0.hdslb.com/bfs/new_dyn/586acc2b5c0dfbe05c1412e03bf73df03546569016085336.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/586acc2b5c0dfbe05c1412e03bf73df03546569016085336.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/586acc2b5c0dfbe05c1412e03bf73df03546569016085336.png"
         }
       ],
       "cover": null
@@ -410,9 +456,9 @@
       "type": "dynamic",
       "images": [
         {
-          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/41bbac48f253a366.jpg",
-          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/41bbac48f253a366.jpg",
-          "local": "img/41bbac48f253a366.jpg"
+          "url": "https://i0.hdslb.com/bfs/new_dyn/076eb9b937b1a7fd44b92814262301673546569016085336.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/076eb9b937b1a7fd44b92814262301673546569016085336.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/076eb9b937b1a7fd44b92814262301673546569016085336.jpg"
         }
       ],
       "cover": null
@@ -444,9 +490,9 @@
       "type": "dynamic",
       "images": [
         {
-          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/d3187f27b6742d3d.png",
-          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/d3187f27b6742d3d.png",
-          "local": "img/d3187f27b6742d3d.png"
+          "url": "https://i0.hdslb.com/bfs/new_dyn/93759be67c831277136c3e0a2d59cf033546569016085336.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/93759be67c831277136c3e0a2d59cf033546569016085336.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/93759be67c831277136c3e0a2d59cf033546569016085336.png"
         }
       ],
       "cover": null
@@ -462,9 +508,9 @@
       "type": "dynamic",
       "images": [
         {
-          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/85facab95fd54776.png",
-          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/85facab95fd54776.png",
-          "local": "img/85facab95fd54776.png"
+          "url": "https://i0.hdslb.com/bfs/new_dyn/f3723dfad9f1e667b366ab2904c1833a3546569016085336.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/f3723dfad9f1e667b366ab2904c1833a3546569016085336.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/f3723dfad9f1e667b366ab2904c1833a3546569016085336.png"
         }
       ],
       "cover": null
@@ -1017,24 +1063,6 @@
           "url": "https://i0.hdslb.com/bfs/new_dyn/05b2f1e27ec9cc78ddd8068370bbc4df3546569016085336.png",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/05b2f1e27ec9cc78ddd8068370bbc4df3546569016085336.png",
           "local": "https://i0.hdslb.com/bfs/new_dyn/05b2f1e27ec9cc78ddd8068370bbc4df3546569016085336.png"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1265678760694251524",
-      "game_key": "azurpromilia",
-      "game_name": "蓝色星原：旅谣",
-      "title": "帕米巡记 | Vol.05 奇趣挑战",
-      "summary": "帕米巡记 | Vol.05 奇趣挑战\n\n奇妙的挑战，会让每次尝试都变成一场有趣的冒险。\n\n「如果是星临者的话，或许能从中获得特别的回应呢。」 \n\n———————————————————\n✦《蓝色星原：旅谣》预约地址：https://www.biligame.com/detail/?id=111392&spm_id_from=333.1369.0.0 \n#蓝色星原旅谣# #蓝色星原1126正式公测# #缇缇# #诺诺#",
-      "url": "https://www.bilibili.com/opus/1265678760694251524",
-      "published_at": "2026-11-01T18:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/edff1eafcf511e4a4fe82227b135564c3546569016085336.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/edff1eafcf511e4a4fe82227b135564c3546569016085336.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/edff1eafcf511e4a4fe82227b135564c3546569016085336.png"
         }
       ],
       "cover": null

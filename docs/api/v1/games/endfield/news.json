@@ -1,14 +1,30 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-02T22:59:26+08:00",
-  "generated_at_utc": "2026-12-02T14:59:26.000Z",
-  "count": 68,
+  "generated_at": "2026-12-03T07:07:00+08:00",
+  "generated_at_utc": "2026-12-02T23:07:00.000Z",
+  "count": 66,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "1277089722124992537",
+      "game_key": "endfield",
+      "game_name": "明日方舟：终末地",
+      "title": "铁痕电台游离信号 | 穿越甚大蘑境与你相逢OST",
+      "summary": "错误的频道，正确的质感。\n这里是铁痕电台，希望我们的信号没有被那些蘑菇干扰。\n等等，CheChe，你手上的蘑菇是从哪儿来的？",
+      "url": "https://www.bilibili.com/video/BV1aX1vzXEou",
+      "published_at": "2026-12-02T12:00:22+08:00",
+      "type": "video",
+      "images": [],
+      "cover": {
+        "url": "https://i2.hdslb.com/bfs/archive/09a89ff348086b5999c7df4c37a18177889cadd1.jpg",
+        "fallback": "https://i2.hdslb.com/bfs/archive/09a89ff348086b5999c7df4c37a18177889cadd1.jpg",
+        "local": "https://i2.hdslb.com/bfs/archive/09a89ff348086b5999c7df4c37a18177889cadd1.jpg"
+      }
+    },
     {
       "id": "1276718544598335489",
       "game_key": "endfield",
@@ -340,9 +356,9 @@
       "type": "dynamic",
       "images": [
         {
-          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/3ae7e41a40ddf490.png",
-          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/3ae7e41a40ddf490.png",
-          "local": "img/3ae7e41a40ddf490.png"
+          "url": "https://i0.hdslb.com/bfs/new_dyn/d263b86e87f04381319930158e5d333c1265652806.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/d263b86e87f04381319930158e5d333c1265652806.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/d263b86e87f04381319930158e5d333c1265652806.png"
         }
       ],
       "cover": null
@@ -358,14 +374,14 @@
       "type": "dynamic",
       "images": [
         {
-          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/6d8d46c02c718451.png",
-          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/6d8d46c02c718451.png",
-          "local": "img/6d8d46c02c718451.png"
+          "url": "https://i0.hdslb.com/bfs/new_dyn/31a7944dfbc9d0d87db0d74ec0a46d951265652806.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/31a7944dfbc9d0d87db0d74ec0a46d951265652806.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/31a7944dfbc9d0d87db0d74ec0a46d951265652806.png"
         },
         {
-          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/02a9adde551bc385.jpg",
-          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/02a9adde551bc385.jpg",
-          "local": "img/02a9adde551bc385.jpg"
+          "url": "https://i0.hdslb.com/bfs/new_dyn/da0a6937f347a493c0d269ca2bfe03941265652806.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/da0a6937f347a493c0d269ca2bfe03941265652806.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/da0a6937f347a493c0d269ca2bfe03941265652806.jpg"
         },
         {
           "url": "https://i0.hdslb.com/bfs/new_dyn/4f4d36768c3c25a764521f11307045d61265652806.jpg",
@@ -386,9 +402,9 @@
       "type": "dynamic",
       "images": [
         {
-          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/c06e17afc2897cf8.jpg",
-          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/c06e17afc2897cf8.jpg",
-          "local": "img/c06e17afc2897cf8.jpg"
+          "url": "https://i0.hdslb.com/bfs/new_dyn/f5e13a5f492c26acb4f52e10804145191265652806.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/f5e13a5f492c26acb4f52e10804145191265652806.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/f5e13a5f492c26acb4f52e10804145191265652806.jpg"
         }
       ],
       "cover": null
@@ -404,9 +420,9 @@
       "type": "dynamic",
       "images": [
         {
-          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/7daa8fa0d3d26a8f.png",
-          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/7daa8fa0d3d26a8f.png",
-          "local": "img/7daa8fa0d3d26a8f.png"
+          "url": "https://i0.hdslb.com/bfs/new_dyn/0790a2ff995bdd1643a0da2891b44d791265652806.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/0790a2ff995bdd1643a0da2891b44d791265652806.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/0790a2ff995bdd1643a0da2891b44d791265652806.png"
         }
       ],
       "cover": null
@@ -422,9 +438,9 @@
       "type": "dynamic",
       "images": [
         {
-          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/0349952024bb02df.jpg",
-          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/0349952024bb02df.jpg",
-          "local": "img/0349952024bb02df.jpg"
+          "url": "https://i0.hdslb.com/bfs/new_dyn/c29ccad124dcf59dad845a27a01d4bb11265652806.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/c29ccad124dcf59dad845a27a01d4bb11265652806.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/c29ccad124dcf59dad845a27a01d4bb11265652806.jpg"
         }
       ],
       "cover": null
@@ -440,9 +456,9 @@
       "type": "video",
       "images": [],
       "cover": {
-        "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/97c039fafcca014e.jpg",
-        "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/97c039fafcca014e.jpg",
-        "local": "img/97c039fafcca014e.jpg"
+        "url": "https://i1.hdslb.com/bfs/archive/d7e58eb34ec0f23fdfbca4f2ef59f1d297e6af6c.jpg",
+        "fallback": "https://i1.hdslb.com/bfs/archive/d7e58eb34ec0f23fdfbca4f2ef59f1d297e6af6c.jpg",
+        "local": "https://i1.hdslb.com/bfs/archive/d7e58eb34ec0f23fdfbca4f2ef59f1d297e6af6c.jpg"
       }
     },
     {
@@ -456,9 +472,9 @@
       "type": "video",
       "images": [],
       "cover": {
-        "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/0ae31c2c831581d0.jpg",
-        "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/0ae31c2c831581d0.jpg",
-        "local": "img/0ae31c2c831581d0.jpg"
+        "url": "https://i0.hdslb.com/bfs/archive/208de5c61d3969a046c6824372762086513a4a25.jpg",
+        "fallback": "https://i0.hdslb.com/bfs/archive/208de5c61d3969a046c6824372762086513a4a25.jpg",
+        "local": "https://i0.hdslb.com/bfs/archive/208de5c61d3969a046c6824372762086513a4a25.jpg"
       }
     },
     {
@@ -472,9 +488,9 @@
       "type": "dynamic",
       "images": [
         {
-          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/4a779395417817f3.png",
-          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/4a779395417817f3.png",
-          "local": "img/4a779395417817f3.png"
+          "url": "https://i0.hdslb.com/bfs/new_dyn/a502e9ddd7fa8bb426be856da0803f091265652806.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/a502e9ddd7fa8bb426be856da0803f091265652806.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/a502e9ddd7fa8bb426be856da0803f091265652806.png"
         }
       ],
       "cover": null
@@ -490,9 +506,9 @@
       "type": "dynamic",
       "images": [
         {
-          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/ef36c4bb2eef1a07.png",
-          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/ef36c4bb2eef1a07.png",
-          "local": "img/ef36c4bb2eef1a07.png"
+          "url": "https://i0.hdslb.com/bfs/new_dyn/1c8ec2991687b9149914f54e4edf8a161265652806.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/1c8ec2991687b9149914f54e4edf8a161265652806.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/1c8ec2991687b9149914f54e4edf8a161265652806.png"
         }
       ],
       "cover": null
@@ -508,9 +524,9 @@
       "type": "dynamic",
       "images": [
         {
-          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/3a4655f2482ed950.jpg",
-          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/3a4655f2482ed950.jpg",
-          "local": "img/3a4655f2482ed950.jpg"
+          "url": "https://i0.hdslb.com/bfs/new_dyn/eaf742201fbb0b5614b93bd93440133b1265652806.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/eaf742201fbb0b5614b93bd93440133b1265652806.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/eaf742201fbb0b5614b93bd93440133b1265652806.jpg"
         }
       ],
       "cover": null
@@ -526,9 +542,9 @@
       "type": "video",
       "images": [],
       "cover": {
-        "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/bd28363253201f67.jpg",
-        "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/bd28363253201f67.jpg",
-        "local": "img/bd28363253201f67.jpg"
+        "url": "https://i1.hdslb.com/bfs/archive/bb862d2b3e87c87f2d52c19e624a42966784e77b.jpg",
+        "fallback": "https://i1.hdslb.com/bfs/archive/bb862d2b3e87c87f2d52c19e624a42966784e77b.jpg",
+        "local": "https://i1.hdslb.com/bfs/archive/bb862d2b3e87c87f2d52c19e624a42966784e77b.jpg"
       }
     },
     {
@@ -542,9 +558,9 @@
       "type": "dynamic",
       "images": [
         {
-          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/91f163fd774c3345.jpg",
-          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/91f163fd774c3345.jpg",
-          "local": "img/91f163fd774c3345.jpg"
+          "url": "https://i0.hdslb.com/bfs/new_dyn/d539f9dc453fb3fd08561b667b555e071265652806.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/d539f9dc453fb3fd08561b667b555e071265652806.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/d539f9dc453fb3fd08561b667b555e071265652806.jpg"
         }
       ],
       "cover": null
@@ -560,9 +576,9 @@
       "type": "video",
       "images": [],
       "cover": {
-        "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/72d807568fde3744.jpg",
-        "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/72d807568fde3744.jpg",
-        "local": "img/72d807568fde3744.jpg"
+        "url": "https://i2.hdslb.com/bfs/archive/524ab24e12399b635abbe3c57a80dbb55c8de6cd.jpg",
+        "fallback": "https://i2.hdslb.com/bfs/archive/524ab24e12399b635abbe3c57a80dbb55c8de6cd.jpg",
+        "local": "https://i2.hdslb.com/bfs/archive/524ab24e12399b635abbe3c57a80dbb55c8de6cd.jpg"
       }
     },
     {
@@ -576,14 +592,14 @@
       "type": "dynamic",
       "images": [
         {
-          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/c688cba80a864467.jpg",
-          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/c688cba80a864467.jpg",
-          "local": "img/c688cba80a864467.jpg"
+          "url": "https://i0.hdslb.com/bfs/new_dyn/45daa8062ffeb56c3d29daa1bdd397921265652806.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/45daa8062ffeb56c3d29daa1bdd397921265652806.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/45daa8062ffeb56c3d29daa1bdd397921265652806.jpg"
         },
         {
-          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/9b86ef79d565d510.jpg",
-          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/9b86ef79d565d510.jpg",
-          "local": "img/9b86ef79d565d510.jpg"
+          "url": "https://i0.hdslb.com/bfs/new_dyn/36939e97102aefff286cc16b2baf9c5c1265652806.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/36939e97102aefff286cc16b2baf9c5c1265652806.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/36939e97102aefff286cc16b2baf9c5c1265652806.jpg"
         }
       ],
       "cover": null
@@ -627,9 +643,9 @@
       "type": "dynamic",
       "images": [
         {
-          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/f2e67aa3b0bf9f73.jpg",
-          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/f2e67aa3b0bf9f73.jpg",
-          "local": "img/f2e67aa3b0bf9f73.jpg"
+          "url": "https://i0.hdslb.com/bfs/new_dyn/5bc06681caa7f7580946ff960aaa76a81265652806.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/5bc06681caa7f7580946ff960aaa76a81265652806.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/5bc06681caa7f7580946ff960aaa76a81265652806.jpg"
         }
       ],
       "cover": null
@@ -1250,58 +1266,6 @@
           "url": "https://i0.hdslb.com/bfs/new_dyn/d71cd482e22a554846442bcc817d7dff1265652806.png",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/d71cd482e22a554846442bcc817d7dff1265652806.png",
           "local": "https://i0.hdslb.com/bfs/new_dyn/d71cd482e22a554846442bcc817d7dff1265652806.png"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1265957074533089286",
-      "game_key": "endfield",
-      "game_name": "明日方舟：终末地",
-      "title": "#明日方舟终末地##丹青渡# 「战争回响 - 狂热赛季」赛季轮换一览",
-      "summary": "#明日方舟终末地##丹青渡#\n「战争回响 - 狂热赛季」赛季轮换一览\n\n战争残留的痕迹仍存在于您的刀剑之上，感受它，阅读它，哀悼它，让勋章与荣耀再度降于掌心吧，管理员。\n\n「战争回响 - 狂热赛季」将于2026/11/05 12:00（服务器时间）正式开启，「异想赛季」将同步结束，请管理员查收「狂热赛季」相关信息。\n————————\n▼ 「丹青渡」核心章节版本现已开启！\n新干员「祀」「明河」依次登场，全新区域「祀的画」开放！全新活动「烟火生缘」现已开启！\n前往下载：https://www.biligame.com/detail?id=108406",
-      "url": "https://www.bilibili.com/opus/1265957074533089286",
-      "published_at": "2026-11-02T12:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/a0f3f3eee6b6cc46cfa8906f58ca62f31265652806.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/a0f3f3eee6b6cc46cfa8906f58ca62f31265652806.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/a0f3f3eee6b6cc46cfa8906f58ca62f31265652806.jpg"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1265679059196575745",
-      "game_key": "endfield",
-      "game_name": "明日方舟：终末地",
-      "title": "潮起云涌",
-      "summary": "潮起云涌",
-      "url": "https://www.bilibili.com/video/BV1Ayx46EEKv",
-      "published_at": "2026-11-01T18:01:10+08:00",
-      "type": "video",
-      "images": [],
-      "cover": {
-        "url": "https://i2.hdslb.com/bfs/archive/354b0119e3baef0e00b4615fb792cf8a717fdbab.jpg",
-        "fallback": "https://i2.hdslb.com/bfs/archive/354b0119e3baef0e00b4615fb792cf8a717fdbab.jpg",
-        "local": "https://i2.hdslb.com/bfs/archive/354b0119e3baef0e00b4615fb792cf8a717fdbab.jpg"
-      }
-    },
-    {
-      "id": "1265245827992911881",
-      "game_key": "endfield",
-      "game_name": "明日方舟：终末地",
-      "title": "#明日方舟终末地##丹青渡# 糖果激战！万众瞩目的胜负揭晓——以☆闪闪亮亮☆的姿态拿下胜利吧！啾咪～(・ω<)☆",
-      "summary": "#明日方舟终末地##丹青渡#\n\n糖果激战！万众瞩目的胜负揭晓——以☆闪闪亮亮☆的姿态拿下胜利吧！啾咪～(・ω<)☆\n\n————————\n▼ 「丹青渡」核心章节版本现已开启！\n新干员「祀」「明河」依次登场，全新区域「祀的画」开放！全新活动「烟火生缘」现已开启！\n前往下载：https://www.biligame.com/detail?id=108406",
-      "url": "https://www.bilibili.com/opus/1265245827992911881",
-      "published_at": "2026-10-31T14:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/b836d421380852450ee56991d07707691265652806.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/b836d421380852450ee56991d07707691265652806.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/b836d421380852450ee56991d07707691265652806.jpg"
         }
       ],
       "cover": null

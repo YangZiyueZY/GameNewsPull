@@ -1,9 +1,9 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-02T22:59:26+08:00",
-  "generated_at_utc": "2026-12-02T14:59:26.000Z",
-  "count": 19,
+  "generated_at": "2026-12-03T07:07:00+08:00",
+  "generated_at_utc": "2026-12-02T23:07:00.000Z",
+  "count": 18,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
@@ -118,9 +118,9 @@
       "type": "video",
       "images": [],
       "cover": {
-        "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/e3345418da767981.jpg",
-        "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/e3345418da767981.jpg",
-        "local": "img/e3345418da767981.jpg"
+        "url": "https://i2.hdslb.com/bfs/archive/33a39e14242a63f07cc870cb59b9c84f19ecf1d4.jpg",
+        "fallback": "https://i2.hdslb.com/bfs/archive/33a39e14242a63f07cc870cb59b9c84f19ecf1d4.jpg",
+        "local": "https://i2.hdslb.com/bfs/archive/33a39e14242a63f07cc870cb59b9c84f19ecf1d4.jpg"
       }
     },
     {
@@ -134,9 +134,9 @@
       "type": "video",
       "images": [],
       "cover": {
-        "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/a4ef72a1a36fa4d7.jpg",
-        "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/a4ef72a1a36fa4d7.jpg",
-        "local": "img/a4ef72a1a36fa4d7.jpg"
+        "url": "https://i1.hdslb.com/bfs/archive/9e9b64cd06246189e9a962e722dd1dfd041bf927.jpg",
+        "fallback": "https://i1.hdslb.com/bfs/archive/9e9b64cd06246189e9a962e722dd1dfd041bf927.jpg",
+        "local": "https://i1.hdslb.com/bfs/archive/9e9b64cd06246189e9a962e722dd1dfd041bf927.jpg"
       }
     },
     {
@@ -297,22 +297,6 @@
         "url": "https://i0.hdslb.com/bfs/archive/91d6135db7ba04e3dc2317bf3480e28267dde476.jpg",
         "fallback": "https://i0.hdslb.com/bfs/archive/91d6135db7ba04e3dc2317bf3480e28267dde476.jpg",
         "local": "https://i0.hdslb.com/bfs/archive/91d6135db7ba04e3dc2317bf3480e28267dde476.jpg"
-      }
-    },
-    {
-      "id": "1265578277799460981",
-      "game_key": "silverpalace",
-      "game_name": "白银之城",
-      "title": "隐藏的书页丨「求知欲之谜」",
-      "summary": "隐藏的书页 Hidden Pages\n\n—— 求知欲之谜 ——\n\n雨后为何有彩虹？天空为何是蓝色？炉火为何呼呼响？\n小猫咪围着自己喵喵叫，是肚子饿，还是把阿芙当成了它们的同类？\n窗外阳光璀璨，女仆手忙脚乱。日光之下，都是想和主人一同体验、一同了解的新鲜事。\n\n----------------------------------\n《白银之城》全球公测正式定档2026年12月14日！\n▍「疑案开幕」预抽卡活动开启中\n参与网页活动邀请好友预约，即可领取专属游戏道具、更有机会抽5080显卡~\n点击参与>>>htt",
-      "url": "https://www.bilibili.com/video/BV1euxC6jEBJ",
-      "published_at": "2026-11-01T11:30:05+08:00",
-      "type": "video",
-      "images": [],
-      "cover": {
-        "url": "https://i0.hdslb.com/bfs/archive/3b8a54c7a2e2ec1b7380d5f6b80f5aabd1e00e6c.jpg",
-        "fallback": "https://i0.hdslb.com/bfs/archive/3b8a54c7a2e2ec1b7380d5f6b80f5aabd1e00e6c.jpg",
-        "local": "https://i0.hdslb.com/bfs/archive/3b8a54c7a2e2ec1b7380d5f6b80f5aabd1e00e6c.jpg"
       }
     }
   ]

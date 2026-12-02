@@ -1,9 +1,9 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-02T22:59:26+08:00",
-  "generated_at_utc": "2026-12-02T14:59:26.000Z",
-  "count": 30,
+  "generated_at": "2026-12-03T07:07:00+08:00",
+  "generated_at_utc": "2026-12-02T23:07:00.000Z",
+  "count": 29,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
@@ -954,49 +954,6 @@
         "fallback": "https://i2.hdslb.com/bfs/archive/4215ac500f63db50a8db80ab9bd888d4f38b7639.jpg",
         "local": "https://i2.hdslb.com/bfs/archive/4215ac500f63db50a8db80ab9bd888d4f38b7639.jpg"
       }
-    },
-    {
-      "id": "1265585989396463617",
-      "game_key": "hsr",
-      "game_name": "崩坏：星穹铁道",
-      "title": "#崩坏星穹铁道# #此刻将群星付之一笑# 「货币战争•入画奇航」全新赛季来袭！",
-      "summary": "#崩坏星穹铁道# #此刻将群星付之一笑# 「货币战争•入画奇航」全新赛季来袭！\n\n4.7版本更新后，公司和绒绒号漫画的版权所有人达成了合作，将推出全新赛季「货币战争•入画奇航」！快来体验不一样的游玩策略吧！",
-      "url": "https://www.bilibili.com/opus/1265585989396463617",
-      "published_at": "2026-11-01T12:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/0ed9947723c04451f86afb9ee27f2cf21340190821.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/0ed9947723c04451f86afb9ee27f2cf21340190821.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/0ed9947723c04451f86afb9ee27f2cf21340190821.png"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/fe78a1bfb40b2a273f497923e75b344e1340190821.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/fe78a1bfb40b2a273f497923e75b344e1340190821.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/fe78a1bfb40b2a273f497923e75b344e1340190821.png"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/b4c32606edb4517d41c2c9c2139e2c551340190821.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/b4c32606edb4517d41c2c9c2139e2c551340190821.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/b4c32606edb4517d41c2c9c2139e2c551340190821.png"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/93ee3efcc7ee880912ab88c8732b79e41340190821.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/93ee3efcc7ee880912ab88c8732b79e41340190821.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/93ee3efcc7ee880912ab88c8732b79e41340190821.png"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/28d9356a08e27b7c571343c013e47f981340190821.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/28d9356a08e27b7c571343c013e47f981340190821.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/28d9356a08e27b7c571343c013e47f981340190821.png"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/5c62e92d13995eb31acbb000dea486fd1340190821.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/5c62e92d13995eb31acbb000dea486fd1340190821.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/5c62e92d13995eb31acbb000dea486fd1340190821.png"
-        }
-      ],
-      "cover": null
     }
   ]
 }

@@ -1,14 +1,32 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-02T22:59:26+08:00",
-  "generated_at_utc": "2026-12-02T14:59:26.000Z",
-  "count": 46,
+  "generated_at": "2026-12-03T07:07:00+08:00",
+  "generated_at_utc": "2026-12-02T23:07:00.000Z",
+  "count": 40,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "1277089629759078408",
+      "game_key": "genshin",
+      "game_name": "原神",
+      "title": "#原神# #甘雨# #生日快乐# 唔，我看看，旅行者要找的资料文件在——书架第三排的中间位置。",
+      "summary": "#原神# #甘雨# #生日快乐# \n\n唔，我看看，旅行者要找的资料文件在——书架第三排的中间位置。\n欸？！这个是…包装精致的礼物盒？原来不是资料文件，而是神秘惊喜吗…\n该说真不愧是旅行者么，总是能想到各种各样的新奇点子。\n这下该轮到我头疼了，要怎么准备礼物来回馈这份宝贵的心意呢…",
+      "url": "https://www.bilibili.com/opus/1277089629759078408",
+      "published_at": "2026-12-02T12:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/3bb5ecbae0dc02687aa4a088d92b9054401742377.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/3bb5ecbae0dc02687aa4a088d92b9054401742377.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/3bb5ecbae0dc02687aa4a088d92b9054401742377.jpg"
+        }
+      ],
+      "cover": null
+    },
     {
       "id": "1276347459459612676",
       "game_key": "genshin",
@@ -74,9 +92,9 @@
       "type": "forward",
       "images": [
         {
-          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/f7fc503b2341b797.jpg",
-          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/f7fc503b2341b797.jpg",
-          "local": "img/f7fc503b2341b797.jpg"
+          "url": "https://i0.hdslb.com/bfs/new_dyn/4afcf04e453773bc4391710cfc230335401742377.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/4afcf04e453773bc4391710cfc230335401742377.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/4afcf04e453773bc4391710cfc230335401742377.jpg"
         }
       ],
       "cover": null
@@ -92,9 +110,9 @@
       "type": "dynamic",
       "images": [
         {
-          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/f7fc503b2341b797.jpg",
-          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/f7fc503b2341b797.jpg",
-          "local": "img/f7fc503b2341b797.jpg"
+          "url": "https://i0.hdslb.com/bfs/new_dyn/4afcf04e453773bc4391710cfc230335401742377.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/4afcf04e453773bc4391710cfc230335401742377.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/4afcf04e453773bc4391710cfc230335401742377.jpg"
         }
       ],
       "cover": null
@@ -110,9 +128,9 @@
       "type": "dynamic",
       "images": [
         {
-          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/6d2d13929b8f361f.jpg",
-          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/6d2d13929b8f361f.jpg",
-          "local": "img/6d2d13929b8f361f.jpg"
+          "url": "https://i0.hdslb.com/bfs/new_dyn/887df6c1954787763bd73aff73269fe9401742377.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/887df6c1954787763bd73aff73269fe9401742377.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/887df6c1954787763bd73aff73269fe9401742377.jpg"
         }
       ],
       "cover": null
@@ -128,14 +146,14 @@
       "type": "dynamic",
       "images": [
         {
-          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/a8b1b1f3cb46b750.jpg",
-          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/a8b1b1f3cb46b750.jpg",
-          "local": "img/a8b1b1f3cb46b750.jpg"
+          "url": "https://i0.hdslb.com/bfs/new_dyn/3d635f591555e0293169d7c266fe57a3401742377.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/3d635f591555e0293169d7c266fe57a3401742377.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/3d635f591555e0293169d7c266fe57a3401742377.jpg"
         },
         {
-          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/f3b186332cf53263.jpg",
-          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/f3b186332cf53263.jpg",
-          "local": "img/f3b186332cf53263.jpg"
+          "url": "https://i0.hdslb.com/bfs/new_dyn/a51acfdf617e0be6e076c23bd8d3b1f4401742377.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/a51acfdf617e0be6e076c23bd8d3b1f4401742377.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/a51acfdf617e0be6e076c23bd8d3b1f4401742377.jpg"
         },
         {
           "url": "https://i0.hdslb.com/bfs/new_dyn/701e4c5252e074c30ca62f573d644dac401742377.jpg",
@@ -840,160 +858,6 @@
           "url": "https://i0.hdslb.com/bfs/new_dyn/0810d052f9185ce47b3e1dfe7244720d401742377.png",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/0810d052f9185ce47b3e1dfe7244720d401742377.png",
           "local": "https://i0.hdslb.com/bfs/new_dyn/0810d052f9185ce47b3e1dfe7244720d401742377.png"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1265958105361940489",
-      "game_key": "genshin",
-      "game_name": "原神",
-      "title": "#原神# #全域镇卫·逆捍谬罚# 亲爱的旅行者，「全域镇卫·逆捍谬罚」活动即将开启。",
-      "summary": "#原神# #全域镇卫·逆捍谬罚# \n\n亲爱的旅行者，「全域镇卫·逆捍谬罚」活动即将开启。\n\n〓活动时间〓\n7.2版本期间持续开放\n\n〓参与条件〓\n冒险等阶≥20级\n完成魔神任务：第七章·第四幕「往冥府的安魂歌」\n※本次活动与魔神任务关联度较高，活动可在推进魔神任务：第七章·第六幕「寄自彼岸的昨日」的途中自然开启。\n完成较多传说任务、邀约事件、世界任务，并配合魔神任务进度游玩的旅行者，活动体验更佳！\n※冒险等阶≥20级且完成魔神任务：序章·第三幕「巨龙与自由之歌」的旅行者，可在活动界面通过「快速体验」参与活动。\n\n〓活动说明〓\n● 活动期间，旅行者需要驰援各个战域，完成「急刻进救」「攻固空权」「定策巡剿」三种驰援行动。\n● 在「急刻进救」行动中，旅行者需要通过「俯瞰机关」搜寻并定位救援目标，随即前往目标身边，帮助其脱困。\n● 在「攻固空权」行动中，旅行者需要指挥西风迅鹰沿指定航线飞行，尽可能多地击败沿途魔物，并传递情报讯息。\n● 在「定策巡剿」行动中，旅行者需要部署成员完成各种事件，随后讨伐首领，在限定时间内尽可能多地削减首领生命值。\n● 完成各项行动，可以削减「圣土化」威胁值。「圣土化",
-      "url": "https://www.bilibili.com/opus/1265958105361940489",
-      "published_at": "2026-11-02T12:04:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/1d86d0b8e9f6ebc3628ec43ee7b444a2401742377.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/1d86d0b8e9f6ebc3628ec43ee7b444a2401742377.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/1d86d0b8e9f6ebc3628ec43ee7b444a2401742377.png"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1265957589964816455",
-      "game_key": "genshin",
-      "game_name": "原神",
-      "title": "#原神# #巡历雪境，凝铸锋锐# 亲爱的旅行者，「巡历雪境，凝铸锋锐」活动即将开启。",
-      "summary": "#原神# #巡历雪境，凝铸锋锐#\n\n亲爱的旅行者，「巡历雪境，凝铸锋锐」活动即将开启。\n\n〓活动时间〓\n7.2版本更新后至7.x版本结束前\n \n〓邀请条件〓\n在7.2版本更新后完成注册且解锁祈愿功能的旅行者\n \n〓活动说明〓\n● 在7.2版本更新后完成注册的新手旅行者，可参与「巡历雪境，凝铸锋锐」活动。活动将在完成注册后的42天内持续开放。\n● 解锁祈愿功能后，新手旅行者可通过活动界面自选邀请一名「奔行世间」常驻祈愿5星角色加入队伍。邀请角色时，可额外获得该角色的等级突破材料。\n※ 对于临近7.x版本结束前注册的旅行者，活动开放的时间可能不足42天。具体开放时长以活动页面显示的剩余时间为准。\n※ 活动开放期间，旅行者仅能邀请一次角色。活动关闭后，将无法进行角色邀请，请旅行者及时邀请。",
-      "url": "https://www.bilibili.com/opus/1265957589964816455",
-      "published_at": "2026-11-02T12:02:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/85f4464272a6cd883c0e98ee33c4892a401742377.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/85f4464272a6cd883c0e98ee33c4892a401742377.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/85f4464272a6cd883c0e98ee33c4892a401742377.png"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1265957115342618676",
-      "game_key": "genshin",
-      "game_name": "原神",
-      "title": "《原神》角色预告-「瓦列里：执序之理」",
-      "summary": "再宏大的战略布局，也需要按照日程一点一滴去执行。\n所以请对时间，以及管理时限的人，多多保持敬畏之心。\n \n中文CV：\n瓦列里——淦子齐\n\n日文CV：\n瓦列里——古川慎\n\n《原神》bilibili服下载地址： https://www.biligame.com/detail/?id=103496",
-      "url": "https://www.bilibili.com/video/BV1LBxx6YEqJ",
-      "published_at": "2026-11-02T12:00:10+08:00",
-      "type": "video",
-      "images": [],
-      "cover": {
-        "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/f12e38d7a8f07454.jpg",
-        "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/f12e38d7a8f07454.jpg",
-        "local": "img/f12e38d7a8f07454.jpg"
-      }
-    },
-    {
-      "id": "1265957074590760966",
-      "game_key": "genshin",
-      "game_name": "原神",
-      "title": "#原神# #香菱# #生日快乐# 你们快看，天上有好多风筝！等我的飞上去，一定是最最最高的那个！",
-      "summary": "#原神# #香菱# #生日快乐# \n\n你们快看，天上有好多风筝！等我的飞上去，一定是最最最高的那个！\n来，你帮我拿着线轴，我举着风筝飞速往前跑——我们相互配合，绝对天下无敌！\n不过话说回来嘛，派蒙派蒙，如果你和风筝比赛的话，哪个飞得更快呀？\n嘿嘿，开玩笑的啦！我数三二一，就开始跑咯~",
-      "url": "https://www.bilibili.com/opus/1265957074590760966",
-      "published_at": "2026-11-02T12:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/990e3e614504fa7b4894aae69529a76d401742377.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/990e3e614504fa7b4894aae69529a76d401742377.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/990e3e614504fa7b4894aae69529a76d401742377.jpg"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1265944189675241473",
-      "game_key": "genshin",
-      "game_name": "原神",
-      "title": "#原神# #原神7.2版本# #坏灭肇始之时# 亲爱的旅行者：",
-      "summary": "#原神# #原神7.2版本# #坏灭肇始之时# \n\n亲爱的旅行者：\n制作组预计将于2026/11/04 06:00进行版本更新维护，维护完成后，游戏将更新为全新7.2版本——「坏灭肇始之时」。\n同时，7.2版本预下载现已开启，旅行者可以提前下载部分资源，在版本更新维护结束后更快进入游戏。\n\n〓更新维护信息〓\n2026/11/04 06:00开始，预计5个小时完成。\n停服更新补偿：原石*300（停服维护每小时补偿60原石）\n\n〓更新维护补偿范围〓\n停服更新补偿：2026/11/04 06:00前冒险等阶达到5级及以上的旅行者。\n领取时间截至7.2版本结束前。\n制作组将在维护完成后5小时内，以游戏内邮件的形式，向旅行者发放相应补偿。邮件有效期为30天，请及时领取附件。\n\n〓预下载说明〓\n本次更新维护，预下载所需空间预估如下：\nPC端：8GB\n移动端：3GB\n\n*客户端安装的语音包会影响预下载所需空间大小，此处列举的为选择一种语音，完整下载资源的常规情况。\n\n更多更新内容，包括调整优化、问题修复、问题修复补偿等详见将于2026/11/04 07:00发布的版本更新说明。",
-      "url": "https://www.bilibili.com/opus/1265944189675241473",
-      "published_at": "2026-11-02T11:10:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/89934e0d31a1e4ae1a5dfd505acedd71401742377.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/89934e0d31a1e4ae1a5dfd505acedd71401742377.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/89934e0d31a1e4ae1a5dfd505acedd71401742377.jpg"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1265678760672231447",
-      "game_key": "genshin",
-      "game_name": "原神",
-      "title": "#原神# #原神7.2版本# 「判罚之钉」异动，「圣土化」蔓延，提瓦特各地同时爆发灾情...旅行者将与熟悉的伙伴们并肩…",
-      "summary": "#原神# #原神7.2版本# \n\n「判罚之钉」异动，「圣土化」蔓延，提瓦特各地同时爆发灾情...旅行者将与熟悉的伙伴们并肩作战，共同抵御灾厄。\n「全域镇卫·逆捍谬罚」活动将于7.2版本期间持续开放，参与驰援行动降低「圣土化」威胁，可自选邀请四星角色，获得原石、智识之冕等行动酬劳。",
-      "url": "https://www.bilibili.com/opus/1265678760672231447",
-      "published_at": "2026-11-01T18:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/63adda278324f0f317244f389a5ec928401742377.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/63adda278324f0f317244f389a5ec928401742377.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/63adda278324f0f317244f389a5ec928401742377.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/6074f99398cbb626a6548aa0ef9cad49401742377.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/6074f99398cbb626a6548aa0ef9cad49401742377.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/6074f99398cbb626a6548aa0ef9cad49401742377.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/ed6735e28cf0446c85ce4d4a95dde71b401742377.gif",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/ed6735e28cf0446c85ce4d4a95dde71b401742377.gif",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/ed6735e28cf0446c85ce4d4a95dde71b401742377.gif"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/da333a63f38e4159f4ad2a9a26a7e065401742377.gif",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/da333a63f38e4159f4ad2a9a26a7e065401742377.gif",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/da333a63f38e4159f4ad2a9a26a7e065401742377.gif"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/2ea2ce83e90a66a5f435323a537495dc401742377.gif",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/2ea2ce83e90a66a5f435323a537495dc401742377.gif",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/2ea2ce83e90a66a5f435323a537495dc401742377.gif"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1265585989370249224",
-      "game_key": "genshin",
-      "game_name": "原神",
-      "title": "#原神# #原神7.2版本# 巨龙的身影之下，留存着至冬怎样的往事？",
-      "summary": "#原神# #原神7.2版本# \n\n巨龙的身影之下，留存着至冬怎样的往事？\n由妖精管辖的新基捷城，又有多少故事尚待倾听？\n在潜藏着灾厄踪迹的矿区中前行，层层晶矿之下，秘密徐徐铺陈...\n旅行者，准备好动身了吗？7.2版本更新后，将开放全新区域「新基捷城」、「如翼之峰」。至冬更多的过往与秘史，正等待你亲自探寻。\n*建议关闭深色模式浏览哦~",
-      "url": "https://www.bilibili.com/opus/1265585989370249224",
-      "published_at": "2026-11-01T12:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/2794d97688500e627b1ce90e815c61e7401742377.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/2794d97688500e627b1ce90e815c61e7401742377.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/2794d97688500e627b1ce90e815c61e7401742377.png"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/827c95746fe2cbdf729b1a2a84e221b5401742377.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/827c95746fe2cbdf729b1a2a84e221b5401742377.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/827c95746fe2cbdf729b1a2a84e221b5401742377.png"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/66928eaad34d06ef26cbf6b4c887142f401742377.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/66928eaad34d06ef26cbf6b4c887142f401742377.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/66928eaad34d06ef26cbf6b4c887142f401742377.png"
         }
       ],
       "cover": null

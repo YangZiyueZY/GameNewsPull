@@ -1,14 +1,140 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-02T22:59:26+08:00",
-  "generated_at_utc": "2026-12-02T14:59:26.000Z",
-  "count": 48,
+  "generated_at": "2026-12-03T07:07:00+08:00",
+  "generated_at_utc": "2026-12-02T23:07:00.000Z",
+  "count": 53,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "1277182401066303524",
+      "game_key": "zzz",
+      "game_name": "绝区零",
+      "title": "#绝区零# #长日终尽# 战绩更新 | 战绩新增「启幕编演」作战记录，快来查看吧！",
+      "summary": "#绝区零# #长日终尽# \n战绩更新 | 战绩新增「启幕编演」作战记录，快来查看吧！\n     \n绳匠们好呀，战绩工具更新啦！\n◆ 新增「启幕编演」作战记录：绳匠们可在「作战」页签中找到「启幕编演」模块，即可查看挑战记录，包括：第四幕通关的最佳总得分、排名~点击「查看详情」还可进入挑战记录详情页，查看更多挑战信息~\n◆ 以上就是本次战绩更新的全部内容！如果绳匠有其他功能、使用体验上的建议，可以在评论区或问卷中反馈，我们将持续迭代优化战绩工具的使用体验，感谢绳匠的支持！\n  \n—— 欢迎来到罗斯凯利法！——\n▼《绝区零》3.4版本「长日终尽」现已上线！\n限定S级全新虚狩、首位结使代理人「挽昼」&「知更鸟」现已加入调频。\n版本期间，登录即领联动限定S级代理人「知更鸟」及其养成材料，参与签到即可领取加密母带×10、菲林×1840、配饰：「帕姆」趴趴等奖励，参与活动还可免费领取邦布「帕姆」。\nbilibili安卓端下载地址：https://www.biligame.com/detail/?id=108434\nbilibiliPC端下载地址：https://www.biligame.com/de",
+      "url": "https://www.bilibili.com/opus/1277182401066303524",
+      "published_at": "2026-12-02T18:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/9e2b031a57ea68fe96904646d58c87a21636034895.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/9e2b031a57ea68fe96904646d58c87a21636034895.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/9e2b031a57ea68fe96904646d58c87a21636034895.jpg"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1277097360724328466",
+      "game_key": "zzz",
+      "game_name": "绝区零",
+      "title": "#绝区零# #长日终尽# 邦布们的说明书丨梦游布",
+      "summary": "#绝区零# #长日终尽# \n邦布们的说明书丨梦游布\n     \n「旧日的尘翳，终将被星火驱散——」\n「就这样，长夜退去，世界重新醒来。」 \n  \n—— 欢迎来到罗斯凯利法！——\n▼《绝区零》3.4版本「长日终尽」现已上线！\n限定S级全新虚狩、首位结使代理人「挽昼」&「知更鸟」现已加入调频。\n版本期间，登录即领联动限定S级代理人「知更鸟」及其养成材料，参与签到即可领取加密母带×10、菲林×1840、配饰：「帕姆」趴趴等奖励，参与活动还可免费领取邦布「帕姆」。\nbilibili安卓端下载地址：https://www.biligame.com/detail/?id=108434\nbilibiliPC端下载地址：https://www.biligame.com/detail/?id=111210",
+      "url": "https://www.bilibili.com/opus/1277097360724328466",
+      "published_at": "2026-12-02T12:30:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/cb7b949e41d98777b60d4154f338d4be1636034895.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/cb7b949e41d98777b60d4154f338d4be1636034895.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/cb7b949e41d98777b60d4154f338d4be1636034895.png"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1277091448723865651",
+      "game_key": "zzz",
+      "game_name": "绝区零",
+      "title": "#绝区零# #长日终尽# 购买挽昼时装「晴夜闲游」相关问题说明&处理方案",
+      "summary": "#绝区零# #长日终尽# \n购买挽昼时装「晴夜闲游」相关问题说明&处理方案 \n\n已知绳匠在通过代理人挽昼的「晴夜闲游」时装界面点击「获取」按钮时，未正确跳转至「星月漫步」限定礼盒购买界面的问题。\n   \n处理方案：\n1、在3.4版本期间，新增单独购买「晴夜闲游」时装时的二次提示；\n2、在2026/12/06 23:59前购买了「晴夜闲游」时装（2680菲林底片）的绳匠，若同时在3.5版本更新前购买了「星月漫步」特别补给（700菲林底片），我们将于3.5版本更新后通过邮件返还400菲林底片。\n   \n—— 欢迎来到罗斯凯利法！——\n▼《绝区零》3.4版本「长日终尽」现已上线！\n限定S级全新虚狩、首位结使代理人「挽昼」&「知更鸟」现已加入调频。\n版本期间，登录即领联动限定S级代理人「知更鸟」及其养成材料，参与签到即可领取加密母带×10、菲林×1840、配饰：「帕姆」趴趴等奖励，参与活动还可免费领取邦布「帕姆」。\nbilibili安卓端下载地址：https://www.biligame.com/detail/?id=108434\nbilibiliPC端下载地址：https://www.bil",
+      "url": "https://www.bilibili.com/opus/1277091448723865651",
+      "published_at": "2026-12-02T12:07:04+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/2a00a54ccc12e3637e3a074d7a875ad31636034895.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/2a00a54ccc12e3637e3a074d7a875ad31636034895.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/2a00a54ccc12e3637e3a074d7a875ad31636034895.png"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1277089629789487123",
+      "game_key": "zzz",
+      "game_name": "绝区零",
+      "title": "#绝区零# #长日终尽# #绝区零星穹铁道联动# 邦布们的说明书丨「帕姆」",
+      "summary": "#绝区零# #长日终尽# #绝区零星穹铁道联动#\n邦布们的说明书丨「帕姆」\n     \n「都让开！前方的以骸都听好了——」\n「今天这片区域，由『帕姆』承包清扫帕！」\n   \n—— 欢迎来到罗斯凯利法！——\n▼《绝区零》3.4版本「长日终尽」现已上线！\n限定S级全新虚狩、首位结使代理人「挽昼」&「知更鸟」现已加入调频。\n版本期间，登录即领联动限定S级代理人「知更鸟」及其养成材料，参与签到即可领取加密母带×10、菲林×1840、配饰：「帕姆」趴趴等奖励，参与活动还可免费领取邦布「帕姆」。\nbilibili安卓端下载地址：https://www.biligame.com/detail/?id=108434\nbilibiliPC端下载地址：https://www.biligame.com/detail/?id=111210",
+      "url": "https://www.bilibili.com/opus/1277089629789487123",
+      "published_at": "2026-12-02T12:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/cc2f7bcfdfe836be36ec17571f0c71b21636034895.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/cc2f7bcfdfe836be36ec17571f0c71b21636034895.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/cc2f7bcfdfe836be36ec17571f0c71b21636034895.jpg"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1277074167908270086",
+      "game_key": "zzz",
+      "game_name": "绝区零",
+      "title": "#绝区零# #长日终尽# 长日终尽丨3.4版本内容一览（上期）",
+      "summary": "#绝区零# #长日终尽# \n长日终尽丨3.4版本内容一览（上期）\n    \n绳匠们好，3.4版本现已开启！S级代理人[挽昼(燎源·锋御)]、[知更鸟(以太·防护)]与S级音擎[蜃炎梦火(锋御)]、[星韵流彩(防护)]加入限时频段~\n更有主线新章「长日终尽」、绝区零×崩坏·星穹铁道联动活动「戏梦不知归处」、福利活动「特别访客」、特惠活动「点映返礼」、签到活动「星途赴约」等精彩内容更新，一起来看看吧！\n      \n—— 欢迎来到罗斯凯利法！——\n▼《绝区零》3.4版本「长日终尽」现已上线！\n限定S级全新虚狩、首位结使代理人「挽昼」&「知更鸟」现已加入调频。\n版本期间，登录即领联动限定S级代理人「知更鸟」及其养成材料，参与签到即可领取加密母带×10、菲林×1840、配饰：「帕姆」趴趴等奖励，参与活动还可免费领取邦布「帕姆」。\nbilibili安卓端下载地址：https://www.biligame.com/detail/?id=108434\nbilibiliPC端下载地址：https://www.biligame.com/detail/?id=111210",
+      "url": "https://www.bilibili.com/opus/1277074167908270086",
+      "published_at": "2026-12-02T11:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/73d87fede2cd1b30b3ac57ca2b75d2e21636034895.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/73d87fede2cd1b30b3ac57ca2b75d2e21636034895.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/73d87fede2cd1b30b3ac57ca2b75d2e21636034895.jpg"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1277058706030198801",
+      "game_key": "zzz",
+      "game_name": "绝区零",
+      "title": "#绝区零#  #绝区零UP主激励计划# 亲爱的绳匠，《绝区零》3.4版本「长日终尽」B站UP主创作征集活动现已开启！参…",
+      "summary": "#绝区零#  #绝区零UP主激励计划# \n亲爱的绳匠，《绝区零》3.4版本「长日终尽」B站UP主创作征集活动现已开启！参与活动投稿和直播任务，即有机会赢取贝壳奖励、菲林等好礼，期待各位绳匠的踊跃参与~\n \n▼ 参与方式\n视频：选择#绝区零UP主激励计划#或其他本活动指定话题投稿相关稿件。\n直播：在手游【绝区零】分区开播对应游戏内容，达到指定天数及开播时长。\n \n▼ 活动时间\n2026年12月2日 10:00 - 2027年1月12日 23:59\n其他规则及更多详情见：https://www.bilibili.com/blackboard/era/f6IobYpSoC5skHYH.html\n更多创作激励计划相关信息，请持续关注社区平台。\n \n未来我们将更加关注社区创作者的成长，提供更丰富的创作激励，为热爱与分享保驾护航。",
+      "url": "https://www.bilibili.com/opus/1277058706030198801",
+      "published_at": "2026-12-02T10:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/7a5c2125bf5be198bc9e464712bb3ace1636034895.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/7a5c2125bf5be198bc9e464712bb3ace1636034895.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/7a5c2125bf5be198bc9e464712bb3ace1636034895.jpg"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1277012318213898260",
+      "game_key": "zzz",
+      "game_name": "绝区零",
+      "title": "3.4版本「长日终尽」更新公告",
+      "summary": "亲爱的绳匠：\n以下是3.4版本——「长日终尽」的更新与补偿内容。\n【更新开始时间】\n2026/12/02 06:00（UTC+8）\n预计5个小时完成。\n【补偿说明】\n• 停服更新补偿\n补偿内容：菲林*300\n补偿对象：2026/12/02 06:00（UTC+8）前绳网等级≥4级的绳匠。\n※领取时间截至3.4版本结束前，3.4版本结束时间为2027/01/13 06:00（UTC+8），该版本共持续42天，请绳匠注意。\n...",
+      "url": "https://www.bilibili.com/opus/1277012318213898260",
+      "published_at": "2026-12-02T07:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/73512a9d060413476ffc69351dc5c08b1636034895.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/73512a9d060413476ffc69351dc5c08b1636034895.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/73512a9d060413476ffc69351dc5c08b1636034895.jpg"
+        }
+      ],
+      "cover": null
+    },
     {
       "id": "1276795854011760648",
       "game_key": "zzz",
@@ -633,9 +759,9 @@
       "type": "dynamic",
       "images": [
         {
-          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/0da27a5b05a9f63c.jpg",
-          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/0da27a5b05a9f63c.jpg",
-          "local": "img/0da27a5b05a9f63c.jpg"
+          "url": "https://i0.hdslb.com/bfs/new_dyn/da379afcf2916277c8fb5317647238311636034895.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/da379afcf2916277c8fb5317647238311636034895.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/da379afcf2916277c8fb5317647238311636034895.jpg"
         }
       ],
       "cover": null
@@ -1076,47 +1202,6 @@
           "url": "https://i0.hdslb.com/bfs/new_dyn/c9b1ba5083206ae3f51a9276020c11ac433587902.jpg",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/c9b1ba5083206ae3f51a9276020c11ac433587902.jpg",
           "local": "https://i0.hdslb.com/bfs/new_dyn/c9b1ba5083206ae3f51a9276020c11ac433587902.jpg"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1265957074582372355",
-      "game_key": "zzz",
-      "game_name": "绝区零",
-      "title": "#绝区零# #重返天空的旅程# 「先遣赏金-区域巡防」活动说明",
-      "summary": "#绝区零# #重返天空的旅程# \n「先遣赏金-区域巡防」活动说明\n \n【活动时间】\n2026/11/04 04:00~2026/11/09 03:59\n \n【参与条件】\n绳网等级≥21级并完成绳网声望晋升任务「绳之道I」，且解锁「区域巡防」后即可参与。\n \n【活动说明】\n• 「先遣赏金-区域巡防」活动期间，绳匠进入「区域巡防」，挑战并通过任意关卡即可获得双倍奖励！\n• 活动期间，每日可增益2场挑战，增益效果将在每日04:00重置。\n \n—— 欢迎来到罗斯凯利法！——\n▼《绝区零》3.3版本「重返天空的旅程」现已上线！\n限定S级代理人「菲欧妮」&「维琳娜」现已加入调频&复刻。\n版本期间，参与活动可免费领取妄想天使时装！\nbilibili安卓端下载地址：https://www.biligame.com/detail/?id=108434\nbilibiliPC端下载地址：https://www.biligame.com/detail/?id=111210",
-      "url": "https://www.bilibili.com/opus/1265957074582372355",
-      "published_at": "2026-11-02T12:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/17bed22ee65f093827ac79aafe3438e91636034895.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/17bed22ee65f093827ac79aafe3438e91636034895.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/17bed22ee65f093827ac79aafe3438e91636034895.jpg"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1265585989380734984",
-      "game_key": "zzz",
-      "game_name": "绝区零",
-      "title": "#绝区零# #重返天空的旅程# #绝区零赛维里安# 《绝区零》2026年11月月历壁纸",
-      "summary": "#绝区零# #重返天空的旅程# #绝区零赛维里安#\n《绝区零》2026年11月月历壁纸\n \n「店长，最近有什么时兴的礼物吗？」\n「今晚是例行的家庭活动...有人刚刚又打电话来催我了。」\n \n亲爱的绳匠，欢迎前往评论区下载&使用11月月历壁纸~\n \n—— 欢迎来到罗斯凯利法！——\n▼《绝区零》3.3版本「重返天空的旅程」现已上线！\n限定S级代理人「菲欧妮」&「维琳娜」现已加入调频&复刻。\n版本期间，参与活动可免费领取妄想天使时装！\nbilibili安卓端下载地址：https://www.biligame.com/detail/?id=108434\nbilibiliPC端下载地址：https://www.biligame.com/detail/?id=111210",
-      "url": "https://www.bilibili.com/opus/1265585989380734984",
-      "published_at": "2026-11-01T12:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/ab5c89b354b6bb774d5022e1f3e4ac4b1636034895.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/ab5c89b354b6bb774d5022e1f3e4ac4b1636034895.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/ab5c89b354b6bb774d5022e1f3e4ac4b1636034895.png"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/59d4bd13f13d264222ae1b7dd9bacebe1636034895.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/59d4bd13f13d264222ae1b7dd9bacebe1636034895.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/59d4bd13f13d264222ae1b7dd9bacebe1636034895.png"
         }
       ],
       "cover": null

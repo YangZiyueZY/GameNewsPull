@@ -1,8 +1,8 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-02T22:59:26+08:00",
-  "generated_at_utc": "2026-12-02T14:59:26.000Z",
+  "generated_at": "2026-12-03T07:07:00+08:00",
+  "generated_at_utc": "2026-12-02T23:07:00.000Z",
   "count": 1,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
@@ -33,37 +33,37 @@
     },
     "events": [
       {
+        "id": "official:1276347459444932609",
+        "title": "◆「限界挑战」小贴士◆",
+        "category": "event",
+        "status": "进行中",
+        "start_at": "2026-12-01T00:00:00+08:00",
+        "end_at": "2026-12-31T23:59:00+08:00",
+        "days_remaining": 29,
+        "note": "官方动态自动识别",
+        "url": "https://www.bilibili.com/opus/1276347459444932609",
+        "source": "official"
+      },
+      {
         "id": "official:1276362921292595235",
         "title": "◆【世界巡游】小贴士◆",
         "category": "event",
         "status": "进行中",
         "start_at": "2026-12-01T00:00:00+08:00",
         "end_at": "2027-01-31T23:59:00+08:00",
-        "days_remaining": 61,
+        "days_remaining": 60,
         "note": "官方动态自动识别",
         "url": "https://www.bilibili.com/opus/1276362921292595235",
-        "source": "official"
-      },
-      {
-        "id": "official:1265245827995009031",
-        "title": "◆「限界挑战」小贴士◆",
-        "category": "event",
-        "status": "已结束",
-        "start_at": "2026-11-01T00:00:00+08:00",
-        "end_at": "2026-11-30T23:59:00+08:00",
-        "days_remaining": null,
-        "note": "官方动态自动识别",
-        "url": "https://www.bilibili.com/opus/1265245827995009031",
         "source": "official"
       }
     ],
     "birthdays": [],
     "current_version": "版本资讯更新中",
     "current_content": [
-      "「真理学院的转校生」活动前瞻",
-      "#碧蓝航线# #碧蓝玩家团激励计划# 第61期激励计划获奖名单揭晓~",
+      "#碧蓝航线# ◆限时重返上架注意◆",
+      "「自选轻量复刻」即将开启！12月3日10:00港区改建",
       "#碧蓝航线# ◆活动时间注意◆",
-      "各位亲爱的指挥官："
+      "#碧蓝航线# #AZURLANE人气投票2025# >>AZUR LANE人气投票2025<<"
     ],
     "current_version_days": 0,
     "current_version_started_at": null,
@@ -71,7 +71,7 @@
     "next_version_at": null,
     "next_version_kind": null,
     "next_content": [],
-    "days_to_next_version": 8,
+    "days_to_next_version": 7,
     "preview_status": "已发布",
     "preview_title": "《碧蓝航线》「真理学院的转校生」活动前瞻",
     "preview_start_at": "2026-11-23T16:00:48+08:00",
@@ -93,7 +93,7 @@
         "start_at": "2026-11-24T23:00:00+08:00",
         "end_at": "2026-12-10T14:59:00+08:00",
         "status": "进行中",
-        "days_remaining": 8,
+        "days_remaining": 7,
         "confidence": "high",
         "sources": [
           {
@@ -114,49 +114,49 @@
     ],
     "sources": [
       {
-        "title": "《碧蓝航线》「真理学院的转校生」活动前瞻",
-        "url": "https://www.bilibili.com/video/BV14QynzPEUj",
+        "title": "#碧蓝航线# ◆限时重返上架注意◆",
+        "url": "https://www.bilibili.com/opus/1277190132047282216",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-02T22:59:26+08:00"
+        "checked_at": "2026-12-03T07:07:00+08:00"
       },
       {
-        "title": "#碧蓝航线# #碧蓝玩家团激励计划# 第61期激励计划获奖名单揭晓~",
-        "url": "https://www.bilibili.com/opus/1274940428149325825",
+        "title": "「自选轻量复刻」即将开启！12月3日10:00港区改建",
+        "url": "https://www.bilibili.com/opus/1277182424706449444",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-02T22:59:26+08:00"
+        "checked_at": "2026-12-03T07:07:00+08:00"
       },
       {
         "title": "#碧蓝航线# ◆活动时间注意◆",
-        "url": "https://www.bilibili.com/opus/1274584804875042840",
+        "url": "https://www.bilibili.com/opus/1277166939178795010",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-02T22:59:26+08:00"
+        "checked_at": "2026-12-03T07:07:00+08:00"
       },
       {
-        "title": "#碧蓝航线#互动抽奖",
-        "url": "https://www.bilibili.com/opus/1274553904733880358",
+        "title": "#碧蓝航线# #AZURLANE人气投票2025# >>AZUR LANE人气投票2025<<",
+        "url": "https://www.bilibili.com/opus/1277151477288140836",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-02T22:59:26+08:00"
+        "checked_at": "2026-12-03T07:07:00+08:00"
       },
       {
         "title": "各位亲爱的指挥官：",
-        "url": "https://www.bilibili.com/opus/1274266627254255616",
+        "url": "https://www.bilibili.com/opus/1276816003847684099",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-02T22:59:26+08:00"
+        "checked_at": "2026-12-03T07:07:00+08:00"
       },
       {
-        "title": "#碧蓝航线# #碧蓝玩家团激励计划# ★碧蓝玩家团激励计划第62期★ 现已开启！",
-        "url": "https://www.bilibili.com/opus/1274190546193088517",
+        "title": "各位亲爱的指挥官：",
+        "url": "https://www.bilibili.com/opus/1276534290508677120",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-02T22:59:26+08:00"
+        "checked_at": "2026-12-03T07:07:00+08:00"
       }
     ],
-    "facts_checked_at": "2026-12-02T22:59:26+08:00",
+    "facts_checked_at": "2026-12-03T07:07:00+08:00",
     "pact_banners": [],
     "next_node_at": "2026-12-10T14:59:00+08:00",
     "next_node_label": "本期卡池结束（Event Construction Pool）",
