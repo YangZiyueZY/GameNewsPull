@@ -1,8 +1,8 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-02T01:52:26+08:00",
-  "generated_at_utc": "2026-12-01T17:52:26.000Z",
+  "generated_at": "2026-12-02T22:59:26+08:00",
+  "generated_at_utc": "2026-12-02T14:59:26.000Z",
   "count": 48,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
@@ -633,9 +633,9 @@
       "type": "dynamic",
       "images": [
         {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/da379afcf2916277c8fb5317647238311636034895.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/da379afcf2916277c8fb5317647238311636034895.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/da379afcf2916277c8fb5317647238311636034895.jpg"
+          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/0da27a5b05a9f63c.jpg",
+          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/0da27a5b05a9f63c.jpg",
+          "local": "img/0da27a5b05a9f63c.jpg"
         }
       ],
       "cover": null

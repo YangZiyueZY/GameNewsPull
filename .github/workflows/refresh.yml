@@ -1,7 +1,18 @@
 name: 刷新二游资讯
 
 # 每天北京时间 09:30 抓取一次，产出 data/ 与 docs/ 并提交回 main；Pages 直接托管 docs/。
-# 时区口径：代码侧时间戳由 src/utils/datetime.ts 统一 +08:00；这里让 shell 的 date 也走东八区。
+#
+# ⚠️ 时区（2026-12 排查结论，务必先读完再改 cron）：
+# · GitHub 的 on.schedule.cron 是 POSIX cron，**默认按 UTC 解析**，不是北京时间——
+#   https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule
+#   「By default, scheduled workflows run in UTC.」（新版可另加 timezone: <IANA> 字段，见 README）。
+# · 下面 env.TZ 只影响**步骤里的 shell / node**（date、日志、commit message），对调度毫无作用。
+# · 换算：北京时间 = UTC + 8h，且东八区无夏令时。
+#       北京 09:30 → UTC 01:30 → '30 1 * * *'   ✅ 当前值
+#       北京 09:30 误写成 UTC 值 '30 9 * * *' → 实际 17:30 北京 ❌（历史事故：触发时间整体偏 8 小时）
+# · 因此：**改 cron 前先把北京时间减 8 小时**，别再往这里写 09:30。
+# · 官方还说明 schedule 会被「整点高负载」推迟、公开仓库 60 天无活动会自动停用，
+#   所以本工作流额外加了「时钟自检」步骤，把 GitHub 实际注册的 cron 和真实触发时刻打进日志与 health.trigger。
 env:
   TZ: Asia/Shanghai
   # fork 后无需改代码：站点与 CDN 地址自动取当前仓库
@@ -10,7 +21,7 @@ env:
 
 on:
   schedule:
-    # cron 用 UTC：每天 UTC 01:30 = 北京时间 09:30（不要按北京时间改这个值）
+    # UTC 01:30 = 北京时间 09:30。改这里 = 先算 UTC（北京时间 - 8h），不要直接写本地时间。
     - cron: '30 1 * * *'
   workflow_dispatch:      # 支持手动触发（首次部署 / 补数据）
     inputs:
@@ -33,6 +44,27 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      # 触发自检：把「GitHub 实际注册的 cron」和真实触发时刻打进日志 + Job Summary。
+      # 排查「明明写的是 09:30，怎么 17:00 才跑」时先看这里——github.event.schedule 就是 GitHub 认的那条 cron。
+      - name: 触发自检（实际注册的 cron / UTC 与北京时间）
+        env:
+          SCHEDULE: ${{ github.event.schedule }}
+        run: |
+          echo "event    : ${GITHUB_EVENT_NAME}"
+          echo "cron     : ${SCHEDULE:-（非 schedule 触发）}"
+          echo "UTC      : $(date -u '+%Y-%m-%d %H:%M:%S %Z')"
+          echo "Beijing  : $(date '+%Y-%m-%d %H:%M:%S %Z')"
+          {
+            echo "### 触发自检"
+            echo ""
+            echo "| 项 | 值 |"
+            echo "| --- | --- |"
+            echo "| 触发方式 | \`${GITHUB_EVENT_NAME}\` |"
+            echo "| GitHub 实际注册的 cron | \`${SCHEDULE:-—}\` |"
+            echo "| UTC 时刻 | $(date -u '+%Y-%m-%d %H:%M:%S') |"
+            echo "| 北京时间 | $(date '+%Y-%m-%d %H:%M:%S') |"
+          } >> "$GITHUB_STEP_SUMMARY"
+
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
@@ -49,6 +81,9 @@ jobs:
         env:
           BILIBILI_COOKIE: ${{ secrets.BILIBILI_COOKIE }}
           CI: 'true'
+          # 调度审计：写进 data/health.json 的 trigger 字段，每次运行都留下「实际 cron + 真实触发时刻 + 与排期的偏移」
+          TRIGGER_EVENT: ${{ github.event_name }}
+          TRIGGER_SCHEDULE: ${{ github.event.schedule }}
         run: npm run crawl:once
 
       # `npm run build` = sync:public（把已提交的 docs/img、docs/api 递归同步到 public/）
@@ -60,7 +95,7 @@ jobs:
       - name: 产出摘要（便于排查）
         run: |
           node -e "const d=require('./docs/feed.json');console.log('generated_at',d.generated_at);console.log('games',d.data.games.length,'news',d.news.length);"
-          node -e "const h=require('./data/health.json');console.log('health',h.status,h.checked_at);console.log('banner sources',JSON.stringify(h.banner_sources||[]));console.log('next node missing',JSON.stringify(h.next_node_missing||[]));console.log('banner warnings',JSON.stringify(h.banner_warnings||[]));"
+          node -e "const h=require('./data/health.json');console.log('health',h.status,h.checked_at);console.log('trigger',JSON.stringify(h.trigger||null));console.log('banner sources',JSON.stringify(h.banner_sources||[]));console.log('next node missing',JSON.stringify(h.next_node_missing||[]));console.log('banner warnings',JSON.stringify(h.banner_warnings||[]));"
           node -e "const d=require('./docs/feed.json');for(const g of d.data.games){console.log('  '+(g.key||'').padEnd(15)+' 下个节点: '+(g.next_node_label||g.next_version||'-')+' @ '+(g.next_node_at||'-')+' | 距离 '+(g.days_to_next_version==null?'-':g.days_to_next_version+' 天'))}"
 
       - name: 上传健康报告

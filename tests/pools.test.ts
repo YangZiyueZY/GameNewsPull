@@ -490,6 +490,26 @@ test('合并规则④：无时间的角色候选（绝区零 B 站）并入同�
   assert.deepEqual(pool.sources.map((s) => s.id).sort(), ['akasha', 'bili-dynamics']);
 });
 
+test('社区源字典缺档：整池不再消失，改为保留 + 强制 low（回归：新角色上线当天卡池不刷新）', () => {
+  // 绝区零 3.4 新代理人「挽昼 / 知更鸟」上线当天，Akasha 已经出数但本地字典还没收录。
+  // 旧逻辑直接判 invalid 并清空 characters → visiblePools 以「无 UP 角色」丢弃整张卡 →
+  // 页面整天停在 3.3，健康报告里只有一行容易漏看的 warning。
+  // 用两个确定不在 data/char-names.json 里的名字，模拟「新角色上线当天」
+  const novel = candidate({ game_key: 'zzz', pool_name: '代理人调频', characters: ['缄默', '白霜'], start_at: '2026-12-02T11:00:00+08:00', end_at: '2027-01-12T14:59:00+08:00', source: { id: 'akasha', tier: 'L2' } });
+  const { pools, warnings } = resolvePools([novel], { now: Date.parse('2026-12-02T22:00:00+08:00'), roster: BOOK });
+  assert.equal(pools.length, 1);
+  assert.deepEqual(pools[0].characters, ['缄默', '白霜'], '名字要保留，不能整池消失');
+  assert.equal(pools[0].confidence, 'low', '字典没收录时不许给 high');
+  assert.equal(visiblePools(pools, warnings, 'zzz').length, 1, '应能出现在页面上');
+  assert.ok(warnings.some((w) => /字典未收录（社区源/.test(w)), '仍要暴露字典缺口，便于人工补录');
+
+  // 噪声串依旧不许当角色：清洗后为空时整池照常丢弃
+  const noise = candidate({ game_key: 'zzz', pool_name: '代理人调频', characters: ['全部可能出现'], start_at: '2026-12-02T11:00:00+08:00', end_at: '2027-01-12T14:59:00+08:00', source: { id: 'akasha', tier: 'L2' } });
+  const noiseRes = resolvePools([noise], { now: Date.parse('2026-12-02T22:00:00+08:00'), roster: BOOK });
+  assert.equal(noiseRes.pools[0].characters.length, 0);
+  assert.equal(visiblePools(noiseRes.pools, noiseRes.warnings, 'zzz').length, 0);
+});
+
 test('mergeCharBook：自动扩写只补空字段，不覆盖人工维护的 cn', () => {
   const base = { games: { yh: [{ cn: '真红', en: null, jp: null }] } };
   const { book, added, updated } = mergeCharBook(base, [

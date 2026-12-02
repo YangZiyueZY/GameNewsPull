@@ -138,6 +138,8 @@ interface Prepared {
   candidate: PoolCandidate;
   /** 该游戏字典覆盖不足，角色名未经名单校验（置信度需降级） */
   rosterWeak: boolean;
+  /** 字典没收录、但按结构清洗后保留下来的角色名（社区源兜底，置信度必须压到 low） */
+  rosterUnverified: boolean;
   tier: SourceTier;
   poolType: PoolType;
   poolName: string | null;
@@ -173,6 +175,7 @@ function prepareCandidate(candidate: PoolCandidate, index: RosterIndex | null, w
   // ① 角色：武器池不列角色（契约 §3）；其余候选必须过字典 + 噪声守卫
   let characters: string[] = [];
   let rosterWeak = false;
+  let rosterUnverified = false;
   if (poolType === 'weapon') {
     characters = [];
   } else {
@@ -196,7 +199,19 @@ function prepareCandidate(candidate: PoolCandidate, index: RosterIndex | null, w
           warnings.push('[' + gameKey + '] 「' + label + '」字典未收录（官方源，已保留）: ' + extra.join('、'));
         }
       } else {
-        warnings.push('[' + gameKey + '] 「' + label + '」角色名未通过校验已丢弃: ' + invalid.join('、'));
+        // 社区源（L2/L3）整池丢角色＝整张卡消失，代价比「名字没进字典」大得多：
+        // 新角色上线当天（绝区零 3.4「挽昼 / 知更鸟」、方舟常驻轮换的新干员）会连续「不刷新」，
+        // 而健康报告里只有一行 warning，很难被发现。这里改为「结构清洗后保留 + 强制 low 置信 + 告警」，
+        // 页面能看到当期池，字典缺口也仍然照常暴露、可人工补录（data/char-names.json）。
+        const extra = sanitizeCharacterNames(invalid, null, null, gameKey).valid
+          .filter((name) => !valid.some((v) => v.toLowerCase() === name.toLowerCase()));
+        if (extra.length) {
+          valid.push(...extra);
+          rosterUnverified = true;
+          warnings.push('[' + gameKey + '] 「' + label + '」字典未收录（社区源，已保留并降级为 low）: ' + invalid.join('、'));
+        } else {
+          warnings.push('[' + gameKey + '] 「' + label + '」角色名未通过校验已丢弃: ' + invalid.join('、'));
+        }
       }
     }
     if (weak && (candidate.characters ?? []).length) {
@@ -233,7 +248,7 @@ function prepareCandidate(candidate: PoolCandidate, index: RosterIndex | null, w
     }
   }
 
-  return { candidate, rosterWeak, tier, poolType, poolName, characters, startMs, endMs, skeleton: tier === 'L4' || poolName === null };
+  return { candidate, rosterWeak, rosterUnverified, tier, poolType, poolName, characters, startMs, endMs, skeleton: tier === 'L4' || poolName === null };
 }
 
 /** 角色名归一化（合并判断用）：忽略空白与全角/半角分隔符 */
@@ -515,6 +530,8 @@ function buildPool(group: PoolGroup, now: number, warnings: string[]): ResolvedP
   if (!characters.length) confidence = 'low';
   // 角色名未经名单校验（字典覆盖不足）时不可能是 high
   if (members.some((m) => m.rosterWeak)) confidence = 'low';
+  // 社区源兜底保留下来的（字典未收录）角色名同样不可能是 high
+  if (members.some((m) => m.rosterUnverified)) confidence = 'low';
   if (conflict && !hasOfficial) confidence = 'low';
 
   const status = computeStatus(now, startMs, endMs);

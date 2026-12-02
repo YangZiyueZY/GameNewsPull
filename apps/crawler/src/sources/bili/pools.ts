@@ -621,12 +621,24 @@ export function parseYhText(text: string, meta: ParseMeta): PoolCandidate[] {
 }
 
 // ————————————————————————— 绝区零：代理人调频 —————————————————————————
-// B 站官号没有「带时间的调频公告」（时间都在图里），但每条版本动态都带一句
-// 「限定S级代理人「A」&「B」现已加入调频&复刻」，版本内容一览里还会写「…加入限时频段」。
-// 因此这里只产出「角色 + 池类型」，时间留空，由 resolver 的「无时间候选按角色交集并入」规则
-// 合并到 Akasha 日历里同时段的同类型池，从而把置信度从 low 抬到 high。
+// 两种官方写法都要认（3.4 版本换了句式，旧代码只认前一种，导致新版本卡池整天不刷新）：
+// A) 版本上线通告尾部「限定S级代理人「A」&「B」现已加入调频&复刻」，以及版本内容一览的
+//    「S级代理人[A(冰·异常)]、[B(以太·支援)]…加入限时频段」——只给角色，不给时间。
+// B) 3.4 版本起的「限时频段」整段公告：一条动态写清全版本代理人 + 结束时刻，
+//    「本期代理人与音擎调频活动时间为：3.4版本更新后 ~ 2027/01/12 14:59」。
+// A 由 resolver 的「无时间候选按角色交集并入」规则补时间；B 自带结束时刻，Akasha 缺档时也能独立成立。
 const ZZZ_FOOTER_RE = /限定S级代理人「([^」]{1,20})」\s*&\s*「([^」]{1,20})」现已加入调频/g;
 const ZZZ_FREQ_RE = /S级代理人\[([^\]()]{1,20})(?:\([^)]*\))?\]、?\[([^\]()]{1,20})(?:\([^)]*\))?\][^。\n]{0,20}加入限时频段/g;
+
+/**
+ * 「限时频段」公告的代理人名单：只认「限定S级代理人[A(属性)]、[B(属性)]…的调频获取概率」这一句。
+ * 后面的「调频获取概率」是必需锚点——否则「特别访客」这类活动公告里的
+ * 「登录即可获取限定S级代理人[知更鸟]」会被误当成调频卡池，把 UP 名单裁成一个人。
+ */
+const ZZZ_TIER_AGENTS_RE = /限定S级代理人\s*((?:[\[［][^\]］\n]{1,30}[\]］]\s*[、,，和与]?\s*)+)[^。\n]{0,12}调频获取概率/g;
+/** 「本期代理人与音擎调频活动时间为：…」——3.4 版本起的公告自带绝对结束时刻 */
+const ZZZ_TIER_TIME_RE = /(?:本期)?代理人与音擎调频活动时间为[：:]?\s*([^\n]{1,80})/;
+const ZZZ_ABS_DATE_RE = /(\d{4})\s*[\/\-年]\s*(\d{1,2})\s*[\/\-月]\s*(\d{1,2})\s*日?\s*(\d{1,2})\s*[:：]\s*(\d{2})/;
 
 export function parseZzzText(text: string, meta: ParseMeta): PoolCandidate[] {
   const chars: string[] = [];
@@ -636,10 +648,35 @@ export function parseZzzText(text: string, meta: ParseMeta): PoolCandidate[] {
   };
   for (const m of text.matchAll(ZZZ_FOOTER_RE)) { pushChar(m[1]); pushChar(m[2]); }
   for (const m of text.matchAll(ZZZ_FREQ_RE)) { pushChar(m[1]); pushChar(m[2]); }
+  // 3.4 版本起的「限时频段」公告：限定S级代理人[挽昼(燎源·锋御)]、[知更鸟(以太·防护)]…
+  for (const m of text.matchAll(ZZZ_TIER_AGENTS_RE)) {
+    for (const n of m[1].matchAll(/[\[［]([^\]］\n]{1,30})[\]］]/g)) pushChar(n[1]);
+  }
   if (!chars.length) return [];
 
+  // 时间：只有「限时频段」公告给了绝对结束时刻；起点写的是「版本更新后」→ 保持 null（契约 q3：缺锚点不猜）
+  let startAbs: string | null = null;
+  let endAbs: string | null = null;
+  let timeRaw = '';
+  const timeLine = text.match(ZZZ_TIER_TIME_RE);
+  if (timeLine) {
+    const pair = splitRange(timeLine[1].trim());
+    if (pair) {
+      timeRaw = timeLine[1].replace(/[，,。].*$/, '').trim();
+      if (!RELATIVE_START_RE.test(pair.left)) {
+        const s = pair.left.match(ZZZ_ABS_DATE_RE);
+        if (s) startAbs = cstFromParts(+s[1], +s[2], +s[3], +s[4], +s[5]);
+      }
+      const e = pair.right.match(ZZZ_ABS_DATE_RE);
+      if (e) endAbs = cstFromParts(+e[1], +e[2], +e[3], +e[4], +e[5]);
+    }
+  }
+
   const isRerun = /现已加入调频&复刻|复刻/.test(text);
-  const noteParts = ['B 站版本动态只给角色名，时间由 Akasha 日历同池补齐'];
+  const noteParts: string[] = [];
+  if (timeRaw) noteParts.push('调频时间原文 ' + timeRaw);
+  else noteParts.push('B 站版本动态只给角色名，时间由 Akasha 日历同池补齐');
+  if (timeRaw && startAbs === null) noteParts.push('起点为「版本更新后」等相对表述，start_at=null');
   if (isRerun) noteParts.push('含复刻');
 
   return [{
@@ -647,8 +684,8 @@ export function parseZzzText(text: string, meta: ParseMeta): PoolCandidate[] {
     pool_name: '代理人调频',
     pool_type: 'limited_character' as PoolType,
     characters: chars.slice(0, UP_LIMIT_HINT),
-    start_at: null,
-    end_at: null,
+    start_at: startAbs,
+    end_at: endAbs,
     version: (text.match(/(\d+\.\d+)\s*版本/) ?? [])[1] ?? null,
     period: null,
     evidence: text.slice(0, 200),

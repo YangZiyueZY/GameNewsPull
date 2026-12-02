@@ -15,6 +15,8 @@ import { runBannerPipeline } from './pipeline/banners.ts';
 import { SOURCE_ADAPTERS } from './sources/registry.ts';
 import type { SourceContext } from './pools/types.ts';
 import { nowCstIso } from './utils/datetime.ts';
+import { auditTrigger, describeTrigger, TRIGGER_DRIFT_WARN_MINUTES } from './utils/clock.ts';
+import type { TriggerAudit } from './utils/clock.ts';
 import { GAMES } from '../config/games.ts';
 import type { GameConfig } from '../config/games.ts';
 
@@ -23,6 +25,10 @@ const DATA_DIR = path.resolve(process.env.DATA_DIR || './data');
 const WEB_PUBLIC = path.resolve('apps/web/public');
 const BUILD_ROOT = path.resolve('docs');
 const RUN_ONCE = process.argv.includes('--once');
+/** 进程启动时刻：调度审计用它算「比排期晚了多少」，不受运行中时间流逝影响 */
+const RUN_STARTED_MS = Date.now();
+/** 本次运行的调度审计（CI 由 refresh.yml 传入 TRIGGER_EVENT / TRIGGER_SCHEDULE；本地跑为 null） */
+const TRIGGER_AUDIT = auditTrigger(process.env as Record<string, string | undefined>, RUN_STARTED_MS);
 
 // 增量翻页参数：从 page 0 开始，命中「整页已入库」/ 超过页数 / 超出时间窗即停。
 // 不再使用持久化 offset 游标（offset:<mid>:<page>），避免跨运行复用陈旧游标导致漏抓。
@@ -79,6 +85,8 @@ interface HealthReport {
   banner_dict?: { added: number; updated: number } | null;
   /** 仍缺少「下个节点」的 live 游戏（版本未公布且卡池排期也没推导出来） */
   next_node_missing?: string[];
+  /** 调度审计：GitHub 实际注册的 cron + 真实触发时刻 + 与排期的偏移（发现时区写错/调度推迟） */
+  trigger?: TriggerAudit | null;
 }
 
 function parseFailRate(stats: CrawlStats): number {
@@ -464,6 +472,7 @@ async function runOnce() {
     banner_sources: bannerSources.length ? bannerSources : undefined,
     banner_dict: bannerDict,
     next_node_missing: nextNodeMissing.length ? nextNodeMissing : undefined,
+    trigger: TRIGGER_AUDIT,
   });
   if (failedGames.length) {
     console.warn(`[crawler] WARN 部分游戏抓取失败（${failedGames.join('、')}），已用其余游戏数据输出，health.json 记为 degraded`);
@@ -481,6 +490,12 @@ async function runOnce() {
 }
 
 async function main() {
+  log(describeTrigger(TRIGGER_AUDIT));
+  // GitHub cron 只按 UTC 解析；真跑起来却比排期晚几小时，基本就是「把北京时间写进 cron」
+  if (TRIGGER_AUDIT?.offset_minutes != null && Math.abs(TRIGGER_AUDIT.offset_minutes) > TRIGGER_DRIFT_WARN_MINUTES) {
+    console.warn('[crawler] WARN 本次触发比 cron 排期晚 ' + TRIGGER_AUDIT.offset_minutes +
+      ' 分钟：cron=' + (TRIGGER_AUDIT.schedule ?? '?') + '（GitHub 按 UTC 解析；北京时间要减 8 小时再写）');
+  }
   log('初始化：核验官方账号...');
   for (const game of BILI_GAMES) {
     try {

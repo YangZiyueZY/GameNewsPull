@@ -372,6 +372,36 @@ test('bili/pools：store.json 缺失时返回 [] 并打日志', async () => {
   assert.ok(logs.some((l) => l.indexOf('bili-dynamics') >= 0));
 });
 
+test('bili/pools：绝区零 3.4 起「限时频段」公告 → 角色 + 绝对结束时刻（回归：卡池整天不刷新）', () => {
+  // 真实公告正文（B 站 opus 1276350036406435861，2026-11-30 12:10）。
+  // 旧解析器只认「「A」&「B」现已加入调频」，这句新句式匹配不上 → 0 候选 → 当期池靠 Akasha 单源，
+  // 而 Akasha 给的新代理人不在字典里 → 整池被丢 → 页面停在上一期。
+  const text = [
+    '#绝区零# #长日终尽# #绝区零挽昼# #绝区零知更鸟#',
+    '3.4版本限时频段',
+    ' ',
+    '亲爱的绳匠：',
+    '本期代理人与音擎调频活动时间为：3.4版本更新后 ~ 2027/01/12 14:59，包含如下内容：',
+    '活动期间，限定S级代理人[挽昼(燎源·锋御)]、[知更鸟(以太·防护)]的调频获取概率将大幅提升！',
+    ' ',
+    '活动期间，限定S级音擎[蜃炎梦火(锋御))]、[星韵流彩(防护)]的调频获取概率将大幅提升！',
+  ].join('\n');
+  const pools = parseZzzText(text, { id: 'tier', gameKey: 'zzz', publishedAt: '2026-11-30T04:10:00.000Z' });
+  assert.equal(pools.length, 1);
+  assert.equal(pools[0].pool_name, '代理人调频');
+  // 属性括号要剥掉；音擎（武器）名不能混进代理人名单
+  assert.deepEqual(pools[0].characters, ['挽昼', '知更鸟']);
+  // 起点是「版本更新后」→ 不猜，保持 null，交给 Akasha 补
+  assert.equal(pools[0].start_at, null);
+  assert.equal(pools[0].end_at, '2027-01-12T14:59:00+08:00');
+  assert.equal(pools[0].version, '3.4');
+  assert.match(String(pools[0].note), /版本更新后/);
+
+  // 「特别访客」这类白送角色的活动公告不是调频卡池：不能因为出现「限定S级代理人[知更鸟]」就产出候选
+  const freebie = '「特别访客」活动期间，登录即可获取限定S级代理人[知更鸟]，并同时获取可提升代理人至40级的养成补给！';
+  assert.deepEqual(parseZzzText(freebie, { id: 'f', gameKey: 'zzz', publishedAt: '2026-12-01T08:00:00.000Z' }), []);
+});
+
 test('bili/pools：绝区零版本动态只给角色 → 产出无时间池，交 resolver 与日历合并', () => {
   const text = [
     '#绝区零# #重返天空的旅程# | 调频统计工具介绍',

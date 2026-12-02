@@ -1,8 +1,8 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-02T01:52:26+08:00",
-  "generated_at_utc": "2026-12-01T17:52:26.000Z",
+  "generated_at": "2026-12-02T22:59:26+08:00",
+  "generated_at_utc": "2026-12-02T14:59:26.000Z",
   "count": 1,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
@@ -33,18 +33,6 @@
     },
     "events": [
       {
-        "id": "curated:zzz-34-reservation",
-        "title": "3.4 版本「决战于黎明之前」预约 & 签到活动",
-        "category": "event",
-        "status": "进行中",
-        "start_at": "2026-11-20T00:00:00+08:00",
-        "end_at": "2026-12-02T05:59:00+08:00",
-        "days_remaining": 1,
-        "note": "网页预约与游戏内签到活动进行中",
-        "url": "https://www.bilibili.com/opus/1272751066454163522",
-        "source": "curated"
-      },
-      {
         "id": "curated:zzz-34-version",
         "title": "3.4 版本「长日终尽」上线",
         "category": "event",
@@ -54,6 +42,18 @@
         "days_remaining": null,
         "note": "官方公告：3.4 版本将于 12 月 2 日上线",
         "url": "https://www.bilibili.com/opus/1273749863225360393",
+        "source": "curated"
+      },
+      {
+        "id": "curated:zzz-34-reservation",
+        "title": "3.4 版本「决战于黎明之前」预约 & 签到活动",
+        "category": "event",
+        "status": "已结束",
+        "start_at": "2026-11-20T00:00:00+08:00",
+        "end_at": "2026-12-02T05:59:00+08:00",
+        "days_remaining": null,
+        "note": "网页预约与游戏内签到活动进行中",
+        "url": "https://www.bilibili.com/opus/1272751066454163522",
         "source": "curated"
       },
       {
@@ -70,20 +70,20 @@
       }
     ],
     "birthdays": [],
-    "current_version": "3.3版本「重返天空的旅程」",
+    "current_version": "3.4版本「长日终尽」",
     "current_content": [
-      "#绝区零# #长日终尽# #绝区零薇薇安# #绝区零橘福福# 「薇薇安」、「橘福福」潜能激发机制介绍",
-      "#绝区零# #长日终尽# 「潜能预演·惊雷飞羽」活动说明",
-      "#绝区零# #长日终尽# 「卓越搭档」上新说明",
-      "#绝区零# #长日终尽# 3.4版本「丽都城募」说明"
+      "第三季纪念回顾 | 新世界前夜",
+      "3.4版本PV | 长日终尽",
+      "#绝区零# #重返天空的旅程# 「数据悬赏-实战模拟」活动说明",
+      "#绝区零# #长日终尽# #绝区零挽昼# 🎁决战于黎明之前丨薪火之影挑战现已开启"
     ],
-    "current_version_days": 42,
-    "current_version_started_at": "2026-10-21T12:00:00+08:00",
-    "next_version": "3.4版本「长日终尽」",
-    "next_version_at": "2026-12-02T12:00:00+08:00",
-    "next_version_kind": "version",
+    "current_version_days": 0,
+    "current_version_started_at": "2026-12-02T12:00:00+08:00",
+    "next_version": "暂未公布",
+    "next_version_at": null,
+    "next_version_kind": null,
     "next_content": [],
-    "days_to_next_version": 0,
+    "days_to_next_version": 41,
     "preview_status": "已发布",
     "preview_title": "《绝区零》第三季纪念回顾 | 新世界前夜",
     "preview_start_at": "2026-11-21T12:00:30+08:00",
@@ -112,13 +112,13 @@
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1268925755981561865",
-            "fetched_at": "2026-12-02T01:52:26+08:00"
+            "fetched_at": "2026-12-02T22:59:26+08:00"
           },
           {
             "id": "akasha",
             "tier": "L2",
             "url": "https://www.miyoushe.com/zzz/article/79004828",
-            "fetched_at": "2026-12-02T01:52:26+08:00"
+            "fetched_at": "2026-12-02T22:59:26+08:00"
           }
         ],
         "version": "3.3",
@@ -145,71 +145,107 @@
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1271894437347196948",
-            "fetched_at": "2026-12-02T01:52:26+08:00"
+            "fetched_at": "2026-12-02T22:59:26+08:00"
           },
           {
             "id": "akasha",
             "tier": "L2",
             "url": "https://www.miyoushe.com/zzz/article/79450581",
-            "fetched_at": "2026-12-02T01:52:26+08:00"
+            "fetched_at": "2026-12-02T22:59:26+08:00"
           }
         ],
         "version": "3.3",
         "note": "B 站版本动态只给角色名，时间由 Akasha 日历同池补齐；含复刻",
         "source": "bili-dynamics"
+      },
+      {
+        "label": "3.4 版本",
+        "phase": null,
+        "pool_name": "代理人调频",
+        "pool_type": "limited_character",
+        "pool_type_label": "限定角色",
+        "characters": [
+          "挽昼",
+          "知更鸟"
+        ],
+        "start_at": "2026-12-02T11:00:00+08:00",
+        "end_at": "2027-01-12T14:59:00+08:00",
+        "status": "进行中",
+        "days_remaining": 41,
+        "confidence": "high",
+        "sources": [
+          {
+            "id": "bili-dynamics",
+            "tier": "L0",
+            "url": "https://www.bilibili.com/opus/1276350036406435861",
+            "fetched_at": "2026-12-02T22:59:26+08:00"
+          },
+          {
+            "id": "akasha",
+            "tier": "L2",
+            "url": "https://www.miyoushe.com/zzz/article/79855979",
+            "fetched_at": "2026-12-02T22:59:26+08:00"
+          }
+        ],
+        "version": "3.4",
+        "note": "调频时间原文 3.4版本更新后 ~ 2027/01/12 14:59；起点为「版本更新后」等相对表述，start_at=null",
+        "source": "bili-dynamics"
       }
     ],
-    "current_up_characters": [],
+    "current_up_characters": [
+      "挽昼",
+      "知更鸟"
+    ],
     "sources": [
       {
-        "title": "#绝区零# #长日终尽# #绝区零薇薇安# #绝区零橘福福# 「薇薇安」、「橘福福」潜能激发机制介绍",
-        "url": "https://www.bilibili.com/opus/1276795854011760648",
+        "title": "《绝区零》第三季纪念回顾 | 新世界前夜",
+        "url": "https://www.bilibili.com/video/BV1S4yhzcEgW",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-02T01:52:26+08:00"
+        "checked_at": "2026-12-02T22:59:26+08:00"
       },
       {
-        "title": "#绝区零# #长日终尽# 「潜能预演·惊雷飞羽」活动说明",
-        "url": "https://www.bilibili.com/opus/1276790700038422532",
+        "title": "《绝区零》3.4 版本「长日终尽」前瞻特别节目",
+        "url": "https://www.bilibili.com/video/BV1WwyWzNEXz",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-02T01:52:26+08:00"
+        "checked_at": "2026-12-02T22:59:26+08:00"
       },
       {
-        "title": "#绝区零# #长日终尽# 「卓越搭档」上新说明",
-        "url": "https://www.bilibili.com/opus/1276788123095793666",
+        "title": "《绝区零》3.4版本PV | 长日终尽",
+        "url": "https://www.bilibili.com/video/BV1nuyWz8Eji",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-02T01:52:26+08:00"
+        "checked_at": "2026-12-02T22:59:26+08:00"
       },
       {
-        "title": "#绝区零# #长日终尽# 3.4版本「丽都城募」说明",
-        "url": "https://www.bilibili.com/opus/1276785546124853252",
+        "title": "​#绝区零# #长日终尽#",
+        "url": "https://www.bilibili.com/opus/1272636670003380229",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-02T01:52:26+08:00"
+        "checked_at": "2026-12-02T22:59:26+08:00"
       },
       {
-        "title": "#绝区零# #长日终尽# 「全新放送」活动说明",
-        "url": "https://www.bilibili.com/opus/1276782969149718569",
+        "title": "互动抽奖  #绝区零#",
+        "url": "https://www.bilibili.com/opus/1272250079986581657",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-02T01:52:26+08:00"
+        "checked_at": "2026-12-02T22:59:26+08:00"
       },
       {
-        "title": "#绝区零# #长日终尽# #绝区零星穹铁道联动# #绝区零知更鸟# 「特别访客」活动说明",
-        "url": "https://www.bilibili.com/opus/1276780392154660882",
+        "title": "互动抽奖 #绝区零# #绝区零妮可# #生日快乐妮可#",
+        "url": "https://www.bilibili.com/opus/1271878994776555603",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-02T01:52:26+08:00"
+        "checked_at": "2026-12-02T22:59:26+08:00"
       }
     ],
-    "facts_checked_at": "2026-12-02T01:52:26+08:00",
+    "facts_checked_at": "2026-12-02T22:59:26+08:00",
     "pact_banners": [],
-    "next_node_at": null,
-    "next_node_label": null,
-    "next_node_kind": null,
-    "next_node_source": null,
+    "next_node_at": "2027-01-12T14:59:00+08:00",
+    "next_node_label": "本期卡池结束（代理人调频）",
+    "next_node_kind": "pool_end",
+    "next_node_source": "bili-dynamics",
     "icon_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/97329efbfc6004aa.jpg",
     "icon_url_local": "img/97329efbfc6004aa.jpg",
     "preview_images_fallback": [

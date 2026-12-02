@@ -72,7 +72,7 @@ npm run fixtures        # 重新抓取 5 款游戏首屏，生成/覆盖 data/fi
 npm test                # 离线运行 tests/*.test.ts（node:test + node:assert，通过 tsx）
 ```
 
-`npm test`（当前 139 个用例）断言：原神 12 条 opus-only 动态 normalize 后文本与图片均非空；祈愿公告解析出 `['兹白', '莉奈娅']`、开池时间 `2026-11-24T18:00:00+08:00`；视频与转发条目不回归；5 个游戏 fixture 全部可解析；HSR 深度快照解析出 4.7 期（`2026-11-11T00:00:00+08:00` ~ `2026-12-22T15:00:00+08:00`，含星神★阿哈/银狼LV.999/火花/爻光）且已结束期次不显示；`compactRaw` 压缩后解析结果等价且幂等；原神下个节点语义（`next_version_kind='phase'`、label 含「第 2 期」）；另覆盖多信源裁决（`tests/pools.test.ts` / `sources-*.test.ts`）、三地址图片（`media.test.ts`）、静态 API（`api.test.ts`）与跨时区时间（`time.test.ts`）。测试无需联网与 Cookie。
+`npm test`（当前 177 个用例）断言：原神 12 条 opus-only 动态 normalize 后文本与图片均非空；祈愿公告解析出 `['兹白', '莉奈娅']`、开池时间 `2026-11-24T18:00:00+08:00`；视频与转发条目不回归；5 个游戏 fixture 全部可解析；HSR 深度快照解析出 4.7 期（`2026-11-11T00:00:00+08:00` ~ `2026-12-22T15:00:00+08:00`，含星神★阿哈/银狼LV.999/火花/爻光）且已结束期次不显示；`compactRaw` 压缩后解析结果等价且幂等；原神下个节点语义（`next_version_kind='phase'`、label 含「第 2 期」）；另覆盖多信源裁决（`tests/pools.test.ts` / `sources-*.test.ts`）、三地址图片（`media.test.ts`）、静态 API（`api.test.ts`）与跨时区时间（`time.test.ts`）。测试无需联网与 Cookie。
 
 ## 首次部署
 
@@ -84,6 +84,37 @@ npm test                # 离线运行 tests/*.test.ts（node:test + node:assert
 4. 在 Actions 页手动运行一次「刷新二游资讯」工作流（workflow_dispatch），即可看到数据
 5. 之后定时任务每天 **UTC 01:30 = 北京时间 09:30** 自动刷新（`.github/workflows/refresh.yml` 的 cron 用 UTC，不要按北京时间改；工作流 `env.TZ: Asia/Shanghai`，commit message 形如 `chore: 定时刷新资讯 2026-11-26 09:30 (CST)`）
 
+> **⏰ 先记住这条：GitHub 的 `on.schedule.cron` 按 UTC 解析，不是北京时间。**
+> 官方文档 [Events that trigger workflows → schedule](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule)：
+> *"By default, scheduled workflows run in UTC. You can optionally specify a timezone using an IANA timezone string."*
+>
+> | 期望触发时刻 | 该写的 cron | 说明 |
+> | --- | --- | --- |
+> | 北京 09:30 | `'30 1 * * *'` | ✅ 本仓库当前值（北京 = UTC+8，东八区无夏令时） |
+> | 北京 09:30（误把本地时间当 UTC 写） | `'30 9 * * *'` | ❌ 实际在北京 17:30 触发，整体晚 8 小时 |
+>
+> 工作流顶部的 `env.TZ: Asia/Shanghai` **只影响步骤里的 shell / node**（`date`、commit message、代码内时间戳），对调度没有任何作用。
+> 新版 GitHub 也支持在同一条 schedule 下加 `timezone: 'Asia/Shanghai'`（此时 cron 直接写北京时间 `'30 9 * * *'`）；本项目仍用纯 UTC 值，兼容性最稳。
+
+### 排障：每日刷新「跑是跑了，但不在 09:30」
+
+1. 先看 Actions 里每次运行的 **「触发自检」** 步骤，或 Job Summary：它会打印 `github.event.schedule`（**GitHub 实际注册的那条 cron**）与当次 UTC / 北京时间。这一行是判断「配置写错」还是「调度排队推迟」的唯一依据。
+2. 再看 `data/health.json` 的 `trigger` 字段：
+
+```json
+"trigger": {
+  "event": "schedule",
+  "schedule": "30 1 * * *",
+  "at_utc": "2026-12-02T01:30:20Z",
+  "at_cst": "2026-12-02T09:30:20+08:00",
+  "expected_utc": "2026-12-02T01:30:00Z",
+  "offset_minutes": 0
+}
+```
+
+`offset_minutes` 约等于 0 → 准时；**约等于 480（+8 小时）→ cron 里写的是北京时间**，按上表改回 UTC；几十分钟量级 → 官方承认的整点高负载排队，属正常抖动（日志里超过 90 分钟会打 WARN）。
+3. 改了 cron 仍不生效：GitHub 对 schedule 有缓存，去 Actions → 选中工作流 → 右上角 `···` → **Disable workflow 再 Enable**（或随便改一行 workflow 再推一次）强制重新注册。
+
 ## 本地开发
 
 ```bash
@@ -94,7 +125,7 @@ npm run crawl:once          # 抓取一次，生成数据并本地化图片
 npm run web:dev             # http://localhost:5173 （dev 有图片代理）
 npm run web:build           # 构建到 docs/（纯静态，无代理）
 npm run fixtures            # 更新首屏 fixture 快照
-npm test                    # 离线回归测试（当前 139 个用例）
+npm test                    # 离线回归测试（当前 177 个用例）
 ```
 
 本地 dev 模式保留 Vite 图片代理便于调试；构建后的 `docs/` 是纯静态：配额内图片走本地文件并由 jsDelivr `docs/img/` 提供主地址，配额外图片保留官方 B 站原链并标 `external`。前端所有日期用 `Intl.DateTimeFormat('zh-CN', { timeZone: 'Asia/Shanghai', ... })` 固定北京时间，不跟随浏览器时区。
@@ -308,8 +339,11 @@ docs/                           构建产物（Pages 托管源）
 - **异环官网适配器**（`nte-site`，L0）：解析官网公告里的「限定棋盘 + 限定 S 级角色 + 开放时间」，用同篇「更新维护时间」把「版本更新后」锚成绝对时刻；同时提供角色名单。
 - **ntegude 历史卡池**（`nte-history`，L3）：解析历史卡池页面（版本/阶段/角色/起止），只作历史与校验兜底，`note` 标注「非当期」。
 - **绝区零 B 站解析**（`bili-dynamics` 新增 `zzz` 分支）：版本动态里的「限定 S 级代理人 A & B」产出角色（无时间），由 resolver 新规则「无时间候选按角色交集并入已有时段池」合并到 Akasha 日历池，置信度 low → high。
+  - 2026-12-02 补丁：3.4 版本起官方换成「**限时频段**」公告（`限定S级代理人[挽昼(燎源·锋御)]、[知更鸟(以太·防护)]的调频获取概率…`，并自带 `~ 2027/01/12 14:59`），旧正则只认「「A」&「B」现已加入调频」，**整条公告解析出 0 个候选** → 当期池只剩 Akasha 单源；Akasha 给的新代理人又不在字典里 → 整池被判「无 UP 角色」丢弃 → 页面停在上一期。现已支持新句式（并排除「特别访客」这类白送角色的活动公告）。
+  - 同期加固：社区源（L2/L3）角色名全部不在字典时，不再整池丢弃，而是「结构清洗后保留 + 强制 low + 告警」，配合 `data/char-names.json` 补录即可回到 high。
 - **同名跨源合并加固**：同名池在不同信源给出不同时段时，取「公告发布更新」的那条；但**同源**同名（绝区零上下半、原神双池）绝不合并；无时间候选不参与同名合并，只能靠角色交集归位。
 - **信源健康自检**：每轮与上一轮对比各源候选数，归零或骤降 >70% 写 `banner_warnings`（Actions 摘要可见），无需人工盯。
+- **调度时钟自检**（2026-12-02）：`utils/clock.ts` 把「GitHub 实际注册的 cron + 真实触发时刻 + 与排期的偏移」写进 `health.trigger`，偏移 >90 分钟在日志里 WARN；工作流另加「触发自检」步骤输出 `github.event.schedule`，专治「cron 写的 09:30、实际 17:00 才跑」这类时区事故。
 - **新增 `skill/`**：`skill/SKILL.md` 是给运维人员与 AI agent 的「定期手动维护」作业指导（体检 → 校正手写信源 → 提交验证 → 故障速查 → 红线）。
 
 ## 部署到其他静态托管（帽子云 / Cloudflare Pages / Vercel 等）

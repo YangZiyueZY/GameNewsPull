@@ -37,6 +37,7 @@ npm test                    # 解析契约 + 卡池口径，139+ 用例
 - `status`：`ok / degraded / stale`。`stale` = 当天 B 站整体抓取失败（站点仍在用库存渲染）。
 - `banner_sources[]`：每个信源本轮候选数。**某源突然变 0 或骤降 → 大概率网站改版**。
 - `banner_warnings[]`：解析失败、守卫丢弃、信源骤降告警都在这里。
+- `trigger`：本次运行的调度审计（`schedule` = GitHub 实际注册的 cron，`offset_minutes` = 比排期晚多少分钟）。**`offset_minutes` 接近 480 就是 cron 里写了北京时间**，见 §5。
 
 逐游戏核对 `docs/feed.json`：
 
@@ -98,6 +99,8 @@ git push
 | 角色显示「待核实」 | 字典覆盖不足或单源 | 补字典到 8 条以上 / 增加信源 |
 | 出现「时间待公布」空卡 | 解析残片 | 不应出现：`visiblePools()` 会丢弃无时间池；若出现说明规则被绕过 |
 | `health.status: stale` | B 站整体抓取失败 | 检查 `BILIBILI_COOKIE` 是否过期；站点仍会用库存渲染 |
+| **每天在北京 17:00 左右才刷新**（不是 09:30） | 时区事故：GitHub `cron` 按 **UTC** 解析，有人把北京时间写了进去（`30 9` 当 UTC 跑 = 17:30 北京） | 改回 UTC：北京 09:30 → `'30 1 * * *'`；先看 `health.trigger.schedule` 与 Actions「触发自检」步骤确认 GitHub 实际注册的 cron |
+| 新版上线当天，某游戏卡池停在上一期 | ① 官方换了公告句式 → 适配器解析出 0 候选；② 新角色不在 `data/char-names.json` → 单源候选被判无 UP 角色 | 看 `banner_warnings` 里「字典未收录」；补字典（`cn` 即可）或按新句式更新对应 `parseXxxText`，并补一条回归用例 |
 
 ## 6. 红线
 

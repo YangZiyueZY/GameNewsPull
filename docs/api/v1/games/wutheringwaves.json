@@ -1,8 +1,8 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-02T01:52:26+08:00",
-  "generated_at_utc": "2026-12-01T17:52:26.000Z",
+  "generated_at": "2026-12-02T22:59:26+08:00",
+  "generated_at_utc": "2026-12-02T14:59:26.000Z",
   "count": 1,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
@@ -39,7 +39,7 @@
         "status": "进行中",
         "start_at": "2026-11-19T04:00:00+08:00",
         "end_at": "2026-12-03T03:59:00+08:00",
-        "days_remaining": 2,
+        "days_remaining": 1,
         "note": "官方活动说明：每日开放新关卡，完成目标领取星声等奖励",
         "url": "https://www.bilibili.com/opus/1271866964588888065",
         "source": "curated"
@@ -72,10 +72,10 @@
     "birthdays": [],
     "current_version": "3.8版本",
     "current_content": [
-      "#鸣潮# #鸣潮3.8版本# #鸣潮穗穗# 档案回顾 | 宴江山——穗穗",
-      "#鸣潮# #鸣潮3.8版本# #鸣潮秧秧# #鸣潮秧秧玄翎# 档案回顾 | 苍翎响远音——秧秧·玄翎",
-      "#鸣潮# #鸣潮3.8版本# #鸣潮莉莉# 过往的痛苦随风消散，唯有这缕花香，在她的明日芬芳依旧。",
-      "#鸣潮# #鸣潮3.8版本# 各位漂泊者好~欢迎收看MetaGames开发组播报喵！"
+      "在普罗米厄的怀抱下",
+      "#鸣潮# #鸣潮3.8版本# 你知道，梦终有一天会醒，但回忆中的事物会一直闪耀。",
+      "【IGN独家】《鸣潮：永明的烬焰》实机演示",
+      "先约电台——群星交错音乐特辑Vol.4"
     ],
     "current_version_days": 20,
     "current_version_started_at": "2026-11-12T12:00:00+08:00",
@@ -111,7 +111,7 @@
             "id": "kuro-site",
             "tier": "L0",
             "url": "https://media-cdn-mingchao.kurogame.com/akiwebsite/website2.0/json/G152/zh/article/5569.json",
-            "fetched_at": "2026-12-02T01:52:26+08:00"
+            "fetched_at": "2026-12-02T22:59:26+08:00"
           }
         ],
         "version": "3.7",
@@ -137,7 +137,7 @@
             "id": "kuro-site",
             "tier": "L0",
             "url": "https://media-cdn-mingchao.kurogame.com/akiwebsite/website2.0/json/G152/zh/article/5569.json",
-            "fetched_at": "2026-12-02T01:52:26+08:00"
+            "fetched_at": "2026-12-02T22:59:26+08:00"
           }
         ],
         "version": "3.7",
@@ -163,13 +163,13 @@
             "id": "kuro-site",
             "tier": "L0",
             "url": "https://media-cdn-mingchao.kurogame.com/akiwebsite/website2.0/json/G152/zh/article/5779.json",
-            "fetched_at": "2026-12-02T01:52:26+08:00"
+            "fetched_at": "2026-12-02T22:59:26+08:00"
           },
           {
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1269283956235173890",
-            "fetched_at": "2026-12-02T01:52:26+08:00"
+            "fetched_at": "2026-12-02T22:59:26+08:00"
           }
         ],
         "version": "3.8",
@@ -182,49 +182,49 @@
     ],
     "sources": [
       {
-        "title": "#鸣潮# #鸣潮3.8版本# #鸣潮穗穗# 档案回顾 | 宴江山——穗穗",
-        "url": "https://www.bilibili.com/opus/1276811315912900615",
+        "title": "在普罗米厄的怀抱下",
+        "url": "https://www.bilibili.com/video/BV16Bs26FEAM",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-02T01:52:26+08:00"
+        "checked_at": "2026-12-02T22:59:26+08:00"
       },
       {
-        "title": "#鸣潮# #鸣潮3.8版本# #鸣潮秧秧# #鸣潮秧秧玄翎# 档案回顾 | 苍翎响远音——秧秧·玄翎",
-        "url": "https://www.bilibili.com/opus/1276440230717554694",
+        "title": "#鸣潮# #鸣潮3.8版本# 你知道，梦终有一天会醒，但回忆中的事物会一直闪耀。",
+        "url": "https://www.bilibili.com/opus/1273749863207534596",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-02T01:52:26+08:00"
+        "checked_at": "2026-12-02T22:59:26+08:00"
       },
       {
-        "title": "#鸣潮# #鸣潮永明的烬焰# #鸣潮安娜#互动抽奖",
-        "url": "https://www.bilibili.com/opus/1275357948372058131",
+        "title": "【IGN独家】《鸣潮：永明的烬焰》实机演示",
+        "url": "https://www.bilibili.com/video/BV1jKsq6cEEP",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-02T01:52:26+08:00"
-      },
-      {
-        "title": "#鸣潮# #鸣潮永明的烬焰# #鸣潮露希尔#互动抽奖",
-        "url": "https://www.bilibili.com/opus/1275357944104353817",
-        "type": "official_community",
-        "claims": [],
-        "checked_at": "2026-12-02T01:52:26+08:00"
-      },
-      {
-        "title": "#鸣潮# #鸣潮永明的烬焰# #鸣潮安娜#互动抽奖",
-        "url": "https://www.bilibili.com/opus/1275357935469330497",
-        "type": "official_community",
-        "claims": [],
-        "checked_at": "2026-12-02T01:52:26+08:00"
+        "checked_at": "2026-12-02T22:59:26+08:00"
       },
       {
         "title": "#鸣潮# #鸣潮永明的烬焰# #鸣潮露希尔#互动抽奖",
-        "url": "https://www.bilibili.com/opus/1275357931220500489",
+        "url": "https://www.bilibili.com/opus/1273007699332694072",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-02T01:52:26+08:00"
+        "checked_at": "2026-12-02T22:59:26+08:00"
+      },
+      {
+        "title": "#鸣潮# #鸣潮永明的烬焰# #鸣潮安娜#互动抽奖",
+        "url": "https://www.bilibili.com/opus/1272992258930507959",
+        "type": "official_community",
+        "claims": [],
+        "checked_at": "2026-12-02T22:59:26+08:00"
+      },
+      {
+        "title": "《鸣潮》先约电台——群星交错音乐特辑Vol.4",
+        "url": "https://www.bilibili.com/video/BV1oYsh67EqR",
+        "type": "official_community",
+        "claims": [],
+        "checked_at": "2026-12-02T22:59:26+08:00"
       }
     ],
-    "facts_checked_at": "2026-12-02T01:52:26+08:00",
+    "facts_checked_at": "2026-12-02T22:59:26+08:00",
     "pact_banners": [],
     "next_node_at": "2026-12-03T09:59:00+08:00",
     "next_node_label": "本期卡池结束（盛放于昨日梦土的花朵）",
