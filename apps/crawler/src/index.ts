@@ -406,6 +406,18 @@ async function runOnce() {
       bannerWarnings.push('[节点告警] 以下游戏既无版本日期也无卡池排期，页面只能显示「暂未公布」: ' + nextNodeMissing.join('、'));
     }
 
+    // 当季奇物信源自检：与上一轮对比候选数（接口改字段时最直观的信号）
+    const prevCurioSources = Array.isArray(previousHealth?.curio_sources) ? previousHealth.curio_sources : [];
+    for (const cur of curioStats) {
+      const prev = prevCurioSources.find((p: any) => p?.id === cur.id);
+      if (!prev || typeof prev.candidates !== 'number') continue;
+      if (prev.candidates > 0 && cur.candidates === 0) {
+        curioWarnings.push('[奇物信源告警] ' + cur.id + ' 本轮 0 条（上轮 ' + prev.candidates + ' 条），接口或字段可能变更');
+      } else if (prev.candidates >= 4 && cur.candidates < prev.candidates * 0.3) {
+        curioWarnings.push('[奇物信源告警] ' + cur.id + ' 候选骤降 ' + prev.candidates + ' → ' + cur.candidates);
+      }
+    }
+
     // 信源健康自检：与上一轮对比每个源的候选数，骤降/归零就告警（每日自动体检，无需人工盯）
     const prevSources = Array.isArray(previousHealth?.banner_sources) ? previousHealth.banner_sources : [];
     for (const cur of bannerResult.sourceStats) {

@@ -1,14 +1,30 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-04T22:19:40+08:00",
-  "generated_at_utc": "2026-12-04T14:19:40.000Z",
+  "generated_at": "2026-12-04T22:38:14+08:00",
+  "generated_at_utc": "2026-12-04T14:38:14.000Z",
   "count": 500,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "1277994791987052549",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "title": "《小憩，再出发》首日花絮 | 舞起来！",
+      "summary": "星球广场舞时间到！ 种星人们，让我们一起摇摆！ 🎶\n\n⚝──✧─居谷地，见繁星─✧──⚝\n➤bilibili搜索《星布谷地》>>立即下载，期待与你相聚在繁星盛开处~",
+      "url": "https://www.bilibili.com/video/BV1rok4zTEG5",
+      "published_at": "2026-12-04T22:32:30+08:00",
+      "type": "video",
+      "images": [],
+      "cover": {
+        "url": "https://i2.hdslb.com/bfs/archive/9da8a6d4de145162e4cd7c7f2fa96949cc4996d5.jpg",
+        "fallback": "https://i2.hdslb.com/bfs/archive/9da8a6d4de145162e4cd7c7f2fa96949cc4996d5.jpg",
+        "local": "https://i2.hdslb.com/bfs/archive/9da8a6d4de145162e4cd7c7f2fa96949cc4996d5.jpg"
+      }
+    },
     {
       "id": "1277981095380385792",
       "game_key": "genshin",
@@ -11258,24 +11274,6 @@
         "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/f9b35be1723e0a22.jpg",
         "local": "img/f9b35be1723e0a22.jpg"
       }
-    },
-    {
-      "id": "1267070330112835603",
-      "game_key": "genshin",
-      "game_name": "原神",
-      "title": "#原神# #丝柯克# #生日快乐# 星海浩瀚，无边无际，但也并非遥不可及。",
-      "summary": "#原神# #丝柯克# #生日快乐# \n\n星海浩瀚，无边无际，但也并非遥不可及。\n想要更近一点看星空的话，可以试一试像我这样。\n若是有喜欢的星屑，触碰时可要小心一点。\n万一它们逸散开去，只需静静等待，不久便会重回指尖。",
-      "url": "https://www.bilibili.com/opus/1267070330112835603",
-      "published_at": "2026-11-05T12:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/eb2294f4592e80073dba88a09259861f401742377.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/eb2294f4592e80073dba88a09259861f401742377.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/eb2294f4592e80073dba88a09259861f401742377.jpg"
-        }
-      ],
-      "cover": null
     }
   ]
 }

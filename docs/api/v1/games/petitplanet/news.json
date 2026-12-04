@@ -1,14 +1,30 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-04T22:19:40+08:00",
-  "generated_at_utc": "2026-12-04T14:19:40.000Z",
-  "count": 36,
+  "generated_at": "2026-12-04T22:38:14+08:00",
+  "generated_at_utc": "2026-12-04T14:38:14.000Z",
+  "count": 37,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "1277994791987052549",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "title": "《小憩，再出发》首日花絮 | 舞起来！",
+      "summary": "星球广场舞时间到！ 种星人们，让我们一起摇摆！ 🎶\n\n⚝──✧─居谷地，见繁星─✧──⚝\n➤bilibili搜索《星布谷地》>>立即下载，期待与你相聚在繁星盛开处~",
+      "url": "https://www.bilibili.com/video/BV1rok4zTEG5",
+      "published_at": "2026-12-04T22:32:30+08:00",
+      "type": "video",
+      "images": [],
+      "cover": {
+        "url": "https://i2.hdslb.com/bfs/archive/9da8a6d4de145162e4cd7c7f2fa96949cc4996d5.jpg",
+        "fallback": "https://i2.hdslb.com/bfs/archive/9da8a6d4de145162e4cd7c7f2fa96949cc4996d5.jpg",
+        "local": "https://i2.hdslb.com/bfs/archive/9da8a6d4de145162e4cd7c7f2fa96949cc4996d5.jpg"
+      }
+    },
     {
       "id": "1277970957088063491",
       "game_key": "petitplanet",

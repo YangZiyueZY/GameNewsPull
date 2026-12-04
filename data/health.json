@@ -1,19 +1,19 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-04T22:24:01+08:00",
-  "checked_at_utc": "2026-12-04T14:24:01.551Z",
+  "checked_at": "2026-12-04T22:42:18+08:00",
+  "checked_at_utc": "2026-12-04T14:42:18.111Z",
   "stale_since": null,
   "reason": null,
   "games": [
     {
       "name": "原神",
       "mid": "401742377",
-      "pages": 2,
-      "fetched": 24,
-      "parsed": 24,
-      "inserted": 10,
+      "pages": 1,
+      "fetched": 12,
+      "parsed": 12,
+      "inserted": 0,
       "coverage": 100,
-      "opus": "16/16"
+      "opus": "5/5"
     },
     {
       "name": "绝区零",
@@ -41,9 +41,9 @@
       "pages": 2,
       "fetched": 24,
       "parsed": 24,
-      "inserted": 4,
+      "inserted": 1,
       "coverage": 100,
-      "opus": "14/14"
+      "opus": "13/13"
     },
     {
       "name": "崩坏：因缘精灵",
@@ -98,12 +98,12 @@
     {
       "name": "蓝色星原：旅谣",
       "mid": "3546569016085336",
-      "pages": 2,
-      "fetched": 25,
-      "parsed": 25,
-      "inserted": 3,
+      "pages": 1,
+      "fetched": 13,
+      "parsed": 13,
+      "inserted": 0,
       "coverage": 100,
-      "opus": "15/15"
+      "opus": "9/9"
     },
     {
       "name": "白银之城",
@@ -118,12 +118,12 @@
     {
       "name": "碧蓝航线",
       "mid": "233114659",
-      "pages": 2,
-      "fetched": 24,
-      "parsed": 24,
-      "inserted": 3,
+      "pages": 1,
+      "fetched": 12,
+      "parsed": 12,
+      "inserted": 0,
       "coverage": 100,
-      "opus": "23/23"
+      "opus": "11/11"
     },
     {
       "name": "异环",
@@ -138,8 +138,8 @@
   ],
   "failed_games": [],
   "endpoint_check": {},
-  "store_count": 1369,
-  "feed_generated_at": "2026-12-04T22:19:40+08:00",
+  "store_count": 1370,
+  "feed_generated_at": "2026-12-04T22:38:14+08:00",
   "banner_warnings": [
     "[wutheringwaves] 「但愿长圆如此夜」字典未收录（官方源，已保留）: 心",
     "[wutheringwaves] 「余心所向九死未悔」字典未收录（官方源，已保留）: 锁暝",
@@ -267,5 +267,12 @@
   "next_node_missing": [
     "petitplanet"
   ],
-  "trigger": null
+  "trigger": {
+    "event": "schedule",
+    "schedule": "30 1 * * *",
+    "at_utc": "2026-12-04T14:37:23Z",
+    "at_cst": "2026-12-04T22:37:23+08:00",
+    "expected_utc": "2026-12-04T01:30:00Z",
+    "offset_minutes": 787
+  }
 }

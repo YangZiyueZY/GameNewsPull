@@ -1,8 +1,8 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-04T22:19:40+08:00",
-  "generated_at_utc": "2026-12-04T14:19:40.000Z",
+  "generated_at": "2026-12-04T22:38:14+08:00",
+  "generated_at_utc": "2026-12-04T14:38:14.000Z",
   "count": 1039,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
@@ -7920,21 +7920,6 @@
       ]
     },
     {
-      "url": "https://i0.hdslb.com/bfs/new_dyn/eb2294f4592e80073dba88a09259861f401742377.jpg",
-      "fallback": "https://i0.hdslb.com/bfs/new_dyn/eb2294f4592e80073dba88a09259861f401742377.jpg",
-      "local": "https://i0.hdslb.com/bfs/new_dyn/eb2294f4592e80073dba88a09259861f401742377.jpg",
-      "kind": "news_image",
-      "game_key": "genshin",
-      "game_name": "原神",
-      "usages": [
-        {
-          "type": "news",
-          "id": "1267070330112835603",
-          "title": "#原神# #丝柯克# #生日快乐# 星海浩瀚，无边无际，但也并非遥不可及。"
-        }
-      ]
-    },
-    {
       "url": "https://i0.hdslb.com/bfs/new_dyn/f1b99a1f2e03064d63d74ec397174f88401742377.jpg",
       "fallback": "https://i0.hdslb.com/bfs/new_dyn/f1b99a1f2e03064d63d74ec397174f88401742377.jpg",
       "local": "https://i0.hdslb.com/bfs/new_dyn/f1b99a1f2e03064d63d74ec397174f88401742377.jpg",
@@ -15451,6 +15436,21 @@
           "type": "news",
           "id": "1277471325696294934",
           "title": "《星布谷地》套装奇巧实机展示 | 「寻梦星辰」「寻梦星河」"
+        }
+      ]
+    },
+    {
+      "url": "https://i2.hdslb.com/bfs/archive/9da8a6d4de145162e4cd7c7f2fa96949cc4996d5.jpg",
+      "fallback": "https://i2.hdslb.com/bfs/archive/9da8a6d4de145162e4cd7c7f2fa96949cc4996d5.jpg",
+      "local": "https://i2.hdslb.com/bfs/archive/9da8a6d4de145162e4cd7c7f2fa96949cc4996d5.jpg",
+      "kind": "news_cover",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "usages": [
+        {
+          "type": "news",
+          "id": "1277994791987052549",
+          "title": "《小憩，再出发》首日花絮 | 舞起来！"
         }
       ]
     },

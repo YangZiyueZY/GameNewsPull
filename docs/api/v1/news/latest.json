@@ -1,14 +1,30 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-04T22:19:40+08:00",
-  "generated_at_utc": "2026-12-04T14:19:40.000Z",
+  "generated_at": "2026-12-04T22:38:14+08:00",
+  "generated_at_utc": "2026-12-04T14:38:14.000Z",
   "count": 50,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "1277994791987052549",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "title": "《小憩，再出发》首日花絮 | 舞起来！",
+      "summary": "星球广场舞时间到！ 种星人们，让我们一起摇摆！ 🎶\n\n⚝──✧─居谷地，见繁星─✧──⚝\n➤bilibili搜索《星布谷地》>>立即下载，期待与你相聚在繁星盛开处~",
+      "url": "https://www.bilibili.com/video/BV1rok4zTEG5",
+      "published_at": "2026-12-04T22:32:30+08:00",
+      "type": "video",
+      "images": [],
+      "cover": {
+        "url": "https://i2.hdslb.com/bfs/archive/9da8a6d4de145162e4cd7c7f2fa96949cc4996d5.jpg",
+        "fallback": "https://i2.hdslb.com/bfs/archive/9da8a6d4de145162e4cd7c7f2fa96949cc4996d5.jpg",
+        "local": "https://i2.hdslb.com/bfs/archive/9da8a6d4de145162e4cd7c7f2fa96949cc4996d5.jpg"
+      }
+    },
     {
       "id": "1277981095380385792",
       "game_key": "genshin",
@@ -1136,24 +1152,6 @@
         "fallback": "https://i0.hdslb.com/bfs/archive/edb29e41b9e99e1fbb5781ccc33c7557f06e2c2e.jpg",
         "local": "https://i0.hdslb.com/bfs/archive/edb29e41b9e99e1fbb5781ccc33c7557f06e2c2e.jpg"
       }
-    },
-    {
-      "id": "1277151477346861077",
-      "game_key": "arknights",
-      "game_name": "明日方舟",
-      "title": "【常驻标准寻访】",
-      "summary": "【常驻标准寻访】\n起止时间：12月3日04:00 ~ 12月17日03:59\n寻访说明：常驻标准寻访更新，该寻访中以下干员获得概率提升；\n★★★★★★：司霆惊蛰 / 仇白（占6★出率的50%）\n★★★★★：阿兰娜 / 温米 / 蒂比（占5★出率的50%）\n*本次寻访期间，以下干员可于凭证交易所内使用高级凭证兑换：仇白、温米\n\n更多后续活动内容及最新消息请关注《明日方舟》游戏内公告，感谢大家的支持",
-      "url": "https://www.bilibili.com/opus/1277151477346861077",
-      "published_at": "2026-12-02T16:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/0fb0769f4380cf4c7b31516cd7257f0f161775300.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/0fb0769f4380cf4c7b31516cd7257f0f161775300.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/0fb0769f4380cf4c7b31516cd7257f0f161775300.jpg"
-        }
-      ],
-      "cover": null
     }
   ]
 }

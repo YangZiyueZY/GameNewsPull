@@ -1,9 +1,9 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-04T22:19:40+08:00",
-  "generated_at_utc": "2026-12-04T14:19:40.000Z",
-  "count": 34,
+  "generated_at": "2026-12-04T22:38:14+08:00",
+  "generated_at_utc": "2026-12-04T14:38:14.000Z",
+  "count": 33,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
@@ -631,24 +631,6 @@
           "url": "https://i0.hdslb.com/bfs/new_dyn/cf1775a83a55c93b02f5195672c7c004401742377.jpg",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/cf1775a83a55c93b02f5195672c7c004401742377.jpg",
           "local": "https://i0.hdslb.com/bfs/new_dyn/cf1775a83a55c93b02f5195672c7c004401742377.jpg"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1267070330112835603",
-      "game_key": "genshin",
-      "game_name": "原神",
-      "title": "#原神# #丝柯克# #生日快乐# 星海浩瀚，无边无际，但也并非遥不可及。",
-      "summary": "#原神# #丝柯克# #生日快乐# \n\n星海浩瀚，无边无际，但也并非遥不可及。\n想要更近一点看星空的话，可以试一试像我这样。\n若是有喜欢的星屑，触碰时可要小心一点。\n万一它们逸散开去，只需静静等待，不久便会重回指尖。",
-      "url": "https://www.bilibili.com/opus/1267070330112835603",
-      "published_at": "2026-11-05T12:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/eb2294f4592e80073dba88a09259861f401742377.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/eb2294f4592e80073dba88a09259861f401742377.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/eb2294f4592e80073dba88a09259861f401742377.jpg"
         }
       ],
       "cover": null
