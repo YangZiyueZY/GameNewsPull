@@ -1,7 +1,7 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-04T22:42:18+08:00",
-  "checked_at_utc": "2026-12-04T14:42:18.111Z",
+  "checked_at": "2026-12-04T22:48:57+08:00",
+  "checked_at_utc": "2026-12-04T14:48:57.346Z",
   "stale_since": null,
   "reason": null,
   "games": [
@@ -38,12 +38,12 @@
     {
       "name": "星布谷地",
       "mid": "3546622923377024",
-      "pages": 2,
-      "fetched": 24,
-      "parsed": 24,
-      "inserted": 1,
+      "pages": 1,
+      "fetched": 12,
+      "parsed": 12,
+      "inserted": 0,
       "coverage": 100,
-      "opus": "13/13"
+      "opus": "8/8"
     },
     {
       "name": "崩坏：因缘精灵",
@@ -139,7 +139,7 @@
   "failed_games": [],
   "endpoint_check": {},
   "store_count": 1370,
-  "feed_generated_at": "2026-12-04T22:38:14+08:00",
+  "feed_generated_at": "2026-12-04T22:48:15+08:00",
   "banner_warnings": [
     "[wutheringwaves] 「但愿长圆如此夜」字典未收录（官方源，已保留）: 心",
     "[wutheringwaves] 「余心所向九死未悔」字典未收录（官方源，已保留）: 锁暝",
@@ -268,11 +268,11 @@
     "petitplanet"
   ],
   "trigger": {
-    "event": "schedule",
-    "schedule": "30 1 * * *",
-    "at_utc": "2026-12-04T14:37:23Z",
-    "at_cst": "2026-12-04T22:37:23+08:00",
-    "expected_utc": "2026-12-04T01:30:00Z",
-    "offset_minutes": 787
+    "event": "workflow_dispatch",
+    "schedule": null,
+    "at_utc": "2026-12-04T14:47:37Z",
+    "at_cst": "2026-12-04T22:47:37+08:00",
+    "expected_utc": null,
+    "offset_minutes": null
   }
 }
