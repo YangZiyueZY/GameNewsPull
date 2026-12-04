@@ -58,6 +58,8 @@ const versionContent = computed(() => {
 const banners = computed(() => (props.game.up_banners || []).filter((b) => b.pool_type !== 'weapon'));
 // 协定卡池：异环「限定棋盘」走独立字段，避免与角色限定池混在一起
 const pactBanners = computed(() => (props.game.pact_banners || []).filter((b) => b.pool_type !== 'weapon'));
+// 当季奇物：星布谷地「星海唤舟 / 奇兑」抽/兑的是外观（服饰套装、主题家具、奇兑），没有角色
+const curios = computed(() => props.game.seasonal_curios || []);
 const official = computed(() => props.game.official_account || null);
 const releaseLabel = computed(() => props.game.release?.label || '上线时间待官方公布');
 
@@ -306,6 +308,36 @@ function bannerSourcesTitle(b: { sources?: Array<{ id?: string; title?: string; 
               </span>
             </div>
             <div v-if="bannerTime(b)" class="banner-time">{{ bannerTime(b) }}</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 当季奇物（外观池）：星布谷地「星海唤舟 / 奇兑」，展示口径与角色卡池一致 -->
+      <div v-if="!isPrelaunch && curios.length" class="block">
+        <div class="section-title">当季奇物</div>
+        <div class="banners">
+          <div
+            v-for="c in curios"
+            :key="c.id"
+            class="banner"
+            :class="{ 'is-ended': c.status === '已结束', 'is-soon': c.status === '未开始' }"
+            :title="bannerSourcesTitle(c)"
+          >
+            <div class="banner-row">
+              <span class="banner-label">{{ c.kind_label || c.pool_name }}</span>
+              <span v-if="c.channel_label" class="banner-type">{{ c.channel_label }}</span>
+              <span v-if="c.confidence === 'low'" class="banner-pending">待核实</span>
+              <span class="banner-chars">
+                <span v-for="it in c.items || [c.pool_name]" :key="it" class="char-chip">{{ it }}</span>
+              </span>
+              <span class="banner-remain">
+                <template v-if="c.status === '进行中' && c.days_remaining != null">剩余 {{ c.days_remaining }} 天</template>
+                <template v-else-if="c.status === '已结束'">已结束</template>
+                <template v-else-if="c.status === '未开始'">{{ c.start_at ? fmtDate(c.start_at) + ' 开始' : '即将开始' }}</template>
+                <template v-else>时间待公布</template>
+              </span>
+            </div>
+            <div v-if="bannerTime(c)" class="banner-time">{{ bannerTime(c) }}</div>
           </div>
         </div>
       </div>

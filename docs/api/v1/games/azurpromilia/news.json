@@ -1,9 +1,9 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-04T13:46:41+08:00",
-  "generated_at_utc": "2026-12-04T05:46:41.000Z",
-  "count": 49,
+  "generated_at": "2026-12-04T22:19:40+08:00",
+  "generated_at_utc": "2026-12-04T14:19:40.000Z",
+  "count": 48,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
@@ -329,9 +329,9 @@
       "type": "video",
       "images": [],
       "cover": {
-        "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/8af604c8dbe95f3f.jpg",
-        "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/8af604c8dbe95f3f.jpg",
-        "local": "img/8af604c8dbe95f3f.jpg"
+        "url": "https://i1.hdslb.com/bfs/archive/4f4163d4921572149067d782e17250fe1705b016.jpg",
+        "fallback": "https://i1.hdslb.com/bfs/archive/4f4163d4921572149067d782e17250fe1705b016.jpg",
+        "local": "https://i1.hdslb.com/bfs/archive/4f4163d4921572149067d782e17250fe1705b016.jpg"
       }
     },
     {
@@ -345,9 +345,9 @@
       "type": "dynamic",
       "images": [
         {
-          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/bd5e91e5d042522d.png",
-          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/bd5e91e5d042522d.png",
-          "local": "img/bd5e91e5d042522d.png"
+          "url": "https://i0.hdslb.com/bfs/new_dyn/57468ee85fc408496420c4342611e6653546569016085336.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/57468ee85fc408496420c4342611e6653546569016085336.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/57468ee85fc408496420c4342611e6653546569016085336.png"
         }
       ],
       "cover": null
@@ -379,14 +379,14 @@
       "type": "dynamic",
       "images": [
         {
-          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/1fe564de75dc1f77.png",
-          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/1fe564de75dc1f77.png",
-          "local": "img/1fe564de75dc1f77.png"
+          "url": "https://i0.hdslb.com/bfs/new_dyn/e681a111f023f993bc422592800293a73546569016085336.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/e681a111f023f993bc422592800293a73546569016085336.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/e681a111f023f993bc422592800293a73546569016085336.png"
         },
         {
-          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/0264cc56c7724690.png",
-          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/0264cc56c7724690.png",
-          "local": "img/0264cc56c7724690.png"
+          "url": "https://i0.hdslb.com/bfs/new_dyn/fc921bcbb9121c2d56e3ff00610bc2643546569016085336.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/fc921bcbb9121c2d56e3ff00610bc2643546569016085336.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/fc921bcbb9121c2d56e3ff00610bc2643546569016085336.png"
         }
       ],
       "cover": null
@@ -402,9 +402,9 @@
       "type": "dynamic",
       "images": [
         {
-          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/dd944c20393bd61e.png",
-          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/dd944c20393bd61e.png",
-          "local": "img/dd944c20393bd61e.png"
+          "url": "https://i0.hdslb.com/bfs/new_dyn/f915a75dd52b1f9612a8368efb7494663546569016085336.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/f915a75dd52b1f9612a8368efb7494663546569016085336.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/f915a75dd52b1f9612a8368efb7494663546569016085336.png"
         }
       ],
       "cover": null
@@ -420,9 +420,9 @@
       "type": "dynamic",
       "images": [
         {
-          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/4332279187f6390d.png",
-          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/4332279187f6390d.png",
-          "local": "img/4332279187f6390d.png"
+          "url": "https://i0.hdslb.com/bfs/new_dyn/5a782b17372f3c73ac5464a7f0e997363546569016085336.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/5a782b17372f3c73ac5464a7f0e997363546569016085336.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/5a782b17372f3c73ac5464a7f0e997363546569016085336.png"
         }
       ],
       "cover": null
@@ -438,9 +438,9 @@
       "type": "dynamic",
       "images": [
         {
-          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/454af65d4604cdf5.png",
-          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/454af65d4604cdf5.png",
-          "local": "img/454af65d4604cdf5.png"
+          "url": "https://i0.hdslb.com/bfs/new_dyn/586acc2b5c0dfbe05c1412e03bf73df03546569016085336.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/586acc2b5c0dfbe05c1412e03bf73df03546569016085336.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/586acc2b5c0dfbe05c1412e03bf73df03546569016085336.png"
         }
       ],
       "cover": null
@@ -456,9 +456,9 @@
       "type": "dynamic",
       "images": [
         {
-          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/41bbac48f253a366.jpg",
-          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/41bbac48f253a366.jpg",
-          "local": "img/41bbac48f253a366.jpg"
+          "url": "https://i0.hdslb.com/bfs/new_dyn/076eb9b937b1a7fd44b92814262301673546569016085336.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/076eb9b937b1a7fd44b92814262301673546569016085336.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/076eb9b937b1a7fd44b92814262301673546569016085336.jpg"
         }
       ],
       "cover": null
@@ -490,9 +490,9 @@
       "type": "dynamic",
       "images": [
         {
-          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/d3187f27b6742d3d.png",
-          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/d3187f27b6742d3d.png",
-          "local": "img/d3187f27b6742d3d.png"
+          "url": "https://i0.hdslb.com/bfs/new_dyn/93759be67c831277136c3e0a2d59cf033546569016085336.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/93759be67c831277136c3e0a2d59cf033546569016085336.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/93759be67c831277136c3e0a2d59cf033546569016085336.png"
         }
       ],
       "cover": null
@@ -508,9 +508,9 @@
       "type": "dynamic",
       "images": [
         {
-          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/85facab95fd54776.png",
-          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/85facab95fd54776.png",
-          "local": "img/85facab95fd54776.png"
+          "url": "https://i0.hdslb.com/bfs/new_dyn/f3723dfad9f1e667b366ab2904c1833a3546569016085336.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/f3723dfad9f1e667b366ab2904c1833a3546569016085336.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/f3723dfad9f1e667b366ab2904c1833a3546569016085336.png"
         }
       ],
       "cover": null
@@ -1045,24 +1045,6 @@
           "url": "https://i0.hdslb.com/bfs/new_dyn/f711a9328b7cfe948893ab2bff0f8ccc3546569016085336.png",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/f711a9328b7cfe948893ab2bff0f8ccc3546569016085336.png",
           "local": "https://i0.hdslb.com/bfs/new_dyn/f711a9328b7cfe948893ab2bff0f8ccc3546569016085336.png"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1266792016186966032",
-      "game_key": "azurpromilia",
-      "game_name": "蓝色星原：旅谣",
-      "title": "帕米巡记 | Vol.06 探索寻秘",
-      "summary": "帕米巡记 | Vol.06 探索寻秘\n\n隐蔽的谜题，在普罗米利亚的探索中揭开新的秘密。\n\n「大家都没受伤吧？要小心哦。」 \n\n———————————————————\n✦《蓝色星原：旅谣》预约地址：https://www.biligame.com/detail/?id=111392&spm_id_from=333.1369.0.0 \n#蓝色星原旅谣# #蓝色星原1126正式公测# #缇缇# #诺诺#",
-      "url": "https://www.bilibili.com/opus/1266792016186966032",
-      "published_at": "2026-11-04T18:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/05b2f1e27ec9cc78ddd8068370bbc4df3546569016085336.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/05b2f1e27ec9cc78ddd8068370bbc4df3546569016085336.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/05b2f1e27ec9cc78ddd8068370bbc4df3546569016085336.png"
         }
       ],
       "cover": null

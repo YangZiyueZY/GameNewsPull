@@ -1,14 +1,56 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-04T13:46:41+08:00",
-  "generated_at_utc": "2026-12-04T05:46:41.000Z",
-  "count": 58,
+  "generated_at": "2026-12-04T22:19:40+08:00",
+  "generated_at_utc": "2026-12-04T14:19:40.000Z",
+  "count": 61,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "1277944171538153478",
+      "game_key": "azurlane",
+      "game_name": "碧蓝航线",
+      "title": "各位亲爱的指挥官：",
+      "summary": "各位亲爱的指挥官：\n       司令部已于19:05进行在线更新，修复了以下问题（不需要停服维护，重新进入游戏后进行更新）：\n\n『涉及港区』\niOS全港区、安卓全港区、HarmonyOS NEXT全港区\n\n『改建内容』\n优化、修正了部分图片、文字等资源。\n\nFrom 司令部\n在这里联系我们↓↓↓\n在线客服：https://game.bilibili.com/sdk/cs-h5/\n电话：400-178-2233",
+      "url": "https://www.bilibili.com/opus/1277944171538153478",
+      "published_at": "2026-12-04T19:16:04+08:00",
+      "type": "dynamic",
+      "images": [],
+      "cover": null
+    },
+    {
+      "id": "1277878185806004230",
+      "game_key": "azurlane",
+      "game_name": "碧蓝航线",
+      "title": "#碧蓝航线# OST「真理学院的转校生」已上线！",
+      "summary": "#碧蓝航线#\nOST「真理学院的转校生」已上线！\n欢迎指挥官前往收听~\n\n〓「真理学院的转校生」OST专辑链接〓\n网易云音乐收听地址：https://music.163.com/#/album?id=412837017\nQQ音乐收听地址：https://y.qq.com/w/album.html?albumId=108204392&ADTAG=hz_wb_sf&channelId=10081987\n酷狗音乐收听地址：https://www.kugou.com/album/217808137.html\n酷我音乐收听地址：https://m.kuwo.cn/newh5app/album_detail/108494257\n\n〓「真理学院的转校生」OST专辑曲目信息〓\n1.魔法课间\n2.放学后的晴天",
+      "url": "https://www.bilibili.com/opus/1277878185806004230",
+      "published_at": "2026-12-04T15:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/e509c0a3e1ed13df3d8b68d180ca1e7c233114659.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/e509c0a3e1ed13df3d8b68d180ca1e7c233114659.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/e509c0a3e1ed13df3d8b68d180ca1e7c233114659.jpg"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1277862723896475651",
+      "game_key": "azurlane",
+      "game_name": "碧蓝航线",
+      "title": "#碧蓝航线# ◆相关限时上架注意◆",
+      "summary": "#碧蓝航线#\n◆相关限时上架注意◆\n※以下限时重返上架角色换装将于12月4日（今日）23:59从换装商城下架：\n企业-「天际的潜水者」【Live2D】\n海伦娜-「耀眼的波纹」【Live2D】\n克莱蒙梭-「金日煦风」【Live2D】\n伴尔维-「俩人的柔软体操」【动态立绘】\n凯尔圣-「阳光下的跑者」【动态立绘】\n吉尚-「冰上的魔女」\n里昂-「双人特训？」\n絮弗伦-「心跳加速Accident」\n西弗吉尼亚-「海色摇滚」\n\n以上信息还请指挥官注意(`・ω・´)ゞ",
+      "url": "https://www.bilibili.com/opus/1277862723896475651",
+      "published_at": "2026-12-04T14:00:00+08:00",
+      "type": "dynamic",
+      "images": [],
+      "cover": null
+    },
     {
       "id": "1277847262053007364",
       "game_key": "azurlane",
@@ -320,9 +362,9 @@
       "type": "dynamic",
       "images": [
         {
-          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/835b1a4ace1a8293.png",
-          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/835b1a4ace1a8293.png",
-          "local": "img/835b1a4ace1a8293.png"
+          "url": "https://i0.hdslb.com/bfs/new_dyn/529c5d086e4f8323891ea0173507493d233114659.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/529c5d086e4f8323891ea0173507493d233114659.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/529c5d086e4f8323891ea0173507493d233114659.png"
         }
       ],
       "cover": null
@@ -362,9 +404,9 @@
       "type": "forward",
       "images": [
         {
-          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/8bb3c8fed91b3ca6.jpg",
-          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/8bb3c8fed91b3ca6.jpg",
-          "local": "img/8bb3c8fed91b3ca6.jpg"
+          "url": "https://i0.hdslb.com/bfs/new_dyn/b9d314989c57795ee5244cf975effabc233114659.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/b9d314989c57795ee5244cf975effabc233114659.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/b9d314989c57795ee5244cf975effabc233114659.jpg"
         }
       ],
       "cover": null
@@ -380,9 +422,9 @@
       "type": "forward",
       "images": [
         {
-          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/f5d606cfc3edc9ba.jpg",
-          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/f5d606cfc3edc9ba.jpg",
-          "local": "img/f5d606cfc3edc9ba.jpg"
+          "url": "https://i0.hdslb.com/bfs/new_dyn/608283c019d2d7e52d0fc78806931697233114659.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/608283c019d2d7e52d0fc78806931697233114659.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/608283c019d2d7e52d0fc78806931697233114659.jpg"
         }
       ],
       "cover": null
@@ -398,9 +440,9 @@
       "type": "dynamic",
       "images": [
         {
-          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/f5d606cfc3edc9ba.jpg",
-          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/f5d606cfc3edc9ba.jpg",
-          "local": "img/f5d606cfc3edc9ba.jpg"
+          "url": "https://i0.hdslb.com/bfs/new_dyn/608283c019d2d7e52d0fc78806931697233114659.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/608283c019d2d7e52d0fc78806931697233114659.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/608283c019d2d7e52d0fc78806931697233114659.jpg"
         }
       ],
       "cover": null
@@ -416,9 +458,9 @@
       "type": "dynamic",
       "images": [
         {
-          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/82da95b7afbe62b1.gif",
-          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/82da95b7afbe62b1.gif",
-          "local": "img/82da95b7afbe62b1.gif"
+          "url": "https://i0.hdslb.com/bfs/new_dyn/e981a07dc38de97709c687f0f346239b233114659.gif",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/e981a07dc38de97709c687f0f346239b233114659.gif",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/e981a07dc38de97709c687f0f346239b233114659.gif"
         }
       ],
       "cover": null
@@ -434,9 +476,9 @@
       "type": "dynamic",
       "images": [
         {
-          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/a928b000b949317a.png",
-          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/a928b000b949317a.png",
-          "local": "img/a928b000b949317a.png"
+          "url": "https://i0.hdslb.com/bfs/new_dyn/3986da503aa28de3a59826e405315561233114659.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/3986da503aa28de3a59826e405315561233114659.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/3986da503aa28de3a59826e405315561233114659.png"
         }
       ],
       "cover": null
@@ -664,9 +706,9 @@
       "type": "dynamic",
       "images": [
         {
-          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/e18ec8103972990c.jpg",
-          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/e18ec8103972990c.jpg",
-          "local": "img/e18ec8103972990c.jpg"
+          "url": "https://i0.hdslb.com/bfs/new_dyn/bd966f63ce2e4039c73b8b509c6987ae233114659.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/bd966f63ce2e4039c73b8b509c6987ae233114659.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/bd966f63ce2e4039c73b8b509c6987ae233114659.jpg"
         }
       ],
       "cover": null
@@ -694,9 +736,9 @@
       "type": "dynamic",
       "images": [
         {
-          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/8bb3c8fed91b3ca6.jpg",
-          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/8bb3c8fed91b3ca6.jpg",
-          "local": "img/8bb3c8fed91b3ca6.jpg"
+          "url": "https://i0.hdslb.com/bfs/new_dyn/b9d314989c57795ee5244cf975effabc233114659.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/b9d314989c57795ee5244cf975effabc233114659.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/b9d314989c57795ee5244cf975effabc233114659.jpg"
         }
       ],
       "cover": null

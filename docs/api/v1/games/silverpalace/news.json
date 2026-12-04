@@ -1,9 +1,9 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-04T13:46:41+08:00",
-  "generated_at_utc": "2026-12-04T05:46:41.000Z",
-  "count": 17,
+  "generated_at": "2026-12-04T22:19:40+08:00",
+  "generated_at_utc": "2026-12-04T14:19:40.000Z",
+  "count": 16,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
@@ -118,9 +118,9 @@
       "type": "video",
       "images": [],
       "cover": {
-        "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/237fd107d21f80ba.jpg",
-        "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/237fd107d21f80ba.jpg",
-        "local": "img/237fd107d21f80ba.jpg"
+        "url": "https://i2.hdslb.com/bfs/archive/9474c91e2b27b98247b9b178120d7f0dcafeba6f.jpg",
+        "fallback": "https://i2.hdslb.com/bfs/archive/9474c91e2b27b98247b9b178120d7f0dcafeba6f.jpg",
+        "local": "https://i2.hdslb.com/bfs/archive/9474c91e2b27b98247b9b178120d7f0dcafeba6f.jpg"
       }
     },
     {
@@ -134,9 +134,9 @@
       "type": "video",
       "images": [],
       "cover": {
-        "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/e3345418da767981.jpg",
-        "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/e3345418da767981.jpg",
-        "local": "img/e3345418da767981.jpg"
+        "url": "https://i2.hdslb.com/bfs/archive/33a39e14242a63f07cc870cb59b9c84f19ecf1d4.jpg",
+        "fallback": "https://i2.hdslb.com/bfs/archive/33a39e14242a63f07cc870cb59b9c84f19ecf1d4.jpg",
+        "local": "https://i2.hdslb.com/bfs/archive/33a39e14242a63f07cc870cb59b9c84f19ecf1d4.jpg"
       }
     },
     {
@@ -150,9 +150,9 @@
       "type": "video",
       "images": [],
       "cover": {
-        "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/a4ef72a1a36fa4d7.jpg",
-        "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/a4ef72a1a36fa4d7.jpg",
-        "local": "img/a4ef72a1a36fa4d7.jpg"
+        "url": "https://i1.hdslb.com/bfs/archive/9e9b64cd06246189e9a962e722dd1dfd041bf927.jpg",
+        "fallback": "https://i1.hdslb.com/bfs/archive/9e9b64cd06246189e9a962e722dd1dfd041bf927.jpg",
+        "local": "https://i1.hdslb.com/bfs/archive/9e9b64cd06246189e9a962e722dd1dfd041bf927.jpg"
       }
     },
     {
@@ -265,22 +265,6 @@
         "url": "https://i0.hdslb.com/bfs/archive/793a78e47f9a6701166c8927ce6c803cff419570.jpg",
         "fallback": "https://i0.hdslb.com/bfs/archive/793a78e47f9a6701166c8927ce6c803cff419570.jpg",
         "local": "https://i0.hdslb.com/bfs/archive/793a78e47f9a6701166c8927ce6c803cff419570.jpg"
-      }
-    },
-    {
-      "id": "1267062618467598440",
-      "game_key": "silverpalace",
-      "game_name": "白银之城",
-      "title": "隐藏的书页丨「心跳率之谜」",
-      "summary": "隐藏的书页 Hidden Pages\n\n—— 心跳率之谜 ——\n\n快速，缓速，错了一拍，逐渐沉重。\n快心跳意味着危险，慢心跳意味着死亡。被死神纠缠的女孩，幼年习惯了这样的心率。\n\n但为什么那人归来后，这颗心跳得尤其快呢？明明……只是一颗假心脏而已。\n\n----------------------------------\n《白银之城》全球公测正式定档2026年12月14日！\n▍「疑案开幕」预抽卡活动开启中\n参与网页活动邀请好友预约，即可领取专属游戏道具、更有机会抽5080显卡~\n点击参与>>>https:/",
-      "url": "https://www.bilibili.com/video/BV1iWx962Eig",
-      "published_at": "2026-11-05T11:30:05+08:00",
-      "type": "video",
-      "images": [],
-      "cover": {
-        "url": "https://i1.hdslb.com/bfs/archive/7a45395299e80e0605fe66a5755bb2ec47500e3e.jpg",
-        "fallback": "https://i1.hdslb.com/bfs/archive/7a45395299e80e0605fe66a5755bb2ec47500e3e.jpg",
-        "local": "https://i1.hdslb.com/bfs/archive/7a45395299e80e0605fe66a5755bb2ec47500e3e.jpg"
       }
     }
   ]

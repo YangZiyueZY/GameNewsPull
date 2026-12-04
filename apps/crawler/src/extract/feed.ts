@@ -338,6 +338,8 @@ function buildFallbackGame(game: GameConfig, icons: Record<string, string>, gene
     preview_images: [],
     up_banners: [],
     current_up_characters: [],
+    // 当季奇物（外观池）：星布谷地这类「抽/兑外观」的游戏用独立字段，默认空数组，前端整块隐藏
+    seasonal_curios: [],
     sources: [],
     facts_checked_at: generatedAt,
   };
@@ -426,6 +428,7 @@ export function buildFeed(
       preview_images: preview?.cover ? [preview.cover] : [],
       up_banners: banners,
       current_up_characters: prelaunch ? [] : (banners.find(b => b.status === '进行中')?.characters ?? banners[0]?.characters ?? characters),
+      seasonal_curios: [],   // 由 curios/apply.ts 在抓取管线里写入（角色卡池池之外的「当季奇物」）
       sources: items.slice(0, 6).map(i => ({ title: i.title, url: i.url, type: 'official_community', claims: [], checked_at: generatedAt })),
       facts_checked_at: generatedAt,
     });

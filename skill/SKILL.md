@@ -79,12 +79,20 @@ npm run verify:facts        # 官网 CMS / App Store / bwiki / 垂媒 与 feed �
 - 国服官号 mid 变更时改 `mid`（并保留 `official.url`）。
 - 没有国服官号的游戏（如碧蓝航线）设 `bili: false`，走日服/国际服 JSON。
 
+### 3.3.1 当季奇物（外观池）`src/curios/`
+
+- 字段 `games[].seasonal_curios[]`：**外观**池（服饰套装 / 主题家具 / 奇兑），不是角色池，别往 `up_banners` 塞。
+- 信源 `planet-gacha`（L0，官方概率公示 JSON，登记在 `curios/registry.ts`）；`health.curio_sources` 看候选数，归零就是接口/字段变了。
+- `curio_warnings` 里出现「保留既有 seasonal_curios」= 本轮信源全挂，站点还在用上一版数据，去查接口；出现「置空」= 官方确实没在售奇物。
+- 解析失败先更新 `data/fixtures/sources/planet-gacha.json` 快照，再 `npm test`（`tests/curios.test.ts` 会告诉你哪一类映射断了）。
+
 ### 3.4.1 新游接入清单（2026-12-04 星布谷地为例）
 
 1. `config/games.ts`：`key / name / mid / aliases / publisher / stage / official / download / release.date`。
 2. `apps/web/src/lib/publishers.ts`：补 `GAME_PUBLISHER[key]`（旧 feed 兜底用）。
 3. `apps/crawler/src/extract/calendar.ts` 的 `GAME_TAG_RE`：补游戏名，避免 `#游戏名#` 被当成角色名。
 4. `config/crosscheck.ts`：**至少登记一个 L0 源**（官网 CMS / 海外官网 meta）+ 一个 L1/L2 源，否则 `release` 只有单一信源。
+4.1 若该游戏有「外观池」（抽/兑服饰、家具）而非角色卡池：在 `src/curios/registry.ts` 登记一个奇物信源、在 `curios/types.ts` 补类型映射，不要复用 `up_banners`。
 5. `tests/calendar.test.ts` 里游戏总数与厂商计数、`tests/crosscheck.test.ts` 的裁决用例一起更新。
 6. `npx tsx scripts/fetch-one-game.ts <key> 3` 先补库存，再 `npm run feed:rebuild`，最后 `npm run verify:facts` 看有没有 conflict。
 

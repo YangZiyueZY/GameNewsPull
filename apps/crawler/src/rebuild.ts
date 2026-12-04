@@ -13,6 +13,8 @@ import type { BirthdayBook } from './extract/calendar.ts';
 import { GAMES } from '../config/games.ts';
 import { runBannerPipeline } from './pipeline/banners.ts';
 import { SOURCE_ADAPTERS } from './sources/registry.ts';
+import { collectCurios, applyCuriosToFeed } from './curios/apply.ts';
+import { CURIO_SOURCES } from './curios/registry.ts';
 import type { SourceContext } from './pools/types.ts';
 import { applyCdn } from './utils/cdnize.ts';
 import { buildApiBundle, writeApiBundle } from './extract/api.ts';
@@ -93,6 +95,19 @@ async function main(): Promise<void> {
     }
   } catch (e: any) {
     log('[banners] 卡池引擎失败，保留原有卡池字段:', e?.message ?? e);
+  }
+
+  // —— 当季奇物（外观池）：离线只读 data/source-cache 的 planet-gacha 快照 ——
+  try {
+    const curioResult = await collectCurios(sourceCtx, CURIO_SOURCES);
+    const applied = applyCuriosToFeed(feed, curioResult.candidates, {
+      now: sourceCtx.now, sources: CURIO_SOURCES, stats: curioResult.stats,
+    });
+    feed = applied.feed;
+    for (const w of [...curioResult.warnings, ...applied.warnings]) log('[curios] WARN ' + w);
+    log('[curios] 写入 ' + applied.entries + ' 条当季奇物');
+  } catch (e: any) {
+    log('[curios] 管线失败，保留既有 seasonal_curios:', e?.message ?? e);
   }
 
   // 离线把远程图片地址映射回已提交到 public/img / docs/img 的本地文件。

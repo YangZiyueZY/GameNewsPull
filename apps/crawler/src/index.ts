@@ -19,6 +19,9 @@ import { auditTrigger, describeTrigger, TRIGGER_DRIFT_WARN_MINUTES } from './uti
 import type { TriggerAudit } from './utils/clock.ts';
 import { GAMES } from '../config/games.ts';
 import type { GameConfig } from '../config/games.ts';
+import { collectCurios, applyCuriosToFeed } from './curios/apply.ts';
+import { CURIO_SOURCES } from './curios/registry.ts';
+import type { CurioSourceStats } from './curios/types.ts';
 
 // DATA_DIR 可能被 CI 指定为别的路径，健康状态与抓取缓存都写在 DATA_DIR 下
 const DATA_DIR = path.resolve(process.env.DATA_DIR || './data');
@@ -81,6 +84,10 @@ interface HealthReport {
   banner_warnings?: string[];
   /** 每个信源贡献的候选池数量与健康状态 */
   banner_sources?: Array<{ id: string; candidates: number; ok: boolean; error?: string }>;
+  /** 当季奇物（外观池）信源健康：星布谷地「星海唤舟 / 奇兑」官方概率公示 */
+  curio_sources?: Array<{ id: string; candidates: number; ok: boolean; error?: string }>;
+  /** 当季奇物管线的告警（信源失败 / 解析为空 / 保留旧值） */
+  curio_warnings?: string[];
   /** 本轮角色字典自动扩写统计 */
   banner_dict?: { added: number; updated: number } | null;
   /** 仍缺少「下个节点」的 live 游戏（版本未公布且卡池排期也没推导出来） */
@@ -247,6 +254,8 @@ async function runOnce() {
   let bannerSources: Array<{ id: string; candidates: number; ok: boolean; error?: string }> = [];
   let bannerDict: { added: number; updated: number } | null = null;
   const nextNodeMissing: string[] = [];
+  const curioWarnings: string[] = [];
+  let curioStats: CurioSourceStats = [];
 
   for (const game of BILI_GAMES) {
     try {
@@ -414,6 +423,25 @@ async function runOnce() {
     log('卡池引擎失败，保留原有卡池字段:', e?.message ?? e);
   }
 
+  // ——— 当季奇物（外观池）：星布谷地「星海唤舟 / 奇兑」官方概率公示 ———
+  // 与角色卡池并列但独立：奇物没有角色，写 games[].seasonal_curios，不参与 current_up_characters。
+  try {
+    const curioResult = await collectCurios(sourceCtx, CURIO_SOURCES);
+    const applied = applyCuriosToFeed(feed, curioResult.candidates, {
+      now: sourceCtx.now,
+      sources: CURIO_SOURCES,
+      stats: curioResult.stats,
+    });
+    feed = applied.feed;
+    curioStats = curioResult.stats;
+    curioWarnings.push(...curioResult.warnings, ...applied.warnings);
+    log('[curios] 写入 ' + applied.entries + ' 条当季奇物，信源 ' +
+      curioResult.stats.map(s => s.id + '=' + s.candidates).join(' '));
+  } catch (e: any) {
+    curioWarnings.push('当季奇物管线失败: ' + (e?.message ?? e));
+    log('当季奇物管线失败，保留既有 seasonal_curios:', e?.message ?? e);
+  }
+
   // 图片本地化：静态站没有服务端代理（q13 配额：最新 N 条 × 每条 M 张）
   const cache: Record<string, string> = {};
   try {
@@ -471,6 +499,8 @@ async function runOnce() {
     banner_warnings: bannerWarnings.length ? bannerWarnings : undefined,
     banner_sources: bannerSources.length ? bannerSources : undefined,
     banner_dict: bannerDict,
+    curio_sources: curioStats.length ? curioStats : undefined,
+    curio_warnings: curioWarnings.length ? curioWarnings : undefined,
     next_node_missing: nextNodeMissing.length ? nextNodeMissing : undefined,
     trigger: TRIGGER_AUDIT,
   });

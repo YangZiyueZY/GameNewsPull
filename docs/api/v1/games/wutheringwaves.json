@@ -1,8 +1,8 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-04T13:46:41+08:00",
-  "generated_at_utc": "2026-12-04T05:46:41.000Z",
+  "generated_at": "2026-12-04T22:19:40+08:00",
+  "generated_at_utc": "2026-12-04T14:19:40.000Z",
   "count": 1,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
@@ -72,10 +72,10 @@
     "birthdays": [],
     "current_version": "3.8版本",
     "current_content": [
-      "在普罗米厄的怀抱下",
-      "#鸣潮# #鸣潮3.8版本# 你知道，梦终有一天会醒，但回忆中的事物会一直闪耀。",
-      "【IGN独家】《鸣潮：永明的烬焰》实机演示",
-      "先约电台——群星交错音乐特辑Vol.4"
+      "特别影像记录 | 联邦旧事",
+      "#鸣潮# #鸣潮4.0版本# #鸣潮永明的烬焰# 《鸣潮：永明的烬焰》年度篇章启幕，4.0版本前瞻通讯将于2026年1…",
+      "#鸣潮# #鸣潮3.8版本# 《鸣潮》3.8版本近期活动汇总",
+      "#鸣潮# #鸣潮3.8版本# [梦野寻奇]战斗活动"
     ],
     "current_version_days": 22,
     "current_version_started_at": "2026-11-12T12:00:00+08:00",
@@ -111,7 +111,7 @@
             "id": "kuro-site",
             "tier": "L0",
             "url": "https://media-cdn-mingchao.kurogame.com/akiwebsite/website2.0/json/G152/zh/article/5569.json",
-            "fetched_at": "2026-12-04T13:46:42+08:00"
+            "fetched_at": "2026-12-04T22:19:40+08:00"
           }
         ],
         "version": "3.7",
@@ -137,13 +137,13 @@
             "id": "kuro-site",
             "tier": "L0",
             "url": "https://media-cdn-mingchao.kurogame.com/akiwebsite/website2.0/json/G152/zh/article/5779.json",
-            "fetched_at": "2026-12-04T13:46:42+08:00"
+            "fetched_at": "2026-12-04T22:19:40+08:00"
           },
           {
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1269283956235173890",
-            "fetched_at": "2026-12-04T13:46:42+08:00"
+            "fetched_at": "2026-12-04T22:19:40+08:00"
           }
         ],
         "version": "3.8",
@@ -152,51 +152,52 @@
       }
     ],
     "current_up_characters": [],
+    "seasonal_curios": [],
     "sources": [
       {
-        "title": "在普罗米厄的怀抱下",
-        "url": "https://www.bilibili.com/video/BV16Bs26FEAM",
+        "title": "《鸣潮》特别影像记录 | 联邦旧事",
+        "url": "https://www.bilibili.com/video/BV1t5kHzhEGx",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-04T13:46:41+08:00"
+        "checked_at": "2026-12-04T22:19:40+08:00"
       },
       {
-        "title": "#鸣潮# #鸣潮3.8版本# 你知道，梦终有一天会醒，但回忆中的事物会一直闪耀。",
-        "url": "https://www.bilibili.com/opus/1273749863207534596",
+        "title": "#鸣潮# #鸣潮4.0版本# #鸣潮永明的烬焰# 《鸣潮：永明的烬焰》年度篇章启幕，4.0版本前瞻通讯将于2026年1…",
+        "url": "https://www.bilibili.com/opus/1277816349013311539",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-04T13:46:41+08:00"
+        "checked_at": "2026-12-04T22:19:40+08:00"
       },
       {
-        "title": "【IGN独家】《鸣潮：永明的烬焰》实机演示",
-        "url": "https://www.bilibili.com/video/BV1jKsq6cEEP",
+        "title": "#鸣潮# #鸣潮3.8版本# #鸣潮穗穗# 互动抽奖",
+        "url": "https://www.bilibili.com/opus/1277460785842356245",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-04T13:46:41+08:00"
+        "checked_at": "2026-12-04T22:19:40+08:00"
       },
       {
-        "title": "#鸣潮# #鸣潮永明的烬焰# #鸣潮露希尔#互动抽奖",
-        "url": "https://www.bilibili.com/opus/1273007699332694072",
+        "title": "#鸣潮# #鸣潮3.8版本# #鸣潮秧秧# #鸣潮秧秧玄翎#互动抽奖",
+        "url": "https://www.bilibili.com/opus/1277445272413143175",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-04T13:46:41+08:00"
+        "checked_at": "2026-12-04T22:19:40+08:00"
       },
       {
-        "title": "#鸣潮# #鸣潮永明的烬焰# #鸣潮安娜#互动抽奖",
-        "url": "https://www.bilibili.com/opus/1272992258930507959",
+        "title": "#鸣潮# #鸣潮3.8版本# 《鸣潮》3.8版本近期活动汇总",
+        "url": "https://www.bilibili.com/opus/1277182401069449224",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-04T13:46:41+08:00"
+        "checked_at": "2026-12-04T22:19:40+08:00"
       },
       {
-        "title": "《鸣潮》先约电台——群星交错音乐特辑Vol.4",
-        "url": "https://www.bilibili.com/video/BV1oYsh67EqR",
+        "title": "#鸣潮# #鸣潮3.8版本# [梦野寻奇]战斗活动",
+        "url": "https://www.bilibili.com/opus/1277166939205009416",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-04T13:46:41+08:00"
+        "checked_at": "2026-12-04T22:19:40+08:00"
       }
     ],
-    "facts_checked_at": "2026-12-04T13:46:41+08:00",
+    "facts_checked_at": "2026-12-04T22:19:40+08:00",
     "pact_banners": [],
     "next_node_at": null,
     "next_node_label": null,

@@ -1,8 +1,8 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-04T13:46:41+08:00",
-  "generated_at_utc": "2026-12-04T05:46:41.000Z",
+  "generated_at": "2026-12-04T22:19:40+08:00",
+  "generated_at_utc": "2026-12-04T14:19:40.000Z",
   "count": 59,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
@@ -346,9 +346,9 @@
       "type": "dynamic",
       "images": [
         {
-          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/2711f864f42a77e6.jpg",
-          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/2711f864f42a77e6.jpg",
-          "local": "img/2711f864f42a77e6.jpg"
+          "url": "https://i0.hdslb.com/bfs/new_dyn/1b8ea19810a5db457714fe988fca96811955897084.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/1b8ea19810a5db457714fe988fca96811955897084.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/1b8ea19810a5db457714fe988fca96811955897084.jpg"
         }
       ],
       "cover": null
@@ -364,14 +364,14 @@
       "type": "dynamic",
       "images": [
         {
-          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/f7b725ef4da2d9ca.png",
-          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/f7b725ef4da2d9ca.png",
-          "local": "img/f7b725ef4da2d9ca.png"
+          "url": "https://i0.hdslb.com/bfs/new_dyn/d3e65664655eb767f89086ff3c816e281955897084.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/d3e65664655eb767f89086ff3c816e281955897084.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/d3e65664655eb767f89086ff3c816e281955897084.png"
         },
         {
-          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/28031a176235e866.png",
-          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/28031a176235e866.png",
-          "local": "img/28031a176235e866.png"
+          "url": "https://i0.hdslb.com/bfs/new_dyn/9b7b94cfc354e9c0b0fb7d150f73e61e1955897084.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/9b7b94cfc354e9c0b0fb7d150f73e61e1955897084.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/9b7b94cfc354e9c0b0fb7d150f73e61e1955897084.png"
         },
         {
           "url": "https://i0.hdslb.com/bfs/new_dyn/17b9af677fcb3de672c5289819b6c35f1955897084.png",

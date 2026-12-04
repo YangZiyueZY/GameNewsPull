@@ -1,9 +1,9 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-04T13:46:41+08:00",
-  "generated_at_utc": "2026-12-04T05:46:41.000Z",
-  "count": 25,
+  "generated_at": "2026-12-04T22:19:40+08:00",
+  "generated_at_utc": "2026-12-04T14:19:40.000Z",
+  "count": 24,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
@@ -111,14 +111,14 @@
       "type": "dynamic",
       "images": [
         {
-          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/995f66333f87ea55.jpg",
-          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/995f66333f87ea55.jpg",
-          "local": "img/995f66333f87ea55.jpg"
+          "url": "https://i0.hdslb.com/bfs/new_dyn/7469cfd8dcab45afc0a57326ac803e021340190821.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/7469cfd8dcab45afc0a57326ac803e021340190821.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/7469cfd8dcab45afc0a57326ac803e021340190821.jpg"
         },
         {
-          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/b791f6d84a255eef.jpg",
-          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/b791f6d84a255eef.jpg",
-          "local": "img/b791f6d84a255eef.jpg"
+          "url": "https://i0.hdslb.com/bfs/new_dyn/5f16df94cfae5c88d5218def183e9d0a1340190821.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/5f16df94cfae5c88d5218def183e9d0a1340190821.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/5f16df94cfae5c88d5218def183e9d0a1340190821.jpg"
         },
         {
           "url": "https://i0.hdslb.com/bfs/new_dyn/61939264b5edea59101959e92f65a1d81340190821.jpg",
@@ -783,24 +783,6 @@
         "fallback": "https://i0.hdslb.com/bfs/archive/1c3af10b6a96352fa8fa3cdee87840b0f66b7ef7.jpg",
         "local": "https://i0.hdslb.com/bfs/archive/1c3af10b6a96352fa8fa3cdee87840b0f66b7ef7.jpg"
       }
-    },
-    {
-      "id": "1266792016175431682",
-      "game_key": "hsr",
-      "game_name": "崩坏：星穹铁道",
-      "title": "#开启阿哈时刻# #崩坏星穹铁道# #星穹铁道星神阿哈# #此刻将群星付之一笑# 星神★阿哈特别展览活动即将开启！",
-      "summary": "#开启阿哈时刻# #崩坏星穹铁道# #星穹铁道星神阿哈# #此刻将群星付之一笑# 星神★阿哈特别展览活动即将开启！ \n\n亲爱的开拓者，星神★阿哈特别展览活动将于11月11日正式开启！欢迎开拓者前往打卡，共赴阿哈时刻！\n \n▌听着，是「miHAYo」\n「米哈游的哈，其实是阿哈的哈。」\n \n▌看好，是「阿哈镜」\n「铛铛，尽请欣赏——变高变矮变宽变窄的球棒浣熊！」\n \n▌没错，阿哈也要上班\n「小浣熊，看在我努力工作的份上，列车账单的事……」\n \n———————————————————\n点击下方图片查看更多活动详情。",
-      "url": "https://www.bilibili.com/opus/1266792016175431682",
-      "published_at": "2026-11-04T18:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/80272fc1f43f6670ab7d75dafce6a4e51340190821.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/80272fc1f43f6670ab7d75dafce6a4e51340190821.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/80272fc1f43f6670ab7d75dafce6a4e51340190821.png"
-        }
-      ],
-      "cover": null
     }
   ]
 }

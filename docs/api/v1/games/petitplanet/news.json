@@ -1,14 +1,199 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-04T13:46:41+08:00",
-  "generated_at_utc": "2026-12-04T05:46:41.000Z",
-  "count": 32,
+  "generated_at": "2026-12-04T22:19:40+08:00",
+  "generated_at_utc": "2026-12-04T14:19:40.000Z",
+  "count": 36,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "1277970957088063491",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "title": "杏鲍菇，上桌啦！",
+      "summary": "星布谷地公测庆典《小憩，再出发》首日返图送达！  \n\n📣庆典活动还在进行中，我们现场见！ \n📍 上海世博文化公园 \n📅 2026年12月4日 - 12月6日 \n\n⚝──✧─居谷地，见繁星─✧──⚝\n➤今日正式上线！前往https://www.biligame.com/detail/?id=116506&sourceType=adPut&sourceFrom=2000040011&spm_id_from=333.337.0.0&spm_id_from=333.1369.0.0 >>立即下载，期待与你相聚在繁星盛开处~\n#星布谷地# #星布谷地正式上线#",
+      "url": "https://www.bilibili.com/opus/1277970957088063491",
+      "published_at": "2026-12-04T21:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/31d2f0c60eb5468e135c21b56c99cb0d3546622923377024.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/31d2f0c60eb5468e135c21b56c99cb0d3546622923377024.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/31d2f0c60eb5468e135c21b56c99cb0d3546622923377024.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/88c0ac7ebec0d545eb3fe7e5b737b1af3546622923377024.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/88c0ac7ebec0d545eb3fe7e5b737b1af3546622923377024.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/88c0ac7ebec0d545eb3fe7e5b737b1af3546622923377024.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/edf6256d056322de70f145d3b07e4ec03546622923377024.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/edf6256d056322de70f145d3b07e4ec03546622923377024.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/edf6256d056322de70f145d3b07e4ec03546622923377024.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/37b134ed69210ed7a904a289babfc2003546622923377024.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/37b134ed69210ed7a904a289babfc2003546622923377024.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/37b134ed69210ed7a904a289babfc2003546622923377024.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/ec803f0bffca06d2ca4958d7642262af3546622923377024.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/ec803f0bffca06d2ca4958d7642262af3546622923377024.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/ec803f0bffca06d2ca4958d7642262af3546622923377024.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/d00e9197dad1920ec37981a1645fc34e3546622923377024.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/d00e9197dad1920ec37981a1645fc34e3546622923377024.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/d00e9197dad1920ec37981a1645fc34e3546622923377024.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/c28cc9c8f5414a091c57b8e940ab3cc23546622923377024.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/c28cc9c8f5414a091c57b8e940ab3cc23546622923377024.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/c28cc9c8f5414a091c57b8e940ab3cc23546622923377024.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/743a8207725dbd1609f604bd0ffa3b583546622923377024.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/743a8207725dbd1609f604bd0ffa3b583546622923377024.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/743a8207725dbd1609f604bd0ffa3b583546622923377024.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/9a5caf7bfd95bec4d1de6cc189394a753546622923377024.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/9a5caf7bfd95bec4d1de6cc189394a753546622923377024.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/9a5caf7bfd95bec4d1de6cc189394a753546622923377024.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/6eadf303658ac57c8cd5fd03169f76433546622923377024.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/6eadf303658ac57c8cd5fd03169f76433546622923377024.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/6eadf303658ac57c8cd5fd03169f76433546622923377024.jpg"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1277940033338212353",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "title": "《星布谷地》PV原声集现已正式上线",
+      "summary": "亲爱的种星人，《星布谷地》OST「居谷地见繁星：PV原声集」现已正式上线。\n欢迎种星人前往QQ音乐、酷狗音乐、酷我音乐收听完整版OST。\n\n专辑共收录10首由HOYO-MiX音乐团队为《星布谷地》创作的原声音乐。 \n\n⚝──✧─居谷地，见繁星─✧──⚝\n➤今日正式上线！前往https://www.biligame.com/detail/?id=116506&sourceType=adPut&sourceFrom=2000040011&spm_id_from=333.337.0.0&spm_id_from=333.1369.0.0 >>立即下载，期待与你相聚在繁星盛开处~\n#星布谷地# #星布谷地正式上线#",
+      "url": "https://www.bilibili.com/opus/1277940033338212353",
+      "published_at": "2026-12-04T19:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/2b50583abfdf948f3233240a24f6dc4c3546622923377024.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/2b50583abfdf948f3233240a24f6dc4c3546622923377024.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/2b50583abfdf948f3233240a24f6dc4c3546622923377024.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/3f0369c049bb89371415b2590d3925633546622923377024.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/3f0369c049bb89371415b2590d3925633546622923377024.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/3f0369c049bb89371415b2590d3925633546622923377024.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/e303192cc2b3df6c58d2ef7340e1a1553546622923377024.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/e303192cc2b3df6c58d2ef7340e1a1553546622923377024.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/e303192cc2b3df6c58d2ef7340e1a1553546622923377024.jpg"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1277924650909696018",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "title": "*´ᴗ`）Ⳋ哈喽~很开心遇见你！",
+      "summary": "世界无穷，万物生生🌱\n愿与你时刻相逢✨️\n让生活，向理想生长~\n我们在《星布谷地》见！\n\n⚝──✧─居谷地，见繁星─✧──⚝\n➤今日正式上线！bilibili搜索《星布谷地》>>立即下载，期待与你相聚在繁星盛开处~",
+      "url": "https://www.bilibili.com/video/BV1SbkCzhEpL",
+      "published_at": "2026-12-04T18:00:19+08:00",
+      "type": "video",
+      "images": [],
+      "cover": {
+        "url": "https://i1.hdslb.com/bfs/archive/987e9f35a02d04387764e901f9157b2939bd9017.jpg",
+        "fallback": "https://i1.hdslb.com/bfs/archive/987e9f35a02d04387764e901f9157b2939bd9017.jpg",
+        "local": "https://i1.hdslb.com/bfs/archive/987e9f35a02d04387764e901f9157b2939bd9017.jpg"
+      }
+    },
+    {
+      "id": "1277893647642132488",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "title": "​种星基础指南：从今天开始种星",
+      "summary": "欢迎来到《星布谷地》，种星人！ \n从今天开始，你会拥有一颗属于自己的星球。\n面对全新的生活环境，怎样才能顺利开启新的一天？\n查看图片，一起开启种星生活吧~ \n\n⚝──✧─居谷地，见繁星─✧──⚝\n➤今日正式上线！前往https://www.biligame.com/detail/?id=116506&sourceType=adPut&sourceFrom=2000040011&spm_id_from=333.337.0.0&spm_id_from=333.1369.0.0 >>立即下载，期待与你相聚在繁星盛开处~\n#星布谷地# #星布谷地正式上线#",
+      "url": "https://www.bilibili.com/opus/1277893647642132488",
+      "published_at": "2026-12-04T16:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/b34ae6d17c77cf293cfd2ad3f3114a7d3546622923377024.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/b34ae6d17c77cf293cfd2ad3f3114a7d3546622923377024.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/b34ae6d17c77cf293cfd2ad3f3114a7d3546622923377024.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/a51987962e7d3cb47f4779d5c5f09b093546622923377024.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/a51987962e7d3cb47f4779d5c5f09b093546622923377024.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/a51987962e7d3cb47f4779d5c5f09b093546622923377024.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/c4325b3f52f1e4a1b1d48af5e63cad723546622923377024.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/c4325b3f52f1e4a1b1d48af5e63cad723546622923377024.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/c4325b3f52f1e4a1b1d48af5e63cad723546622923377024.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/42d6d67ac31d9aa69cf6dee56666de6e3546622923377024.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/42d6d67ac31d9aa69cf6dee56666de6e3546622923377024.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/42d6d67ac31d9aa69cf6dee56666de6e3546622923377024.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/92a4707cb47f313cfbd3f760e76042df3546622923377024.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/92a4707cb47f313cfbd3f760e76042df3546622923377024.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/92a4707cb47f313cfbd3f760e76042df3546622923377024.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/7ae566f6ebb63427a339e0a57119be673546622923377024.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/7ae566f6ebb63427a339e0a57119be673546622923377024.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/7ae566f6ebb63427a339e0a57119be673546622923377024.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/1df168fa4c31294b45d968c992321cd33546622923377024.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/1df168fa4c31294b45d968c992321cd33546622923377024.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/1df168fa4c31294b45d968c992321cd33546622923377024.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/e0cb2c150f18ad215ea542b8e898ff9a3546622923377024.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/e0cb2c150f18ad215ea542b8e898ff9a3546622923377024.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/e0cb2c150f18ad215ea542b8e898ff9a3546622923377024.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/fb1b7c233b34555c0604bc28b1b41cd93546622923377024.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/fb1b7c233b34555c0604bc28b1b41cd93546622923377024.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/fb1b7c233b34555c0604bc28b1b41cd93546622923377024.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/0dc0c5f7c9a72f8af018f9e90ebf2fc83546622923377024.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/0dc0c5f7c9a72f8af018f9e90ebf2fc83546622923377024.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/0dc0c5f7c9a72f8af018f9e90ebf2fc83546622923377024.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/d68ca245112e7e5d8623e27473fd56613546622923377024.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/d68ca245112e7e5d8623e27473fd56613546622923377024.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/d68ca245112e7e5d8623e27473fd56613546622923377024.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/2f42a95767065bc0b53588204877e2203546622923377024.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/2f42a95767065bc0b53588204877e2203546622923377024.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/2f42a95767065bc0b53588204877e2203546622923377024.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/ef25354494b04ebf4c56a9ed414730c03546622923377024.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/ef25354494b04ebf4c56a9ed414730c03546622923377024.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/ef25354494b04ebf4c56a9ed414730c03546622923377024.jpg"
+        }
+      ],
+      "cover": null
+    },
     {
       "id": "1277831800139284505",
       "game_key": "petitplanet",

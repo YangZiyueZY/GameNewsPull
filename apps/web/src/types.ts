@@ -114,6 +114,29 @@ export interface UpBanner {
   sources?: BannerSourceRef[];
 }
 
+/**
+ * 当季奇物（外观池）：星布谷地「星海唤舟 / 奇兑」抽的是服饰套装、主题家具、奇兑外观，不是角色。
+ * 结构与 UpBanner 同构（期次 / 起止 / 状态 / 剩余 / 置信度 / 信源），额外带 kind（奇物类型）与 items（奇物名）。
+ */
+export interface SeasonalCurio {
+  id: string;
+  pool_name: string;
+  kind?: string | null;
+  kind_label?: string | null;
+  channel?: string | null;
+  channel_label?: string | null;
+  items?: string[];
+  version?: string | null;
+  start_at?: string | null;
+  end_at?: string | null;
+  status?: '进行中' | '未开始' | '已结束' | '时间待定' | string;
+  days_remaining?: number | null;
+  confidence?: 'high' | 'low' | string;
+  sources?: BannerSourceRef[];
+  evidence?: string | null;
+  note?: string | null;
+}
+
 /** 卡池信源引用（前端只需要展示 id / 名称 / 链接） */
 export interface BannerSourceRef {
   id?: string;
@@ -188,6 +211,8 @@ export interface Game {
   up_banners?: UpBanner[];
   /** 协定卡池（异环「限定棋盘」）：与角色限定池分开，避免混排 */
   pact_banners?: UpBanner[];
+  /** 当季奇物（外观池：星布谷地「星海唤舟 / 奇兑」）：没有数据必须是 []，前端整块隐藏 */
+  seasonal_curios?: SeasonalCurio[];
   current_up_characters?: string[];
   sources?: SourceRef[];
   facts_checked_at?: string | null;

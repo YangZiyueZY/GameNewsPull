@@ -72,7 +72,7 @@ npm run fixtures        # 重新抓取 5 款游戏首屏，生成/覆盖 data/fi
 npm test                # 离线运行 tests/*.test.ts（node:test + node:assert，通过 tsx）
 ```
 
-`npm test`（当前 193 个用例）断言：原神 12 条 opus-only 动态 normalize 后文本与图片均非空；祈愿公告解析出 `['兹白', '莉奈娅']`、开池时间 `2026-11-24T18:00:00+08:00`；视频与转发条目不回归；5 个游戏 fixture 全部可解析；HSR 深度快照解析出 4.7 期（`2026-11-11T00:00:00+08:00` ~ `2026-12-22T15:00:00+08:00`，含星神★阿哈/银狼LV.999/火花/爻光）且已结束期次不显示；`compactRaw` 压缩后解析结果等价且幂等；原神下个节点语义（`next_version_kind='phase'`、label 含「第 2 期」）；另覆盖多信源裁决（`tests/pools.test.ts` / `sources-*.test.ts`）、三地址图片（`media.test.ts`）、静态 API（`api.test.ts`）与跨时区时间（`time.test.ts`）、多信源交叉验证的解析与裁决（`crosscheck.test.ts`）。测试无需联网与 Cookie。
+`npm test`（当前 204 个用例）断言：原神 12 条 opus-only 动态 normalize 后文本与图片均非空；祈愿公告解析出 `['兹白', '莉奈娅']`、开池时间 `2026-11-24T18:00:00+08:00`；视频与转发条目不回归；5 个游戏 fixture 全部可解析；HSR 深度快照解析出 4.7 期（`2026-11-11T00:00:00+08:00` ~ `2026-12-22T15:00:00+08:00`，含星神★阿哈/银狼LV.999/火花/爻光）且已结束期次不显示；`compactRaw` 压缩后解析结果等价且幂等；原神下个节点语义（`next_version_kind='phase'`、label 含「第 2 期」）；另覆盖多信源裁决（`tests/pools.test.ts` / `sources-*.test.ts`）、三地址图片（`media.test.ts`）、静态 API（`api.test.ts`）与跨时区时间（`time.test.ts`）、多信源交叉验证的解析与裁决（`crosscheck.test.ts`）。测试无需联网与 Cookie。
 
 ## 首次部署
 
@@ -126,7 +126,7 @@ npm run web:dev             # http://localhost:5173 （dev 有图片代理）
 npm run web:build           # 构建到 docs/（纯静态，无代理）
 npm run verify:facts        # 多信源交叉验证（官网 CMS / App Store / bwiki / 垂媒 对照 feed）
 npm run fixtures            # 更新首屏 fixture 快照
-npm test                    # 离线回归测试（当前 193 个用例）
+npm test                    # 离线回归测试（当前 204 个用例）
 ```
 
 本地 dev 模式保留 Vite 图片代理便于调试；构建后的 `docs/` 是纯静态：配额内图片走本地文件并由 jsDelivr `docs/img/` 提供主地址，配额外图片保留官方 B 站原链并标 `external`。前端所有日期用 `Intl.DateTimeFormat('zh-CN', { timeZone: 'Asia/Shanghai', ... })` 固定北京时间，不跟随浏览器时区。
@@ -180,7 +180,15 @@ npm test                    # 离线回归测试（当前 193 个用例）
 
 卡池角色由多信源引擎产出，不再靠手改配置：官方公告（hypergryph CMS / 鸣潮官网 / 碧蓝日服与国际服 / B 站正文等 L0）、社区聚合（PRTS / Akasha / 蔚蓝档案 Cargo / 异环 nteguide 等 L2/L3）与人工时段骨架（L4）一起进入 `apps/crawler/src/pools/` 的裁决器，按 L0–L4 分级做字段级合并，角色名经 `data/char-names.json` 与 roster 校验，并受人数上限 / 时长（1h–90 天）/ 噪声守卫约束。旧字段 `label / characters / start_at / end_at / status / days_remaining / source` 全部保留；`up_banners[]` 新增 `pool_name / pool_type / pool_type_label / confidence / sources`，武器池单列不进 `current_up_characters`。`apps/crawler/config/banners.ts` 只维护期次时段（label/start/end，结束时间未公布时为 `null`），**不再写角色名**。解析不到时 `up_banners: []`、前端隐藏卡池块并写 health 告警，不猜角色。
 
-> **《星布谷地》是例外（2026-12-04 接入时确认）**：它的「星海唤舟」是**外观池**——抽的是服饰套装 / 主题家具 / 奇兑（货币「奇物海哨」，重复转化为「奇物星布」），没有角色。官方概率公示是可直接抓的 JSON（`prod-gacha-public-cn-outer.hygxbgd.com/api/v1/gacha/public/activities?region=cn&lang=sc`，含 6 个池的绝对起止时间：寻梦星河 / 寻梦星辰 / 花野栖居 / 云摇晴空 / 露芽星 / 乌有雨）。当前 `up_banners` 的模型以角色为中心，硬接会被「无 UP 角色」守卫生成空壳，所以暂不接入；要接需要先给 `PoolType` 增加「外观池」类型并让前端换一套字段（记在待办，不在本轮范围）。
+### 当季奇物（外观池，2026-12-04 新增）
+
+《星布谷地》的「星海唤舟」是**外观池**——抽的是服饰套装 / 主题家具，另有「奇兑」用「小星线 / 小积木」兑换当季外观（货币「奇物海哨」，重复转化「奇物星布」），**没有角色**。
+这种内容不进 `up_banners`（会被「无 UP 角色」守卫丢成空壳，也会污染 `current_up_characters`），而是走独立字段 **`seasonal_curios[]`**，前端卡片渲染成与「限定卡池」同款的「当季奇物」块（期次 / 类型 / 奇物名 / 剩余天数 / 期间）。
+
+- **信源**：官方概率公示 JSON（`prod-gacha-public-cn-outer.hygxbgd.com/api/v1/gacha/public/activities?region=cn&lang=sc`，tier **L0**、无签名无登录），登记在 `apps/crawler/src/curios/registry.ts`，适配器 `apps/crawler/src/sources/planet/gacha.ts`。
+- **解析口径**：`base_pool_type` 1=星海唤舟 / 3=奇兑；`probability_type` 1=服饰套装 / 2=主题家具 / 3=服饰奇兑 / 4=家具奇兑；期间取正文首行「A ~ B」，起止**必须成对**解析成功，否则整体记 null（不拿半个时间蒙）。
+- **裁决**：与卡池同一套状态口径（进行中 / 未开始 / 已结束 / 时间待定 + `days_remaining` 按东八区日历日）；进行中按结束时间升序，已结束最多留 2 条；信源全挂时**保留上一版数据**并写 `health.curio_warnings`，不会把已有奇物清空。
+- **口径说明**：官方公示里「奇物名」即当期外观物件名（如服饰套装「寻梦星河」），所以 `pool_name` 与 `items[0]` 同名，前端用「类型 + 奇物名」展示，不重复堆两个同样的词。
 
 ### 嵌入 API（给第三方站点/脚本用）
 
@@ -200,9 +208,11 @@ apps/crawler/
   src/sources/
     bilibili/                   客户端（WBI 签名 / Cookie）
     crosscheck/                 交叉验证信源的纯解析器（CMS / meta / App Store / MediaWiki / HTML 列表 / RSS）
+    planet/                     星布谷地「星海唤舟 / 奇兑」官方概率公示（当季奇物，L0）
     hypergryph/ / prts/ / akasha/ / kuro/ / azurlane/ / bluearchive/ / nte/ / bili/
                                 官方与社区信源适配器 + registry.ts / http.ts
   src/pools/                    types / roster / resolver（卡池分级裁决）
+  src/curios/                   当季奇物（外观池）：types / apply / registry，与卡池并列但独立
   src/pipeline/banners.ts       信源 → feed 卡池流水线
   src/extract/
     opus.ts                     Opus 统一内容模型（文本 / 图片 / 标题）
@@ -266,8 +276,9 @@ docs/                           构建产物（Pages 托管源）
 - **蔚蓝档案**：只认中文招募池名（英文标题不再当池名），没有招募时间直接跳过。
 - **异环**：`pact_banners` 只保留有角色、有时间的池；无 UP 无时间的残片（如「预言终幕时」）不再出现。
 
-## 2026-12-04 纳入《星布谷地》+ 多信源交叉验证
+## 2026-12-04 纳入《星布谷地》+ 多信源交叉验证 + 当季奇物
 
+0. **新增「当季奇物」（外观池）**：星布谷地的「星海唤舟」抽的是服饰套装 / 主题家具，另有「奇兑」换外观，没有角色。新增独立字段 `seasonal_curios[]` 与独立管线 `src/curios/`（信源 `planet-gacha`，官方概率公示 JSON，L0），卡片上以与「限定卡池」同款样式渲染「当季奇物」块；`up_banners` / `current_up_characters` 保持角色语义不变。首跑解析出 6 条：寻梦星河、寻梦星辰（服饰套装·星海唤舟）、花野栖居（主题家具）、云摇晴空、乌有雨（服饰奇兑·小星线）、露芽星（家具奇兑·小积木），全部进行中。
 1. **新游接入：《星布谷地》（`petitplanet`）**。信源是 B 站蓝 V 官号「星布谷地」（mid `3546622923377024`，130 万粉，`official_verify.type === 1`，签名「居谷地，见繁星。12 月 4 日全球上线」）。2026-12-04 09:00 全球公测 → `stage: 'live'`、`release.date = 2026-12-04T00:00:00+08:00`；官网 `planet.mihoyo.com`、海外 `planet.hoyoverse.com`，官方英文名 **Petit Planet**（官网 keywords 原文）。B 站动态首屏 60 条全部解析成功、覆盖率 100%，接入即出卡片（版本行显示「版本资讯更新中」，因为官号还没发版本公告——不编造）。
 2. **新增多信源交叉验证（`npm run verify:facts`）**：登记 6 个 B 站以外的权威信源（官网 CMS / 海外官网 meta / App Store / bwiki / 游民星空 / 游研社 RSS），逐字段对照 `docs/feed.json` 并输出 `data/crosscheck.json`；CI 每天抓完自动跑一遍（`continue-on-error`，不阻断发布）。首次跑：上线日四源一致 `agree`；下个版本 `feed_behind`（海外官网已写 1.0「沐雪季」12-11，官号没发）；资讯新鲜度 `agree`。详见上文「多信源交叉验证（B 站官号之外）」。
 3. **口径修正**：`GAME_TAG_RE` 补「星布谷地 / Petit Planet」，避免生日话题标签被当角色名；`curation.ts` 补两条官网来源的里程碑（1.0 版本 12-11、星海唤舟服饰上新；「当前活动」最多 3 条且「进行中」按结束时间排，公测周官号自己的活动先占满，这两条会在 12-06 之后自动上卡）；README 里「12 款游戏 / 8 家厂商 / 8 个标签页」与 `PUBLISHERS.length`（7）对齐为「13 款 / 7 家 / 7 个标签页」。
@@ -291,7 +302,7 @@ docs/                           构建产物（Pages 托管源）
 | 步骤 | 命令 / 动作 | 说明 |
 |---|---|---|
 | 安装依赖 | `npm ci` | Node 22 + npm 缓存（`cache: npm`） |
-| 回归测试 | `npm test` | 193 个离线用例（时区 / 卡池解析 / API 契约 / 交叉验证），失败则本次不产出 |
+| 回归测试 | `npm test` | 204 个离线用例（时区 / 卡池解析 / 当季奇物 / API 契约 / 交叉验证），失败则本次不产出 |
 | 抓取与生成 | `npm run crawl:once` | 13 款游戏的 B 站官号 + 各信源 → `data/` 与 `docs/` |
 | 交叉验证 | `npx tsx scripts/crosscheck.ts` | 官网 CMS / 海外官网 / App Store / bwiki / 垂媒 与 feed 逐字段对照 → `data/crosscheck.json`（`continue-on-error`，不阻断发布） |
 | 保住构建产物 | 复制 `docs/img`、`docs/api` → `apps/web/public/` | 防止下一步 vite 清空 `docs/` 时把图片与 API 弄丢 |
@@ -340,6 +351,7 @@ docs/                           构建产物（Pages 托管源）
 | `akasha` | L2 | 原神 / 星铁 / 绝区零 | 卡池日历（池名 + 绝对起止 + 版本） |
 | `bluearchive-cargo` | L2 | 蔚蓝档案 | 日服/国际服卡池表（仅交叉校验，不渲染国服） |
 | `nte-guide` | L2 | 异环 | 角色名单（用于角色名校验） |
+| `planet-gacha` | L0 | 星布谷地 | **当季奇物**（外观池）官方概率公示 JSON：期次 / 类型 / 起止，写 `seasonal_curios[]`（独立管线 `src/curios/`） |
 
 失败与降级：
 

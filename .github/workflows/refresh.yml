@@ -103,7 +103,8 @@ jobs:
         run: |
           node -e "const d=require('./docs/feed.json');console.log('generated_at',d.generated_at);console.log('games',d.data.games.length,'news',d.news.length);"
           node -e "const c=require('./data/crosscheck.json');console.log('crosscheck ok',c.ok,'conflicts',c.conflicts,'feed_behind',c.feed_behind);for(const g of c.games)console.log('  '+g.key+' checks '+g.checks.map(x=>x.field+':'+x.status).join(' '));"
-          node -e "const h=require('./data/health.json');console.log('health',h.status,h.checked_at);console.log('trigger',JSON.stringify(h.trigger||null));console.log('banner sources',JSON.stringify(h.banner_sources||[]));console.log('next node missing',JSON.stringify(h.next_node_missing||[]));console.log('banner warnings',JSON.stringify(h.banner_warnings||[]));"
+          node -e "const h=require('./data/health.json');console.log('health',h.status,h.checked_at);console.log('trigger',JSON.stringify(h.trigger||null));console.log('banner sources',JSON.stringify(h.banner_sources||[]));console.log('curio sources',JSON.stringify(h.curio_sources||[]));console.log('next node missing',JSON.stringify(h.next_node_missing||[]));console.log('banner warnings',JSON.stringify(h.banner_warnings||[]));console.log('curio warnings',JSON.stringify(h.curio_warnings||[]));"
+          node -e "const d=require('./docs/feed.json');for(const g of d.data.games){const cs=(g.seasonal_curios||[]);if(cs.length)console.log('  '+g.key+' 当季奇物: '+cs.map(x=>x.pool_name+'('+x.kind_label+'/'+x.status+')').join('、'));}"
           node -e "const d=require('./docs/feed.json');for(const g of d.data.games){console.log('  '+(g.key||'').padEnd(15)+' 下个节点: '+(g.next_node_label||g.next_version||'-')+' @ '+(g.next_node_at||'-')+' | 距离 '+(g.days_to_next_version==null?'-':g.days_to_next_version+' 天'))}"
 
       - name: 上传健康报告

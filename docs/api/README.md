@@ -191,6 +191,28 @@ const images = await fetch(BASE + '/images.json').then(r => r.json());
 
 > UI 会过滤 `pool_type === 'weapon'`，武器池不展示；API 仍原样保留，调用方可自行决定。
 
+### 5.4.1 当季奇物（外观池）
+
+有些游戏抽/兑的不是角色，而是外观——《星布谷地》的「星海唤舟」抽服饰套装与主题家具、用「小星线 / 小积木」在「奇兑」里换外观。
+这类内容走独立字段 `seasonal_curios[]`（结构与 `up_banners[]` 同构，便于前端复用同一套渲染），**不进 `current_up_characters`**：
+
+| 字段 | 类型 | 说明 |
+|---|---|---|
+| `id` | string | `<source_id>:<奇物名>`，稳定去重键 |
+| `pool_name` | string | 官方池名 = 当季奇物名，如 `寻梦星河` |
+| `kind` | string | `outfit` / `furniture` / `exchange_outfit` / `exchange_furniture` / `other` |
+| `kind_label` | string | 中文标签：服饰套装 / 主题家具 / 服饰奇兑 / 家具奇兑 |
+| `channel` | string | `draw`（星海唤舟）/ `exchange`（奇兑） |
+| `channel_label` | string | 星海唤舟 / 奇兑 |
+| `items` | string[] | 该期可获得的外观物件名（官方公示里与池名同名） |
+| `version` | string\|null | 归属版本，如 `0.95` / `1.0` |
+| `start_at` / `end_at` | string\|null | 期间，东八区 ISO；官方公示解析不到时为 null |
+| `status` / `days_remaining` | string / number\|null | 与 `up_banners[]` 完全同口径 |
+| `confidence` / `sources` / `evidence` | — | 同 `up_banners[]`；`evidence` 是概率公示原文摘要 |
+
+> 数据源是官方的概率公示 JSON（`prod-gacha-public-cn-outer.hygxbgd.com/api/v1/gacha/public/activities`，L0，无签名无登录）。
+> 没有登记奇物信源的游戏该字段恒为 `[]`，前端整块隐藏；信源全挂时保留上一版数据并写 `data/health.json` 的 `curio_warnings`。
+
 ### 5.5 当前活动 / 预约里程碑
 
 `events[]`：
@@ -340,6 +362,7 @@ https://yangziyuezy.github.io/GameNewsPull/img/<sha1>.<ext>
 | 「官方影像」 | `games/<key>/media.json` | `items[]` |
 | 「限定卡池」（池名 / 类型 / 角色 / 剩余） | `games/<key>.json` | `up_banners[]` |
 | 「协定卡池」 | `games/<key>.json` | `pact_banners[]` |
+| 「当季奇物」（外观池） | `games/<key>.json` | `seasonal_curios[]` |
 | 「当期推荐」 | `games/<key>.json` | `current_up_characters[]` |
 | 「当前活动 / 预约进度」 | `games/<key>.json` | `events[]` |
 | 「角色生日」 | `games/<key>.json` 或 `birthdays.json` | `birthdays[]` |

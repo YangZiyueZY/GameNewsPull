@@ -63,6 +63,16 @@ ResolvedPool   = { id, game_key, label, pool_name, pool_type, pool_type_label, c
 - `current_up_characters` = 进行中角色池（非 weapon）的 UP 并集，按开始时间排序去重。
 - 解析不到 → `up_banners: []`，写 health `banner_warnings`，**不回填 config 角色名**。
 
+### 3.1 当季奇物（外观池，2026-12-04 新增）
+
+- 适用：抽/兑的是**外观**而非角色的池（《星布谷地》「星海唤舟」服饰套装 / 主题家具、「奇兑」外观）。
+- 字段：`games[].seasonal_curios[]`，结构对齐 `up_banners[]`（期次 / 起止 / status / days_remaining / confidence / sources），
+  额外带 `kind / kind_label / channel / channel_label / items[] / evidence`。
+- **不进** `up_banners`、**不进** `current_up_characters`：角色语义字段保持纯净，前端用独立「当季奇物」块渲染。
+- 管线独立：`src/curios/{types,apply,registry}.ts` + `src/sources/planet/gacha.ts`（id `planet-gacha`，L0）。
+- 状态口径与 §3 完全一致；已结束期次最多留 2 条；信源全挂 → 保留既有值 + `health.curio_warnings`。
+- 解析不到 → `seasonal_curios: []`（或保留旧值），**不按 activity_id 造池名**。
+
 ## 4. 信源适配器（`apps/crawler/src/sources/`）
 
 | id | tier | 覆盖 | 数据来源 |
@@ -84,7 +94,7 @@ ResolvedPool   = { id, game_key, label, pool_name, pool_type, pool_type_label, c
 
 - `index.json`：`{ api_version, schema_version, generated_at, generated_at_utc, counts, endpoints{...}, cdn{images,api}, rate_limit_note }`
 - `news.json` / `news/latest.json`（最新 50）：`{ items: [{ id, game_key, game_name, title, summary, url, published_at, type, images: [{url, fallback, local, width?, height?}], cover }] }`
-- `games.json` / `games/<key>.json`：游戏状态 + `up_banners`（含 confidence/sources）
+- `games.json` / `games/<key>.json`：游戏状态 + `up_banners`（含 confidence/sources）+ `seasonal_curios`（外观池）
 - `media.json`、`birthdays.json`、`feed.json`（全量镜像）
 - 统一信封：`{ api_version: 'v1', schema_version, generated_at, generated_at_utc, count, cdn, items }`
 - 主入口 = jsDelivr（自带 `ACAO: *`），回退 = raw.githubusercontent；Pages 仅人类可读入口。
