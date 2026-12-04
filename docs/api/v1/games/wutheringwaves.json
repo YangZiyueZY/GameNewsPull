@@ -1,8 +1,8 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-03T07:07:00+08:00",
-  "generated_at_utc": "2026-12-02T23:07:00.000Z",
+  "generated_at": "2026-12-04T10:22:06+08:00",
+  "generated_at_utc": "2026-12-04T02:22:06.000Z",
   "count": 1,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
@@ -77,13 +77,13 @@
       "#鸣潮# #鸣潮3.8版本# [呜呜企划・整备]限时委托活动",
       "#鸣潮# #鸣潮3.8版本# #鸣潮绯雪# 档案回顾 | 预求身——绯雪"
     ],
-    "current_version_days": 21,
+    "current_version_days": 22,
     "current_version_started_at": "2026-11-12T12:00:00+08:00",
     "next_version": "4.0版本",
     "next_version_at": null,
     "next_version_kind": "version",
     "next_content": [],
-    "days_to_next_version": 0,
+    "days_to_next_version": null,
     "preview_status": "已发布",
     "preview_title": "《鸣潮》3.8版本前瞻通讯 | 回顾影像",
     "preview_start_at": "2026-11-06T19:40:01+08:00",
@@ -93,6 +93,32 @@
     ],
     "up_banners": [
       {
+        "label": "3.7 但愿长圆如此夜",
+        "phase": null,
+        "pool_name": "但愿长圆如此夜",
+        "pool_type": "limited_character",
+        "pool_type_label": "限定角色",
+        "characters": [
+          "心"
+        ],
+        "start_at": "2026-09-30T11:00:00+08:00",
+        "end_at": "2026-11-12T11:00:00+08:00",
+        "status": "已结束",
+        "days_remaining": null,
+        "confidence": "high",
+        "sources": [
+          {
+            "id": "kuro-site",
+            "tier": "L0",
+            "url": "https://media-cdn-mingchao.kurogame.com/akiwebsite/website2.0/json/G152/zh/article/5569.json",
+            "fetched_at": "2026-12-04T10:22:06+08:00"
+          }
+        ],
+        "version": "3.7",
+        "note": "公告未给出该池的直接时间（版本说明常见）；同篇维护窗口 2026-09-30T04:00:00+08:00 ~ 2026-09-30T11:00:00+08:00；起点按同篇维护结束时刻 2026-09-30T11:00:00+08:00 近似；结束时间按下一期开池时间近似",
+        "source": "kuro-site"
+      },
+      {
         "label": "第一期",
         "phase": null,
         "pool_name": "盛放于昨日梦土的花朵",
@@ -101,77 +127,81 @@
         "characters": [
           "莉莉"
         ],
-        "start_at": null,
+        "start_at": "2026-11-12T11:00:00+08:00",
         "end_at": "2026-12-03T09:59:00+08:00",
-        "status": "进行中",
-        "days_remaining": 0,
+        "status": "已结束",
+        "days_remaining": null,
         "confidence": "high",
         "sources": [
+          {
+            "id": "kuro-site",
+            "tier": "L0",
+            "url": "https://media-cdn-mingchao.kurogame.com/akiwebsite/website2.0/json/G152/zh/article/5779.json",
+            "fetched_at": "2026-12-04T10:22:06+08:00"
+          },
           {
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1269283956235173890",
-            "fetched_at": "2026-12-03T07:07:00+08:00"
+            "fetched_at": "2026-12-04T10:22:06+08:00"
           }
         ],
         "version": "3.8",
-        "note": "动态 1269283956235173890；活动时间原文 3.8版本更新后 ~ 2026年12月3日09:59；起点为「版本更新后」等相对表述，start_at=null",
-        "source": "bili-dynamics"
+        "note": "公告未给出该池的直接时间（版本说明常见）；同篇维护窗口 2026-11-12T04:00:00+08:00 ~ 2026-11-12T11:00:00+08:00；起点按同篇维护结束时刻 2026-11-12T11:00:00+08:00 近似",
+        "source": "kuro-site"
       }
     ],
-    "current_up_characters": [
-      "莉莉"
-    ],
+    "current_up_characters": [],
     "sources": [
+      {
+        "title": "#鸣潮# #鸣潮3.8版本# #鸣潮穗穗# 互动抽奖",
+        "url": "https://www.bilibili.com/opus/1277460785842356245",
+        "type": "official_community",
+        "claims": [],
+        "checked_at": "2026-12-04T10:22:06+08:00"
+      },
+      {
+        "title": "#鸣潮# #鸣潮3.8版本# #鸣潮秧秧# #鸣潮秧秧玄翎#互动抽奖",
+        "url": "https://www.bilibili.com/opus/1277445272413143175",
+        "type": "official_community",
+        "claims": [],
+        "checked_at": "2026-12-04T10:22:06+08:00"
+      },
       {
         "title": "#鸣潮# #鸣潮3.8版本# 《鸣潮》3.8版本近期活动汇总",
         "url": "https://www.bilibili.com/opus/1277182401069449224",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-03T07:07:00+08:00"
+        "checked_at": "2026-12-04T10:22:06+08:00"
       },
       {
         "title": "#鸣潮# #鸣潮3.8版本# [梦野寻奇]战斗活动",
         "url": "https://www.bilibili.com/opus/1277166939205009416",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-03T07:07:00+08:00"
+        "checked_at": "2026-12-04T10:22:06+08:00"
       },
       {
         "title": "#鸣潮# #鸣潮3.8版本# [呜呜企划・整备]限时委托活动",
         "url": "https://www.bilibili.com/opus/1277153601198751748",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-03T07:07:00+08:00"
+        "checked_at": "2026-12-04T10:22:06+08:00"
       },
       {
         "title": "#鸣潮# #鸣潮3.8版本# #鸣潮绯雪# 档案回顾 | 预求身——绯雪",
         "url": "https://www.bilibili.com/opus/1277089629788438533",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-03T07:07:00+08:00"
-      },
-      {
-        "title": "#鸣潮# #鸣潮3.8版本# 【3.8版本】[角色/武器活动唤取・第二期]",
-        "url": "https://www.bilibili.com/opus/1277074167887298592",
-        "type": "official_community",
-        "claims": [],
-        "checked_at": "2026-12-03T07:07:00+08:00"
-      },
-      {
-        "title": "#鸣潮# #鸣潮3.8版本# #鸣潮穗穗# 档案回顾 | 宴江山——穗穗",
-        "url": "https://www.bilibili.com/opus/1276811315912900615",
-        "type": "official_community",
-        "claims": [],
-        "checked_at": "2026-12-03T07:07:00+08:00"
+        "checked_at": "2026-12-04T10:22:06+08:00"
       }
     ],
-    "facts_checked_at": "2026-12-03T07:07:00+08:00",
+    "facts_checked_at": "2026-12-04T10:22:06+08:00",
     "pact_banners": [],
-    "next_node_at": "2026-12-03T09:59:00+08:00",
-    "next_node_label": "本期卡池结束（盛放于昨日梦土的花朵）",
-    "next_node_kind": "pool_end",
-    "next_node_source": "bili-dynamics",
+    "next_node_at": null,
+    "next_node_label": null,
+    "next_node_kind": null,
+    "next_node_source": null,
     "icon_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/9f52c0849d371e3e.jpg",
     "icon_url_local": "img/9f52c0849d371e3e.jpg",
     "preview_images_fallback": [

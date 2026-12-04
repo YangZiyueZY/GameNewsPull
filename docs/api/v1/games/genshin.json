@@ -1,8 +1,8 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-03T07:07:00+08:00",
-  "generated_at_utc": "2026-12-02T23:07:00.000Z",
+  "generated_at": "2026-12-04T10:22:06+08:00",
+  "generated_at_utc": "2026-12-04T02:22:06.000Z",
   "count": 1,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
@@ -71,11 +71,21 @@
     ],
     "birthdays": [
       {
+        "character": "妮露",
+        "month_day": "12-03",
+        "next_at": "2027-12-03T00:00:00+08:00",
+        "days_until": 364,
+        "days_since": 1,
+        "state": "recent",
+        "url": "https://www.bilibili.com/opus/1277460714995318790",
+        "source": "official"
+      },
+      {
         "character": "甘雨",
         "month_day": "12-02",
         "next_at": "2027-12-02T00:00:00+08:00",
-        "days_until": 364,
-        "days_since": 1,
+        "days_until": 363,
+        "days_since": 2,
         "state": "recent",
         "url": "https://www.bilibili.com/opus/1277089629759078408",
         "source": "official"
@@ -84,8 +94,8 @@
         "character": "凯亚",
         "month_day": "11-30",
         "next_at": "2027-11-30T00:00:00+08:00",
-        "days_until": 362,
-        "days_since": 3,
+        "days_until": 361,
+        "days_since": 4,
         "state": "recent",
         "url": "https://www.bilibili.com/opus/1276347459459612676",
         "source": "official"
@@ -94,20 +104,10 @@
         "character": "砂糖",
         "month_day": "11-26",
         "next_at": "2027-11-26T00:00:00+08:00",
-        "days_until": 358,
-        "days_since": 7,
+        "days_until": 357,
+        "days_since": 8,
         "state": "recent",
         "url": "https://www.bilibili.com/opus/1274863118730657797",
-        "source": "official"
-      },
-      {
-        "character": "莱欧斯利",
-        "month_day": "11-23",
-        "next_at": "2027-11-23T00:00:00+08:00",
-        "days_until": 355,
-        "days_since": 10,
-        "state": "recent",
-        "url": "https://www.bilibili.com/opus/1273749863246331908",
         "source": "official"
       }
     ],
@@ -118,13 +118,13 @@
       "#原神# #原神7.2版本# 旅行者好呀~",
       "#原神# #兹白# 为守护故土，兹白曾以身对抗天罚。幸而，她最终还是循着月光，回到了她所珍爱的故土。"
     ],
-    "current_version_days": 41,
+    "current_version_days": 42,
     "current_version_started_at": "2026-10-23T12:00:00+08:00",
     "next_version": "7.3版本",
     "next_version_at": "2026-12-04T12:00:00+08:00",
     "next_version_kind": "version",
     "next_content": [],
-    "days_to_next_version": 1,
+    "days_to_next_version": 0,
     "preview_status": "已发布",
     "preview_title": "《原神》7.2版本「坏灭肇始之时」前瞻特别节目",
     "preview_start_at": "2026-10-23T20:50:01+08:00",
@@ -133,38 +133,6 @@
       "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/f42d402100f2e69e.jpg"
     ],
     "up_banners": [
-      {
-        "label": "7.1 版本",
-        "phase": null,
-        "pool_name": "莓色香颂",
-        "pool_type": "limited_character",
-        "pool_type_label": "限定角色",
-        "characters": [
-          "爱可菲"
-        ],
-        "start_at": "2026-10-13T18:00:00+08:00",
-        "end_at": "2026-11-03T14:59:00+08:00",
-        "status": "已结束",
-        "days_remaining": null,
-        "confidence": "high",
-        "sources": [
-          {
-            "id": "bili-dynamics",
-            "tier": "L0",
-            "url": "https://www.bilibili.com/opus/1257794489195429889",
-            "fetched_at": "2026-12-03T07:07:00+08:00"
-          },
-          {
-            "id": "akasha",
-            "tier": "L2",
-            "url": "https://www.miyoushe.com/ys/article/78782590",
-            "fetched_at": "2026-12-03T07:07:00+08:00"
-          }
-        ],
-        "version": "7.1",
-        "note": "动态 1257794489195429889；祈愿时间原文 将于2026年10月13日18:00开启",
-        "source": "bili-dynamics"
-      },
       {
         "label": "活动祈愿",
         "phase": null,
@@ -185,11 +153,37 @@
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1258536659570393096",
-            "fetched_at": "2026-12-03T07:07:00+08:00"
+            "fetched_at": "2026-12-04T10:22:06+08:00"
           }
         ],
         "version": null,
         "note": "动态 1258536659570393096；祈愿时间原文 2026/10/13 18:00 ~ 2026/11/03 14:59",
+        "source": "bili-dynamics"
+      },
+      {
+        "label": "莓色香颂",
+        "phase": null,
+        "pool_name": "莓色香颂",
+        "pool_type": "limited_character",
+        "pool_type_label": "限定角色",
+        "characters": [
+          "爱可菲"
+        ],
+        "start_at": "2026-10-13T18:00:00+08:00",
+        "end_at": "2026-11-04T11:00:00+08:00",
+        "status": "已结束",
+        "days_remaining": null,
+        "confidence": "high",
+        "sources": [
+          {
+            "id": "bili-dynamics",
+            "tier": "L0",
+            "url": "https://www.bilibili.com/opus/1257794489195429889",
+            "fetched_at": "2026-12-04T10:22:06+08:00"
+          }
+        ],
+        "version": null,
+        "note": "动态 1257794489195429889；祈愿时间原文 将于2026年10月13日18:00开启；结束时间按下一期开池时间近似",
         "source": "bili-dynamics"
       },
       {
@@ -205,14 +199,14 @@
         "start_at": "2026-11-24T18:00:00+08:00",
         "end_at": "2026-12-15T14:59:00+08:00",
         "status": "进行中",
-        "days_remaining": 12,
+        "days_remaining": 11,
         "confidence": "high",
         "sources": [
           {
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1273842634488545282",
-            "fetched_at": "2026-12-03T07:07:00+08:00"
+            "fetched_at": "2026-12-04T10:22:06+08:00"
           }
         ],
         "version": "7.2",
@@ -231,20 +225,20 @@
         "start_at": "2026-11-24T18:00:00+08:00",
         "end_at": "2026-12-15T14:59:00+08:00",
         "status": "进行中",
-        "days_remaining": 12,
+        "days_remaining": 11,
         "confidence": "high",
         "sources": [
           {
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1273378778045743106",
-            "fetched_at": "2026-12-03T07:07:00+08:00"
+            "fetched_at": "2026-12-04T10:22:06+08:00"
           },
           {
             "id": "akasha",
             "tier": "L2",
             "url": "https://www.miyoushe.com/ys/article/79660850",
-            "fetched_at": "2026-12-03T07:07:00+08:00"
+            "fetched_at": "2026-12-04T10:22:06+08:00"
           }
         ],
         "version": "7.2",
@@ -258,49 +252,49 @@
     ],
     "sources": [
       {
+        "title": "#原神# #妮露# #生日快乐# 美味又熟悉的口感…没想到你一直记得我的喜好。",
+        "url": "https://www.bilibili.com/opus/1277460714995318790",
+        "type": "official_community",
+        "claims": [],
+        "checked_at": "2026-12-04T10:22:06+08:00"
+      },
+      {
         "title": "#原神# #原神7.3版本# #她所眷爱的世界# 亲爱的旅行者，派蒙的特别节目预告时间到了> <",
         "url": "https://www.bilibili.com/opus/1277089631922290770",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-03T07:07:00+08:00"
+        "checked_at": "2026-12-04T10:22:06+08:00"
       },
       {
         "title": "#原神# #甘雨# #生日快乐# 唔，我看看，旅行者要找的资料文件在——书架第三排的中间位置。",
         "url": "https://www.bilibili.com/opus/1277089629759078408",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-03T07:07:00+08:00"
+        "checked_at": "2026-12-04T10:22:06+08:00"
       },
       {
         "title": "#原神# #凯亚# #生日快乐# 这一桌菜肴未免太过丰盛了，该不会是你知道我要来，提前准备的吧？",
         "url": "https://www.bilibili.com/opus/1276347459459612676",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-03T07:07:00+08:00"
+        "checked_at": "2026-12-04T10:22:06+08:00"
       },
       {
         "title": "#原神# #原神千星奇域# #奇域拾光季# 亲爱的旅行者，「奇域拾光季」网页活动限时开启，参与必得奇偶动作、重现晶簇等…",
         "url": "https://www.bilibili.com/opus/1275234203899789346",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-03T07:07:00+08:00"
+        "checked_at": "2026-12-04T10:22:06+08:00"
       },
       {
         "title": "#原神# #砂糖# #生日快乐# 今天天气很好，阳光暖洋洋的，洒在脸上很舒服。",
         "url": "https://www.bilibili.com/opus/1274863118730657797",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-03T07:07:00+08:00"
-      },
-      {
-        "title": "#原神# #原神7.2版本# 旅行者好呀~",
-        "url": "https://www.bilibili.com/opus/1274214112706953219",
-        "type": "official_community",
-        "claims": [],
-        "checked_at": "2026-12-03T07:07:00+08:00"
+        "checked_at": "2026-12-04T10:22:06+08:00"
       }
     ],
-    "facts_checked_at": "2026-12-03T07:07:00+08:00",
+    "facts_checked_at": "2026-12-04T10:22:06+08:00",
     "pact_banners": [],
     "next_node_at": "2026-12-15T14:59:00+08:00",
     "next_node_label": "本期卡池结束（活动祈愿）",

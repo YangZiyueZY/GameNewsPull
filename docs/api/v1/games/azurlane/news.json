@@ -1,14 +1,44 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-03T07:07:00+08:00",
-  "generated_at_utc": "2026-12-02T23:07:00.000Z",
-  "count": 56,
+  "generated_at": "2026-12-04T10:22:06+08:00",
+  "generated_at_utc": "2026-12-04T02:22:06.000Z",
+  "count": 58,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "1277575770688978944",
+      "game_key": "azurlane",
+      "game_name": "碧蓝航线",
+      "title": "各位亲爱的指挥官：",
+      "summary": "各位亲爱的指挥官：\n       司令部已于19:00进行在线更新，修复了以下问题（不需要停服维护，重新进入游戏后进行更新）：\n\n『涉及港区』\niOS全港区、安卓全港区、HarmonyOS NEXT全港区\n\n『改建内容』\n1.修正了剧情模式领取奖励条件；\n2.优化、修正了部分图片、文字等资源；\n\nFrom 司令部\n在这里联系我们↓↓↓\n在线客服：https://game.bilibili.com/sdk/cs-h5/\n电话：400-178-2233",
+      "url": "https://www.bilibili.com/opus/1277575770688978944",
+      "published_at": "2026-12-03T19:26:29+08:00",
+      "type": "dynamic",
+      "images": [],
+      "cover": null
+    },
+    {
+      "id": "1277507132813475860",
+      "game_key": "azurlane",
+      "game_name": "碧蓝航线",
+      "title": "「自选轻量复刻」即将开启！12月3日10:00港区改建",
+      "summary": "改建已经完成，全港区正常开放(`・ω・´)ゞ\n各位亲爱的指挥官：\n司令部将于12月3日10:00~15:00对以下港区进行为期5小时的改造建设（如有变动将会另行发布通知）。改建期间将暂时无法进入港区，还请各位指挥官提前做好下线准备，给各位带来的不便敬请谅解。 \n\n『涉及港区』 \n安卓全港区、iOS全港区、HarmonyOS NEXT全港区\n \n『改建内容』\n一、内容新增\n1.开启限时活动「自选轻量复刻」，活动时间12月3日维护后~12月10日维护\n活动期间，指挥官可于「自选轻量复刻」界面选择一个活动，并开启对应活动的轻量化复刻。每次活动期间，仅有1次开启轻量化复刻活动的机会，选择并开启对应活动后不可更改。\n...",
+      "url": "https://www.bilibili.com/opus/1277507132813475860",
+      "published_at": "2026-12-03T15:00:08+08:00",
+      "type": "forward",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/e23ad5c0096f62f730c9aaed3c6fc824233114659.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/e23ad5c0096f62f730c9aaed3c6fc824233114659.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/e23ad5c0096f62f730c9aaed3c6fc824233114659.jpg"
+        }
+      ],
+      "cover": null
+    },
     {
       "id": "1277190132047282216",
       "game_key": "azurlane",

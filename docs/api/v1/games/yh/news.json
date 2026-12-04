@@ -1,14 +1,32 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-03T07:07:00+08:00",
-  "generated_at_utc": "2026-12-02T23:07:00.000Z",
-  "count": 42,
+  "generated_at": "2026-12-04T10:22:06+08:00",
+  "generated_at_utc": "2026-12-04T02:22:06.000Z",
+  "count": 43,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "1277538030842806329",
+      "game_key": "yh",
+      "game_name": "异环",
+      "title": "《异环》1.6版本前瞻特别节目丨开播预告",
+      "summary": "#异环# #异环1.6版本前瞻# #绯愿的终幕曲#\n《异环》1.6版本「绯愿的终幕曲」前瞻特别节目将于2026年12月9日19:30正式播出，欢迎鉴定师届时前往观看！>>>https://live.bilibili.com/1890951177\n\n嘿，你和《异环》好像很有缘！立即预约前瞻特别节目即有机会获得——\n《异环》随机周边*1（50名）\n期待你得到这份好运！",
+      "url": "https://www.bilibili.com/opus/1277538030842806329",
+      "published_at": "2026-12-03T17:00:02+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/f1ecec9ab1803838cd61d76615127e613546636978489848.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/f1ecec9ab1803838cd61d76615127e613546636978489848.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/f1ecec9ab1803838cd61d76615127e613546636978489848.png"
+        }
+      ],
+      "cover": null
+    },
     {
       "id": "1277067989620883458",
       "game_key": "yh",

@@ -1,7 +1,7 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-03T07:07:41+08:00",
-  "checked_at_utc": "2026-12-02T23:07:41.840Z",
+  "checked_at": "2026-12-04T10:23:40+08:00",
+  "checked_at_utc": "2026-12-04T02:23:40.732Z",
   "stale_since": null,
   "reason": null,
   "games": [
@@ -11,9 +11,9 @@
       "pages": 2,
       "fetched": 24,
       "parsed": 24,
-      "inserted": 2,
+      "inserted": 1,
       "coverage": 100,
-      "opus": "18/18"
+      "opus": "19/19"
     },
     {
       "name": "绝区零",
@@ -21,9 +21,9 @@
       "pages": 2,
       "fetched": 25,
       "parsed": 25,
-      "inserted": 12,
+      "inserted": 3,
       "coverage": 100,
-      "opus": "21/21"
+      "opus": "20/20"
     },
     {
       "name": "崩坏：星穹铁道",
@@ -51,19 +51,19 @@
       "pages": 2,
       "fetched": 24,
       "parsed": 24,
-      "inserted": 4,
+      "inserted": 1,
       "coverage": 100,
       "opus": "21/21"
     },
     {
       "name": "明日方舟：终末地",
       "mid": "1265652806",
-      "pages": 2,
-      "fetched": 25,
-      "parsed": 25,
-      "inserted": 3,
+      "pages": 1,
+      "fetched": 13,
+      "parsed": 13,
+      "inserted": 0,
       "coverage": 100,
-      "opus": "13/13"
+      "opus": "3/3"
     },
     {
       "name": "鸣潮",
@@ -71,9 +71,9 @@
       "pages": 2,
       "fetched": 24,
       "parsed": 24,
-      "inserted": 5,
+      "inserted": 2,
       "coverage": 100,
-      "opus": "12/12"
+      "opus": "13/13"
     },
     {
       "name": "蔚蓝档案",
@@ -83,7 +83,7 @@
       "parsed": 24,
       "inserted": 1,
       "coverage": 100,
-      "opus": "22/22"
+      "opus": "21/21"
     },
     {
       "name": "蓝色星原：旅谣",
@@ -91,9 +91,9 @@
       "pages": 2,
       "fetched": 25,
       "parsed": 25,
-      "inserted": 3,
+      "inserted": 1,
       "coverage": 100,
-      "opus": "14/14"
+      "opus": "15/15"
     },
     {
       "name": "白银之城",
@@ -103,7 +103,7 @@
       "parsed": 24,
       "inserted": 1,
       "coverage": 100,
-      "opus": "8/8"
+      "opus": "9/9"
     },
     {
       "name": "碧蓝航线",
@@ -111,7 +111,7 @@
       "pages": 2,
       "fetched": 24,
       "parsed": 24,
-      "inserted": 4,
+      "inserted": 3,
       "coverage": 100,
       "opus": "21/21"
     },
@@ -128,13 +128,21 @@
   ],
   "failed_games": [],
   "endpoint_check": {},
-  "store_count": 1262,
-  "feed_generated_at": "2026-12-03T07:07:00+08:00",
+  "store_count": 1276,
+  "feed_generated_at": "2026-12-04T10:22:06+08:00",
   "banner_warnings": [
+    "[wutheringwaves] 「但愿长圆如此夜」字典未收录（官方源，已保留）: 心",
+    "[wutheringwaves] 「余心所向九死未悔」字典未收录（官方源，已保留）: 锁暝",
+    "[wutheringwaves] 「仙风玉影水天清」字典未收录（官方源，已保留）: 清宵",
+    "[wutheringwaves] 「身赴三途」字典未收录（官方源，已保留）: 景燃",
+    "[wutheringwaves] 「牵翎祈万声」字典未收录（官方源，已保留）: 玄翎",
+    "[wutheringwaves] 「斟雨祝荷风」字典未收录（官方源，已保留）: 玄翎",
+    "[wutheringwaves] 「显影于明日」字典未收录（官方源，已保留）: 洛瑟菈",
     "[azurpromilia] 角色字典覆盖不足(3 条)，已跳过名单校验并降级置信度",
     "[bluearchive] 「夏日炎炎 笑靥未改」字典未收录（官方源，已保留）: 野宫",
     "[bluearchive] 「指挥室通知监视员，迅速前往滑梯」字典未收录（官方源，已保留）: 康娜",
     "[bluearchive] 「监视员了解。等我吃完甜甜圈冰淇淋哦」字典未收录（官方源，已保留）: 吹雪",
+    "[arknights] 「常驻标准寻访」字典未收录（社区源，已保留并降级为 low）: 司霆惊蛰",
     "[arknights] 「常驻标准寻访」字典未收录（社区源，已保留并降级为 low）: 逻各斯、鸿雪",
     "[arknights] 「常驻标准寻访」字典未收录（社区源，已保留并降级为 low）: 琳琅诗怀雅、缇缇",
     "[arknights] 「常驻标准寻访」字典未收录（社区源，已保留并降级为 low）: 焰影苇草、莱伊",
@@ -151,6 +159,7 @@
     "[arknights] 「常驻标准寻访」字典未收录（社区源，已保留并降级为 low）: 老鲤",
     "[arknights] 「常驻标准寻访」字典未收录（社区源，已保留并降级为 low）: 赫德雷、司霆惊蛰",
     "[hsr] 「行于流逝的岸、比阳光更明亮的、拂晓之前」字典未收录（社区源，已保留并降级为 low）: 丹恒•饮月、景元",
+    "[wutheringwaves] 「第一期」结束时间由 bili-dynamics(L0)补齐",
     "[hsr] 「其二」以 L0 源为基础，合并结构化源补充角色: 丹恒•饮月、景元",
     "[zzz] 「3.4 版本」开始时间由 akasha(L2)补齐",
     "[genshin] 「7.2 版本」结束时间由 akasha(L2)补齐",
@@ -164,17 +173,15 @@
     "[genshin] 「7.2 武器祈愿」开始时间由 bili-dynamics(L0)补齐",
     "[genshin] 「7.2 武器祈愿」结束时间由 bili-dynamics(L0)补齐",
     "[hsr] 「其二」开始时间由 akasha(L2)补齐",
-    "[genshin] 「7.1 版本」结束时间由 akasha(L2)补齐",
-    "[genshin] 丢弃无 UP 角色的卡池: 7.1 版本",
     "[genshin] 丢弃无 UP 角色的卡池: 7.2 版本",
     "[genshin] 丢弃无 UP 角色的卡池: 7.2 版本",
     "[genshin] 丢弃无 UP 角色的卡池: 7.2 版本",
     "[genshin] 丢弃无起止时间的卡池: 7.2 活动祈愿",
     "[endfield] 丢弃无起止时间的卡池: 重构寻访1",
-    "[wutheringwaves] 丢弃无 UP 角色的卡池: 第一期",
-    "[wutheringwaves] 丢弃无 UP 角色的卡池: 第一期",
-    "[节点告警] 以下游戏既无版本日期也无卡池排期，页面只能显示「暂未公布」: arknights",
-    "[信源告警] kuro-site 本轮 0 条（上轮 16 条），可能失效"
+    "[wutheringwaves] 丢弃无 UP 角色的卡池: 第二期",
+    "[wutheringwaves] 丢弃无 UP 角色的卡池: 第二期",
+    "[wutheringwaves] 丢弃无 UP 角色的卡池: 第二期",
+    "[wutheringwaves] 丢弃无 UP 角色的卡池: 第一期"
   ],
   "banner_sources": [
     {
@@ -184,7 +191,7 @@
     },
     {
       "id": "kuro-site",
-      "candidates": 0,
+      "candidates": 16,
       "ok": true
     },
     {
@@ -210,12 +217,12 @@
     },
     {
       "id": "prts-smw",
-      "candidates": 24,
+      "candidates": 25,
       "ok": true
     },
     {
       "id": "akasha",
-      "candidates": 21,
+      "candidates": 18,
       "ok": true
     },
     {
@@ -238,15 +245,12 @@
     "added": 0,
     "updated": 0
   },
-  "next_node_missing": [
-    "arknights"
-  ],
   "trigger": {
     "event": "schedule",
     "schedule": "30 1 * * *",
-    "at_utc": "2026-12-02T23:06:08Z",
-    "at_cst": "2026-12-03T07:06:08+08:00",
-    "expected_utc": "2026-12-02T01:30:00Z",
-    "offset_minutes": 1296
+    "at_utc": "2026-12-04T02:21:12Z",
+    "at_cst": "2026-12-04T10:21:12+08:00",
+    "expected_utc": "2026-12-04T01:30:00Z",
+    "offset_minutes": 51
   }
 }

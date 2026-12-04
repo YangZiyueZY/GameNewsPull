@@ -1,14 +1,32 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-03T07:07:00+08:00",
-  "generated_at_utc": "2026-12-02T23:07:00.000Z",
-  "count": 40,
+  "generated_at": "2026-12-04T10:22:06+08:00",
+  "generated_at_utc": "2026-12-04T02:22:06.000Z",
+  "count": 37,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "1277460714995318790",
+      "game_key": "genshin",
+      "game_name": "原神",
+      "title": "#原神# #妮露# #生日快乐# 美味又熟悉的口感…没想到你一直记得我的喜好。",
+      "summary": "#原神# #妮露# #生日快乐# \n\n美味又熟悉的口感…没想到你一直记得我的喜好。\n果然帕蒂沙兰不止是漂亮，做成甜点都如此令人难以抗拒。\n下一次你要采集原料或者制作点心的时候，不如也带上我一起吧。\n能把食材变成美食的精湛手艺，真的让人很想亲眼目睹一番呢。",
+      "url": "https://www.bilibili.com/opus/1277460714995318790",
+      "published_at": "2026-12-03T12:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/2b77e974da5a2611481a2806a8b7a38d401742377.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/2b77e974da5a2611481a2806a8b7a38d401742377.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/2b77e974da5a2611481a2806a8b7a38d401742377.png"
+        }
+      ],
+      "cover": null
+    },
     {
       "id": "1277089629759078408",
       "game_key": "genshin",
@@ -714,153 +732,6 @@
         "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/fced758ac0202cb2.jpg",
         "local": "img/fced758ac0202cb2.jpg"
       }
-    },
-    {
-      "id": "1266139548414377984",
-      "game_key": "genshin",
-      "game_name": "原神",
-      "title": "CPOPwave长红IP和十大IP发布",
-      "summary": "[原神_哇][原神_哇]\n总台央视频CPOPwave长红IP和十大优秀出海案例发布，见证中国潮流IP的高光时刻！\nCPOPwave长红IP：《原神》@原神\nCPOPwave十大优秀出海案例：\n《凡人》动画 @凡人修仙传动画连续剧\n《绝区零》@绝区零 \n《浪浪山小妖怪》@电影浪浪山小妖怪\n《鸣潮》@鸣潮 \n《哪吒之魔童闹海》@电影哪吒之魔童闹海\n《盛世天下》@盛世天下官方 \n《时光代理人》@时光代理人\n《水龙吟》\n《燕云十六声》@燕云十六声官方\n《藏海传》\n（CPOPwave十大优秀出海案例按首字母排序）\n今晚，向创作者致意，也向一路同行的观众与玩家致意。总台央视频CPOPwave2026中国潮流IP年度现场正在进行，11月2日-8日相约濮院时尚小镇，一起见证中国潮流IP的力量。\n#CPOPwave让世界看见中国潮流#  #今年谁上乌镇峰会的总台CPOPwave了# #乌镇网事#",
-      "url": "https://www.bilibili.com/opus/1266139548414377984",
-      "published_at": "2026-11-02T23:48:06+08:00",
-      "type": "forward",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/582bcee79ffb1d9248f66f79765c239e433587902.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/582bcee79ffb1d9248f66f79765c239e433587902.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/582bcee79ffb1d9248f66f79765c239e433587902.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/3318092315e61303d6f77ee89851b821433587902.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/3318092315e61303d6f77ee89851b821433587902.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/3318092315e61303d6f77ee89851b821433587902.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/4d7a96aff63cf3655731c35bb0a27f4d433587902.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/4d7a96aff63cf3655731c35bb0a27f4d433587902.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/4d7a96aff63cf3655731c35bb0a27f4d433587902.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/da194b1465692fc33e9229d710ff1ab9433587902.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/da194b1465692fc33e9229d710ff1ab9433587902.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/da194b1465692fc33e9229d710ff1ab9433587902.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/7a055fd0db98640332dd921197fcc6bd433587902.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/7a055fd0db98640332dd921197fcc6bd433587902.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/7a055fd0db98640332dd921197fcc6bd433587902.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/9a34f5ea273c44acbc2892fdd0a5c44c433587902.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/9a34f5ea273c44acbc2892fdd0a5c44c433587902.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/9a34f5ea273c44acbc2892fdd0a5c44c433587902.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/88cbe0ed45493a463a5eb0ae31554918433587902.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/88cbe0ed45493a463a5eb0ae31554918433587902.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/88cbe0ed45493a463a5eb0ae31554918433587902.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/63f73e690d4dd9c52d6b2960fae59ba8433587902.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/63f73e690d4dd9c52d6b2960fae59ba8433587902.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/63f73e690d4dd9c52d6b2960fae59ba8433587902.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/d31a343087f8b27f201d04b734fdf4c0433587902.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/d31a343087f8b27f201d04b734fdf4c0433587902.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/d31a343087f8b27f201d04b734fdf4c0433587902.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/b6e90f90f4b6c8b779f84415ac2feb26433587902.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/b6e90f90f4b6c8b779f84415ac2feb26433587902.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/b6e90f90f4b6c8b779f84415ac2feb26433587902.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/c9b1ba5083206ae3f51a9276020c11ac433587902.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/c9b1ba5083206ae3f51a9276020c11ac433587902.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/c9b1ba5083206ae3f51a9276020c11ac433587902.jpg"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1265959651554361367",
-      "game_key": "genshin",
-      "game_name": "原神",
-      "title": "#原神# #原神7.2版本# #坏灭肇始之时# 旅行者好呀~7.2版本「坏灭肇始之时」即将开启，一起来看看新版本中有哪…",
-      "summary": "#原神# #原神7.2版本# #坏灭肇始之时# \n\n旅行者好呀~7.2版本「坏灭肇始之时」即将开启，一起来看看新版本中有哪些福利和活动吧！\n*更多详情内容可见7.2版本公告。",
-      "url": "https://www.bilibili.com/opus/1265959651554361367",
-      "published_at": "2026-11-02T12:10:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/1813963ec228d524422e6c51c0eb38ed401742377.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/1813963ec228d524422e6c51c0eb38ed401742377.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/1813963ec228d524422e6c51c0eb38ed401742377.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/87dd1f4d2bcb8fe7400ba0466bd02140401742377.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/87dd1f4d2bcb8fe7400ba0466bd02140401742377.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/87dd1f4d2bcb8fe7400ba0466bd02140401742377.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/227cbc7e8b33128d2553fcb1ebbc1963401742377.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/227cbc7e8b33128d2553fcb1ebbc1963401742377.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/227cbc7e8b33128d2553fcb1ebbc1963401742377.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/bcafe98e2ff3134d44a435b0bc6ee0ed401742377.gif",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/bcafe98e2ff3134d44a435b0bc6ee0ed401742377.gif",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/bcafe98e2ff3134d44a435b0bc6ee0ed401742377.gif"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/7ec609480a740e6ffd9440ed5bfb5bec401742377.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/7ec609480a740e6ffd9440ed5bfb5bec401742377.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/7ec609480a740e6ffd9440ed5bfb5bec401742377.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/f2b28c05d5029bfa3c4fc25c1cbad680401742377.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/f2b28c05d5029bfa3c4fc25c1cbad680401742377.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/f2b28c05d5029bfa3c4fc25c1cbad680401742377.jpg"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1265959136158285840",
-      "game_key": "genshin",
-      "game_name": "原神",
-      "title": "#原神# #晶石如林生长之地# 亲爱的旅行者，「晶石如林生长之地」时限内完成探索任务，可额外获得原石*400奖励。",
-      "summary": "#原神# #晶石如林生长之地# \n\n亲爱的旅行者，「晶石如林生长之地」时限内完成探索任务，可额外获得原石*400奖励。\n\n版本更新后将开启全新至冬区域：新基捷城、如翼之峰。\n在时限内完成相应探索任务，可获得额外奖励：原石*400。\n‍ \n〓获取奖励时限〓\n2026/11/04 7.2版本更新后 ~ 2027/01/26 14:59",
-      "url": "https://www.bilibili.com/opus/1265959136158285840",
-      "published_at": "2026-11-02T12:08:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/919b46f170c2fd7c8a1a1ba3abf72ea3401742377.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/919b46f170c2fd7c8a1a1ba3abf72ea3401742377.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/919b46f170c2fd7c8a1a1ba3abf72ea3401742377.png"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1265958620759064594",
-      "game_key": "genshin",
-      "game_name": "原神",
-      "title": "#原神# #坏灭肇始之时# 亲爱的旅行者，「坏灭肇始之时」时限内完成魔神任务，可额外获得原石、角色突破素材等奖励。",
-      "summary": "#原神# #坏灭肇始之时# \n\n亲爱的旅行者，「坏灭肇始之时」时限内完成魔神任务，可额外获得原石、角色突破素材等奖励。\n\n版本更新后，将永久新增魔神任务：第七章·第五幕和第六幕，达成相应的前置条件即可开启。\n在时限内完成相应魔神任务，可获得原石、角色突破素材、角色培养素材、至冬区域特产等奖励。\n‍ \n〓获取奖励时限〓\n2026/11/04 7.2版本更新后 ~ 2026/12/15 14:59\n‍\n〓魔神任务前置条件〓\n冒险等阶≥18级\n完成魔神任务：第七章·第四幕「往冥府的安魂歌」\n※冒险等阶≥18级且已完成魔神任务：序章·第三幕「巨龙与自由之歌」的旅行者，前往至冬区域探索可自动接取魔神任务：第七章·第一幕「无神怜爱的雪国」，并可以将魔神任务持续推进至本次版本更新的魔神任务。",
-      "url": "https://www.bilibili.com/opus/1265958620759064594",
-      "published_at": "2026-11-02T12:06:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/0810d052f9185ce47b3e1dfe7244720d401742377.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/0810d052f9185ce47b3e1dfe7244720d401742377.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/0810d052f9185ce47b3e1dfe7244720d401742377.png"
-        }
-      ],
-      "cover": null
     }
   ]
 }
