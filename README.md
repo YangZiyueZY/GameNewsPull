@@ -1,6 +1,6 @@
 # 二游资讯 · 静态资讯站
 
-基于 B 站**蓝 V 官方账号**、官方公告与社区信源的二游资讯聚合站，覆盖 12 款二次元游戏、8 家厂商（米哈游 / 鹰角网络 / 库洛游戏 / 悠星网络 / 蛮啾网络 / 乐元素 / 完美世界；蛮啾含两款）。站点按厂商标签页组织，每张游戏卡片展示版本节点、当前活动、角色生日、限定卡池与官方影像。全站时间统一为**北京时间（Asia/Shanghai，CST）**。
+基于 B 站**蓝 V 官方账号**、官方公告与社区信源的二游资讯聚合站，覆盖 13 款二次元游戏、7 家厂商（米哈游 / 鹰角网络 / 库洛游戏 / 悠星网络 / 蛮啾网络 / 乐元素 / 完美世界；米哈游、蛮啾各含多款）。站点按厂商标签页组织，每张游戏卡片展示版本节点、当前活动、角色生日、限定卡池与官方影像。全站时间统一为**北京时间（Asia/Shanghai，CST）**。
 
 > 详细变更契约见 `plans/multi-source-banner-contract.md`。
 
@@ -72,7 +72,7 @@ npm run fixtures        # 重新抓取 5 款游戏首屏，生成/覆盖 data/fi
 npm test                # 离线运行 tests/*.test.ts（node:test + node:assert，通过 tsx）
 ```
 
-`npm test`（当前 177 个用例）断言：原神 12 条 opus-only 动态 normalize 后文本与图片均非空；祈愿公告解析出 `['兹白', '莉奈娅']`、开池时间 `2026-11-24T18:00:00+08:00`；视频与转发条目不回归；5 个游戏 fixture 全部可解析；HSR 深度快照解析出 4.7 期（`2026-11-11T00:00:00+08:00` ~ `2026-12-22T15:00:00+08:00`，含星神★阿哈/银狼LV.999/火花/爻光）且已结束期次不显示；`compactRaw` 压缩后解析结果等价且幂等；原神下个节点语义（`next_version_kind='phase'`、label 含「第 2 期」）；另覆盖多信源裁决（`tests/pools.test.ts` / `sources-*.test.ts`）、三地址图片（`media.test.ts`）、静态 API（`api.test.ts`）与跨时区时间（`time.test.ts`）。测试无需联网与 Cookie。
+`npm test`（当前 193 个用例）断言：原神 12 条 opus-only 动态 normalize 后文本与图片均非空；祈愿公告解析出 `['兹白', '莉奈娅']`、开池时间 `2026-11-24T18:00:00+08:00`；视频与转发条目不回归；5 个游戏 fixture 全部可解析；HSR 深度快照解析出 4.7 期（`2026-11-11T00:00:00+08:00` ~ `2026-12-22T15:00:00+08:00`，含星神★阿哈/银狼LV.999/火花/爻光）且已结束期次不显示；`compactRaw` 压缩后解析结果等价且幂等；原神下个节点语义（`next_version_kind='phase'`、label 含「第 2 期」）；另覆盖多信源裁决（`tests/pools.test.ts` / `sources-*.test.ts`）、三地址图片（`media.test.ts`）、静态 API（`api.test.ts`）与跨时区时间（`time.test.ts`）、多信源交叉验证的解析与裁决（`crosscheck.test.ts`）。测试无需联网与 Cookie。
 
 ## 首次部署
 
@@ -124,8 +124,9 @@ cp .env.example .env        # 填入 BILIBILI_COOKIE
 npm run crawl:once          # 抓取一次，生成数据并本地化图片
 npm run web:dev             # http://localhost:5173 （dev 有图片代理）
 npm run web:build           # 构建到 docs/（纯静态，无代理）
+npm run verify:facts        # 多信源交叉验证（官网 CMS / App Store / bwiki / 垂媒 对照 feed）
 npm run fixtures            # 更新首屏 fixture 快照
-npm test                    # 离线回归测试（当前 177 个用例）
+npm test                    # 离线回归测试（当前 193 个用例）
 ```
 
 本地 dev 模式保留 Vite 图片代理便于调试；构建后的 `docs/` 是纯静态：配额内图片走本地文件并由 jsDelivr `docs/img/` 提供主地址，配额外图片保留官方 B 站原链并标 `external`。前端所有日期用 `Intl.DateTimeFormat('zh-CN', { timeZone: 'Asia/Shanghai', ... })` 固定北京时间，不跟随浏览器时区。
@@ -138,6 +139,7 @@ npm test                    # 离线回归测试（当前 177 个用例）
 | 绝区零 | 米哈游 | 1636034895 | 绝区零官方账号（蓝 V） |
 | 崩坏：星穹铁道 | 米哈游 | 1340190821 | 崩坏：星穹铁道官方账号（蓝 V） |
 | 崩坏：因缘精灵 | 米哈游 | 3546886017387331 | 崩坏：因缘精灵官方账号（蓝 V） |
+| 星布谷地 | 米哈游 | 3546622923377024 | 星布谷地官方账号（蓝 V，130 万粉） |
 | 明日方舟 | 鹰角网络 | 161775300 | 明日方舟官方账号（蓝 V） |
 | 明日方舟：终末地 | 鹰角网络 | 1265652806 | 《明日方舟：终末地》官方账号（蓝 V） |
 | 鸣潮 | 库洛游戏 | 1955897084 | 鸣潮官方账号（蓝 V） |
@@ -147,7 +149,7 @@ npm test                    # 离线回归测试（当前 177 个用例）
 | 异环 | 完美世界 | 3546636978489848 | 《异环》官方账号（蓝 V） |
 | 碧蓝航线 | 蛮啾网络（manjuu） | — | 国服 B 站官号 mid 未确认，`bili: false`；只走日服 / 国际服官方 JSON |
 
-共 **12 款游戏**，其中《蓝色星原：旅谣》2026-11-26 正式公测，`stage` 已由 `prelaunch` 改为 `live` 并接入「弦定观测」卡池解析。每次运行都会对有 mid 的账号调用 `x/web-interface/card` 复核 `official_verify.type === 1`，异常会在日志里告警；碧蓝航线无 B 站 mid，跳过该核验。
+共 **13 款游戏**，其中《蓝色星原：旅谣》2026-11-26 正式公测，`stage` 已由 `prelaunch` 改为 `live` 并接入「弦定观测」卡池解析；《星布谷地》（官方英文名 *Petit Planet*，官网 `planet.mihoyo.com` / 海外 `planet.hoyoverse.com`）2026-12-04 全球公测，`stage: 'live'`、`release.date: 2026-12-04`。每次运行都会对有 mid 的账号调用 `x/web-interface/card` 复核 `official_verify.type === 1`，异常会在日志里告警；碧蓝航线无 B 站 mid，跳过该核验。
 
 ### 网站图标与 Manifest
 
@@ -163,7 +165,7 @@ npm test                    # 离线回归测试（当前 177 个用例）
 
 ## 厂商标签页 / 当前活动 / 角色生日
 
-前端按厂商把 12 款游戏分成 8 个标签页，默认选中「米哈游」；切换标签会同步 `#publisher=<key>` 深链，支持左右方向键 / Home / End。标签顺序与厂商配置在 `apps/crawler/config/publishers.ts`。
+前端按厂商把 13 款游戏分成 7 个标签页，默认选中「米哈游」；切换标签会同步 `#publisher=<key>` 深链，支持左右方向键 / Home / End。标签顺序与厂商配置在 `apps/crawler/config/publishers.ts`。
 
 每张游戏卡片新增两个数据块：
 
@@ -177,6 +179,8 @@ npm test                    # 离线回归测试（当前 177 个用例）
 ## 限定卡池
 
 卡池角色由多信源引擎产出，不再靠手改配置：官方公告（hypergryph CMS / 鸣潮官网 / 碧蓝日服与国际服 / B 站正文等 L0）、社区聚合（PRTS / Akasha / 蔚蓝档案 Cargo / 异环 nteguide 等 L2/L3）与人工时段骨架（L4）一起进入 `apps/crawler/src/pools/` 的裁决器，按 L0–L4 分级做字段级合并，角色名经 `data/char-names.json` 与 roster 校验，并受人数上限 / 时长（1h–90 天）/ 噪声守卫约束。旧字段 `label / characters / start_at / end_at / status / days_remaining / source` 全部保留；`up_banners[]` 新增 `pool_name / pool_type / pool_type_label / confidence / sources`，武器池单列不进 `current_up_characters`。`apps/crawler/config/banners.ts` 只维护期次时段（label/start/end，结束时间未公布时为 `null`），**不再写角色名**。解析不到时 `up_banners: []`、前端隐藏卡池块并写 health 告警，不猜角色。
+
+> **《星布谷地》是例外（2026-12-04 接入时确认）**：它的「星海唤舟」是**外观池**——抽的是服饰套装 / 主题家具 / 奇兑（货币「奇物海哨」，重复转化为「奇物星布」），没有角色。官方概率公示是可直接抓的 JSON（`prod-gacha-public-cn-outer.hygxbgd.com/api/v1/gacha/public/activities?region=cn&lang=sc`，含 6 个池的绝对起止时间：寻梦星河 / 寻梦星辰 / 花野栖居 / 云摇晴空 / 露芽星 / 乌有雨）。当前 `up_banners` 的模型以角色为中心，硬接会被「无 UP 角色」守卫生成空壳，所以暂不接入；要接需要先给 `PoolType` 增加「外观池」类型并让前端换一套字段（记在待办，不在本轮范围）。
 
 ### 嵌入 API（给第三方站点/脚本用）
 
@@ -192,8 +196,10 @@ apps/crawler/
     site.ts                     仓库/CDN/Pages 地址与 IMAGE_QUOTA 图片配额
     banners.ts                  卡池期次时段骨架（不再写角色名）
     curation.ts                 当前活动人工种子
+    crosscheck.ts               交叉验证信源登记（分级 / 入口 / 验什么 / 离线快照）
   src/sources/
     bilibili/                   客户端（WBI 签名 / Cookie）
+    crosscheck/                 交叉验证信源的纯解析器（CMS / meta / App Store / MediaWiki / HTML 列表 / RSS）
     hypergryph/ / prts/ / akasha/ / kuro/ / azurlane/ / bluearchive/ / nte/ / bili/
                                 官方与社区信源适配器 + registry.ts / http.ts
   src/pools/                    types / roster / resolver（卡池分级裁决）
@@ -260,6 +266,13 @@ docs/                           构建产物（Pages 托管源）
 - **蔚蓝档案**：只认中文招募池名（英文标题不再当池名），没有招募时间直接跳过。
 - **异环**：`pact_banners` 只保留有角色、有时间的池；无 UP 无时间的残片（如「预言终幕时」）不再出现。
 
+## 2026-12-04 纳入《星布谷地》+ 多信源交叉验证
+
+1. **新游接入：《星布谷地》（`petitplanet`）**。信源是 B 站蓝 V 官号「星布谷地」（mid `3546622923377024`，130 万粉，`official_verify.type === 1`，签名「居谷地，见繁星。12 月 4 日全球上线」）。2026-12-04 09:00 全球公测 → `stage: 'live'`、`release.date = 2026-12-04T00:00:00+08:00`；官网 `planet.mihoyo.com`、海外 `planet.hoyoverse.com`，官方英文名 **Petit Planet**（官网 keywords 原文）。B 站动态首屏 60 条全部解析成功、覆盖率 100%，接入即出卡片（版本行显示「版本资讯更新中」，因为官号还没发版本公告——不编造）。
+2. **新增多信源交叉验证（`npm run verify:facts`）**：登记 6 个 B 站以外的权威信源（官网 CMS / 海外官网 meta / App Store / bwiki / 游民星空 / 游研社 RSS），逐字段对照 `docs/feed.json` 并输出 `data/crosscheck.json`；CI 每天抓完自动跑一遍（`continue-on-error`，不阻断发布）。首次跑：上线日四源一致 `agree`；下个版本 `feed_behind`（海外官网已写 1.0「沐雪季」12-11，官号没发）；资讯新鲜度 `agree`。详见上文「多信源交叉验证（B 站官号之外）」。
+3. **口径修正**：`GAME_TAG_RE` 补「星布谷地 / Petit Planet」，避免生日话题标签被当角色名；`curation.ts` 补两条官网来源的里程碑（1.0 版本 12-11、星海唤舟服饰上新；「当前活动」最多 3 条且「进行中」按结束时间排，公测周官号自己的活动先占满，这两条会在 12-06 之后自动上卡）；README 里「12 款游戏 / 8 家厂商 / 8 个标签页」与 `PUBLISHERS.length`（7）对齐为「13 款 / 7 家 / 7 个标签页」。
+4. **验证**：`npm test` 193 用例全绿（新增 `tests/crosscheck.test.ts` 15 条：解析、去重、严格源冲突、feed_behind、新鲜度口径）；`npm run crawl:once` 13 款游戏全成功（`store` 1349 条）、`health.status = ok`；`npm run verify:facts` 输出 `conflicts=0`。
+
 ## 部署到 GitHub（Actions 每日定时抓取）
 
 > 默认假设：仓库 `YangZiyueZY/GameNewsPull`、默认分支 `main`、Pages 源为 **main / docs**。
@@ -278,8 +291,9 @@ docs/                           构建产物（Pages 托管源）
 | 步骤 | 命令 / 动作 | 说明 |
 |---|---|---|
 | 安装依赖 | `npm ci` | Node 22 + npm 缓存（`cache: npm`） |
-| 回归测试 | `npm test` | 139 个离线用例（时区 / 卡池解析 / API 契约），失败则本次不产出 |
-| 抓取与生成 | `npm run crawl:once` | 12 款游戏的 B 站官号 + 各信源 → `data/` 与 `docs/` |
+| 回归测试 | `npm test` | 193 个离线用例（时区 / 卡池解析 / API 契约 / 交叉验证），失败则本次不产出 |
+| 抓取与生成 | `npm run crawl:once` | 13 款游戏的 B 站官号 + 各信源 → `data/` 与 `docs/` |
+| 交叉验证 | `npx tsx scripts/crosscheck.ts` | 官网 CMS / 海外官网 / App Store / bwiki / 垂媒 与 feed 逐字段对照 → `data/crosscheck.json`（`continue-on-error`，不阻断发布） |
 | 保住构建产物 | 复制 `docs/img`、`docs/api` → `apps/web/public/` | 防止下一步 vite 清空 `docs/` 时把图片与 API 弄丢 |
 | 构建站点 | `npm run web:build` | 产出 `docs/`（含 `docs/api/v1/*`） |
 | 摘要 + 制品 | 打印 `generated_at` / health，上传 7 天制品 | 便于排查 |
@@ -345,6 +359,50 @@ docs/                           构建产物（Pages 托管源）
 - **信源健康自检**：每轮与上一轮对比各源候选数，归零或骤降 >70% 写 `banner_warnings`（Actions 摘要可见），无需人工盯。
 - **调度时钟自检**（2026-12-02）：`utils/clock.ts` 把「GitHub 实际注册的 cron + 真实触发时刻 + 与排期的偏移」写进 `health.trigger`，偏移 >90 分钟在日志里 WARN；工作流另加「触发自检」步骤输出 `github.event.schedule`，专治「cron 写的 09:30、实际 17:00 才跑」这类时区事故。
 - **新增 `skill/`**：`skill/SKILL.md` 是给运维人员与 AI agent 的「定期手动维护」作业指导（体检 → 校正手写信源 → 提交验证 → 故障速查 → 红线）。
+
+## 多信源交叉验证（B 站官号之外）
+
+B 站官号是主信源，但**不是唯一信源**：官号会漏发（只发 PV 不发版本公告）、会晚发、措辞也可能和其它官方渠道不一致。
+`scripts/crosscheck.ts` 把登记的权威信源抓下来，和 `docs/feed.json` 逐字段比对，输出 `data/crosscheck.json`。
+
+```bash
+npm run verify:facts                  # 在线抓取全部登记源，写 data/crosscheck.json
+npx tsx scripts/crosscheck.ts --offline   # 只用 data/fixtures/sources 的裁剪快照（无网可跑，测试同源）
+npx tsx scripts/crosscheck.ts --strict    # 有 conflict 时退出码 1（默认只报告不阻断）
+npx tsx scripts/crosscheck.ts --game petitplanet
+```
+
+### 登记的信源
+
+| 信源 id | tier | 覆盖 | 入口（机器可读） | 能核验什么 | 备注 |
+|---|---|---|---|---|---|
+| `planet-cms` | L0 官方一手 | 星布谷地 | `act-api-takumi-static.mihoyo.com/content_v2_user/app/26702175a73c4f67/getContentList?iChanId=1262…` | 上线/定档日、最新公告时间 | 官网前端自己调的 CMS 接口：JSON、无签名、无登录；`iChanId` 1262 全站 / 1264 公告 / 1265 资讯 / 1263 活动 |
+| `planet-hoyo` | L0 官方（海外） | 星布谷地 | `planet.hoyoverse.com/zh-cn/` 的 `<title>` / `og:description` | 下个版本档期、公测口径 | SPA，但 title/og 是服务端渲染；**版本档期只在海外站标题里**，B 站官号当天没发 |
+| `appstore-cn` | L1 官方分发 | 星布谷地 | `itunes.apple.com/lookup?id=6776623426&country=cn` | 上架日（14 天容差）、评分、版本号、发行主体 | `sellerName` = Shanghai miHoYo YingTie Technology（米哈游） |
+| `bwiki-xbgd` | L2 社区结构化 | 星布谷地 | `wiki.biligame.com/xbgd/api.php?action=query&list=recentchanges…` | 词条活跃度（不计入新鲜度） | 只有 `/xbgd/api.php` 可用，其它入口 301 回全站壳 |
+| `gamersky-xbgd` | L3 二手垂媒 | 星布谷地 | `gamersky.com/z/xbgd/` 列表页 | 上线日旁证、稿件时间线 | URL 含 `YYYYMM` 可做时间锚；`/rss/` 是 403 |
+| `yystv-rss` | L3 二手垂媒 | 星布谷地 | `yystv.cn/rss/feed` | 是否有更晚的报道 | 全站 RSS，按游戏名/别名过滤 |
+
+**实测不可自动化、只作人工参考**：微博（`m.weibo.cn` 接口要登录 cookie）、好游快爆（`/search/` 403 WAF）、萌娘百科（Cloudflare 挑战）、B 站游戏中心（无公开 JSON，纯 CSR）、Google Play（包名未上架）。
+
+### 裁决口径
+
+| 状态 | 含义 |
+|---|---|
+| `agree` | 至少一个信源与 feed 一致（上线日按各自容差比：官网/海外站 1 天，App Store 上架日 14 天） |
+| `conflict` | 严格源（登记了 `strict` 的官网类信源）与 feed 不一致——不被「大容差源」掩盖，只看严格源 |
+| `feed_behind` | 信源比我们新：官方已公布下个版本档期 / 有更晚的稿件。**提示，不是错误** |
+| `unverifiable` | feed 侧没有可比的值（如 `release.date = null`） |
+| `source_missing` | 该源没有给出可解析的事实（解析不到就认输，不猜） |
+
+设计约束（与卡池信源的区别）：`apps/crawler/src/sources/registry.ts` 里的适配器产出**卡池候选**，参与 resolver 合并；
+交叉验证不写 feed，只产出一份可审计的对照报告，`conflict` 时由人决定改配置还是改解析。
+
+### 2026-12-04 首次跑（星布谷地）
+
+- 上线日：官网 CMS `2026-12-04`（公测定档 PV）、海外站 `2026-12-04`（og:description）、App Store `2026-11-30`（预下载上架，容差内）、游民星空 `2026-12-04` → 四源一致，feed 的 `release.date` 正确。
+- 下个版本：海外站标题写明「1.0 全新版本『沐雪季：冬日得闲时』12 月 11 日正式开启」，而 B 站官号当天只发公测 PV → 报告给出 `feed_behind`，已在 `config/curation.ts` 补了这条里程碑（版本节点本身仍由动态解析决定，不手写）。
+- 资讯新鲜度：官网 CMS 最新公告 12-03 18:21、App Store 12-01、游民星空 12-01，都早于 feed 最新一条 12-04 12:00 → `agree`。
 
 ## 部署到其他静态托管（帽子云 / Cloudflare Pages / Vercel 等）
 

@@ -1,9 +1,9 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-04T10:22:06+08:00",
-  "generated_at_utc": "2026-12-04T02:22:06.000Z",
-  "count": 37,
+  "generated_at": "2026-12-04T13:46:41+08:00",
+  "generated_at_utc": "2026-12-04T05:46:41.000Z",
+  "count": 28,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
@@ -110,9 +110,9 @@
       "type": "forward",
       "images": [
         {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/4afcf04e453773bc4391710cfc230335401742377.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/4afcf04e453773bc4391710cfc230335401742377.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/4afcf04e453773bc4391710cfc230335401742377.jpg"
+          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/f7fc503b2341b797.jpg",
+          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/f7fc503b2341b797.jpg",
+          "local": "img/f7fc503b2341b797.jpg"
         }
       ],
       "cover": null
@@ -128,9 +128,9 @@
       "type": "dynamic",
       "images": [
         {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/4afcf04e453773bc4391710cfc230335401742377.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/4afcf04e453773bc4391710cfc230335401742377.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/4afcf04e453773bc4391710cfc230335401742377.jpg"
+          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/f7fc503b2341b797.jpg",
+          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/f7fc503b2341b797.jpg",
+          "local": "img/f7fc503b2341b797.jpg"
         }
       ],
       "cover": null
@@ -146,9 +146,9 @@
       "type": "dynamic",
       "images": [
         {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/887df6c1954787763bd73aff73269fe9401742377.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/887df6c1954787763bd73aff73269fe9401742377.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/887df6c1954787763bd73aff73269fe9401742377.jpg"
+          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/6d2d13929b8f361f.jpg",
+          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/6d2d13929b8f361f.jpg",
+          "local": "img/6d2d13929b8f361f.jpg"
         }
       ],
       "cover": null
@@ -164,14 +164,14 @@
       "type": "dynamic",
       "images": [
         {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/3d635f591555e0293169d7c266fe57a3401742377.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/3d635f591555e0293169d7c266fe57a3401742377.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/3d635f591555e0293169d7c266fe57a3401742377.jpg"
+          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/a8b1b1f3cb46b750.jpg",
+          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/a8b1b1f3cb46b750.jpg",
+          "local": "img/a8b1b1f3cb46b750.jpg"
         },
         {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/a51acfdf617e0be6e076c23bd8d3b1f4401742377.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/a51acfdf617e0be6e076c23bd8d3b1f4401742377.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/a51acfdf617e0be6e076c23bd8d3b1f4401742377.jpg"
+          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/f3b186332cf53263.jpg",
+          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/f3b186332cf53263.jpg",
+          "local": "img/f3b186332cf53263.jpg"
         },
         {
           "url": "https://i0.hdslb.com/bfs/new_dyn/701e4c5252e074c30ca62f573d644dac401742377.jpg",
@@ -557,181 +557,6 @@
         }
       ],
       "cover": null
-    },
-    {
-      "id": "1266699244923781120",
-      "game_key": "genshin",
-      "game_name": "原神",
-      "title": "#原神# #原神7.2# #原神UP主激励计划# #坏灭肇始之时# 旅行者们大家好~哔哩哔哩《原神》7.2版本创作者激…",
-      "summary": "#原神# #原神7.2# #原神UP主激励计划# #坏灭肇始之时#\n\n旅行者们大家好~哔哩哔哩《原神》7.2版本创作者激励计划更多话题赛道即将开启。\n\n〓活动时间〓\n2026年11月4日-2026年12月15日\n\n〓参与方式&活动说明〓\n11月4日11点起，选择7.2版本更多热门活动话题参与内容赛道投稿，现金和原石奖励等你来赢取！同时，在11月4日~12月15日，登录哔哩哔哩平台，选择#原神UP主激励计划#活动标签投稿，或在#原神#分区下进行直播，满足相应条件即可获得原石及更多游戏内道具奖励~ 请于完成任务前确保账号已绑定游戏角色且冒险等阶≥10级，如已完成任务请先领取奖励再绑定账号，若因未及时绑定账号而导致未领取奖励则无法进行补发！！！（账号绑定每180天可换绑一次）\n规则详情见：https://www.bilibili.com/blackboard/era/eyooXg7UdQilWup6.html \n更多创作激励计划相关信息，请持续关注社区平台。 未来我们将更加关注社区创作者的成长，提供更丰富的创作激励，为热爱与分享保驾护航。",
-      "url": "https://www.bilibili.com/opus/1266699244923781120",
-      "published_at": "2026-11-04T12:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/92174c4a22e2c12abc08c110cca5f59d401742377.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/92174c4a22e2c12abc08c110cca5f59d401742377.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/92174c4a22e2c12abc08c110cca5f59d401742377.png"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1266665746333696007",
-      "game_key": "genshin",
-      "game_name": "原神",
-      "title": "#原神# #原神7.2版本# 旅行者好呀~",
-      "summary": "旅行者们好呀~\n本期活动祈愿现已开启~\n#原神# #原神7.2版本# \n\n旅行者好呀~\n本期活动祈愿时间为2026/11/04 7.2版本更新后 ~ 2026/11/24 17:59。\n限定5星角色「列律名虚·米提亚(雷)」「不休独舞·芙宁娜(水)」，限定5星武器「秘星典谕」「静水流涌之辉」等的祈愿获取概率将大幅提升！",
-      "url": "https://www.bilibili.com/opus/1266665746333696007",
-      "published_at": "2026-11-04T09:50:01+08:00",
-      "type": "forward",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/e9edf83ba82d75ed153cf8a8789d4bcd401742377.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/e9edf83ba82d75ed153cf8a8789d4bcd401742377.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/e9edf83ba82d75ed153cf8a8789d4bcd401742377.jpg"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1266621941950709817",
-      "game_key": "genshin",
-      "game_name": "原神",
-      "title": "《原神》7.2版本「坏灭肇始之时」更新说明",
-      "summary": "亲爱的旅行者：\n以下是7.2版本——「坏灭肇始之时」更新与补偿内容。\n〓补偿内容〓\n停服更新补偿：原石*300（停服维护每小时补偿60原石）\n问题修复补偿：原石*300（补偿条目请参考对应补偿邮件）\n〓补偿范围〓\n停服更新补偿：2026/11/04 06:00前冒险等阶达到5级及以上的旅行者。\n领取时间截至7.2版本结束前。\n问题修复补偿：2026/11/04 06:00前冒险等阶达到5级及以上的旅行者。\n请旅行者于2026/11/07 06:00前上线收取邮件。\n...",
-      "url": "https://www.bilibili.com/opus/1266621941950709817",
-      "published_at": "2026-11-04T07:00:02+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/2e59edc3adb447b11b30b60d6c4ed8f1401742377.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/2e59edc3adb447b11b30b60d6c4ed8f1401742377.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/2e59edc3adb447b11b30b60d6c4ed8f1401742377.jpg"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1266420931054534688",
-      "game_key": "genshin",
-      "game_name": "原神",
-      "title": "#原神# #原神7.2版本# 旅行者好呀~",
-      "summary": "#原神# #原神7.2版本# \n\n旅行者好呀~\n本期活动祈愿时间为2026/11/04 7.2版本更新后 ~ 2026/11/24 17:59。\n限定5星角色「列律名虚·米提亚(雷)」「不休独舞·芙宁娜(水)」，限定5星武器「秘星典谕」「静水流涌之辉」等的祈愿获取概率将大幅提升！",
-      "url": "https://www.bilibili.com/opus/1266420931054534688",
-      "published_at": "2026-11-03T18:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/e9edf83ba82d75ed153cf8a8789d4bcd401742377.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/e9edf83ba82d75ed153cf8a8789d4bcd401742377.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/e9edf83ba82d75ed153cf8a8789d4bcd401742377.jpg"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1266390007249109042",
-      "game_key": "genshin",
-      "game_name": "原神",
-      "title": "#原神# #原神千星奇域# #绮衣珍赏# 亲爱的旅行者，「绮衣珍赏·赫炽」活动即将开启，参与获得自选奇偶装扮套装「奇珍…",
-      "summary": "#原神# #原神千星奇域# #绮衣珍赏#\n\n亲爱的旅行者，「绮衣珍赏·赫炽」活动即将开启，参与获得自选奇偶装扮套装「奇珍缀趣」一套。\n\n〓活动时间〓\n7.2版本更新后 ~ 2026/12/16 05:59\n \n〓活动奖励〓\n自选奇偶装扮套装「奇珍缀趣」一套、重现晶簇\n \n〓参与条件〓\n唤醒「千星奇域」奇偶后\n \n〓活动说明〓\n● 活动期间，旅行者可以通过完成珍赏任务获得对应的「珍赏见闻」与重现晶簇，每周通过珍赏任务可获得奖励的次数具有上限。\n● 活动期间，「珍赏见闻」总值累计到特定值之后，即可领取奇偶装扮套装「奇珍缀趣」。\n● 在首次领取活动奖励奇偶装扮套装「奇珍缀趣」的部件前，旅行者可以自由切换套装奖励，首次领取后将无法修改选定的套装奖励。\n※ 奇偶装扮套装「奇珍缀趣」将会在7.2版本结束后限时上架千星商城，更多售卖详情可在千星商城查看。",
-      "url": "https://www.bilibili.com/opus/1266390007249109042",
-      "published_at": "2026-11-03T16:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/c04a94d3f936ddeebbb2129995366dff401742377.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/c04a94d3f936ddeebbb2129995366dff401742377.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/c04a94d3f936ddeebbb2129995366dff401742377.png"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1266382276353064980",
-      "game_key": "genshin",
-      "game_name": "原神",
-      "title": "#原神# #原神千星奇域# #雪阵霜庭# 亲爱的旅行者，「奇域秘藏·雪阵霜庭」奇偶装扮即将上架~",
-      "summary": "#原神# #原神千星奇域# #雪阵霜庭#\n\n亲爱的旅行者，「奇域秘藏·雪阵霜庭」奇偶装扮即将上架~\n\n 〓活动颂愿-2介绍〓 \n颂愿时间：7.2版本更新后 ~ 2026/12/15 14:59\n● 活动期间内，限定传说（5星）装扮「霜庭雪翎」以及卓越（4星）装扮「暖冬欢歌」、「荒远山裔」、「疗愈心意」将进入奇偶的装扮活动颂愿-2！\n● 活动期间内，无论通过何种方式（包含但不限于颂愿、商城兑换、装扮赠送等）第2次获得相同性别的限定传说（5星）装扮「霜庭雪翎」时，将解锁该5星装扮的升炼效果「霜庭雪翎·暗云诗篇」。\n※ 本期活动颂愿-2与活动颂愿规则一致，更多活动颂愿信息可点击活动颂愿界面左下角【详情】按钮进行查询。\n※ 奇偶妆容及动作仅供搭配参考，最终请以实机表现为准。",
-      "url": "https://www.bilibili.com/opus/1266382276353064980",
-      "published_at": "2026-11-03T15:30:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/4c93d3ebdab77731c7b3f352f3c5ae6c401742377.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/4c93d3ebdab77731c7b3f352f3c5ae6c401742377.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/4c93d3ebdab77731c7b3f352f3c5ae6c401742377.png"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1266374545399349251",
-      "game_key": "genshin",
-      "game_name": "原神",
-      "title": "#原神# #原神千星奇域# #覆音谐度# 亲爱的旅行者，「奇域秘藏·覆音谐度」奇偶装扮即将上新~",
-      "summary": "#原神# #原神千星奇域# #覆音谐度#\n\n亲爱的旅行者，「奇域秘藏·覆音谐度」奇偶装扮即将上新~\n\n活动期间，旅行者可以通过「覆音谐度」活动颂愿/「覆音纪游」/千星商城获得心仪的奇偶装扮！\n穿戴新套装或试行斗篷游玩人气奇域关卡，还可以获得60原石奖励！\n\n 〓活动颂愿介绍〓 \n颂愿时间：7.2版本更新后 ~ 2026/12/15 14:59\n● 活动期间内，限定传说（5星）装扮「殊律覆音」以及卓越（4星）装扮「藏梦绒偶」、「浮想茶歇」、「嘉卉研序」将进入奇偶的装扮活动颂愿！\n● 活动期间内，无论通过何种方式（包含但不限于颂愿、商城兑换、装扮赠送等）第2次获得相同性别的限定传说（5星）装扮「殊律覆音」时，将解锁该5星装扮的升炼效果「殊律覆音·遐苍」。\n※ 本期活动颂愿与往期规则一致，更多活动颂愿信息可点击活动颂愿界面左下角【详情】按钮进行查询。\n※ 奇偶妆容及动作仅供搭配参考，最终请以实机表现为准。\n\n 〓千星商城〓 \n装扮上架时间：自7.2版本更新后连续上架三个版本\n限时折扣时间：自7.2版本更新后 ~ 2026/12/14 03:59\n● 7.2版本更新后，共计6套卓越（4星）装扮",
-      "url": "https://www.bilibili.com/opus/1266374545399349251",
-      "published_at": "2026-11-03T15:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/f93a23f9d2a1f3bf2b86f58fa08849db401742377.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/f93a23f9d2a1f3bf2b86f58fa08849db401742377.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/f93a23f9d2a1f3bf2b86f58fa08849db401742377.jpg"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1266329802540843040",
-      "game_key": "genshin",
-      "game_name": "原神",
-      "title": "#原神# #原神千星奇域# #千星创作赛# 亲爱的奇匠，千星创作赛·拾光季将于11月4日正式启程！",
-      "summary": "亲爱的旅行者，千星创作赛·拾光季将于11月4日正式启程！\n#原神# #原神千星奇域# #千星创作赛#\n\n亲爱的奇匠，千星创作赛·拾光季将于11月4日正式启程！\n\n本次创作赛设双赛道——「沪上奇旅」与「织景造境」。在千星沙箱中开启创作之旅并按照参赛规则发布奇域，即有机会竞逐「一号创作票券」、原石等的丰富奖励，优质奇域作品还将获得更多官方宣传资源！\n\n〓活动时间〓\n制作投稿：7.2版更后 至 2026年12月8日11:59:59\n奇域评审：2026年12月8日12:00:00 至 2027年1月14日15:59:59\n获奖公示：2027年1月14日16:00:00 至 1月20日23:59:59\n**若奇域评审期和获奖公示期需调整，后续将以公告的形式提前告知\n\n〓参与方式〓\n1. 在制作投稿期内按照投稿要求在“我的奇域“关卡存档上传发布界面的“可报名参赛-赛事报名”界面中，选择参加“千星创作赛·拾光季-沪上奇旅”或“千星创作赛·拾光季-织景造境”后发布参赛奇域，即视为参与活动；\n2. 本次创作赛设双赛道——「沪上奇旅」与「织景造境」，具体的主题要求如下：\n「沪上奇旅」主题要求：奇域需围绕主题城市「上海」展开，关联城市文化印象、美食特色、地域景观、音乐、方言等均可，关联需清晰可感\n「织景造境」主题要求：奇域需同时包含「美术」和「玩法」两个核心，其中玩法类型不限（如竞速跑酷、社交派对、益智小游戏、模拟经营、文字冒险等）；\n3. 奇匠可分别在「沪上奇旅」和「织景造境」两个赛道中各选择1个奇域参与本活动，同一奇域不得在不同赛道重复提交或由不同账号重复提交；\n4. 一经投稿，便无法更换投稿奇域。\n更多活动规则，可在活动开始后前往活动页面内查看~\n\n〓部分活动奖励〓\n\n「沪上奇旅」赛道\n璀璨奇匠奖（3名）\n一号创作票券*5000 + 原石*6480\n闪耀奇匠奖（3名）\n一号创作票券*300",
-      "url": "https://www.bilibili.com/opus/1266329802540843040",
-      "published_at": "2026-11-03T12:06:23+08:00",
-      "type": "forward",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/84f9f5d84e349fba251b2ab3c5981e653546889200863460.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/84f9f5d84e349fba251b2ab3c5981e653546889200863460.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/84f9f5d84e349fba251b2ab3c5981e653546889200863460.png"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/c0c11d80018c1e07840b80d7ec61314e3546889200863460.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/c0c11d80018c1e07840b80d7ec61314e3546889200863460.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/c0c11d80018c1e07840b80d7ec61314e3546889200863460.png"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/d7ce919dfa0d8b6c91255189c26685d83546889200863460.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/d7ce919dfa0d8b6c91255189c26685d83546889200863460.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/d7ce919dfa0d8b6c91255189c26685d83546889200863460.png"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/8111ed9a872c5de54ee9849846ca59683546889200863460.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/8111ed9a872c5de54ee9849846ca59683546889200863460.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/8111ed9a872c5de54ee9849846ca59683546889200863460.png"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1266328234894557207",
-      "game_key": "genshin",
-      "game_name": "原神",
-      "title": "《原神》角色预告-「米提亚：井井有条」",
-      "summary": "与能源相关的实验都存在一定的危险性，所以工作人员需要时刻保持谨慎的态度。\n不妨多问问自己：有日程可控的预期吗？有数据稳定的可能吗？有提前完成的风险吗？\n\n中文CV：\n米提亚——苏尚卿\n瓦列里——淦子齐\n阿罗夏——王辅平\n沃雅妮莎——苏婉\n奥黛塔——潘丹妮\n\n日文CV：\n米提亚——小林裕介\n瓦列里——古川慎\n阿罗夏——佐藤元\n沃雅妮莎——伊藤加奈惠\n奥黛塔——上坂堇\n\n《原神》bilibili服下载地址： https://www.biligame.com/detail/?id=103496",
-      "url": "https://www.bilibili.com/video/BV19b4A6PECX",
-      "published_at": "2026-11-03T12:00:18+08:00",
-      "type": "video",
-      "images": [],
-      "cover": {
-        "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/fced758ac0202cb2.jpg",
-        "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/fced758ac0202cb2.jpg",
-        "local": "img/fced758ac0202cb2.jpg"
-      }
     }
   ]
 }

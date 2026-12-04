@@ -1,6 +1,6 @@
 // 人工活动种子 + 预热里程碑。
 //
-// 全部条目都来自官方 B 站动态（url 指向对应动态/视频），不编造活动名与日期；
+// 全部条目都来自官方来源（B 站动态 / 视频 / 官网公告 CMS，url 指回原文），不编造活动名与日期；
 // 官方没有公布结束时间时 end_at 为 null，由 calendar.eventStatus 计算状态。
 // status 是人工声明的兜底状态：用于「一次性活动（只有开始时间）」或「尚无日期」的条目，
 // 其余情况以 start_at / end_at 计算出的状态为准（见 extract/calendar.ts:fromCurated）。
@@ -414,6 +414,34 @@ export const CURATED_EVENTS: CuratedEvent[] = [
     status: '进行中',
     note: '官方已发布版本 PV 与前瞻节目，版本内容持续开放',
     url: BILI + '/video/BV1TExT6eEsF',
+    source: 'curated',
+  },
+
+  // ——————————————————————— 星布谷地（2026-12-04 全球公测） ———————————————————————
+  // 两条都来自「官网公告」而非 B 站：B 站官号开服当天只发了公测 PV / 活动合集，
+  // 1.0 版本档期只出现在海外官网，官网 CMS 里则有「星海唤舟」上新公告（见 config/crosscheck.ts 的 planet-cms）。
+  {
+    id: 'petitplanet-1-0-version',
+    game: 'petitplanet',
+    title: '1.0 版本「沐雪季：冬日得闲时」开启',
+    category: 'event',
+    start_at: '2026-12-11T00:00:00+08:00',
+    end_at: null,
+    status: '即将开始',
+    note: '海外官网标题原文：1.0 全新版本「沐雪季：冬日得闲时」12 月 11 日正式开启',
+    url: 'https://planet.hoyoverse.com/zh-cn/',
+    source: 'curated',
+  },
+  {
+    id: 'petitplanet-xinghai-xinshang',
+    game: 'petitplanet',
+    title: '「星海唤舟」限时上新：服饰套装「寻梦星辰」「寻梦星河」',
+    category: 'event',
+    start_at: '2026-12-03T17:10:00+08:00',
+    end_at: null,
+    status: '进行中',
+    note: '官网公告（iInfoId=167610）：12 月 3 日 17:10 起限时上新',
+    url: 'https://planet.mihoyo.com/news?tab=0&detail=167610',
     source: 'curated',
   },
 ];

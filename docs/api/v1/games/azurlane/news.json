@@ -1,14 +1,60 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-04T10:22:06+08:00",
-  "generated_at_utc": "2026-12-04T02:22:06.000Z",
+  "generated_at": "2026-12-04T13:46:41+08:00",
+  "generated_at_utc": "2026-12-04T05:46:41.000Z",
   "count": 58,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "1277847262053007364",
+      "game_key": "azurlane",
+      "game_name": "碧蓝航线",
+      "title": "#碧蓝航线# ◆科研·七期◆",
+      "summary": "#碧蓝航线#\n◆科研·七期◆\n前方最新情报——\n方案舰「纳希莫夫海军上将」追赶活动即将开启！\n\n活动开启后，指挥官可在每次完成军部科研室的研发项目后额外获得一定数量的「蓝图：纳希莫夫海军上将」。\n※该加速活动可与【定向追赶】功能叠加\n\n以上信息还请指挥官注意！(`・ω・´)ゞ",
+      "url": "https://www.bilibili.com/opus/1277847262053007364",
+      "published_at": "2026-12-04T13:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/243a31dd39328338243c738ddb272a0b233114659.gif",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/243a31dd39328338243c738ddb272a0b233114659.gif",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/243a31dd39328338243c738ddb272a0b233114659.gif"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1277831800151867394",
+      "game_key": "azurlane",
+      "game_name": "碧蓝航线",
+      "title": "#碧蓝航线# #舰船新增# 驱逐舰「可怖·META」参上！",
+      "summary": "#碧蓝航线# #舰船新增#\n驱逐舰「可怖·META」参上！\n“月亮在天穹轻声低语，繁星于夜幕中编织着文字。当言语汇聚之时，典籍便孕育而生……在无人能知晓的明日，您又会留下什么样的故事呢？”\n\n※该阵营的舰船与现有舰船性能不同，为全新舰船登场；\n※解析META信标达到一定同步值即可获得该角色；\n※实装效果以游戏内为准。",
+      "url": "https://www.bilibili.com/opus/1277831800151867394",
+      "published_at": "2026-12-04T12:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/03d13910682873ec2fd390734c87ce1c233114659.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/03d13910682873ec2fd390734c87ce1c233114659.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/03d13910682873ec2fd390734c87ce1c233114659.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/9347131223b0eb71d0ba8f042c19eb31233114659.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/9347131223b0eb71d0ba8f042c19eb31233114659.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/9347131223b0eb71d0ba8f042c19eb31233114659.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/ac51d9e19ab1c3996922ad762a4c18e0233114659.gif",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/ac51d9e19ab1c3996922ad762a4c18e0233114659.gif",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/ac51d9e19ab1c3996922ad762a4c18e0233114659.gif"
+        }
+      ],
+      "cover": null
+    },
     {
       "id": "1277575770688978944",
       "game_key": "azurlane",
@@ -316,9 +362,9 @@
       "type": "forward",
       "images": [
         {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/b9d314989c57795ee5244cf975effabc233114659.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/b9d314989c57795ee5244cf975effabc233114659.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/b9d314989c57795ee5244cf975effabc233114659.jpg"
+          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/8bb3c8fed91b3ca6.jpg",
+          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/8bb3c8fed91b3ca6.jpg",
+          "local": "img/8bb3c8fed91b3ca6.jpg"
         }
       ],
       "cover": null
@@ -334,9 +380,9 @@
       "type": "forward",
       "images": [
         {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/608283c019d2d7e52d0fc78806931697233114659.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/608283c019d2d7e52d0fc78806931697233114659.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/608283c019d2d7e52d0fc78806931697233114659.jpg"
+          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/f5d606cfc3edc9ba.jpg",
+          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/f5d606cfc3edc9ba.jpg",
+          "local": "img/f5d606cfc3edc9ba.jpg"
         }
       ],
       "cover": null
@@ -352,9 +398,9 @@
       "type": "dynamic",
       "images": [
         {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/608283c019d2d7e52d0fc78806931697233114659.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/608283c019d2d7e52d0fc78806931697233114659.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/608283c019d2d7e52d0fc78806931697233114659.jpg"
+          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/f5d606cfc3edc9ba.jpg",
+          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/f5d606cfc3edc9ba.jpg",
+          "local": "img/f5d606cfc3edc9ba.jpg"
         }
       ],
       "cover": null
@@ -370,9 +416,9 @@
       "type": "dynamic",
       "images": [
         {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/e981a07dc38de97709c687f0f346239b233114659.gif",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/e981a07dc38de97709c687f0f346239b233114659.gif",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/e981a07dc38de97709c687f0f346239b233114659.gif"
+          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/82da95b7afbe62b1.gif",
+          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/82da95b7afbe62b1.gif",
+          "local": "img/82da95b7afbe62b1.gif"
         }
       ],
       "cover": null
@@ -388,9 +434,9 @@
       "type": "dynamic",
       "images": [
         {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/3986da503aa28de3a59826e405315561233114659.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/3986da503aa28de3a59826e405315561233114659.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/3986da503aa28de3a59826e405315561233114659.png"
+          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/a928b000b949317a.png",
+          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/a928b000b949317a.png",
+          "local": "img/a928b000b949317a.png"
         }
       ],
       "cover": null
@@ -618,9 +664,9 @@
       "type": "dynamic",
       "images": [
         {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/bd966f63ce2e4039c73b8b509c6987ae233114659.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/bd966f63ce2e4039c73b8b509c6987ae233114659.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/bd966f63ce2e4039c73b8b509c6987ae233114659.jpg"
+          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/e18ec8103972990c.jpg",
+          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/e18ec8103972990c.jpg",
+          "local": "img/e18ec8103972990c.jpg"
         }
       ],
       "cover": null
@@ -648,9 +694,9 @@
       "type": "dynamic",
       "images": [
         {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/b9d314989c57795ee5244cf975effabc233114659.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/b9d314989c57795ee5244cf975effabc233114659.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/b9d314989c57795ee5244cf975effabc233114659.jpg"
+          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/8bb3c8fed91b3ca6.jpg",
+          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/8bb3c8fed91b3ca6.jpg",
+          "local": "img/8bb3c8fed91b3ca6.jpg"
         }
       ],
       "cover": null
@@ -1072,36 +1118,6 @@
       "url": "https://www.bilibili.com/opus/1267116932655480887",
       "published_at": "2026-11-05T15:00:51+08:00",
       "type": "forward",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/48fe160d5e6fa27fe89e1528b873dc63233114659.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/48fe160d5e6fa27fe89e1528b873dc63233114659.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/48fe160d5e6fa27fe89e1528b873dc63233114659.jpg"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1266745630531780642",
-      "game_key": "azurlane",
-      "game_name": "碧蓝航线",
-      "title": "#碧蓝航线# ◆活动时间注意◆",
-      "summary": "#碧蓝航线#\n◆活动时间注意◆\n「飓风与雾霭回廊」限时活动将于11月5日10:00结束\n※相关活动海域及相关活动页将于以上时间关闭，还请注意活动道具「瓶装雾霭」的获取；\n※活动结束后限时建造也将同时关闭；\n※活动奖励领取界面、活动兑换界面将保留至11月11日23:59（所获得活动道具「瓶装雾霭」可在“商店→补给商店→活动商店”中兑换本期活动内容）；\n※还请指挥官注意相关任务的完成及奖励的领取；\n\n「港区假日故事集 光与暗的邀约」「严厉女仆不严厉」限时活动将于11月5日10:00结束；\n※还请指挥官注意相关任务的完成及奖励的领取；\n\n「飓风的藏宝地」限时活动将于11月5日10:00结束\n※还请指挥官注意相关奖励的领取；\n\n◆相关限时上架注意◆\n※限时上架主题家具「冒险者公会」将于11月4日（今日）23:59结束贩售；\n※限时上架优惠礼包「限时攻略补给」「限时建造补给」「家具币礼包」「心智单元礼包」将于11月4日（今日）23:59结束贩售；\n※军火商店限时上架「外观装备箱（光暗夜想曲）」和「外观装备箱（深海寻宝）」将于11月4日（今日）23:59结束贩售；\n\n以上信息还请指挥官注意(`・ω",
-      "url": "https://www.bilibili.com/opus/1266745630531780642",
-      "published_at": "2026-11-04T15:00:00+08:00",
-      "type": "dynamic",
-      "images": [],
-      "cover": null
-    },
-    {
-      "id": "1266420950374547544",
-      "game_key": "azurlane",
-      "game_name": "碧蓝航线",
-      "title": "作战档案新增「愚者的天平」！11月5日10:00港区改建",
-      "summary": "各位亲爱的指挥官：\n司令部将于11月5日10:00~15:00对以下港区进行为期5小时的改造建设（如有变动将会另行发布通知）。改建期间将暂时无法进入港区，还请各位指挥官提前做好下线准备，给各位带来的不便敬请谅解。 \n\n『涉及港区』 \n安卓全港区、iOS全港区、HarmonyOS NEXT全港区\n『改建内容』\n一、内容新增\n1.「作战档案」新增：「愚者的天平」\n※档案内的海域各关卡的掉落与活动开放时保持一致，但无法获得往期活动道具及往期活动任务奖励内容；\n...",
-      "url": "https://www.bilibili.com/opus/1266420950374547544",
-      "published_at": "2026-11-03T18:00:05+08:00",
-      "type": "dynamic",
       "images": [
         {
           "url": "https://i0.hdslb.com/bfs/new_dyn/48fe160d5e6fa27fe89e1528b873dc63233114659.jpg",

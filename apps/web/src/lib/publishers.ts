@@ -20,6 +20,7 @@ export const GAME_PUBLISHER: Record<string, string> = {
   genshin: 'mihoyo',
   zzz: 'mihoyo',
   hsr: 'mihoyo',
+  petitplanet: 'mihoyo',
   nexusanima: 'mihoyo',
   arknights: 'hypergryph',
   endfield: 'hypergryph',

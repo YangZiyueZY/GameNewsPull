@@ -1,14 +1,48 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-04T10:22:06+08:00",
-  "generated_at_utc": "2026-12-04T02:22:06.000Z",
-  "count": 58,
+  "generated_at": "2026-12-04T13:46:41+08:00",
+  "generated_at_utc": "2026-12-04T05:46:41.000Z",
+  "count": 59,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "1277817628884205605",
+      "game_key": "wutheringwaves",
+      "game_name": "鸣潮",
+      "title": "《鸣潮》特别影像记录 | 联邦旧事",
+      "summary": "我曾做过一场梦，一场以坠落为结局的梦。\n\n动画制作：摔跤社&火药方糖\n\n《鸣潮》全新年度篇章「永明的烬焰」即将于12月22日开启。漂泊者，一同启程前往新联邦吧。",
+      "url": "https://www.bilibili.com/video/BV1t5kHzhEGx",
+      "published_at": "2026-12-04T11:05:01+08:00",
+      "type": "video",
+      "images": [],
+      "cover": {
+        "url": "https://i1.hdslb.com/bfs/archive/5512fd98ea39286eb161ec634a91df5d474ce8d5.jpg",
+        "fallback": "https://i1.hdslb.com/bfs/archive/5512fd98ea39286eb161ec634a91df5d474ce8d5.jpg",
+        "local": "https://i1.hdslb.com/bfs/archive/5512fd98ea39286eb161ec634a91df5d474ce8d5.jpg"
+      }
+    },
+    {
+      "id": "1277816349013311539",
+      "game_key": "wutheringwaves",
+      "game_name": "鸣潮",
+      "title": "#鸣潮# #鸣潮4.0版本# #鸣潮永明的烬焰# 《鸣潮：永明的烬焰》年度篇章启幕，4.0版本前瞻通讯将于2026年1…",
+      "summary": "#鸣潮# #鸣潮4.0版本# #鸣潮永明的烬焰# \n《鸣潮：永明的烬焰》年度篇章启幕，4.0版本前瞻通讯将于2026年12月11日19:00正式播出。\n本次通讯将在《鸣潮》官方直播间播出，欢迎漂泊者准时收看！\n\n直播间地址：https://live.bilibili.com/27354807\n——————————————————\n下载游戏：https://www.biligame.com/detail/?id=108820",
+      "url": "https://www.bilibili.com/opus/1277816349013311539",
+      "published_at": "2026-12-04T11:00:03+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/77a2ae7d96497af54f7dce180ac713bb1955897084.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/77a2ae7d96497af54f7dce180ac713bb1955897084.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/77a2ae7d96497af54f7dce180ac713bb1955897084.jpg"
+        }
+      ],
+      "cover": null
+    },
     {
       "id": "1277182401069449224",
       "game_key": "wutheringwaves",
@@ -330,14 +364,14 @@
       "type": "dynamic",
       "images": [
         {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/d3e65664655eb767f89086ff3c816e281955897084.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/d3e65664655eb767f89086ff3c816e281955897084.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/d3e65664655eb767f89086ff3c816e281955897084.png"
+          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/f7b725ef4da2d9ca.png",
+          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/f7b725ef4da2d9ca.png",
+          "local": "img/f7b725ef4da2d9ca.png"
         },
         {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/9b7b94cfc354e9c0b0fb7d150f73e61e1955897084.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/9b7b94cfc354e9c0b0fb7d150f73e61e1955897084.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/9b7b94cfc354e9c0b0fb7d150f73e61e1955897084.png"
+          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/28031a176235e866.png",
+          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/28031a176235e866.png",
+          "local": "img/28031a176235e866.png"
         },
         {
           "url": "https://i0.hdslb.com/bfs/new_dyn/17b9af677fcb3de672c5289819b6c35f1955897084.png",
@@ -1409,24 +1443,6 @@
           "url": "https://i0.hdslb.com/bfs/new_dyn/0952602defb0fabdc0424983054586ea1955897084.jpg",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/0952602defb0fabdc0424983054586ea1955897084.jpg",
           "local": "https://i0.hdslb.com/bfs/new_dyn/0952602defb0fabdc0424983054586ea1955897084.jpg"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1266312697840926743",
-      "game_key": "wutheringwaves",
-      "game_name": "鸣潮",
-      "title": "#鸣潮# #鸣潮3.7版本# [声弦涤荡]声骸材料限时双倍活动",
-      "summary": "#鸣潮# #鸣潮3.7版本# \n[声弦涤荡]声骸材料限时双倍活动 \n受海蚀现象影响，无音区中正流溢着更多的能量……\n使用结晶波片，获得黑石花中比以往更丰厚的奖励吧。\n\n✦活动时间✦\n2026年11月4日04:00 ~ 2026年11月11日03:59（服务器时间）\n\n✦开放条件✦\n联觉等级达到19级。\n\n✦活动说明✦\n- 活动期间，完成「无音清剿」挑战时可消耗【结晶波片】获取双倍奖励。\n- [声弦涤荡]活动期间，每日可领取双倍奖励3次，当前剩余双倍奖励领取次数可在[声弦涤荡]活动界面确认。\n- [声弦涤荡]活动期间，双倍奖励领取机会将于每日04:00（服务器时间）刷新。\n——————————————————\n玄方终章来临，《鸣潮》3.7版本「镜锁妄世，心照红尘」已开启！\n下载游戏：https://www.biligame.com/detail/?id=108820",
-      "url": "https://www.bilibili.com/opus/1266312697840926743",
-      "published_at": "2026-11-03T11:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/81e2dd849737e4db9a2a27ae5f6f80e71955897084.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/81e2dd849737e4db9a2a27ae5f6f80e71955897084.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/81e2dd849737e4db9a2a27ae5f6f80e71955897084.jpg"
         }
       ],
       "cover": null

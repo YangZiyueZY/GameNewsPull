@@ -6,6 +6,7 @@
     "crawl": "tsx apps/crawler/src/index.ts",
     "crawl:once": "tsx apps/crawler/src/index.ts --once",
     "feed:rebuild": "tsx apps/crawler/src/rebuild.ts",
+    "verify:facts": "tsx scripts/crosscheck.ts",
     "fixtures": "tsx scripts/snapshot-fixtures.ts",
     "test": "tsx --test tests/*.test.ts",
     "web:dev": "vite --config apps/web/vite.config.ts",

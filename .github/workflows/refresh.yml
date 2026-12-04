@@ -86,6 +86,13 @@ jobs:
           TRIGGER_SCHEDULE: ${{ github.event.schedule }}
         run: npm run crawl:once
 
+      # 多信源交叉验证：官网 CMS / 海外官网 / App Store / bwiki / 垂媒 与 feed 逐字段对照，
+      # 结果写进 data/crosscheck.json。默认不阻断发布（外部站点抖动不该让整站停更）；
+      # 要严判就在本地/手动跑 `npx tsx scripts/crosscheck.ts --strict`。
+      - name: 多信源交叉验证（除 B 站官号外的权威信源）
+        continue-on-error: true
+        run: npx tsx scripts/crosscheck.ts
+
       # `npm run build` = sync:public（把已提交的 docs/img、docs/api 递归同步到 public/）
       # + web:build。缺了同步这步，vite 会清空 docs/ 后只从 public/ 拷回文件，
       # 图片与 API 会整体丢失（干净克隆场景必踩，PaaS 部署同理）。
@@ -95,6 +102,7 @@ jobs:
       - name: 产出摘要（便于排查）
         run: |
           node -e "const d=require('./docs/feed.json');console.log('generated_at',d.generated_at);console.log('games',d.data.games.length,'news',d.news.length);"
+          node -e "const c=require('./data/crosscheck.json');console.log('crosscheck ok',c.ok,'conflicts',c.conflicts,'feed_behind',c.feed_behind);for(const g of c.games)console.log('  '+g.key+' checks '+g.checks.map(x=>x.field+':'+x.status).join(' '));"
           node -e "const h=require('./data/health.json');console.log('health',h.status,h.checked_at);console.log('trigger',JSON.stringify(h.trigger||null));console.log('banner sources',JSON.stringify(h.banner_sources||[]));console.log('next node missing',JSON.stringify(h.next_node_missing||[]));console.log('banner warnings',JSON.stringify(h.banner_warnings||[]));"
           node -e "const d=require('./docs/feed.json');for(const g of d.data.games){console.log('  '+(g.key||'').padEnd(15)+' 下个节点: '+(g.next_node_label||g.next_version||'-')+' @ '+(g.next_node_at||'-')+' | 距离 '+(g.days_to_next_version==null?'-':g.days_to_next_version+' 天'))}"
 
@@ -105,6 +113,7 @@ jobs:
           name: health-report
           path: |
             data/health.json
+            data/crosscheck.json
             docs/feed.json
           retention-days: 7
 

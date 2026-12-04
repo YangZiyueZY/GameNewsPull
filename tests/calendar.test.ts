@@ -276,14 +276,28 @@ test('buildFeed：蓝色星原公测后按 live 渲染（决策 q7=A）', () => 
 test('buildFeed：live 游戏保留卡池与版本字段，未知游戏不抛错', () => {
   const feed = buildFeed([], GAMES, {}, { now: NOW });
   assert.equal(feed.schema_version, 4);   // schema v4：新增 generated_at_utc / 卡池 confidence 等字段
-  // 2026-11-26：蓝色星原转公测、碧蓝航线纳入，共 12 款
-  assert.equal(feed.data.games.length, 12);
+  // 2026-11-26：蓝色星原转公测、碧蓝航线纳入，共 12 款；2026-12-04 星布谷地公测纳入，共 13 款
+  assert.equal(feed.data.games.length, 13);
   const genshin = feed.data.games.find((g) => g.key === 'genshin')!;
   assert.equal(genshin.stage, 'live');
   assert.ok(genshin.up_banners.length >= 2);
   assert.equal(genshin.release.days_until, null);
   assert.ok(Array.isArray(genshin.events) && Array.isArray(genshin.birthdays));
   assert.equal(genshin.current_version === '暂未获取', false, '不应出现「暂未获取」');
+});
+
+test('buildFeed：星布谷地 2026-12-04 全球公测按 live 渲染（米哈游 / 蓝 V 官号）', () => {
+  const cfg = gameOf('petitplanet');
+  assert.equal(cfg.mid, '3546622923377024');
+  assert.equal(cfg.publisher, 'mihoyo');
+  assert.equal(cfg.stage, 'live');
+  const feed = buildFeed([], [cfg], {}, { now: NOW });
+  const game = feed.data.games[0];
+  assert.equal(game.stage, 'live');
+  assert.equal(game.release.date, '2026-12-04T00:00:00+08:00');
+  assert.equal(game.download.available, true);
+  assert.equal(game.official_account.mid, '3546622923377024');
+  assert.ok(game.birthdays.length >= 0);
 });
 
 test('buildFeed 顶层 publishers 按契约顺序输出 7 个厂商', () => {
@@ -300,6 +314,6 @@ test('buildFeed 顶层 publishers 按契约顺序输出 7 个厂商', () => {
     acc[g.publisher_key] = (acc[g.publisher_key] ?? 0) + 1;
     return acc;
   }, {});
-  // 蛮啾现有 2 款：蓝色星原：旅谣（2026-11-26 公测）+ 碧蓝航线（q8=B 纳入）
-  assert.deepEqual(counts, { mihoyo: 4, hypergryph: 2, kuro: 1, yostar: 1, manjuu: 2, happyelements: 1, perfectworld: 1 });
+  // 蛮啾现有 2 款：蓝色星原：旅谣（2026-11-26 公测）+ 碧蓝航线（q8=B 纳入）；米哈游 5 款（含 2026-12-04 公测的星布谷地）
+  assert.deepEqual(counts, { mihoyo: 5, hypergryph: 2, kuro: 1, yostar: 1, manjuu: 2, happyelements: 1, perfectworld: 1 });
 });

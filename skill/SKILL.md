@@ -29,8 +29,15 @@ description: 面向仓库运维人员与 AI 智能体：对「手写信源」做
 
 ```bash
 npm run feed:rebuild        # 用库存 + 信源缓存离线重建，不联网、不下载图片
-npm test                    # 解析契约 + 卡池口径，139+ 用例
+npm test                    # 解析契约 + 卡池口径 + 交叉验证裁决，193 用例
+npm run verify:facts        # 官网 CMS / App Store / bwiki / 垂媒 与 feed 对照 → data/crosscheck.json
 ```
+
+`data/crosscheck.json` 三个状态要分开看（口径见 README「多信源交叉验证」）：
+
+- `conflict`：**严格源（官网类）与 feed 的上线日对不上** → 人工核对，通常是 feed 侧的 `release.date` 写错或官网改档。
+- `feed_behind`：官方已公布下个版本 / 有更晚的稿件，我们还没跟上 → 补 `curation.ts` 里程碑或等下一轮抓取，不是 bug。
+- `source_missing`：该源结构变了解析不出来 → 更新 `sources/crosscheck/parsers.ts` 与 `data/fixtures/sources/` 同名快照后 `npm test`。
 
 然后看 `data/health.json` 三个字段：
 
@@ -71,6 +78,15 @@ npm test                    # 解析契约 + 卡池口径，139+ 用例
 - 新游上线：`stage: 'prelaunch' → 'live'`、补 `release.date`、`download`。
 - 国服官号 mid 变更时改 `mid`（并保留 `official.url`）。
 - 没有国服官号的游戏（如碧蓝航线）设 `bili: false`，走日服/国际服 JSON。
+
+### 3.4.1 新游接入清单（2026-12-04 星布谷地为例）
+
+1. `config/games.ts`：`key / name / mid / aliases / publisher / stage / official / download / release.date`。
+2. `apps/web/src/lib/publishers.ts`：补 `GAME_PUBLISHER[key]`（旧 feed 兜底用）。
+3. `apps/crawler/src/extract/calendar.ts` 的 `GAME_TAG_RE`：补游戏名，避免 `#游戏名#` 被当成角色名。
+4. `config/crosscheck.ts`：**至少登记一个 L0 源**（官网 CMS / 海外官网 meta）+ 一个 L1/L2 源，否则 `release` 只有单一信源。
+5. `tests/calendar.test.ts` 里游戏总数与厂商计数、`tests/crosscheck.test.ts` 的裁决用例一起更新。
+6. `npx tsx scripts/fetch-one-game.ts <key> 3` 先补库存，再 `npm run feed:rebuild`，最后 `npm run verify:facts` 看有没有 conflict。
 
 ### 3.5 测试快照 `data/fixtures/sources/*.json`
 

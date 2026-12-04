@@ -1,8 +1,8 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-04T10:22:06+08:00",
-  "generated_at_utc": "2026-12-04T02:22:06.000Z",
+  "generated_at": "2026-12-04T13:46:41+08:00",
+  "generated_at_utc": "2026-12-04T05:46:41.000Z",
   "count": 11,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
@@ -38,9 +38,9 @@
       "type": "dynamic",
       "images": [
         {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/b764e6a20517f1b3a31279c721f6d2ed3546886017387331.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/b764e6a20517f1b3a31279c721f6d2ed3546886017387331.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/b764e6a20517f1b3a31279c721f6d2ed3546886017387331.png"
+          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/089e6b67ab25d716.png",
+          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/089e6b67ab25d716.png",
+          "local": "img/089e6b67ab25d716.png"
         }
       ],
       "cover": null
@@ -56,9 +56,9 @@
       "type": "dynamic",
       "images": [
         {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/19d19d1a7728aef7c020cb3d5651b9053546886017387331.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/19d19d1a7728aef7c020cb3d5651b9053546886017387331.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/19d19d1a7728aef7c020cb3d5651b9053546886017387331.jpg"
+          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/f55892c108c9931f.jpg",
+          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/f55892c108c9931f.jpg",
+          "local": "img/f55892c108c9931f.jpg"
         }
       ],
       "cover": null

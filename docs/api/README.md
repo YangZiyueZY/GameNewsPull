@@ -94,7 +94,7 @@ const images = await fetch(BASE + '/images.json').then(r => r.json());
 
 `<key>` 取值见 `games.json` 的 `items[].key`，例如 `genshin` / `hsr` / `zzz` / `endfield` /
 `arknights` / `wutheringwaves` / `bluearchive` / `azurpromilia` / `azurlane` / `yh` /
-`nexusanima` / `silverpalace`。
+`nexusanima` / `silverpalace` / `petitplanet`。
 
 ## 4. 时间与空值约定
 

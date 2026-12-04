@@ -46,6 +46,17 @@ export const GAMES: GameConfig[] = [
     official: official('崩坏：星穹铁道', '1340190821'), download: LIVE_DOWNLOAD, release: LIVE_RELEASE,
   },
   {
+    // 2026-12-04 09:00 全球公测（B 站官号签名「居谷地，见繁星」+ 当日公测 PV + 预下载登顶 App Store 免费榜）。
+    // 官网 planet.mihoyo.com / 海外 planet.hoyoverse.com，官方英文名 Petit Planet（官网 keywords 原文）。
+    // 发行=米哈游（全球发行主体 HoYoverse）；TapTap / 好游快爆均标「官服」，B 站游戏中心（biligame id=116506）
+    // 只是官方动态里的下载/客服入口，是否联运未确认。卡池是「星海唤舟」的外观池（服饰/家具/奇兑），
+    // 不是角色池；官方概率公示 JSON 见 README「限定卡池」一节的备注。
+    key: 'petitplanet', name: '星布谷地', mid: '3546622923377024', icon: '/icons/petitplanet.svg',
+    aliases: ['星布谷地', '星布', 'Petit Planet'], publisher: 'mihoyo', stage: 'live',
+    official: official('星布谷地', '3546622923377024'), download: LIVE_DOWNLOAD,
+    release: { label: '2026 年 12 月 4 日全球公测', date: '2026-12-04T00:00:00+08:00' },
+  },
+  {
     key: 'nexusanima', name: '崩坏：因缘精灵', mid: '3546886017387331', icon: '/icons/nexusanima.svg',
     aliases: ['因缘精灵', '崩坏：因缘精灵', 'Nexus Anima'], publisher: 'mihoyo', stage: 'prelaunch',
     official: official('崩坏：因缘精灵', '3546886017387331'), download: PRELAUNCH_DOWNLOAD, release: RESERVE_RELEASE,

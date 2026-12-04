@@ -1,0 +1,173 @@
+{
+  "generated_at": "2026-12-04T13:53:39+08:00",
+  "sources_checked": 6,
+  "games": [
+    {
+      "key": "petitplanet",
+      "game_name": "星布谷地",
+      "checks": [
+        {
+          "field": "release",
+          "feed_value": "2026-12-04",
+          "status": "agree",
+          "claims": [
+            {
+              "source_id": "planet-cms",
+              "tier": "L0",
+              "value": "2026-12-04",
+              "status": "agree",
+              "raw": "公测定档PV | 《星布谷地》12月4日全球上线！",
+              "url": "https://planet.mihoyo.com/news?tab=0&detail=167134",
+              "at": "2026-10-30T09:41:46+08:00"
+            },
+            {
+              "source_id": "planet-hoyo",
+              "tier": "L0",
+              "value": "2026-12-04",
+              "status": "agree",
+              "raw": "居谷地，见繁星。星布谷地12月4日正式公测！",
+              "url": "https://planet.hoyoverse.com/zh-cn/",
+              "at": "2026-12-04T13:53:39+08:00"
+            },
+            {
+              "source_id": "appstore-cn",
+              "tier": "L1",
+              "value": "2026-11-30",
+              "status": "agree",
+              "raw": "App Store releaseDate=2026-11-30T08:00:00Z",
+              "url": "https://apps.apple.com/cn/app/%E6%98%9F%E5%B8%83%E8%B0%B7%E5%9C%B0/id6776623426?uo=4",
+              "at": "2026-11-30T16:00:00+08:00"
+            },
+            {
+              "source_id": "gamersky-xbgd",
+              "tier": "L3",
+              "value": "2026-12-04",
+              "status": "agree",
+              "raw": "米哈游新作官宣预载！PC配置公开 已定档12月4日",
+              "url": "https://www.gamersky.com/news/202612/2256630.shtml",
+              "at": "2026-12-01T00:00:00+08:00"
+            }
+          ],
+          "note": null
+        },
+        {
+          "field": "next_version",
+          "feed_value": "暂未公布",
+          "status": "feed_behind",
+          "claims": [
+            {
+              "source_id": "planet-hoyo",
+              "tier": "L0",
+              "value": "1.0 版本「沐雪季：冬日得闲时」",
+              "status": "info",
+              "raw": "《星布谷地》官网-1.0全新版本「沐雪季：冬日得闲时」12月11日正式开启 | 《星布谷地》12月4日正式公测！ | 居谷地，见繁星。星布谷地12月4日正式公测！",
+              "url": "https://planet.hoyoverse.com/zh-cn/",
+              "at": "2026-12-11T00:00:00+08:00"
+            }
+          ],
+          "note": "官方已公布下个版本档期，feed 仍写「暂未公布」——需要在 curation/games 配置或动态解析里补上"
+        },
+        {
+          "field": "news",
+          "feed_value": "2026-12-04T12:00:00+08:00",
+          "status": "agree",
+          "claims": [
+            {
+              "source_id": "planet-cms",
+              "tier": "L0",
+              "value": "2026-12-03T18:21:31+08:00",
+              "status": "agree",
+              "raw": "该源最新条目时间",
+              "url": "https://planet.mihoyo.com/news",
+              "at": "2026-12-03T18:21:31+08:00"
+            },
+            {
+              "source_id": "appstore-cn",
+              "tier": "L1",
+              "value": "2026-12-01T05:59:38+08:00",
+              "status": "agree",
+              "raw": "该源最新条目时间",
+              "url": "https://apps.apple.com/cn/app/id6776623426",
+              "at": "2026-12-01T05:59:38+08:00"
+            },
+            {
+              "source_id": "gamersky-xbgd",
+              "tier": "L3",
+              "value": "2026-12-01T00:00:00+08:00",
+              "status": "agree",
+              "raw": "该源最新条目时间",
+              "url": "https://www.gamersky.com/z/xbgd/",
+              "at": "2026-12-01T00:00:00+08:00"
+            }
+          ],
+          "note": null
+        }
+      ],
+      "notes": [
+        "HoYoverse 全球官网（服务端渲染 meta） 最近活动时间 2026-12-04 13:53（活跃度参考，不计入新鲜度）",
+        "bwiki 星布谷地 WIKI（B 站官方 WIKI 平台） 最近活动时间 2026-12-04 13:53（活跃度参考，不计入新鲜度）",
+        "App Store 国区（米哈游发行主体）：4.73 / 977 条（version 1.0.0，bundle com.miHoYo.Planet）"
+      ],
+      "sources": [
+        {
+          "id": "planet-cms",
+          "name": "星布谷地官网公告（米哈游 CMS）",
+          "tier": "L0",
+          "ok": true,
+          "items": 30,
+          "claims": 1,
+          "error": null
+        },
+        {
+          "id": "planet-hoyo",
+          "name": "HoYoverse 全球官网（服务端渲染 meta）",
+          "tier": "L0",
+          "ok": true,
+          "items": 1,
+          "claims": 2,
+          "error": null
+        },
+        {
+          "id": "appstore-cn",
+          "name": "App Store 国区（米哈游发行主体）",
+          "tier": "L1",
+          "ok": true,
+          "items": 1,
+          "claims": 2,
+          "error": null
+        },
+        {
+          "id": "bwiki-xbgd",
+          "name": "bwiki 星布谷地 WIKI（B 站官方 WIKI 平台）",
+          "tier": "L2",
+          "ok": true,
+          "items": 20,
+          "claims": 0,
+          "error": null
+        },
+        {
+          "id": "gamersky-xbgd",
+          "name": "游民星空《星布谷地》专区",
+          "tier": "L3",
+          "ok": true,
+          "items": 34,
+          "claims": 2,
+          "error": null
+        },
+        {
+          "id": "yystv-rss",
+          "name": "游研社 RSS（编辑制垂媒）",
+          "tier": "L3",
+          "ok": true,
+          "items": 0,
+          "claims": 0,
+          "error": null
+        }
+      ],
+      "ok": true
+    }
+  ],
+  "conflicts": 0,
+  "feed_behind": 1,
+  "ok": true
+}

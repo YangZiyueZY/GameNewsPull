@@ -1,14 +1,65 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-04T10:22:06+08:00",
-  "generated_at_utc": "2026-12-04T02:22:06.000Z",
-  "count": 52,
+  "generated_at": "2026-12-04T13:46:41+08:00",
+  "generated_at_utc": "2026-12-04T05:46:41.000Z",
+  "count": 50,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "1277816338249678854",
+      "game_key": "arknights",
+      "game_name": "明日方舟",
+      "title": "12 月 4 日 星星不愿入睡OST 正式上架各音乐平台",
+      "summary": "12 月 4 日 星星不愿入睡OST 正式上架各音乐平台\n\n【专辑介绍】\n在那个不可思议的夜晚，梦与现实不再泾渭分明。\n\n【歌曲列表】\nFalling Down into Dreamland\nDing-Dong! The Witch Is Coming\nWhisper a Secret to Me\nIn a World of Our Own\nWe Can Fly! We Can Fly! We Can Fly!\nWhisper a Secret to Me (Instrumental)",
+      "url": "https://www.bilibili.com/opus/1277816338249678854",
+      "published_at": "2026-12-04T11:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/56ea3ae27cd55606e5a9edbade25daa2161775300.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/56ea3ae27cd55606e5a9edbade25daa2161775300.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/56ea3ae27cd55606e5a9edbade25daa2161775300.jpg"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1277808607294914566",
+      "game_key": "arknights",
+      "game_name": "明日方舟",
+      "title": "#123罗德岛！？##明日方舟# 明日方舟官方四格漫画《123罗德岛！？》",
+      "summary": "#123罗德岛！？##明日方舟#\n明日方舟官方四格漫画《123罗德岛！？》\n——「罗兰」篇",
+      "url": "https://www.bilibili.com/opus/1277808607294914566",
+      "published_at": "2026-12-04T10:30:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/67011faaad2bae7d4912e98a03c3dad4161775300.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/67011faaad2bae7d4912e98a03c3dad4161775300.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/67011faaad2bae7d4912e98a03c3dad4161775300.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/53dfab8d2665fa7aacebde87d0802e5d161775300.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/53dfab8d2665fa7aacebde87d0802e5d161775300.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/53dfab8d2665fa7aacebde87d0802e5d161775300.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/dac24d19ba0b6277e2e031de76905e6e161775300.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/dac24d19ba0b6277e2e031de76905e6e161775300.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/dac24d19ba0b6277e2e031de76905e6e161775300.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/0ccf9018ab320388597b70c42f16d1d0161775300.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/0ccf9018ab320388597b70c42f16d1d0161775300.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/0ccf9018ab320388597b70c42f16d1d0161775300.jpg"
+        }
+      ],
+      "cover": null
+    },
     {
       "id": "1277445253114101763",
       "game_key": "arknights",
@@ -1281,108 +1332,6 @@
           "url": "https://i0.hdslb.com/bfs/new_dyn/520e5eb520475c0c052ae251f749f1cc161775300.jpg",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/520e5eb520475c0c052ae251f749f1cc161775300.jpg",
           "local": "https://i0.hdslb.com/bfs/new_dyn/520e5eb520475c0c052ae251f749f1cc161775300.jpg"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1266761092407754777",
-      "game_key": "arknights",
-      "game_name": "明日方舟",
-      "title": "【常驻标准寻访】",
-      "summary": "【常驻标准寻访】\n起止时间：11月05日04:00 ~ 11月19日03:59\n寻访说明：常驻标准寻访更新，该寻访中以下干员获得概率提升；\n★★★★★★：隐德来希 / 薇薇安娜（占6★出率的50%）\n★★★★★：阿罗玛 / 深律 / 但书（占5★出率的50%）\n*本次寻访期间，以下干员可于凭证交易所内使用高级凭证兑换：薇薇安娜、深律\n\n更多后续活动内容及最新消息请关注《明日方舟》游戏内公告，感谢大家的支持",
-      "url": "https://www.bilibili.com/opus/1266761092407754777",
-      "published_at": "2026-11-04T16:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/f36e36be79b9e98770feaadc23133b0a161775300.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/f36e36be79b9e98770feaadc23133b0a161775300.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/f36e36be79b9e98770feaadc23133b0a161775300.png"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1266683783012155397",
-      "game_key": "arknights",
-      "game_name": "明日方舟",
-      "title": "#123罗德岛！？##明日方舟# 明日方舟官方四格漫画《123罗德岛！？》",
-      "summary": "#123罗德岛！？##明日方舟#\n明日方舟官方四格漫画《123罗德岛！？》\n——「国度」篇",
-      "url": "https://www.bilibili.com/opus/1266683783012155397",
-      "published_at": "2026-11-04T11:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/a90460a777e4953aaf0d8acf150a8ff7161775300.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/a90460a777e4953aaf0d8acf150a8ff7161775300.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/a90460a777e4953aaf0d8acf150a8ff7161775300.png"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/f1bacae735121a5db662e4930e3fef68161775300.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/f1bacae735121a5db662e4930e3fef68161775300.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/f1bacae735121a5db662e4930e3fef68161775300.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/0cc6a7dde27c6ad77e13f37bb6697d48161775300.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/0cc6a7dde27c6ad77e13f37bb6697d48161775300.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/0cc6a7dde27c6ad77e13f37bb6697d48161775300.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/9fb704fdeb2aa116cd13a1ce6fbb2933161775300.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/9fb704fdeb2aa116cd13a1ce6fbb2933161775300.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/9fb704fdeb2aa116cd13a1ce6fbb2933161775300.jpg"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1266312697878675458",
-      "game_key": "arknights",
-      "game_name": "明日方舟",
-      "title": "11 月 3 日 时间啊，向前！OST 正式上架各音乐平台",
-      "summary": "11 月 3 日 时间啊，向前！OST 正式上架各音乐平台\n\n【专辑介绍】\n已逝去的存在，不会被忘记。\n\n【歌曲列表】\n火与尘\n熔点重铸\n倒转洪流\n返青地\n迟日\n弥留之夜\n无烬\n心赤\n不死者\n生魂灵\n冷却命运 (Ecdysis)\n冷却命运 (юродивый)\nТонкий снег\nТонкий снег (Instrumental)",
-      "url": "https://www.bilibili.com/opus/1266312697878675458",
-      "published_at": "2026-11-03T11:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/8571a8a9a9ffcf71adb5e3659c687d7a161775300.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/8571a8a9a9ffcf71adb5e3659c687d7a161775300.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/8571a8a9a9ffcf71adb5e3659c687d7a161775300.jpg"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1266304966896648228",
-      "game_key": "arknights",
-      "game_name": "明日方舟",
-      "title": "#123罗德岛！？##明日方舟# 明日方舟官方四格漫画《123罗德岛！？》",
-      "summary": "#123罗德岛！？##明日方舟#\n明日方舟官方四格漫画《123罗德岛！？》\n——「冻河」篇",
-      "url": "https://www.bilibili.com/opus/1266304966896648228",
-      "published_at": "2026-11-03T10:30:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/8fdb522aab54bddbc2279a26508d21ad161775300.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/8fdb522aab54bddbc2279a26508d21ad161775300.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/8fdb522aab54bddbc2279a26508d21ad161775300.png"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/ea52a02bdaafb92d26636763de4b41cf161775300.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/ea52a02bdaafb92d26636763de4b41cf161775300.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/ea52a02bdaafb92d26636763de4b41cf161775300.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/7f241cf5ed0fc1db07c5041e41ddd2e8161775300.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/7f241cf5ed0fc1db07c5041e41ddd2e8161775300.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/7f241cf5ed0fc1db07c5041e41ddd2e8161775300.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/fb112603f3c9fb8e2d589f12dc78cbb6161775300.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/fb112603f3c9fb8e2d589f12dc78cbb6161775300.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/fb112603f3c9fb8e2d589f12dc78cbb6161775300.jpg"
         }
       ],
       "cover": null
