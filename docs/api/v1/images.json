@@ -1,9 +1,9 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-04T22:48:15+08:00",
-  "generated_at_utc": "2026-12-04T14:48:15.000Z",
-  "count": 1039,
+  "generated_at": "2026-12-05T17:34:19+08:00",
+  "generated_at_utc": "2026-12-05T09:34:19.000Z",
+  "count": 1050,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
@@ -1220,11 +1220,6 @@
         {
           "type": "media",
           "id": "nexusanima:BV1nm4g6NE71",
-          "title": "《崩坏：因缘精灵》幸福PV：缘汽一下"
-        },
-        {
-          "type": "news",
-          "id": "1267070345112715289",
           "title": "《崩坏：因缘精灵》幸福PV：缘汽一下"
         }
       ]
@@ -4025,21 +4020,6 @@
       ]
     },
     {
-      "url": "https://i0.hdslb.com/bfs/new_dyn/48fe160d5e6fa27fe89e1528b873dc63233114659.jpg",
-      "fallback": "https://i0.hdslb.com/bfs/new_dyn/48fe160d5e6fa27fe89e1528b873dc63233114659.jpg",
-      "local": "https://i0.hdslb.com/bfs/new_dyn/48fe160d5e6fa27fe89e1528b873dc63233114659.jpg",
-      "kind": "news_image",
-      "game_key": "azurlane",
-      "game_name": "碧蓝航线",
-      "usages": [
-        {
-          "type": "news",
-          "id": "1267116932655480887",
-          "title": "作战档案新增「愚者的天平」！11月5日10:00港区改建"
-        }
-      ]
-    },
-    {
       "url": "https://i0.hdslb.com/bfs/new_dyn/4a8b09f2aa8e76b74b49bf2356a53e49233114659.png",
       "fallback": "https://i0.hdslb.com/bfs/new_dyn/4a8b09f2aa8e76b74b49bf2356a53e49233114659.png",
       "local": "https://i0.hdslb.com/bfs/new_dyn/4a8b09f2aa8e76b74b49bf2356a53e49233114659.png",
@@ -4066,21 +4046,6 @@
           "type": "news",
           "id": "1273023154778800133",
           "title": "#碧蓝航线# 锡诺普换装「沉溺妄想」参上~"
-        }
-      ]
-    },
-    {
-      "url": "https://i0.hdslb.com/bfs/new_dyn/4ef60c38ee9efddc75313aa2ac70d122233114659.jpg",
-      "fallback": "https://i0.hdslb.com/bfs/new_dyn/4ef60c38ee9efddc75313aa2ac70d122233114659.jpg",
-      "local": "https://i0.hdslb.com/bfs/new_dyn/4ef60c38ee9efddc75313aa2ac70d122233114659.jpg",
-      "kind": "news_image",
-      "game_key": "azurlane",
-      "game_name": "碧蓝航线",
-      "usages": [
-        {
-          "type": "news",
-          "id": "1267163101374971925",
-          "title": "#碧蓝航线# #碧蓝玩家团激励计划# 第60期激励计划获奖名单揭晓~"
         }
       ]
     },
@@ -5870,21 +5835,6 @@
       ]
     },
     {
-      "url": "https://i0.hdslb.com/bfs/new_dyn/f711a9328b7cfe948893ab2bff0f8ccc3546569016085336.png",
-      "fallback": "https://i0.hdslb.com/bfs/new_dyn/f711a9328b7cfe948893ab2bff0f8ccc3546569016085336.png",
-      "local": "https://i0.hdslb.com/bfs/new_dyn/f711a9328b7cfe948893ab2bff0f8ccc3546569016085336.png",
-      "kind": "news_image",
-      "game_key": "azurpromilia",
-      "game_name": "蓝色星原：旅谣",
-      "usages": [
-        {
-          "type": "news",
-          "id": "1267165865164406791",
-          "title": "帕米巡记 | Vol.07 探索寻秘"
-        }
-      ]
-    },
-    {
       "url": "https://i0.hdslb.com/bfs/new_dyn/f915a75dd52b1f9612a8368efb7494663546569016085336.png",
       "fallback": "https://i0.hdslb.com/bfs/new_dyn/f915a75dd52b1f9612a8368efb7494663546569016085336.png",
       "local": "https://i0.hdslb.com/bfs/new_dyn/f915a75dd52b1f9612a8368efb7494663546569016085336.png",
@@ -7115,6 +7065,21 @@
       ]
     },
     {
+      "url": "https://i0.hdslb.com/bfs/new_dyn/ae16af0151aac49225aceb58aae2145f1265652806.png",
+      "fallback": "https://i0.hdslb.com/bfs/new_dyn/ae16af0151aac49225aceb58aae2145f1265652806.png",
+      "local": "https://i0.hdslb.com/bfs/new_dyn/ae16af0151aac49225aceb58aae2145f1265652806.png",
+      "kind": "news_image",
+      "game_key": "endfield",
+      "game_name": "明日方舟：终末地",
+      "usages": [
+        {
+          "type": "news",
+          "id": "1278202885323096102",
+          "title": "#明日方舟终末地##穿越甚大蘑境与你相逢# //塔卫二畅游指南//特别篇8//"
+        }
+      ]
+    },
+    {
       "url": "https://i0.hdslb.com/bfs/new_dyn/b855fb963296f07c678a5b996929a9791265652806.jpg",
       "fallback": "https://i0.hdslb.com/bfs/new_dyn/b855fb963296f07c678a5b996929a9791265652806.jpg",
       "local": "https://i0.hdslb.com/bfs/new_dyn/b855fb963296f07c678a5b996929a9791265652806.jpg",
@@ -7480,6 +7445,21 @@
       ]
     },
     {
+      "url": "https://i0.hdslb.com/bfs/new_dyn/191befdb5f0f25bde5d6b00b0e3c0db53546889200863460.png",
+      "fallback": "https://i0.hdslb.com/bfs/new_dyn/191befdb5f0f25bde5d6b00b0e3c0db53546889200863460.png",
+      "local": "https://i0.hdslb.com/bfs/new_dyn/191befdb5f0f25bde5d6b00b0e3c0db53546889200863460.png",
+      "kind": "news_image",
+      "game_key": "genshin",
+      "game_name": "原神",
+      "usages": [
+        {
+          "type": "news",
+          "id": "1278204223208554501",
+          "title": "#原神# #原神千星奇域# #奇匠指引# 原神7.3版本即将上线✨"
+        }
+      ]
+    },
+    {
       "url": "https://i0.hdslb.com/bfs/new_dyn/1c24522a321c55dcdece4731f7fd67cf401742377.jpg",
       "fallback": "https://i0.hdslb.com/bfs/new_dyn/1c24522a321c55dcdece4731f7fd67cf401742377.jpg",
       "local": "https://i0.hdslb.com/bfs/new_dyn/1c24522a321c55dcdece4731f7fd67cf401742377.jpg",
@@ -7555,6 +7535,21 @@
       ]
     },
     {
+      "url": "https://i0.hdslb.com/bfs/new_dyn/37afee347f066663da09b0f6784241f03546889200863460.png",
+      "fallback": "https://i0.hdslb.com/bfs/new_dyn/37afee347f066663da09b0f6784241f03546889200863460.png",
+      "local": "https://i0.hdslb.com/bfs/new_dyn/37afee347f066663da09b0f6784241f03546889200863460.png",
+      "kind": "news_image",
+      "game_key": "genshin",
+      "game_name": "原神",
+      "usages": [
+        {
+          "type": "news",
+          "id": "1278204223208554501",
+          "title": "#原神# #原神千星奇域# #奇匠指引# 原神7.3版本即将上线✨"
+        }
+      ]
+    },
+    {
       "url": "https://i0.hdslb.com/bfs/new_dyn/3bb5ecbae0dc02687aa4a088d92b9054401742377.jpg",
       "fallback": "https://i0.hdslb.com/bfs/new_dyn/3bb5ecbae0dc02687aa4a088d92b9054401742377.jpg",
       "local": "https://i0.hdslb.com/bfs/new_dyn/3bb5ecbae0dc02687aa4a088d92b9054401742377.jpg",
@@ -7616,6 +7611,21 @@
           "type": "news",
           "id": "1274214112706953219",
           "title": "#原神# #原神7.2版本# 旅行者好呀~"
+        }
+      ]
+    },
+    {
+      "url": "https://i0.hdslb.com/bfs/new_dyn/5dced49d83889d319bb04e6d649e93043546889200863460.gif",
+      "fallback": "https://i0.hdslb.com/bfs/new_dyn/5dced49d83889d319bb04e6d649e93043546889200863460.gif",
+      "local": "https://i0.hdslb.com/bfs/new_dyn/5dced49d83889d319bb04e6d649e93043546889200863460.gif",
+      "kind": "news_image",
+      "game_key": "genshin",
+      "game_name": "原神",
+      "usages": [
+        {
+          "type": "news",
+          "id": "1278204223208554501",
+          "title": "#原神# #原神千星奇域# #奇匠指引# 原神7.3版本即将上线✨"
         }
       ]
     },
@@ -7691,6 +7701,21 @@
           "type": "news",
           "id": "1277980648700641281",
           "title": "#原神# #原神千星奇域# #暖冬欢趣乐园游# 千星奇域「暖冬欢趣乐园游」活动即将开启~"
+        }
+      ]
+    },
+    {
+      "url": "https://i0.hdslb.com/bfs/new_dyn/7f79328c894ad11c19834a021fe3965b401742377.jpg",
+      "fallback": "https://i0.hdslb.com/bfs/new_dyn/7f79328c894ad11c19834a021fe3965b401742377.jpg",
+      "local": "https://i0.hdslb.com/bfs/new_dyn/7f79328c894ad11c19834a021fe3965b401742377.jpg",
+      "kind": "news_image",
+      "game_key": "genshin",
+      "game_name": "原神",
+      "usages": [
+        {
+          "type": "news",
+          "id": "1278202885324144662",
+          "title": "#原神# #原神提瓦特纪念站# #原神纪念册# 亲爱的旅行者，原神·提瓦特纪念站现已上线！"
         }
       ]
     },
@@ -7800,6 +7825,21 @@
       ]
     },
     {
+      "url": "https://i0.hdslb.com/bfs/new_dyn/b499559ce8d4ec00f0dc41bff17a540d3546889200863460.png",
+      "fallback": "https://i0.hdslb.com/bfs/new_dyn/b499559ce8d4ec00f0dc41bff17a540d3546889200863460.png",
+      "local": "https://i0.hdslb.com/bfs/new_dyn/b499559ce8d4ec00f0dc41bff17a540d3546889200863460.png",
+      "kind": "news_image",
+      "game_key": "genshin",
+      "game_name": "原神",
+      "usages": [
+        {
+          "type": "news",
+          "id": "1278204223208554501",
+          "title": "#原神# #原神千星奇域# #奇匠指引# 原神7.3版本即将上线✨"
+        }
+      ]
+    },
+    {
       "url": "https://i0.hdslb.com/bfs/new_dyn/b9076b4934b59ccc245473fb2def52f93546889200863460.png",
       "fallback": "https://i0.hdslb.com/bfs/new_dyn/b9076b4934b59ccc245473fb2def52f93546889200863460.png",
       "local": "https://i0.hdslb.com/bfs/new_dyn/b9076b4934b59ccc245473fb2def52f93546889200863460.png",
@@ -7826,6 +7866,21 @@
           "type": "news",
           "id": "1276347459459612676",
           "title": "#原神# #凯亚# #生日快乐# 这一桌菜肴未免太过丰盛了，该不会是你知道我要来，提前准备的吧？"
+        }
+      ]
+    },
+    {
+      "url": "https://i0.hdslb.com/bfs/new_dyn/c312b596177261f771b3fa146499858d1669328690.png",
+      "fallback": "https://i0.hdslb.com/bfs/new_dyn/c312b596177261f771b3fa146499858d1669328690.png",
+      "local": "https://i0.hdslb.com/bfs/new_dyn/c312b596177261f771b3fa146499858d1669328690.png",
+      "kind": "news_image",
+      "game_key": "genshin",
+      "game_name": "原神",
+      "usages": [
+        {
+          "type": "news",
+          "id": "1278206001322917893",
+          "title": "#原神# #派蒙的工作笔记# #原神周边# #小米原神# #小米原神联动# 夜深了，早些歇息~"
         }
       ]
     },
@@ -7920,6 +7975,21 @@
       ]
     },
     {
+      "url": "https://i0.hdslb.com/bfs/new_dyn/ea0a249ac06c0c6a44506e5e3248cbaf3546889200863460.png",
+      "fallback": "https://i0.hdslb.com/bfs/new_dyn/ea0a249ac06c0c6a44506e5e3248cbaf3546889200863460.png",
+      "local": "https://i0.hdslb.com/bfs/new_dyn/ea0a249ac06c0c6a44506e5e3248cbaf3546889200863460.png",
+      "kind": "news_image",
+      "game_key": "genshin",
+      "game_name": "原神",
+      "usages": [
+        {
+          "type": "news",
+          "id": "1278204223208554501",
+          "title": "#原神# #原神千星奇域# #奇匠指引# 原神7.3版本即将上线✨"
+        }
+      ]
+    },
+    {
       "url": "https://i0.hdslb.com/bfs/new_dyn/f1b99a1f2e03064d63d74ec397174f88401742377.jpg",
       "fallback": "https://i0.hdslb.com/bfs/new_dyn/f1b99a1f2e03064d63d74ec397174f88401742377.jpg",
       "local": "https://i0.hdslb.com/bfs/new_dyn/f1b99a1f2e03064d63d74ec397174f88401742377.jpg",
@@ -7950,6 +8020,21 @@
       ]
     },
     {
+      "url": "https://i0.hdslb.com/bfs/new_dyn/f2dc1c593ac31a1dd062c1ea29c5d92d3546889200863460.png",
+      "fallback": "https://i0.hdslb.com/bfs/new_dyn/f2dc1c593ac31a1dd062c1ea29c5d92d3546889200863460.png",
+      "local": "https://i0.hdslb.com/bfs/new_dyn/f2dc1c593ac31a1dd062c1ea29c5d92d3546889200863460.png",
+      "kind": "news_image",
+      "game_key": "genshin",
+      "game_name": "原神",
+      "usages": [
+        {
+          "type": "news",
+          "id": "1278204223208554501",
+          "title": "#原神# #原神千星奇域# #奇匠指引# 原神7.3版本即将上线✨"
+        }
+      ]
+    },
+    {
       "url": "https://i0.hdslb.com/bfs/new_dyn/fa6efe3145d8239cf651f1bb34e908bd401742377.jpg",
       "fallback": "https://i0.hdslb.com/bfs/new_dyn/fa6efe3145d8239cf651f1bb34e908bd401742377.jpg",
       "local": "https://i0.hdslb.com/bfs/new_dyn/fa6efe3145d8239cf651f1bb34e908bd401742377.jpg",
@@ -7961,6 +8046,36 @@
           "type": "news",
           "id": "1272329947017379840",
           "title": "#原神# #原神7.2版本# #坏灭肇始之时# 旅行者好呀~一起来看看近期都有哪些活动吧！"
+        }
+      ]
+    },
+    {
+      "url": "https://i0.hdslb.com/bfs/new_dyn/fc0c8cdbadf9288229ddfacff16efef33546889200863460.png",
+      "fallback": "https://i0.hdslb.com/bfs/new_dyn/fc0c8cdbadf9288229ddfacff16efef33546889200863460.png",
+      "local": "https://i0.hdslb.com/bfs/new_dyn/fc0c8cdbadf9288229ddfacff16efef33546889200863460.png",
+      "kind": "news_image",
+      "game_key": "genshin",
+      "game_name": "原神",
+      "usages": [
+        {
+          "type": "news",
+          "id": "1278204223208554501",
+          "title": "#原神# #原神千星奇域# #奇匠指引# 原神7.3版本即将上线✨"
+        }
+      ]
+    },
+    {
+      "url": "https://i0.hdslb.com/bfs/new_dyn/fe574558cf125a6f5d48102c921dd0053546889200863460.png",
+      "fallback": "https://i0.hdslb.com/bfs/new_dyn/fe574558cf125a6f5d48102c921dd0053546889200863460.png",
+      "local": "https://i0.hdslb.com/bfs/new_dyn/fe574558cf125a6f5d48102c921dd0053546889200863460.png",
+      "kind": "news_image",
+      "game_key": "genshin",
+      "game_name": "原神",
+      "usages": [
+        {
+          "type": "news",
+          "id": "1278204223208554501",
+          "title": "#原神# #原神千星奇域# #奇匠指引# 原神7.3版本即将上线✨"
         }
       ]
     },
@@ -9350,51 +9465,6 @@
       ]
     },
     {
-      "url": "https://i0.hdslb.com/bfs/new_dyn/4ea7211a2501b11d1a903bc1afebbde03546886017387331.jpg",
-      "fallback": "https://i0.hdslb.com/bfs/new_dyn/4ea7211a2501b11d1a903bc1afebbde03546886017387331.jpg",
-      "local": "https://i0.hdslb.com/bfs/new_dyn/4ea7211a2501b11d1a903bc1afebbde03546886017387331.jpg",
-      "kind": "news_image",
-      "game_key": "nexusanima",
-      "game_name": "崩坏：因缘精灵",
-      "usages": [
-        {
-          "type": "news",
-          "id": "1267078061021462584",
-          "title": "#崩坏因缘精灵# #幸福测试# 「幸福测试」充值返还规则"
-        }
-      ]
-    },
-    {
-      "url": "https://i0.hdslb.com/bfs/new_dyn/4fd52165bf5fe5f3270e439eaf9e7a1e3546886017387331.jpg",
-      "fallback": "https://i0.hdslb.com/bfs/new_dyn/4fd52165bf5fe5f3270e439eaf9e7a1e3546886017387331.jpg",
-      "local": "https://i0.hdslb.com/bfs/new_dyn/4fd52165bf5fe5f3270e439eaf9e7a1e3546886017387331.jpg",
-      "kind": "news_image",
-      "game_key": "nexusanima",
-      "game_name": "崩坏：因缘精灵",
-      "usages": [
-        {
-          "type": "news",
-          "id": "1267071618546401313",
-          "title": "#崩坏因缘精灵# #幸福测试# 《崩坏：因缘精灵》「幸福测试」招募开启！"
-        }
-      ]
-    },
-    {
-      "url": "https://i0.hdslb.com/bfs/new_dyn/5958cd18c56d64bdaa69508c7b8f549c3546886017387331.gif",
-      "fallback": "https://i0.hdslb.com/bfs/new_dyn/5958cd18c56d64bdaa69508c7b8f549c3546886017387331.gif",
-      "local": "https://i0.hdslb.com/bfs/new_dyn/5958cd18c56d64bdaa69508c7b8f549c3546886017387331.gif",
-      "kind": "news_image",
-      "game_key": "nexusanima",
-      "game_name": "崩坏：因缘精灵",
-      "usages": [
-        {
-          "type": "news",
-          "id": "1267071618546401313",
-          "title": "#崩坏因缘精灵# #幸福测试# 《崩坏：因缘精灵》「幸福测试」招募开启！"
-        }
-      ]
-    },
-    {
       "url": "https://i0.hdslb.com/bfs/new_dyn/7612cdf0a884a801999b6740683a769e3546886017387331.jpg",
       "fallback": "https://i0.hdslb.com/bfs/new_dyn/7612cdf0a884a801999b6740683a769e3546886017387331.jpg",
       "local": "https://i0.hdslb.com/bfs/new_dyn/7612cdf0a884a801999b6740683a769e3546886017387331.jpg",
@@ -9406,21 +9476,6 @@
           "type": "news",
           "id": "1275326975196528691",
           "title": "#崩坏因缘精灵# #幸福测试# 在城市街头与因缘精灵不期而遇。"
-        }
-      ]
-    },
-    {
-      "url": "https://i0.hdslb.com/bfs/new_dyn/8a46d3233c7b854fdde8645d0c5fdfc63546886017387331.jpg",
-      "fallback": "https://i0.hdslb.com/bfs/new_dyn/8a46d3233c7b854fdde8645d0c5fdfc63546886017387331.jpg",
-      "local": "https://i0.hdslb.com/bfs/new_dyn/8a46d3233c7b854fdde8645d0c5fdfc63546886017387331.jpg",
-      "kind": "news_image",
-      "game_key": "nexusanima",
-      "game_name": "崩坏：因缘精灵",
-      "usages": [
-        {
-          "type": "news",
-          "id": "1267071618546401313",
-          "title": "#崩坏因缘精灵# #幸福测试# 《崩坏：因缘精灵》「幸福测试」招募开启！"
         }
       ]
     },
@@ -9470,21 +9525,6 @@
       ]
     },
     {
-      "url": "https://i0.hdslb.com/bfs/new_dyn/b8d8bbfe7b6aad34382ec250cb8394413546886017387331.jpg",
-      "fallback": "https://i0.hdslb.com/bfs/new_dyn/b8d8bbfe7b6aad34382ec250cb8394413546886017387331.jpg",
-      "local": "https://i0.hdslb.com/bfs/new_dyn/b8d8bbfe7b6aad34382ec250cb8394413546886017387331.jpg",
-      "kind": "news_image",
-      "game_key": "nexusanima",
-      "game_name": "崩坏：因缘精灵",
-      "usages": [
-        {
-          "type": "news",
-          "id": "1267071618546401313",
-          "title": "#崩坏因缘精灵# #幸福测试# 《崩坏：因缘精灵》「幸福测试」招募开启！"
-        }
-      ]
-    },
-    {
       "url": "https://i0.hdslb.com/bfs/new_dyn/c5d147cbd3913c1dfe04eac47f1c866b3546886017387331.png",
       "fallback": "https://i0.hdslb.com/bfs/new_dyn/c5d147cbd3913c1dfe04eac47f1c866b3546886017387331.png",
       "local": "https://i0.hdslb.com/bfs/new_dyn/c5d147cbd3913c1dfe04eac47f1c866b3546886017387331.png",
@@ -9515,51 +9555,6 @@
       ]
     },
     {
-      "url": "https://i0.hdslb.com/bfs/new_dyn/e2b5e7fd40fbb62e4d9f24f1471897573546886017387331.jpg",
-      "fallback": "https://i0.hdslb.com/bfs/new_dyn/e2b5e7fd40fbb62e4d9f24f1471897573546886017387331.jpg",
-      "local": "https://i0.hdslb.com/bfs/new_dyn/e2b5e7fd40fbb62e4d9f24f1471897573546886017387331.jpg",
-      "kind": "news_image",
-      "game_key": "nexusanima",
-      "game_name": "崩坏：因缘精灵",
-      "usages": [
-        {
-          "type": "news",
-          "id": "1267071618546401313",
-          "title": "#崩坏因缘精灵# #幸福测试# 《崩坏：因缘精灵》「幸福测试」招募开启！"
-        }
-      ]
-    },
-    {
-      "url": "https://i0.hdslb.com/bfs/new_dyn/e456fec1af76a339b50e6f38668262213546886017387331.jpg",
-      "fallback": "https://i0.hdslb.com/bfs/new_dyn/e456fec1af76a339b50e6f38668262213546886017387331.jpg",
-      "local": "https://i0.hdslb.com/bfs/new_dyn/e456fec1af76a339b50e6f38668262213546886017387331.jpg",
-      "kind": "news_image",
-      "game_key": "nexusanima",
-      "game_name": "崩坏：因缘精灵",
-      "usages": [
-        {
-          "type": "news",
-          "id": "1267071618546401313",
-          "title": "#崩坏因缘精灵# #幸福测试# 《崩坏：因缘精灵》「幸福测试」招募开启！"
-        }
-      ]
-    },
-    {
-      "url": "https://i0.hdslb.com/bfs/new_dyn/e5ec133bf966504eb446829d555c76e63546886017387331.jpg",
-      "fallback": "https://i0.hdslb.com/bfs/new_dyn/e5ec133bf966504eb446829d555c76e63546886017387331.jpg",
-      "local": "https://i0.hdslb.com/bfs/new_dyn/e5ec133bf966504eb446829d555c76e63546886017387331.jpg",
-      "kind": "news_image",
-      "game_key": "nexusanima",
-      "game_name": "崩坏：因缘精灵",
-      "usages": [
-        {
-          "type": "news",
-          "id": "1267071618546401313",
-          "title": "#崩坏因缘精灵# #幸福测试# 《崩坏：因缘精灵》「幸福测试」招募开启！"
-        }
-      ]
-    },
-    {
       "url": "https://i0.hdslb.com/bfs/new_dyn/ed387192818b563fbf6a66add5d874753546886017387331.jpg",
       "fallback": "https://i0.hdslb.com/bfs/new_dyn/ed387192818b563fbf6a66add5d874753546886017387331.jpg",
       "local": "https://i0.hdslb.com/bfs/new_dyn/ed387192818b563fbf6a66add5d874753546886017387331.jpg",
@@ -9586,6 +9581,21 @@
           "type": "news",
           "id": "1272636607669731348",
           "title": "#崩坏因缘精灵# #幸福测试# 同行手记丨亨格丽&猪莉哼"
+        }
+      ]
+    },
+    {
+      "url": "https://i0.hdslb.com/bfs/new_dyn/008976d2771843bf3f9b93741a72faf73546622923377024.png",
+      "fallback": "https://i0.hdslb.com/bfs/new_dyn/008976d2771843bf3f9b93741a72faf73546622923377024.png",
+      "local": "https://i0.hdslb.com/bfs/new_dyn/008976d2771843bf3f9b93741a72faf73546622923377024.png",
+      "kind": "news_image",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "usages": [
+        {
+          "type": "news",
+          "id": "1278280194747006996",
+          "title": "星海旅行指南：出发，探索更大的星海"
         }
       ]
     },
@@ -9650,6 +9660,21 @@
       ]
     },
     {
+      "url": "https://i0.hdslb.com/bfs/new_dyn/15173c787f893898f5b0a63b53bb6eb13546622923377024.png",
+      "fallback": "https://i0.hdslb.com/bfs/new_dyn/15173c787f893898f5b0a63b53bb6eb13546622923377024.png",
+      "local": "https://i0.hdslb.com/bfs/new_dyn/15173c787f893898f5b0a63b53bb6eb13546622923377024.png",
+      "kind": "news_image",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "usages": [
+        {
+          "type": "news",
+          "id": "1278280194747006996",
+          "title": "星海旅行指南：出发，探索更大的星海"
+        }
+      ]
+    },
+    {
       "url": "https://i0.hdslb.com/bfs/new_dyn/183dcde7e035e0c1ebf09cd9a27b72033546622923377024.jpg",
       "fallback": "https://i0.hdslb.com/bfs/new_dyn/183dcde7e035e0c1ebf09cd9a27b72033546622923377024.jpg",
       "local": "https://i0.hdslb.com/bfs/new_dyn/183dcde7e035e0c1ebf09cd9a27b72033546622923377024.jpg",
@@ -9676,6 +9701,21 @@
           "type": "news",
           "id": "1277538024399306752",
           "title": "公测福利和活动合集清单来啦✉️"
+        }
+      ]
+    },
+    {
+      "url": "https://i0.hdslb.com/bfs/new_dyn/1c7b4e2ff326c2d974d9d38853563da93546622923377024.png",
+      "fallback": "https://i0.hdslb.com/bfs/new_dyn/1c7b4e2ff326c2d974d9d38853563da93546622923377024.png",
+      "local": "https://i0.hdslb.com/bfs/new_dyn/1c7b4e2ff326c2d974d9d38853563da93546622923377024.png",
+      "kind": "news_image",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "usages": [
+        {
+          "type": "news",
+          "id": "1278280194747006996",
+          "title": "星海旅行指南：出发，探索更大的星海"
         }
       ]
     },
@@ -10070,6 +10110,21 @@
       ]
     },
     {
+      "url": "https://i0.hdslb.com/bfs/new_dyn/4a6b37a6f6f2d94d3e15b124c93c772d3546622923377024.png",
+      "fallback": "https://i0.hdslb.com/bfs/new_dyn/4a6b37a6f6f2d94d3e15b124c93c772d3546622923377024.png",
+      "local": "https://i0.hdslb.com/bfs/new_dyn/4a6b37a6f6f2d94d3e15b124c93c772d3546622923377024.png",
+      "kind": "news_image",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "usages": [
+        {
+          "type": "news",
+          "id": "1278280194747006996",
+          "title": "星海旅行指南：出发，探索更大的星海"
+        }
+      ]
+    },
+    {
       "url": "https://i0.hdslb.com/bfs/new_dyn/53b44cc8e4d23fe1e5b7917fb0dc825c3546622923377024.jpg",
       "fallback": "https://i0.hdslb.com/bfs/new_dyn/53b44cc8e4d23fe1e5b7917fb0dc825c3546622923377024.jpg",
       "local": "https://i0.hdslb.com/bfs/new_dyn/53b44cc8e4d23fe1e5b7917fb0dc825c3546622923377024.jpg",
@@ -10096,6 +10151,21 @@
           "type": "news",
           "id": "1275605289101426739",
           "title": "《星布谷地》公测更新内容一览"
+        }
+      ]
+    },
+    {
+      "url": "https://i0.hdslb.com/bfs/new_dyn/55048dd438af018425423c52302c0a233546622923377024.jpg",
+      "fallback": "https://i0.hdslb.com/bfs/new_dyn/55048dd438af018425423c52302c0a233546622923377024.jpg",
+      "local": "https://i0.hdslb.com/bfs/new_dyn/55048dd438af018425423c52302c0a233546622923377024.jpg",
+      "kind": "news_image",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "usages": [
+        {
+          "type": "news",
+          "id": "1278171961544933378",
+          "title": "​星海相遇，创想生活~"
         }
       ]
     },
@@ -10231,6 +10301,21 @@
           "type": "news",
           "id": "1276316535706615860",
           "title": "​星布谷地×新华网|首期助农直播即将开启"
+        }
+      ]
+    },
+    {
+      "url": "https://i0.hdslb.com/bfs/new_dyn/62f4f08415bf0ebae628c1305eec85843546622923377024.png",
+      "fallback": "https://i0.hdslb.com/bfs/new_dyn/62f4f08415bf0ebae628c1305eec85843546622923377024.png",
+      "local": "https://i0.hdslb.com/bfs/new_dyn/62f4f08415bf0ebae628c1305eec85843546622923377024.png",
+      "kind": "news_image",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "usages": [
+        {
+          "type": "news",
+          "id": "1278280194747006996",
+          "title": "星海旅行指南：出发，探索更大的星海"
         }
       ]
     },
@@ -10535,6 +10620,21 @@
       ]
     },
     {
+      "url": "https://i0.hdslb.com/bfs/new_dyn/a7808b49e9897b425f485b91c6f8080f3546622923377024.png",
+      "fallback": "https://i0.hdslb.com/bfs/new_dyn/a7808b49e9897b425f485b91c6f8080f3546622923377024.png",
+      "local": "https://i0.hdslb.com/bfs/new_dyn/a7808b49e9897b425f485b91c6f8080f3546622923377024.png",
+      "kind": "news_image",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "usages": [
+        {
+          "type": "news",
+          "id": "1278280194747006996",
+          "title": "星海旅行指南：出发，探索更大的星海"
+        }
+      ]
+    },
+    {
       "url": "https://i0.hdslb.com/bfs/new_dyn/aec4625e1345b4153cb758469f50de843546622923377024.jpg",
       "fallback": "https://i0.hdslb.com/bfs/new_dyn/aec4625e1345b4153cb758469f50de843546622923377024.jpg",
       "local": "https://i0.hdslb.com/bfs/new_dyn/aec4625e1345b4153cb758469f50de843546622923377024.jpg",
@@ -10715,6 +10815,21 @@
       ]
     },
     {
+      "url": "https://i0.hdslb.com/bfs/new_dyn/c725fbfec35af1b6d7c41d6fd9fc0c1a3546622923377024.png",
+      "fallback": "https://i0.hdslb.com/bfs/new_dyn/c725fbfec35af1b6d7c41d6fd9fc0c1a3546622923377024.png",
+      "local": "https://i0.hdslb.com/bfs/new_dyn/c725fbfec35af1b6d7c41d6fd9fc0c1a3546622923377024.png",
+      "kind": "news_image",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "usages": [
+        {
+          "type": "news",
+          "id": "1278280194747006996",
+          "title": "星海旅行指南：出发，探索更大的星海"
+        }
+      ]
+    },
+    {
       "url": "https://i0.hdslb.com/bfs/new_dyn/cca04b233bd4a574f595e3bfb1555db13546622923377024.png",
       "fallback": "https://i0.hdslb.com/bfs/new_dyn/cca04b233bd4a574f595e3bfb1555db13546622923377024.png",
       "local": "https://i0.hdslb.com/bfs/new_dyn/cca04b233bd4a574f595e3bfb1555db13546622923377024.png",
@@ -10805,6 +10920,21 @@
       ]
     },
     {
+      "url": "https://i0.hdslb.com/bfs/new_dyn/e05999eb7c51288c63f0b50905348e853546622923377024.png",
+      "fallback": "https://i0.hdslb.com/bfs/new_dyn/e05999eb7c51288c63f0b50905348e853546622923377024.png",
+      "local": "https://i0.hdslb.com/bfs/new_dyn/e05999eb7c51288c63f0b50905348e853546622923377024.png",
+      "kind": "news_image",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "usages": [
+        {
+          "type": "news",
+          "id": "1278280194747006996",
+          "title": "星海旅行指南：出发，探索更大的星海"
+        }
+      ]
+    },
+    {
       "url": "https://i0.hdslb.com/bfs/new_dyn/e0cb2c150f18ad215ea542b8e898ff9a3546622923377024.jpg",
       "fallback": "https://i0.hdslb.com/bfs/new_dyn/e0cb2c150f18ad215ea542b8e898ff9a3546622923377024.jpg",
       "local": "https://i0.hdslb.com/bfs/new_dyn/e0cb2c150f18ad215ea542b8e898ff9a3546622923377024.jpg",
@@ -10876,6 +11006,21 @@
           "type": "news",
           "id": "1275605289101426739",
           "title": "《星布谷地》公测更新内容一览"
+        }
+      ]
+    },
+    {
+      "url": "https://i0.hdslb.com/bfs/new_dyn/ea93904cc6336c50d34c1f2014e216f23546622923377024.png",
+      "fallback": "https://i0.hdslb.com/bfs/new_dyn/ea93904cc6336c50d34c1f2014e216f23546622923377024.png",
+      "local": "https://i0.hdslb.com/bfs/new_dyn/ea93904cc6336c50d34c1f2014e216f23546622923377024.png",
+      "kind": "news_image",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "usages": [
+        {
+          "type": "news",
+          "id": "1278280194747006996",
+          "title": "星海旅行指南：出发，探索更大的星海"
         }
       ]
     },
@@ -14435,21 +14580,6 @@
       ]
     },
     {
-      "url": "https://i0.hdslb.com/bfs/new_dyn/a20711a26212ee728ce50008240df5431636034895.png",
-      "fallback": "https://i0.hdslb.com/bfs/new_dyn/a20711a26212ee728ce50008240df5431636034895.png",
-      "local": "https://i0.hdslb.com/bfs/new_dyn/a20711a26212ee728ce50008240df5431636034895.png",
-      "kind": "news_image",
-      "game_key": "zzz",
-      "game_name": "绝区零",
-      "usages": [
-        {
-          "type": "news",
-          "id": "1267101253842763776",
-          "title": "#绝区零# #重返天空的旅程# 《绝区零》对iPhone Duo机型的适配说明"
-        }
-      ]
-    },
-    {
       "url": "https://i0.hdslb.com/bfs/new_dyn/a44b8419b9c8735b37bdb53ad01b3d2a1636034895.jpg",
       "fallback": "https://i0.hdslb.com/bfs/new_dyn/a44b8419b9c8735b37bdb53ad01b3d2a1636034895.jpg",
       "local": "https://i0.hdslb.com/bfs/new_dyn/a44b8419b9c8735b37bdb53ad01b3d2a1636034895.jpg",
@@ -15380,6 +15510,21 @@
       ]
     },
     {
+      "url": "https://i1.hdslb.com/bfs/archive/9e0e873767f89af38ca307d7d4cbc05dc8af54ea.jpg",
+      "fallback": "https://i1.hdslb.com/bfs/archive/9e0e873767f89af38ca307d7d4cbc05dc8af54ea.jpg",
+      "local": "https://i1.hdslb.com/bfs/archive/9e0e873767f89af38ca307d7d4cbc05dc8af54ea.jpg",
+      "kind": "news_cover",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "usages": [
+        {
+          "type": "news",
+          "id": "1278202960479780904",
+          "title": "向我们走来的是---冬日暖宝宝！"
+        }
+      ]
+    },
+    {
       "url": "https://i2.hdslb.com/bfs/archive/081f5287024f02b97000fc07e06f76c4aa1876a6.jpg",
       "fallback": "https://i2.hdslb.com/bfs/archive/081f5287024f02b97000fc07e06f76c4aa1876a6.jpg",
       "local": "https://i2.hdslb.com/bfs/archive/081f5287024f02b97000fc07e06f76c4aa1876a6.jpg",
@@ -15901,6 +16046,21 @@
           "type": "news",
           "id": "1275976406511124529",
           "title": "ZTALK | 挽昼设计幕后"
+        }
+      ]
+    },
+    {
+      "url": "https://i1.hdslb.com/bfs/archive/abe4525ec6ff2ae43aad36cac9c22fee72a9f6c7.jpg",
+      "fallback": "https://i1.hdslb.com/bfs/archive/abe4525ec6ff2ae43aad36cac9c22fee72a9f6c7.jpg",
+      "local": "https://i1.hdslb.com/bfs/archive/abe4525ec6ff2ae43aad36cac9c22fee72a9f6c7.jpg",
+      "kind": "news_cover",
+      "game_key": "zzz",
+      "game_name": "绝区零",
+      "usages": [
+        {
+          "type": "news",
+          "id": "1278205271180574721",
+          "title": "《绝区零》挽昼高光展示 | 以『挽昼』之名"
         }
       ]
     },

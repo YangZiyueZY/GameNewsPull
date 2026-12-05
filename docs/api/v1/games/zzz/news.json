@@ -1,14 +1,30 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-04T22:48:15+08:00",
-  "generated_at_utc": "2026-12-04T14:48:15.000Z",
+  "generated_at": "2026-12-05T17:34:19+08:00",
+  "generated_at_utc": "2026-12-05T09:34:19.000Z",
   "count": 52,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "1278205271180574721",
+      "game_key": "zzz",
+      "game_name": "绝区零",
+      "title": "《绝区零》挽昼高光展示 | 以『挽昼』之名",
+      "summary": "「我以『挽昼』之名，在此做出承诺——」\n「罗斯凯利法的灯火将照得更远…」\n「直至黑夜终尽，直至黎明到来！」\n \n—— 欢迎来到罗斯凯利法！——\n▼《绝区零》3.4版本「长日终尽」现已上线！\n限定S级全新虚狩、首位结使代理人「挽昼」&「知更鸟」现已加入调频。\n版本期间，登录即领联动限定S级代理人「知更鸟」及其养成材料，参与签到即可领取加密母带×10、菲林×1840、配饰：「帕姆」趴趴等奖励，参与活动还可免费领取邦布「帕姆」。\nbilibili安卓端下载地址：https://www.biligame.com/",
+      "url": "https://www.bilibili.com/video/BV1zDkaz2Eyc",
+      "published_at": "2026-12-05T12:09:16+08:00",
+      "type": "video",
+      "images": [],
+      "cover": {
+        "url": "https://i1.hdslb.com/bfs/archive/abe4525ec6ff2ae43aad36cac9c22fee72a9f6c7.jpg",
+        "fallback": "https://i1.hdslb.com/bfs/archive/abe4525ec6ff2ae43aad36cac9c22fee72a9f6c7.jpg",
+        "local": "https://i1.hdslb.com/bfs/archive/abe4525ec6ff2ae43aad36cac9c22fee72a9f6c7.jpg"
+      }
+    },
     {
       "id": "1277839531080417317",
       "game_key": "zzz",
@@ -1139,24 +1155,6 @@
         "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/164adbe5649307b2.jpg",
         "local": "img/164adbe5649307b2.jpg"
       }
-    },
-    {
-      "id": "1267101253842763776",
-      "game_key": "zzz",
-      "game_name": "绝区零",
-      "title": "#绝区零# #重返天空的旅程# 《绝区零》对iPhone Duo机型的适配说明",
-      "summary": "#绝区零# #重返天空的旅程# \n《绝区零》对iPhone Duo机型的适配说明\n \n亲爱的绳匠：\n《绝区零》现已支持对iPhone Duo机型的适配，有需要的绳匠请前往App Store搜索《绝区零》，手动选择更新至3.3.1版本后即可体验相关适配功能。\n若您已开启App自动更新，且游戏版本已更新至 3.3.1，则无需再次手动更新，可直接体验相关适配功能。\n※《云·绝区零》将在后续版本更新iPhone Duo的适配，请绳匠关注后续官方公告。\n   \n—— 欢迎来到罗斯凯利法！——\n▼《绝区零》3.3版本「重返天空的旅程」现已上线！\n限定S级代理人「菲欧妮」&「维琳娜」现已加入调频&复刻。\n版本期间，参与活动可免费领取妄想天使时装！\nbilibili安卓端下载地址：https://www.biligame.com/detail/?id=108434\nbilibiliPC端下载地址：https://www.biligame.com/detail/?id=111210",
-      "url": "https://www.bilibili.com/opus/1267101253842763776",
-      "published_at": "2026-11-05T14:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/a20711a26212ee728ce50008240df5431636034895.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/a20711a26212ee728ce50008240df5431636034895.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/a20711a26212ee728ce50008240df5431636034895.png"
-        }
-      ],
-      "cover": null
     }
   ]
 }

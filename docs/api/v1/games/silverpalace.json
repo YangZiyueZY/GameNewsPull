@@ -1,8 +1,8 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-04T22:48:15+08:00",
-  "generated_at_utc": "2026-12-04T14:48:15.000Z",
+  "generated_at": "2026-12-05T17:34:19+08:00",
+  "generated_at_utc": "2026-12-05T09:34:19.000Z",
   "count": 1,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
@@ -29,7 +29,7 @@
     "release": {
       "label": "全球公测定档 2026 年 12 月 14 日",
       "date": "2026-12-14T00:00:00+08:00",
-      "days_until": 10
+      "days_until": 9
     },
     "events": [
       {
@@ -94,49 +94,49 @@
     "seasonal_curios": [],
     "sources": [
       {
+        "title": "同谋情报 |「蓝舌·军师」",
+        "url": "https://www.bilibili.com/opus/1278233832669052946",
+        "type": "official_community",
+        "claims": [],
+        "checked_at": "2026-12-05T17:34:19+08:00"
+      },
+      {
+        "title": "角色扉页 |「灰姑娘」",
+        "url": "https://www.bilibili.com/opus/1278187442745114628",
+        "type": "official_community",
+        "claims": [],
+        "checked_at": "2026-12-05T17:34:19+08:00"
+      },
+      {
         "title": "《白银之城》全球公测倒计时10天",
         "url": "https://www.bilibili.com/opus/1277831798007529489",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-04T22:48:15+08:00"
+        "checked_at": "2026-12-05T17:34:19+08:00"
       },
       {
         "title": "隐藏的书页丨「血洗礼之谜」",
         "url": "https://www.bilibili.com/video/BV1EgkCzCE5F",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-04T22:48:15+08:00"
+        "checked_at": "2026-12-05T17:34:19+08:00"
       },
       {
         "title": "同谋情报 |「红蔷薇·舞者」",
         "url": "https://www.bilibili.com/opus/1277816340421279829",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-04T22:48:15+08:00"
+        "checked_at": "2026-12-05T17:34:19+08:00"
       },
       {
         "title": "角色扉页 |「红蔷薇·舞者」",
         "url": "https://www.bilibili.com/opus/1277450782865621011",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-04T22:48:15+08:00"
-      },
-      {
-        "title": "同谋情报 |「梭闪·信使」",
-        "url": "https://www.bilibili.com/opus/1277120577202552867",
-        "type": "official_community",
-        "claims": [],
-        "checked_at": "2026-12-04T22:48:15+08:00"
-      },
-      {
-        "title": "隐藏的书页丨「爱与死之谜」",
-        "url": "https://www.bilibili.com/video/BV1hh1RzzE8x",
-        "type": "official_community",
-        "claims": [],
-        "checked_at": "2026-12-04T22:48:15+08:00"
+        "checked_at": "2026-12-05T17:34:19+08:00"
       }
     ],
-    "facts_checked_at": "2026-12-04T22:48:15+08:00",
+    "facts_checked_at": "2026-12-05T17:34:19+08:00",
     "pact_banners": [],
     "icon_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/d46b90c7d46dfe05.jpg",
     "icon_url_local": "img/d46b90c7d46dfe05.jpg"

@@ -1,14 +1,106 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-04T22:48:15+08:00",
-  "generated_at_utc": "2026-12-04T14:48:15.000Z",
-  "count": 37,
+  "generated_at": "2026-12-05T17:34:19+08:00",
+  "generated_at_utc": "2026-12-05T09:34:19.000Z",
+  "count": 40,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "1278280194747006996",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "title": "星海旅行指南：出发，探索更大的星海",
+      "summary": "欢迎来到《星布谷地》，种星人！ \n浩瀚无垠又包容万物的星海里，藏着数不清的神秘星屿与奇妙的新伙伴。\n翻开这份旅行指南，投下星锚，一起去探索更大的星海吧！ \n\n⚝──✧─居谷地，见繁星─✧──⚝\n➤前往https://www.biligame.com/detail/?id=116506&sourceType=adPut&sourceFrom=2000040011&spm_id_from=333.337.0.0&spm_id_from=333.1369.0.0 >>立即下载，期待与你相聚在繁星盛开处~\n#星布谷地# #星布谷地正式上线#",
+      "url": "https://www.bilibili.com/opus/1278280194747006996",
+      "published_at": "2026-12-05T17:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/008976d2771843bf3f9b93741a72faf73546622923377024.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/008976d2771843bf3f9b93741a72faf73546622923377024.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/008976d2771843bf3f9b93741a72faf73546622923377024.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/c725fbfec35af1b6d7c41d6fd9fc0c1a3546622923377024.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/c725fbfec35af1b6d7c41d6fd9fc0c1a3546622923377024.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/c725fbfec35af1b6d7c41d6fd9fc0c1a3546622923377024.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/a7808b49e9897b425f485b91c6f8080f3546622923377024.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/a7808b49e9897b425f485b91c6f8080f3546622923377024.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/a7808b49e9897b425f485b91c6f8080f3546622923377024.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/ea93904cc6336c50d34c1f2014e216f23546622923377024.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/ea93904cc6336c50d34c1f2014e216f23546622923377024.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/ea93904cc6336c50d34c1f2014e216f23546622923377024.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/4a6b37a6f6f2d94d3e15b124c93c772d3546622923377024.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/4a6b37a6f6f2d94d3e15b124c93c772d3546622923377024.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/4a6b37a6f6f2d94d3e15b124c93c772d3546622923377024.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/15173c787f893898f5b0a63b53bb6eb13546622923377024.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/15173c787f893898f5b0a63b53bb6eb13546622923377024.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/15173c787f893898f5b0a63b53bb6eb13546622923377024.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/62f4f08415bf0ebae628c1305eec85843546622923377024.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/62f4f08415bf0ebae628c1305eec85843546622923377024.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/62f4f08415bf0ebae628c1305eec85843546622923377024.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/1c7b4e2ff326c2d974d9d38853563da93546622923377024.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/1c7b4e2ff326c2d974d9d38853563da93546622923377024.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/1c7b4e2ff326c2d974d9d38853563da93546622923377024.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/e05999eb7c51288c63f0b50905348e853546622923377024.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/e05999eb7c51288c63f0b50905348e853546622923377024.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/e05999eb7c51288c63f0b50905348e853546622923377024.png"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1278202960479780904",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "title": "向我们走来的是---冬日暖宝宝！",
+      "summary": "烦恼烦恼退！退！退！\n冬日温暖来！来！来！\n随着节奏摇一摇，跟着旋律唱起来！\n\n⚝──✧─居谷地，见繁星─✧──⚝\n➤bilibili搜索《星布谷地》>>立即下载，期待与你相聚在繁星盛开处~",
+      "url": "https://www.bilibili.com/video/BV1zdkszFEzY",
+      "published_at": "2026-12-05T12:00:18+08:00",
+      "type": "video",
+      "images": [],
+      "cover": {
+        "url": "https://i1.hdslb.com/bfs/archive/9e0e873767f89af38ca307d7d4cbc05dc8af54ea.jpg",
+        "fallback": "https://i1.hdslb.com/bfs/archive/9e0e873767f89af38ca307d7d4cbc05dc8af54ea.jpg",
+        "local": "https://i1.hdslb.com/bfs/archive/9e0e873767f89af38ca307d7d4cbc05dc8af54ea.jpg"
+      }
+    },
+    {
+      "id": "1278171961544933378",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "title": "​星海相遇，创想生活~",
+      "summary": "bilibili创作激励计划开始啦，带着奇思妙想的创作灵感，一起点亮星球吧~\n✨活动时间✨\n12月4日-1月19日\n✨参与方式✨\n带话题#星布谷地# #星布谷地正式上线#，围绕《星布谷地》游戏内容进行创作，即可参与瓜分和评选，单赛道奖金最高10000元！\nbilibili搜索“星布谷地”，前往置顶活动详情页，了解更多信息~ \n\n⚝──✧─居谷地，见繁星─✧──⚝\n前往https://www.biligame.com/detail/?id=116506&sourceType=adPut&sourceFrom=2000040011&spm_id_from=333.337.0.0&spm_id_from=333.1369.0.0 >>立即下载 ，期待与你相聚在繁星盛开处~",
+      "url": "https://www.bilibili.com/opus/1278171961544933378",
+      "published_at": "2026-12-05T10:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/55048dd438af018425423c52302c0a233546622923377024.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/55048dd438af018425423c52302c0a233546622923377024.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/55048dd438af018425423c52302c0a233546622923377024.jpg"
+        }
+      ],
+      "cover": null
+    },
     {
       "id": "1277994791987052549",
       "game_key": "petitplanet",

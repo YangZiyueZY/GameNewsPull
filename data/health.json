@@ -1,29 +1,29 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-04T22:48:57+08:00",
-  "checked_at_utc": "2026-12-04T14:48:57.346Z",
+  "checked_at": "2026-12-05T17:35:13+08:00",
+  "checked_at_utc": "2026-12-05T09:35:13.239Z",
   "stale_since": null,
   "reason": null,
   "games": [
     {
       "name": "原神",
       "mid": "401742377",
-      "pages": 1,
-      "fetched": 12,
-      "parsed": 12,
-      "inserted": 0,
+      "pages": 2,
+      "fetched": 23,
+      "parsed": 23,
+      "inserted": 3,
       "coverage": 100,
-      "opus": "5/5"
+      "opus": "13/13"
     },
     {
       "name": "绝区零",
       "mid": "1636034895",
-      "pages": 1,
-      "fetched": 13,
-      "parsed": 13,
-      "inserted": 0,
+      "pages": 2,
+      "fetched": 25,
+      "parsed": 25,
+      "inserted": 6,
       "coverage": 100,
-      "opus": "9/9"
+      "opus": "12/12"
     },
     {
       "name": "崩坏：星穹铁道",
@@ -38,12 +38,12 @@
     {
       "name": "星布谷地",
       "mid": "3546622923377024",
-      "pages": 1,
-      "fetched": 12,
-      "parsed": 12,
-      "inserted": 0,
+      "pages": 2,
+      "fetched": 23,
+      "parsed": 23,
+      "inserted": 4,
       "coverage": 100,
-      "opus": "8/8"
+      "opus": "14/14"
     },
     {
       "name": "崩坏：因缘精灵",
@@ -68,12 +68,12 @@
     {
       "name": "明日方舟：终末地",
       "mid": "1265652806",
-      "pages": 1,
-      "fetched": 13,
-      "parsed": 13,
-      "inserted": 0,
+      "pages": 2,
+      "fetched": 25,
+      "parsed": 25,
+      "inserted": 1,
       "coverage": 100,
-      "opus": "3/3"
+      "opus": "13/13"
     },
     {
       "name": "鸣潮",
@@ -98,22 +98,22 @@
     {
       "name": "蓝色星原：旅谣",
       "mid": "3546569016085336",
-      "pages": 1,
-      "fetched": 13,
-      "parsed": 13,
-      "inserted": 0,
+      "pages": 2,
+      "fetched": 25,
+      "parsed": 25,
+      "inserted": 1,
       "coverage": 100,
-      "opus": "9/9"
+      "opus": "14/14"
     },
     {
       "name": "白银之城",
       "mid": "3546879304403742",
-      "pages": 1,
-      "fetched": 13,
-      "parsed": 13,
-      "inserted": 0,
+      "pages": 2,
+      "fetched": 24,
+      "parsed": 24,
+      "inserted": 2,
       "coverage": 100,
-      "opus": "7/7"
+      "opus": "10/10"
     },
     {
       "name": "碧蓝航线",
@@ -138,8 +138,8 @@
   ],
   "failed_games": [],
   "endpoint_check": {},
-  "store_count": 1370,
-  "feed_generated_at": "2026-12-04T22:48:15+08:00",
+  "store_count": 1387,
+  "feed_generated_at": "2026-12-05T17:34:19+08:00",
   "banner_warnings": [
     "[wutheringwaves] 「但愿长圆如此夜」字典未收录（官方源，已保留）: 心",
     "[wutheringwaves] 「余心所向九死未悔」字典未收录（官方源，已保留）: 锁暝",
@@ -268,11 +268,11 @@
     "petitplanet"
   ],
   "trigger": {
-    "event": "workflow_dispatch",
-    "schedule": null,
-    "at_utc": "2026-12-04T14:47:37Z",
-    "at_cst": "2026-12-04T22:47:37+08:00",
-    "expected_utc": null,
-    "offset_minutes": null
+    "event": "schedule",
+    "schedule": "30 1 * * *",
+    "at_utc": "2026-12-05T09:33:26Z",
+    "at_cst": "2026-12-05T17:33:26+08:00",
+    "expected_utc": "2026-12-05T01:30:00Z",
+    "offset_minutes": 483
   }
 }

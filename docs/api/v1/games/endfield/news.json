@@ -1,14 +1,32 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-04T22:48:15+08:00",
-  "generated_at_utc": "2026-12-04T14:48:15.000Z",
-  "count": 58,
+  "generated_at": "2026-12-05T17:34:19+08:00",
+  "generated_at_utc": "2026-12-05T09:34:19.000Z",
+  "count": 59,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "1278202885323096102",
+      "game_key": "endfield",
+      "game_name": "明日方舟：终末地",
+      "title": "#明日方舟终末地##穿越甚大蘑境与你相逢# //塔卫二畅游指南//特别篇8//",
+      "summary": "#明日方舟终末地##穿越甚大蘑境与你相逢#\n//塔卫二畅游指南//特别篇8//\n\n蜜饼虽好，可不要贪吃哦！\n\n————————\n▼//「穿越甚大蘑境与你相逢」版本现已开启！\n新干员【小刻】登场，全新区域「旧水坝」开放！全新活动「阵列建设：旧伤弥合」现已开启！\n前往下载：https://www.biligame.com/detail?id=108406",
+      "url": "https://www.bilibili.com/opus/1278202885323096102",
+      "published_at": "2026-12-05T12:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/ae16af0151aac49225aceb58aae2145f1265652806.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/ae16af0151aac49225aceb58aae2145f1265652806.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/ae16af0151aac49225aceb58aae2145f1265652806.png"
+        }
+      ],
+      "cover": null
+    },
     {
       "id": "1277089722124992537",
       "game_key": "endfield",

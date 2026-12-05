@@ -1,8 +1,8 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-04T22:48:15+08:00",
-  "generated_at_utc": "2026-12-04T14:48:15.000Z",
+  "generated_at": "2026-12-05T17:34:19+08:00",
+  "generated_at_utc": "2026-12-05T09:34:19.000Z",
   "count": 1,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
@@ -74,8 +74,8 @@
         "character": "妮露",
         "month_day": "12-03",
         "next_at": "2027-12-03T00:00:00+08:00",
-        "days_until": 364,
-        "days_since": 1,
+        "days_until": 363,
+        "days_since": 2,
         "state": "recent",
         "url": "https://www.bilibili.com/opus/1277460714995318790",
         "source": "official"
@@ -84,8 +84,8 @@
         "character": "甘雨",
         "month_day": "12-02",
         "next_at": "2027-12-02T00:00:00+08:00",
-        "days_until": 363,
-        "days_since": 2,
+        "days_until": 362,
+        "days_since": 3,
         "state": "recent",
         "url": "https://www.bilibili.com/opus/1277089629759078408",
         "source": "official"
@@ -94,8 +94,8 @@
         "character": "凯亚",
         "month_day": "11-30",
         "next_at": "2027-11-30T00:00:00+08:00",
-        "days_until": 361,
-        "days_since": 4,
+        "days_until": 360,
+        "days_since": 5,
         "state": "recent",
         "url": "https://www.bilibili.com/opus/1276347459459612676",
         "source": "official"
@@ -104,8 +104,8 @@
         "character": "砂糖",
         "month_day": "11-26",
         "next_at": "2027-11-26T00:00:00+08:00",
-        "days_until": 357,
-        "days_since": 8,
+        "days_until": 356,
+        "days_since": 9,
         "state": "recent",
         "url": "https://www.bilibili.com/opus/1274863118730657797",
         "source": "official"
@@ -113,18 +113,18 @@
     ],
     "current_version": "7.3版本",
     "current_content": [
-      "#原神# #原神千星奇域# #千星创作赛# 「千星创作赛·汇星季」活动将于12月16日正式开启~",
-      "#原神# #原神千星奇域# #暖冬欢趣乐园游# 千星奇域「暖冬欢趣乐园游」活动即将开启~",
-      "#原神# #原神音乐# #原神7.3版本# 亲爱的旅行者，原神7.3版本PV音乐《她所眷爱的世界 The World …",
-      "千星奇域 - 7.3版本传说套装PV - 权冠角弈"
+      "#原神# #派蒙的工作笔记# #原神周边# #小米原神# #小米原神联动# 夜深了，早些歇息~",
+      "#原神# #原神千星奇域# #奇匠指引# 原神7.3版本即将上线✨",
+      "#原神# #原神提瓦特纪念站# #原神纪念册# 亲爱的旅行者，原神·提瓦特纪念站现已上线！",
+      "#原神# #原神千星奇域# #千星创作赛# 「千星创作赛·汇星季」活动将于12月16日正式开启~"
     ],
-    "current_version_days": 0,
+    "current_version_days": 1,
     "current_version_started_at": "2026-12-04T12:00:00+08:00",
     "next_version": "7.3版本「她所眷爱的世界」",
     "next_version_at": "2026-12-16T12:00:00+08:00",
     "next_version_kind": "version",
     "next_content": [],
-    "days_to_next_version": 12,
+    "days_to_next_version": 11,
     "preview_status": "已发布",
     "preview_title": "《原神》7.3版本「她所眷爱的世界」前瞻特别节目",
     "preview_start_at": "2026-12-04T21:00:03+08:00",
@@ -153,7 +153,7 @@
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1258536659570393096",
-            "fetched_at": "2026-12-04T22:48:15+08:00"
+            "fetched_at": "2026-12-05T17:34:19+08:00"
           }
         ],
         "version": null,
@@ -179,7 +179,7 @@
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1257794489195429889",
-            "fetched_at": "2026-12-04T22:48:15+08:00"
+            "fetched_at": "2026-12-05T17:34:19+08:00"
           }
         ],
         "version": null,
@@ -199,14 +199,14 @@
         "start_at": "2026-11-24T18:00:00+08:00",
         "end_at": "2026-12-15T14:59:00+08:00",
         "status": "进行中",
-        "days_remaining": 11,
+        "days_remaining": 10,
         "confidence": "high",
         "sources": [
           {
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1273842634488545282",
-            "fetched_at": "2026-12-04T22:48:15+08:00"
+            "fetched_at": "2026-12-05T17:34:19+08:00"
           }
         ],
         "version": "7.2",
@@ -225,20 +225,20 @@
         "start_at": "2026-11-24T18:00:00+08:00",
         "end_at": "2026-12-15T14:59:00+08:00",
         "status": "进行中",
-        "days_remaining": 11,
+        "days_remaining": 10,
         "confidence": "high",
         "sources": [
           {
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1273378778045743106",
-            "fetched_at": "2026-12-04T22:48:15+08:00"
+            "fetched_at": "2026-12-05T17:34:19+08:00"
           },
           {
             "id": "akasha",
             "tier": "L2",
             "url": "https://www.miyoushe.com/ys/article/79660850",
-            "fetched_at": "2026-12-04T22:48:15+08:00"
+            "fetched_at": "2026-12-05T17:34:19+08:00"
           }
         ],
         "version": "7.2",
@@ -253,49 +253,49 @@
     "seasonal_curios": [],
     "sources": [
       {
+        "title": "#原神# #派蒙的工作笔记# #原神周边# #小米原神# #小米原神联动# 夜深了，早些歇息~",
+        "url": "https://www.bilibili.com/opus/1278206001322917893",
+        "type": "official_community",
+        "claims": [],
+        "checked_at": "2026-12-05T17:34:19+08:00"
+      },
+      {
+        "title": "#原神# #原神千星奇域# #奇匠指引# 原神7.3版本即将上线✨",
+        "url": "https://www.bilibili.com/opus/1278204223208554501",
+        "type": "official_community",
+        "claims": [],
+        "checked_at": "2026-12-05T17:34:19+08:00"
+      },
+      {
+        "title": "#原神# #原神提瓦特纪念站# #原神纪念册# 亲爱的旅行者，原神·提瓦特纪念站现已上线！",
+        "url": "https://www.bilibili.com/opus/1278202885324144662",
+        "type": "official_community",
+        "claims": [],
+        "checked_at": "2026-12-05T17:34:19+08:00"
+      },
+      {
         "title": "#原神# #原神千星奇域# #千星创作赛# 「千星创作赛·汇星季」活动将于12月16日正式开启~",
         "url": "https://www.bilibili.com/opus/1277981095380385792",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-04T22:48:15+08:00"
+        "checked_at": "2026-12-05T17:34:19+08:00"
       },
       {
         "title": "#原神# #原神千星奇域# #暖冬欢趣乐园游# 千星奇域「暖冬欢趣乐园游」活动即将开启~",
         "url": "https://www.bilibili.com/opus/1277980648700641281",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-04T22:48:15+08:00"
+        "checked_at": "2026-12-05T17:34:19+08:00"
       },
       {
         "title": "#原神# #原神音乐# #原神7.3版本# 亲爱的旅行者，原神7.3版本PV音乐《她所眷爱的世界 The World …",
         "url": "https://www.bilibili.com/opus/1277973534045372423",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-04T22:48:15+08:00"
-      },
-      {
-        "title": "#原神# #原神7.3版本# #她所眷爱的世界# 《原神》7.3版本「她所眷爱的世界」前瞻特别节目回顾长图",
-        "url": "https://www.bilibili.com/opus/1277971472491479077",
-        "type": "official_community",
-        "claims": [],
-        "checked_at": "2026-12-04T22:48:15+08:00"
-      },
-      {
-        "title": "《原神》7.3版本「她所眷爱的世界」前瞻特别节目",
-        "url": "https://www.bilibili.com/video/BV1X4kpz3EHV",
-        "type": "official_community",
-        "claims": [],
-        "checked_at": "2026-12-04T22:48:15+08:00"
-      },
-      {
-        "title": "《原神》千星奇域 - 7.3版本传说套装PV - 权冠角弈",
-        "url": "https://www.bilibili.com/video/BV1Dwk6zHEJP",
-        "type": "official_community",
-        "claims": [],
-        "checked_at": "2026-12-04T22:48:15+08:00"
+        "checked_at": "2026-12-05T17:34:19+08:00"
       }
     ],
-    "facts_checked_at": "2026-12-04T22:48:15+08:00",
+    "facts_checked_at": "2026-12-05T17:34:19+08:00",
     "pact_banners": [],
     "next_node_at": "2026-12-15T14:59:00+08:00",
     "next_node_label": "本期卡池结束（活动祈愿）",
