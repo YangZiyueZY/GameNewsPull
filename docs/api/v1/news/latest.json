@@ -1,14 +1,196 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-05T17:34:19+08:00",
-  "generated_at_utc": "2026-12-05T09:34:19.000Z",
+  "generated_at": "2026-12-06T00:21:58+08:00",
+  "generated_at_utc": "2026-12-05T16:21:58.000Z",
   "count": 50,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "1278372706166767635",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "title": "《小憩，再出发》中场花絮 | 星海潮声",
+      "summary": "今天，你前往星海了嘛？ 🌌\n\n⚝──✧─居谷地，见繁星─✧──⚝\n➤bilibili搜索《星布谷地》>>立即下载，期待与你相聚在繁星盛开处~",
+      "url": "https://www.bilibili.com/video/BV1QjCwzHEXs",
+      "published_at": "2026-12-05T22:59:00+08:00",
+      "type": "video",
+      "images": [],
+      "cover": {
+        "url": "https://i1.hdslb.com/bfs/archive/41b64faa74378ea6d6146172041181c5d62f0d50.jpg",
+        "fallback": "https://i1.hdslb.com/bfs/archive/41b64faa74378ea6d6146172041181c5d62f0d50.jpg",
+        "local": "https://i1.hdslb.com/bfs/archive/41b64faa74378ea6d6146172041181c5d62f0d50.jpg"
+      }
+    },
+    {
+      "id": "1278342791699628039",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "title": "好好休息，爱你老己",
+      "summary": "星布谷地公测庆典《小憩，再出发》第二日返图送达！\n \n📣庆典活动还有最后一天，欢迎各位种星人前来「小憩」！ \n📍 上海世博文化公园 \n📅 2026年12月4日 - 12月6日 \n\n⚝──✧─居谷地，见繁星─✧──⚝\n➤前往https://www.biligame.com/detail/?id=116506&sourceType=adPut&sourceFrom=2000040011&spm_id_from=333.337.0.0&spm_id_from=333.1369.0.0 >>立即下载，期待与你相聚在繁星盛开处~\n#星布谷地# #星布谷地正式上线#",
+      "url": "https://www.bilibili.com/opus/1278342791699628039",
+      "published_at": "2026-12-05T21:02:55+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/97e8d359b9d7ee774b5f68403e192c0a3546622923377024.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/97e8d359b9d7ee774b5f68403e192c0a3546622923377024.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/97e8d359b9d7ee774b5f68403e192c0a3546622923377024.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/56189545bbe831b23d73ae73746f1bfa3546622923377024.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/56189545bbe831b23d73ae73746f1bfa3546622923377024.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/56189545bbe831b23d73ae73746f1bfa3546622923377024.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/73a3e58870c7d61ac2f40fe335b0143a3546622923377024.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/73a3e58870c7d61ac2f40fe335b0143a3546622923377024.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/73a3e58870c7d61ac2f40fe335b0143a3546622923377024.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/c2afe6adf071fc13fadfbe2e481059033546622923377024.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/c2afe6adf071fc13fadfbe2e481059033546622923377024.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/c2afe6adf071fc13fadfbe2e481059033546622923377024.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/fb7bec443959e5b0305672a745d1633c3546622923377024.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/fb7bec443959e5b0305672a745d1633c3546622923377024.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/fb7bec443959e5b0305672a745d1633c3546622923377024.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/dc3b53cbcdd9c0858b8ecdb096b614383546622923377024.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/dc3b53cbcdd9c0858b8ecdb096b614383546622923377024.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/dc3b53cbcdd9c0858b8ecdb096b614383546622923377024.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/c0747f78a1607e21d082130471037e163546622923377024.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/c0747f78a1607e21d082130471037e163546622923377024.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/c0747f78a1607e21d082130471037e163546622923377024.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/5df9d363618e717a10603eea2fba291b3546622923377024.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/5df9d363618e717a10603eea2fba291b3546622923377024.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/5df9d363618e717a10603eea2fba291b3546622923377024.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/282f24c779045d723337371cf69d8b283546622923377024.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/282f24c779045d723337371cf69d8b283546622923377024.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/282f24c779045d723337371cf69d8b283546622923377024.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/d3669456b004b7d219126ea495f8a2df3546622923377024.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/d3669456b004b7d219126ea495f8a2df3546622923377024.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/d3669456b004b7d219126ea495f8a2df3546622923377024.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/595d5c3ac5e9604396dfbea0b40a25e43546622923377024.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/595d5c3ac5e9604396dfbea0b40a25e43546622923377024.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/595d5c3ac5e9604396dfbea0b40a25e43546622923377024.jpg"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1278338176795017238",
+      "game_key": "silverpalace",
+      "game_name": "白银之城",
+      "title": "亲爱的侦探，《白银之城》将与雷蛇开展联动，更多最新联动信息请关注@白银之城 @Razer雷蛇 官方账号！",
+      "summary": "亲爱的侦探，《白银之城》将与雷蛇开展联动，更多最新联动信息请关注@白银之城 @Razer雷蛇 官方账号！\n\n----------------------------------\n《白银之城》将于2026年12月14日全球同步开启公测，预下载将于12月11日正式开启！\n▍「疑案开幕」预抽卡活动开启中\n参与网页活动邀请好友预约，即可领取专属游戏道具、更有机会抽5080显卡~\n点击参与>>>https://www.bilibili.com/blackboard/era/ro7bzXmkZ2XJ8Ela.html\n▍预约里程碑活动开启中\n解锁至对应阶段且官方社区与渠道关注数达标后，即可获得四星角色「考狄莱·坏学生」、【演绎弹】×20 等奖励。\n点击前往预约>>>https://www.biligame.com/detail/?id=114678",
+      "url": "https://www.bilibili.com/opus/1278338176795017238",
+      "published_at": "2026-12-05T20:45:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/91fc149d8fe6c214a1eb0d680815f4753546879304403742.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/91fc149d8fe6c214a1eb0d680815f4753546879304403742.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/91fc149d8fe6c214a1eb0d680815f4753546879304403742.jpg"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1278318873052971056",
+      "game_key": "silverpalace",
+      "game_name": "白银之城",
+      "title": "《白银之城》1.0版本PV | 焚尽灰姑娘",
+      "summary": "城市是一座熔炉，以欲望做薪柴。\n银在穹顶之上流淌，火在灰烬下黯藏。\n而长夜空空如也。\n\n谁将嬗变？谁将不灭？\n找到答案吧，侦探，在一切焚烧殆尽之前。\n\n----------------------------------\n《白银之城》全球公测正式定档2026年12月14日！\n▍「疑案开幕」预抽卡活动开启中\n参与网页活动邀请好友预约，即可领取专属游戏道具、更有机会抽5080显卡~\n点击参与>>>https://www.bilibili.com/blackboard/era/ro7bzXmkZ2XJ8Ela.",
+      "url": "https://www.bilibili.com/video/BV1V51qztEEx",
+      "published_at": "2026-12-05T19:30:06+08:00",
+      "type": "video",
+      "images": [],
+      "cover": {
+        "url": "https://i0.hdslb.com/bfs/archive/6edd8d3d4406cc42fab1a152cddee81015d003ea.jpg",
+        "fallback": "https://i0.hdslb.com/bfs/archive/6edd8d3d4406cc42fab1a152cddee81015d003ea.jpg",
+        "local": "https://i0.hdslb.com/bfs/archive/6edd8d3d4406cc42fab1a152cddee81015d003ea.jpg"
+      }
+    },
+    {
+      "id": "1278295656622981124",
+      "game_key": "genshin",
+      "game_name": "原神",
+      "title": "#原神# #安娜丝塔夏# 有人说，女皇的眼眸里映着至冬每一寸苦寒的大地…她必须做出最正确的决断，哪怕显得冷酷，甚至凌厉。",
+      "summary": "#原神# #安娜丝塔夏# \n\n有人说，女皇的眼眸里映着至冬每一寸苦寒的大地…她必须做出最正确的决断，哪怕显得冷酷，甚至凌厉。\n但那些仍愿亲近她的子民，总能透过这些决断，看见她未曾言明的温柔。\n或许，「爱」不在于给予者如何言说，而在于被爱着的生灵，是否真切地感受到了那份心意。",
+      "url": "https://www.bilibili.com/opus/1278295656622981124",
+      "published_at": "2026-12-05T18:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/a7bc5532020d6d23a04f16fc149bf158401742377.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/a7bc5532020d6d23a04f16fc149bf158401742377.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/a7bc5532020d6d23a04f16fc149bf158401742377.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/02d57ed844b5ccaaf033a8bc4f222067401742377.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/02d57ed844b5ccaaf033a8bc4f222067401742377.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/02d57ed844b5ccaaf033a8bc4f222067401742377.jpg"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1278295656618786933",
+      "game_key": "azurpromilia",
+      "game_name": "蓝色星原：旅谣",
+      "title": "✦ 奇波图鉴 | 阿玛尔蒂亚 ✦",
+      "summary": "✦ 奇波图鉴 | 阿玛尔蒂亚 ✦\n\n▘ 种族：异生类-兽形族\n▘ 属性：水·光\n\n它是帕米公认的“最仰慕的生物排行榜”前三名。\n\n柔软的绒毛，华美的尾鳍，再加上环绕周身的晶莹水光，只要它轻盈地掠过，总能让人产生一种久旱逢甘霖的滋润感。它就是「甘泉之恩惠」，阿玛尔蒂亚。\n\n「它怎么哭了？是在难过吗？」\n「别说傻话，那可是带来丰收的甘泉。」 \n\n———————————————————\n《蓝色星原：旅谣》11/26正式公测！\n顶级美术！海量福利！各种美少女角色、全新载具、灵子、星彩奇波等奖励等你拿！ \n✦《蓝色星原：旅谣》下载地址：https://www.biligame.com/detail/?id=111392&spm_id_from=333.1369.0.0\n#蓝色星原旅谣# #蓝色星原旅谣公测# #阿玛尔蒂亚#",
+      "url": "https://www.bilibili.com/opus/1278295656618786933",
+      "published_at": "2026-12-05T18:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/6f7984a6bcf4a75139892d773546434d3546569016085336.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/6f7984a6bcf4a75139892d773546434d3546569016085336.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/6f7984a6bcf4a75139892d773546434d3546569016085336.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/ba7176ce7bc1f408ea7585bbdc01b0673546569016085336.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/ba7176ce7bc1f408ea7585bbdc01b0673546569016085336.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/ba7176ce7bc1f408ea7585bbdc01b0673546569016085336.jpg"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1278295654462914578",
+      "game_key": "silverpalace",
+      "game_name": "白银之城",
+      "title": "《白银之城》公测前瞻特别节目 直播预告",
+      "summary": "《白银之城》公测前瞻特别节目将于19:00播出！\n#白银之城##白银之城突袭上线##白银之城预抽卡送5080##白银之城公测前瞻特别节目# \n亲爱的侦探，\n《白银之城》公测前瞻特别节目，将于2026年12月5日19:00播出。\n届时，特邀嘉宾 @Rita小雨酱 将与项目组成员一同走进白银城，为各位侦探揭晓公测版本情报。\n请前往官方直播间预约：https://live.bilibili.com/1722167546\n\n----------------------------------\n《白银之城》全球公测正式定档2026年12月14日！\n▍「疑案开幕」预抽卡活动开启中\n参与网页活动邀请好友预约，即可领取专属游戏道具、更有机会抽5080显卡~\n点击参与>>>https://www.bilibili.com/blackboard/era/ro7bzXmkZ2XJ8Ela.html\n▍预约里程碑活动开启中\n解锁至对应阶段且官方社区与渠道关注数达标后，即可获得四星角色「考狄莱·坏学生」、【演绎弹】×20 等奖励。\n点击前往预约>>>https://www.biligame.com/detail/?id=114678",
+      "url": "https://www.bilibili.com/opus/1278295654462914578",
+      "published_at": "2026-12-05T18:00:00+08:00",
+      "type": "forward",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/195ff51e0943703a820f83884d9bf9ed3546879304403742.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/195ff51e0943703a820f83884d9bf9ed3546879304403742.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/195ff51e0943703a820f83884d9bf9ed3546879304403742.jpg"
+        }
+      ],
+      "cover": null
+    },
     {
       "id": "1278280194747006996",
       "game_key": "petitplanet",
@@ -1075,144 +1257,6 @@
           "url": "https://i0.hdslb.com/bfs/new_dyn/2b77e974da5a2611481a2806a8b7a38d401742377.png",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/2b77e974da5a2611481a2806a8b7a38d401742377.png",
           "local": "https://i0.hdslb.com/bfs/new_dyn/2b77e974da5a2611481a2806a8b7a38d401742377.png"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1277449223762083844",
-      "game_key": "petitplanet",
-      "game_name": "星布谷地",
-      "title": "《星布谷地》公测 bilibili直播日历",
-      "summary": "《星布谷地》公测 bilibili直播日历 \n\n居谷地，见繁星。12月4日《星布谷地》正式上线！\n明早开始，锁定bilibili直播间，和主播们一起种星球~ \n\n⚝──✧─上线倒计时1天─✧──⚝\n➤预下载现已开启！前往https://www.biligame.com/detail/?id=116506&sourceType=adPut&sourceFrom=2000040011&spm_id_from=333.337.0.0&spm_id_from=333.1369.0.0 >>立即下载，期待与你相聚在繁星盛开处~\n➤预约即将截止！锁定「星空贴贴手灯」&「小星苗」套装等公测好礼。\n#星布谷地# #星布谷地1204上线#",
-      "url": "https://www.bilibili.com/opus/1277449223762083844",
-      "published_at": "2026-12-03T11:15:25+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/3a12d63f658a52c11efe6a0b363fc4553546622923377024.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/3a12d63f658a52c11efe6a0b363fc4553546622923377024.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/3a12d63f658a52c11efe6a0b363fc4553546622923377024.jpg"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1277445253114101763",
-      "game_key": "arknights",
-      "game_name": "明日方舟",
-      "title": "#123罗德岛！？##明日方舟# 明日方舟官方四格漫画《123罗德岛！？》",
-      "summary": "#123罗德岛！？##明日方舟#\n明日方舟官方四格漫画《123罗德岛！？》\n——「莫菲丝」篇",
-      "url": "https://www.bilibili.com/opus/1277445253114101763",
-      "published_at": "2026-12-03T11:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/4e496515c7b06d1c24eba9ef5b8dcaa3161775300.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/4e496515c7b06d1c24eba9ef5b8dcaa3161775300.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/4e496515c7b06d1c24eba9ef5b8dcaa3161775300.png"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/c6c09eb7bc30735634a1a3d9d7a12685161775300.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/c6c09eb7bc30735634a1a3d9d7a12685161775300.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/c6c09eb7bc30735634a1a3d9d7a12685161775300.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/85ffc57ab2e41090059ff6ed8720e071161775300.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/85ffc57ab2e41090059ff6ed8720e071161775300.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/85ffc57ab2e41090059ff6ed8720e071161775300.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/f09021ba7d3b3fc391ac59be31f4bf26161775300.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/f09021ba7d3b3fc391ac59be31f4bf26161775300.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/f09021ba7d3b3fc391ac59be31f4bf26161775300.jpg"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1277406598347620357",
-      "game_key": "petitplanet",
-      "game_name": "星布谷地",
-      "title": "等待着你，时间越近就越感到快乐꒪ˊ꒳ˋ꒪",
-      "summary": "随时打开《星布谷地》，自在享受生活~\n邀请友邻入住星球，共度四季时光；\n漫步星空街市，相遇未知奇遇！\n在这里，收获温暖日常~\n \n📞星海来电\n叮铃铃~ 公测当天起，看到\"021\"开头的号码别急着挂断，可能是“毛茸茸”在电话那头等你接听哦~\n莫白、格连、艾莎莎尼、云果、萨飞里、绵朵莉将随机拨通种星人的电话，送上一份小惊喜~\n \n感谢种星人的耐心等待，掉落一份暖心小礼：XBGD1204CC，公测后可前往游戏内兑换~\n \n⚝──✧─上线倒计时1天─✧──⚝\n➤预下载现已开启！前往官网>>立即下载，期待与你相聚在繁星盛开处~\n➤预约即将截止！最后的星空贴贴手灯&「小星苗」套装，前往官网>>点击“预约有礼”即可锁定。\n#星布谷地# #星布谷地1204上线#",
-      "url": "https://www.bilibili.com/opus/1277406598347620357",
-      "published_at": "2026-12-03T08:30:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/6f44c5a900b3787563ff074df01b6bbd3546622923377024.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/6f44c5a900b3787563ff074df01b6bbd3546622923377024.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/6f44c5a900b3787563ff074df01b6bbd3546622923377024.jpg"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1277221487462318082",
-      "game_key": "petitplanet",
-      "game_name": "星布谷地",
-      "title": "菇，热情等待中！",
-      "summary": "12月1日-12月7日 17:00 - 22:30，大家来上海徐家汇美罗城偶遇友邻吧！\n\n⚝──✧─上线倒计时2天─✧──⚝\n➤预下载现已开启！bilibili搜索《星布谷地》>>立即下载，期待与你相聚在繁星盛开处~\n➤预约即将截止！锁定「星空贴贴手灯」&「小星苗」套装等公测好礼。",
-      "url": "https://www.bilibili.com/video/BV1yKkizAEYW",
-      "published_at": "2026-12-02T20:31:41+08:00",
-      "type": "video",
-      "images": [],
-      "cover": {
-        "url": "https://i1.hdslb.com/bfs/archive/4eb834ef4954b85c194f8a47fac07eb8284d4600.jpg",
-        "fallback": "https://i1.hdslb.com/bfs/archive/4eb834ef4954b85c194f8a47fac07eb8284d4600.jpg",
-        "local": "https://i1.hdslb.com/bfs/archive/4eb834ef4954b85c194f8a47fac07eb8284d4600.jpg"
-      }
-    },
-    {
-      "id": "1277190132006387717",
-      "game_key": "azurpromilia",
-      "game_name": "蓝色星原：旅谣",
-      "title": "星旅指南 | Vol.08",
-      "summary": "星旅指南 | Vol.08\n\n“日渡尘影”\n\n循环高难副本「日渡尘影」等待着星临者的挑战：通关常驻关卡「塑流圜影」、「恒溯圜影」后，在高难度轮替关卡「汐变圜影」中赢取丰厚周期奖励。 \n\n———————————————————\n《蓝色星原：旅谣》11/26正式公测！\n顶级美术！海量福利！各种美少女角色、全新载具、灵子、星彩奇波等奖励等你拿！ \n✦《蓝色星原：旅谣》下载地址：https://www.biligame.com/detail/?id=111392&spm_id_from=333.1369.0.0\n#蓝色星原旅谣# #蓝色星原旅谣公测#",
-      "url": "https://www.bilibili.com/opus/1277190132006387717",
-      "published_at": "2026-12-02T18:30:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/fa9161f5aee3fc5966b157204a34f72b3546569016085336.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/fa9161f5aee3fc5966b157204a34f72b3546569016085336.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/fa9161f5aee3fc5966b157204a34f72b3546569016085336.png"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/2fe13f18b6642d2089fdbbcb68572a333546569016085336.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/2fe13f18b6642d2089fdbbcb68572a333546569016085336.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/2fe13f18b6642d2089fdbbcb68572a333546569016085336.png"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1277190132047282216",
-      "game_key": "azurlane",
-      "game_name": "碧蓝航线",
-      "title": "#碧蓝航线# ◆限时重返上架注意◆",
-      "summary": "#碧蓝航线#\n◆限时重返上架注意◆\n※以下角色换装将限时重返上架换装商城：\n上架时间：\n12月3日（周四）00:00~12月4日（周五）23:59\n12月7日（周一）00:00~12月9日（周三）23:59\n\n企业-「天际的潜水者」【Live2D】\n海伦娜-「耀眼的波纹」【Live2D】\n克莱蒙梭-「金日煦风」【Live2D】\n伴尔维-「俩人的柔软体操」【动态立绘】\n凯尔圣-「阳光下的跑者」【动态立绘】\n吉尚-「冰上的魔女」\n里昂-「双人特训？」\n絮弗伦-「心跳加速Accident」\n西弗吉尼亚-「海色摇滚」\n\n以上信息还请指挥官注意(`・ω・´)ゞ",
-      "url": "https://www.bilibili.com/opus/1277190132047282216",
-      "published_at": "2026-12-02T18:30:00+08:00",
-      "type": "dynamic",
-      "images": [],
-      "cover": null
-    },
-    {
-      "id": "1277182424706449444",
-      "game_key": "azurlane",
-      "game_name": "碧蓝航线",
-      "title": "「自选轻量复刻」即将开启！12月3日10:00港区改建",
-      "summary": "各位亲爱的指挥官：\n司令部将于12月3日10:00~15:00对以下港区进行为期5小时的改造建设（如有变动将会另行发布通知）。改建期间将暂时无法进入港区，还请各位指挥官提前做好下线准备，给各位带来的不便敬请谅解。 \n\n『涉及港区』 \n安卓全港区、iOS全港区、HarmonyOS NEXT全港区\n \n『改建内容』\n一、内容新增\n1.开启限时活动「自选轻量复刻」，活动时间12月3日维护后~12月10日维护\n活动期间，指挥官可于「自选轻量复刻」界面选择一个活动，并开启对应活动的轻量化复刻。每次活动期间，仅有1次开启轻量化复刻活动的机会，选择并开启对应活动后不可更改。\n...",
-      "url": "https://www.bilibili.com/opus/1277182424706449444",
-      "published_at": "2026-12-02T18:00:06+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/e23ad5c0096f62f730c9aaed3c6fc824233114659.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/e23ad5c0096f62f730c9aaed3c6fc824233114659.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/e23ad5c0096f62f730c9aaed3c6fc824233114659.jpg"
         }
       ],
       "cover": null

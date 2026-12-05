@@ -1,14 +1,37 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-05T17:34:19+08:00",
-  "generated_at_utc": "2026-12-05T09:34:19.000Z",
-  "count": 47,
+  "generated_at": "2026-12-06T00:21:58+08:00",
+  "generated_at_utc": "2026-12-05T16:21:58.000Z",
+  "count": 48,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "1278295656618786933",
+      "game_key": "azurpromilia",
+      "game_name": "蓝色星原：旅谣",
+      "title": "✦ 奇波图鉴 | 阿玛尔蒂亚 ✦",
+      "summary": "✦ 奇波图鉴 | 阿玛尔蒂亚 ✦\n\n▘ 种族：异生类-兽形族\n▘ 属性：水·光\n\n它是帕米公认的“最仰慕的生物排行榜”前三名。\n\n柔软的绒毛，华美的尾鳍，再加上环绕周身的晶莹水光，只要它轻盈地掠过，总能让人产生一种久旱逢甘霖的滋润感。它就是「甘泉之恩惠」，阿玛尔蒂亚。\n\n「它怎么哭了？是在难过吗？」\n「别说傻话，那可是带来丰收的甘泉。」 \n\n———————————————————\n《蓝色星原：旅谣》11/26正式公测！\n顶级美术！海量福利！各种美少女角色、全新载具、灵子、星彩奇波等奖励等你拿！ \n✦《蓝色星原：旅谣》下载地址：https://www.biligame.com/detail/?id=111392&spm_id_from=333.1369.0.0\n#蓝色星原旅谣# #蓝色星原旅谣公测# #阿玛尔蒂亚#",
+      "url": "https://www.bilibili.com/opus/1278295656618786933",
+      "published_at": "2026-12-05T18:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/6f7984a6bcf4a75139892d773546434d3546569016085336.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/6f7984a6bcf4a75139892d773546434d3546569016085336.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/6f7984a6bcf4a75139892d773546434d3546569016085336.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/ba7176ce7bc1f408ea7585bbdc01b0673546569016085336.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/ba7176ce7bc1f408ea7585bbdc01b0673546569016085336.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/ba7176ce7bc1f408ea7585bbdc01b0673546569016085336.jpg"
+        }
+      ],
+      "cover": null
+    },
     {
       "id": "1277190132006387717",
       "game_key": "azurpromilia",

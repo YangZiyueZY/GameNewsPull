@@ -8,7 +8,8 @@ import { fileURLToPath } from 'node:url';
 import { dirname, resolve } from 'node:path';
 
 import type { PoolCandidate, SourceContext } from '../apps/crawler/src/pools/types.ts';
-import { kuroSiteAdapter } from '../apps/crawler/src/sources/kuro/site.ts';
+import { kuroSiteAdapter, parseKuroArticleText } from '../apps/crawler/src/sources/kuro/site.ts';
+import { stripHtml } from '../apps/crawler/src/sources/http.ts';
 import { bluearchiveCargoAdapter } from '../apps/crawler/src/sources/bluearchive/cargo.ts';
 import { azurlaneJpAdapter, azurlaneEnAdapter, parseJpMaintenanceRow } from '../apps/crawler/src/sources/azurlane/news.ts';
 import { nteGuideAdapter } from '../apps/crawler/src/sources/nte/guide.ts';
@@ -93,6 +94,23 @@ test('kuro-site：离线读取缓存，解析版本说明与单池公告', async
       if (t) assert.match(t, /\+08:00$/, '时间必须带东八区偏移: ' + t);
     }
   }
+});
+
+test('kuro-site：<br data-*> 换行不能丢，池名与 5星角色要按行配对', () => {
+  // 鸣潮正文写成 <br data-eva3-scoped="">：旧正则 <br\s*\/?> 匹配不到带属性的 br，
+  // 整篇并成一行后「就近取 5 星」永远取到第一个名字 → 同一篇里的池子全被写成同一个角色，
+  // 进而在 resolver 里被「同期 + 角色有交集」合并掉（3.5 斟雨祝荷风 曾因此消失）。
+  assert.equal(stripHtml('<div>甲<br data-eva3-scoped="">乙</div>'), '甲\n乙', '带属性的 br 也必须断行');
+
+  const html = '<div>【版本内容介绍】<br data-eva3-scoped="">✦全新角色✦'
+    + '<br data-eva3-scoped="">5星共鸣者「玄翎」（湮灭 | 迅刀）'
+    + '<br data-eva3-scoped="">※可通过[牵翎祈万声]角色活动唤取获得。'
+    + '<br data-eva3-scoped="">5星共鸣者「穗穗」（冷凝 | 音感仪）'
+    + '<br data-eva3-scoped="">※可通过[斟雨祝荷风]角色活动唤取获得。'
+    + '<br data-eva3-scoped="">✦活动时间：2026年12月3日10:00 ~ 2026年12月21日11:59（服务器时间）</div>';
+  const pools = parseKuroArticleText(html, { articleId: 9999, title: '「测试」3.8版本内容说明' });
+  assert.deepEqual(find(pools, '牵翎祈万声').characters, ['玄翎']);
+  assert.deepEqual(find(pools, '斟雨祝荷风').characters, ['穗穗'], '第二个池必须拿到它自己的 5 星，而不是前一个');
 });
 
 test('kuro-site：离线且缓存缺失时返回 []（不编造、有日志）', async () => {

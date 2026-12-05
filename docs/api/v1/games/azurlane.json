@@ -1,8 +1,8 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-05T17:34:19+08:00",
-  "generated_at_utc": "2026-12-05T09:34:19.000Z",
+  "generated_at": "2026-12-06T00:21:58+08:00",
+  "generated_at_utc": "2026-12-05T16:21:58.000Z",
   "count": 1,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
@@ -39,7 +39,7 @@
         "status": "进行中",
         "start_at": "2026-12-01T00:00:00+08:00",
         "end_at": "2026-12-31T23:59:00+08:00",
-        "days_remaining": 27,
+        "days_remaining": 26,
         "note": "官方动态自动识别",
         "url": "https://www.bilibili.com/opus/1276347459444932609",
         "source": "official"
@@ -51,7 +51,7 @@
         "status": "进行中",
         "start_at": "2026-12-01T00:00:00+08:00",
         "end_at": "2027-01-31T23:59:00+08:00",
-        "days_remaining": 58,
+        "days_remaining": 57,
         "note": "官方动态自动识别",
         "url": "https://www.bilibili.com/opus/1276362921292595235",
         "source": "official"
@@ -71,7 +71,7 @@
     "next_version_at": null,
     "next_version_kind": null,
     "next_content": [],
-    "days_to_next_version": 5,
+    "days_to_next_version": 4,
     "preview_status": "已发布",
     "preview_title": "《碧蓝航线》「真理学院的转校生」活动前瞻",
     "preview_start_at": "2026-11-23T16:00:48+08:00",
@@ -93,7 +93,7 @@
         "start_at": "2026-11-24T23:00:00+08:00",
         "end_at": "2026-12-10T14:59:00+08:00",
         "status": "进行中",
-        "days_remaining": 5,
+        "days_remaining": 4,
         "confidence": "high",
         "sources": [
           {
@@ -119,45 +119,45 @@
         "url": "https://www.bilibili.com/opus/1277944171538153478",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-05T17:34:19+08:00"
+        "checked_at": "2026-12-06T00:21:58+08:00"
       },
       {
         "title": "#碧蓝航线# OST「真理学院的转校生」已上线！",
         "url": "https://www.bilibili.com/opus/1277878185806004230",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-05T17:34:19+08:00"
+        "checked_at": "2026-12-06T00:21:58+08:00"
       },
       {
         "title": "#碧蓝航线# ◆相关限时上架注意◆",
         "url": "https://www.bilibili.com/opus/1277862723896475651",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-05T17:34:19+08:00"
+        "checked_at": "2026-12-06T00:21:58+08:00"
       },
       {
         "title": "#碧蓝航线# ◆科研·七期◆",
         "url": "https://www.bilibili.com/opus/1277847262053007364",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-05T17:34:19+08:00"
+        "checked_at": "2026-12-06T00:21:58+08:00"
       },
       {
         "title": "#碧蓝航线# #舰船新增# 驱逐舰「可怖·META」参上！",
         "url": "https://www.bilibili.com/opus/1277831800151867394",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-05T17:34:19+08:00"
+        "checked_at": "2026-12-06T00:21:58+08:00"
       },
       {
         "title": "各位亲爱的指挥官：",
         "url": "https://www.bilibili.com/opus/1277575770688978944",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-05T17:34:19+08:00"
+        "checked_at": "2026-12-06T00:21:58+08:00"
       }
     ],
-    "facts_checked_at": "2026-12-05T17:34:19+08:00",
+    "facts_checked_at": "2026-12-06T00:21:58+08:00",
     "pact_banners": [],
     "next_node_at": "2026-12-10T14:59:00+08:00",
     "next_node_label": "本期卡池结束（Event Construction Pool）",

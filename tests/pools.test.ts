@@ -544,3 +544,49 @@ test('applyPoolsToFeed：已有版本日期时不覆盖 days_to_next_version', (
   assert.equal(game.days_to_next_version, 6, '版本日期优先，不被卡池日期覆盖');
   assert.equal(game.next_node_at, '2026-12-01T14:59:00+08:00', '仍记录卡池排期节点，供前端 tooltip 使用');
 });
+
+// ————————————————————————— 复刻期次：同名池角色回溯 —————————————————————————
+
+test('复刻期次只有池名+时间时，角色从同名池回溯（回归：鸣潮 3.8 第二期当期卡池整批消失）', () => {
+  // 官方 3.8「第二期」公告只给池名与时间，角色名留在该池首次上线的版本说明里。
+  // 旧逻辑：角色为空 → visiblePools 以「无 UP 角色」整批丢弃 → 页面停在上一期。
+  const { pools, warnings } = resolvePools([
+    // 3.5 同名池（已结束，带官方角色）
+    candidate({ game_key: 'wutheringwaves', pool_name: '但愿长圆如此夜', characters: ['心'], start_at: '2026-09-30T11:00:00+08:00', end_at: '2026-11-12T11:00:00+08:00', source: { id: 'kuro-site', tier: 'L0' } }),
+    // 本期复刻：同名同类型，没角色
+    candidate({ game_key: 'wutheringwaves', pool_name: '但愿长圆如此夜', characters: [], start_at: '2026-11-26T11:00:00+08:00', end_at: '2026-12-21T11:59:00+08:00', source: { id: 'bili-dynamics', tier: 'L0' } }),
+  ], { now: NOW, roster: BOOK });
+
+  assert.equal(pools.length, 2, '两期同名池必须各自成卡，不能合并');
+  const current = pools.find((p) => p.status === '进行中')!;
+  assert.deepEqual(current.characters, ['心'], '角色应沿用同名池');
+  assert.equal(current.confidence, 'low', '回溯来的角色只能给 low（页面标「待核实」）');
+  assert.match(String(current.note), /同名池复刻/);
+  assert.ok(warnings.some((w) => /缺 UP 角色，按同名池沿用/.test(w)), 'health 里要留痕');
+  assert.equal(visiblePools(pools, [], 'wutheringwaves').length, 2, '当期池必须能出现在页面上');
+});
+
+test('类型名池（原神「活动祈愿」/ 绝区零「代理人调频」）不参与同名回溯', () => {
+  const { pools } = resolvePools([
+    candidate({ game_key: 'genshin', pool_name: '活动祈愿', characters: ['兹白'], start_at: '2026-11-04T00:00:00+08:00', end_at: '2026-11-24T17:59:00+08:00', source: { id: 'akasha', tier: 'L2' } }),
+    candidate({ game_key: 'genshin', pool_name: '活动祈愿', characters: [], start_at: '2026-11-24T18:00:00+08:00', end_at: '2026-12-15T14:59:00+08:00', source: { id: 'akasha', tier: 'L2' } }),
+  ], { now: NOW, roster: BOOK });
+  assert.equal(pools.length, 2);
+  assert.deepEqual(pools[1].characters, [], '「活动祈愿」只是类型名，跨期角色不同，绝不能沿用');
+});
+
+
+test('同名跨年复刻：只有起点/只有终点的两条不能拼成 90 天以上的假窗口', () => {
+  // 鸣潮 3.2「符文烁醒之刻」与 3.8 第一期同名复刻：官网只给起点、B 站只给终点，
+  // 无脑互补会得到 2026-03-19 → 2026-12-03（259 天），整张卡被时长守卫丢掉。
+  const { pools } = resolvePools([
+    candidate({ game_key: 'wutheringwaves', pool_name: '符文烁醒之刻', characters: ['西格莉卡'], start_at: '2026-03-19T11:00:00+08:00', end_at: null, source: { id: 'kuro-site', tier: 'L0' } }),
+    candidate({ game_key: 'wutheringwaves', pool_name: '符文烁醒之刻', characters: [], start_at: null, end_at: '2026-12-03T09:59:00+08:00', source: { id: 'bili-dynamics', tier: 'L0' } }),
+  ], { now: NOW, roster: BOOK });
+  assert.equal(pools.length, 2, '两期同名池必须分开，不能被时长守卫吞掉');
+  const rerun = pools.find((p) => p.start_at === null)!;
+  assert.ok(rerun, '复刻期次应保留');
+  assert.equal(rerun.end_at, '2026-12-03T09:59:00+08:00');
+  assert.deepEqual(rerun.characters, ['西格莉卡'], '复刻期次同样按同名池回溯角色');
+});
+

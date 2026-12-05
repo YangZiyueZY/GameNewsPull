@@ -1,14 +1,37 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-05T17:34:19+08:00",
-  "generated_at_utc": "2026-12-05T09:34:19.000Z",
-  "count": 36,
+  "generated_at": "2026-12-06T00:21:58+08:00",
+  "generated_at_utc": "2026-12-05T16:21:58.000Z",
+  "count": 37,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "1278295656622981124",
+      "game_key": "genshin",
+      "game_name": "原神",
+      "title": "#原神# #安娜丝塔夏# 有人说，女皇的眼眸里映着至冬每一寸苦寒的大地…她必须做出最正确的决断，哪怕显得冷酷，甚至凌厉。",
+      "summary": "#原神# #安娜丝塔夏# \n\n有人说，女皇的眼眸里映着至冬每一寸苦寒的大地…她必须做出最正确的决断，哪怕显得冷酷，甚至凌厉。\n但那些仍愿亲近她的子民，总能透过这些决断，看见她未曾言明的温柔。\n或许，「爱」不在于给予者如何言说，而在于被爱着的生灵，是否真切地感受到了那份心意。",
+      "url": "https://www.bilibili.com/opus/1278295656622981124",
+      "published_at": "2026-12-05T18:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/a7bc5532020d6d23a04f16fc149bf158401742377.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/a7bc5532020d6d23a04f16fc149bf158401742377.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/a7bc5532020d6d23a04f16fc149bf158401742377.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/02d57ed844b5ccaaf033a8bc4f222067401742377.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/02d57ed844b5ccaaf033a8bc4f222067401742377.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/02d57ed844b5ccaaf033a8bc4f222067401742377.jpg"
+        }
+      ],
+      "cover": null
+    },
     {
       "id": "1278206001322917893",
       "game_key": "genshin",

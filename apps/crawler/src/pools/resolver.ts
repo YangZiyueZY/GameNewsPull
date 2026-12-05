@@ -291,7 +291,15 @@ function membersCompatible(x: Prepared, y: Prepared): boolean {
   if (sameName) {
     const startOk = x.startMs === null || y.startMs === null || hourBucket(x.startMs) === hourBucket(y.startMs);
     const endOk = x.endMs === null || y.endMs === null || hourBucket(x.endMs) === hourBucket(y.endMs);
-    if (startOk && endOk) return true;
+    // 同名但一方只有起点、另一方只有终点时，合并后的窗口必须仍是一期（≤90 天）：
+    // 复刻池的名字会跨年重复（鸣潮 3.2「符文烁醒之刻」 vs 3.8 第一期同名复刻），
+    // 直接互补会拼出 259 天，整张卡被时长守卫丢掉。
+    const mergedStart = x.startMs ?? y.startMs;
+    const mergedEnd = x.endMs ?? y.endMs;
+    if (startOk && endOk) {
+      if (mergedStart !== null && mergedEnd !== null && mergedEnd - mergedStart > MAX_DURATION_MS) return false;
+      return true;
+    }
     // 同名但两源给出不同时段：仅在**来自不同信源**且开池时间相差 ≤30 天时视为同一期（官方改期 / 旧公告滞后），
     // 由 buildPool 按「后发布的公告为准」取值。
     // 反面案例：绝区零「代理人调频」上下半同名同源（akasha），必须保持为两期，不能合并。
@@ -572,6 +580,53 @@ function startOf(pool: ResolvedPool): number {
   return Number.isFinite(ms) ? ms : Number.POSITIVE_INFINITY;
 }
 
+/**
+ * 这些池名是「唤取类型」而不是「期次名」：同一个名字会跨期重复（原神「活动祈愿」、
+ * 绝区零「代理人调频」、方舟「常驻标准寻访」…），拿它反推角色一定会张冠李戴。
+ */
+const GENERIC_POOL_NAME_RE = /(活动祈愿|武器祈愿|集录祈愿|限定寻访|常驻标准寻访|联合行动|代理人调频|活动跃迁|限定棋盘|角色活动唤取|武器活动唤取|限定招募|复刻招募|限时招募|弦定观测)/;
+/** 可以按同名池回溯角色的卡池类型（常驻轮换的池名重复但角色不同，必须排除） */
+const INHERITABLE_POOL_TYPES: PoolType[] = ['limited_character', 'rerun_character', 'fes'];
+
+/**
+ * 复刻期次的角色回溯（2026-12-06 修复「鸣潮 3.8 第二期当期卡池整批消失」）。
+ *
+ * 官方常只公布「第二期」的池名与时间，角色名只出现在该池首次上线的版本说明里：
+ * B 站正文「【3.8版本】[角色/武器活动唤取・第二期] [牵翎祈万声]、[斟雨祝荷风]、
+ * [雪色所映千般未来]角色活动唤取 … 活动时间：2026年12月3日10:00 ~ 2026年12月21日11:59」。
+ * 解析出来是「有池名、有时间、没角色」→ 被 visiblePools 的「无 UP 角色」守卫整批丢掉 →
+ * 页面停在上一期，current_up_characters 为空。
+ *
+ * 同一游戏内限定池名唯一，复刻沿用同名池的 UP 角色，因此允许从同名池继承角色，但：
+ *   · 只在角色池之间继承，且池名必须是「期次名」（GENERIC_POOL_NAME_RE 挡掉类型名）；
+ *   · 只补角色，时间/类型仍以本期为准（绝不改期）；
+ *   · 置信度压到 low、note 与 warning 都写明继承来源，页面显示「待核实」。
+ */
+function inheritSameNameCharacters(pools: ResolvedPool[], warnings: string[]): void {
+  const donors = new Map<string, ResolvedPool>();
+  for (const pool of pools) {
+    const key = poolNameKey(pool.pool_name);
+    if (!key || !pool.characters.length) continue;
+    if (!INHERITABLE_POOL_TYPES.includes(pool.pool_type) || GENERIC_POOL_NAME_RE.test(key)) continue;
+    const mapKey = pool.game_key + '|' + key;
+    // 同名池可能有多期历史，取「最近的一期」（旧池的池名/角色写法最容易被官方微调）
+    const prev = donors.get(mapKey);
+    if (!prev || startOf(prev) < startOf(pool)) donors.set(mapKey, pool);
+  }
+  for (const pool of pools) {
+    const key = poolNameKey(pool.pool_name);
+    if (!key || pool.characters.length) continue;
+    if (!INHERITABLE_POOL_TYPES.includes(pool.pool_type) || GENERIC_POOL_NAME_RE.test(key)) continue;
+    const donor = donors.get(pool.game_key + '|' + key);
+    if (!donor) continue;
+    pool.characters = [...donor.characters];
+    pool.confidence = 'low';
+    const note = '同名池复刻：角色沿用「' + donor.label + '」的 UP（' + donor.source + '）';
+    pool.note = pool.note ? pool.note + '；' + note : note;
+    warnings.push('[' + pool.game_key + '] 「' + pool.label + '」缺 UP 角色，按同名池沿用「' + donor.label + '」: ' + donor.characters.join('、'));
+  }
+}
+
 /** 主入口：候选池 → 合并校验后的卡池列表 */
 export function resolvePools(candidates: PoolCandidate[], opts: ResolveOptions = {}): ResolveResult {
   const now = typeof opts.now === 'number' && Number.isFinite(opts.now) ? opts.now : Date.now();
@@ -591,6 +646,9 @@ export function resolvePools(candidates: PoolCandidate[], opts: ResolveOptions =
     const pool = buildPool(group, now, warnings);
     if (pool) pools.push(pool);
   }
+
+  // 复刻期次只有池名 + 时间时，角色从同名池回溯（本批次内已解析到的历史期次）
+  inheritSameNameCharacters(pools, warnings);
 
   // 极端情况下不同分组可能撞到同一 id（池名与开池时间都相同）：保留置信度更高的
   const byId = new Map<string, ResolvedPool>();

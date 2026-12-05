@@ -1,8 +1,8 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-05T17:34:19+08:00",
-  "generated_at_utc": "2026-12-05T09:34:19.000Z",
+  "generated_at": "2026-12-06T00:21:58+08:00",
+  "generated_at_utc": "2026-12-05T16:21:58.000Z",
   "count": 1,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
@@ -33,13 +33,25 @@
     },
     "events": [
       {
+        "id": "official:1278342791699628039",
+        "title": "好好休息，爱你老己",
+        "category": "event",
+        "status": "进行中",
+        "start_at": "2026-12-04T00:00:00+08:00",
+        "end_at": "2026-12-06T23:59:00+08:00",
+        "days_remaining": 1,
+        "note": "官方动态自动识别",
+        "url": "https://www.bilibili.com/opus/1278342791699628039",
+        "source": "official"
+      },
+      {
         "id": "official:1277970957088063491",
         "title": "杏鲍菇，上桌啦！",
         "category": "event",
         "status": "进行中",
         "start_at": "2026-12-04T00:00:00+08:00",
         "end_at": "2026-12-06T23:59:00+08:00",
-        "days_remaining": 2,
+        "days_remaining": 1,
         "note": "官方动态自动识别",
         "url": "https://www.bilibili.com/opus/1277970957088063491",
         "source": "official"
@@ -51,31 +63,19 @@
         "status": "进行中",
         "start_at": "2026-12-04T00:00:00+08:00",
         "end_at": "2026-12-06T23:59:00+08:00",
-        "days_remaining": 2,
+        "days_remaining": 1,
         "note": "官方动态自动识别",
         "url": "https://www.bilibili.com/opus/1277599882630135841",
-        "source": "official"
-      },
-      {
-        "id": "official:1277221487462318082",
-        "title": "菇，热情等待中！",
-        "category": "event",
-        "status": "进行中",
-        "start_at": "2026-12-01T00:00:00+08:00",
-        "end_at": "2026-12-07T17:00:00+08:00",
-        "days_remaining": 2,
-        "note": "官方动态自动识别",
-        "url": "https://www.bilibili.com/video/BV1yKkizAEYW",
         "source": "official"
       }
     ],
     "birthdays": [],
     "current_version": "版本资讯更新中",
     "current_content": [
+      "中场花絮 | 星海潮声",
+      "好好休息，爱你老己",
       "星海旅行指南：出发，探索更大的星海",
-      "向我们走来的是---冬日暖宝宝！",
-      "​星海相遇，创想生活~",
-      "首日花絮 | 舞起来！"
+      "向我们走来的是---冬日暖宝宝！"
     ],
     "current_version_days": 0,
     "current_version_started_at": null,
@@ -108,14 +108,14 @@
         "start_at": "2026-12-04T06:00:00+08:00",
         "end_at": "2027-01-05T05:59:59+08:00",
         "status": "进行中",
-        "days_remaining": 31,
+        "days_remaining": 30,
         "confidence": "high",
         "sources": [
           {
             "id": "planet-gacha",
             "tier": "L0",
             "url": "https://prod-gacha-public-cn-outer.hygxbgd.com/api/v1/gacha/public/activities?region=cn&lang=sc",
-            "fetched_at": "2026-12-05T17:34:19+08:00"
+            "fetched_at": "2026-12-06T00:21:58+08:00"
           }
         ],
         "evidence": "2026-12-04 06:00:00 UTC+8 ~ 2027-01-05 05:59:59 当季奇物「云摇晴空」已开启，开启期间内，种星人可在服装奇兑时用 小星线 ，奇兑当季服饰「 云摇晴空 」。 ※一般情况下本季物品均适用基础概率，如触发保底以具体规则为准。 〓服装奇造规则〓 在当季奇物「云摇晴空」中： 单次奇造获得 100个小星线 基础概率为 2.0000% ，综合概率（含保底）为 1.8",
@@ -135,14 +135,14 @@
         "start_at": "2026-12-04T06:00:00+08:00",
         "end_at": "2027-01-05T05:59:59+08:00",
         "status": "进行中",
-        "days_remaining": 31,
+        "days_remaining": 30,
         "confidence": "high",
         "sources": [
           {
             "id": "planet-gacha",
             "tier": "L0",
             "url": "https://prod-gacha-public-cn-outer.hygxbgd.com/api/v1/gacha/public/activities?region=cn&lang=sc",
-            "fetched_at": "2026-12-05T17:34:19+08:00"
+            "fetched_at": "2026-12-06T00:21:58+08:00"
           }
         ],
         "evidence": "2026-12-04 06:00:00 UTC+8 ~ 2027-01-05 05:59:59 当季奇物「露芽星」已开启，开启期间内，种星人可在奇兑好礼时用 小积木 ，奇兑当季家具「 露芽星 」。 ※一般情况下本季物品均适用基础概率，如触发保底以具体规则为准。 〓家具奇造规则〓 在当季奇物「露芽星」中： 单次奇造获得 100个小积木 基础概率为 2.0000% ，综合概率（含保底）为 1.8664",
@@ -162,14 +162,14 @@
         "start_at": "2026-12-04T06:00:00+08:00",
         "end_at": "2027-01-05T05:59:59+08:00",
         "status": "进行中",
-        "days_remaining": 31,
+        "days_remaining": 30,
         "confidence": "high",
         "sources": [
           {
             "id": "planet-gacha",
             "tier": "L0",
             "url": "https://prod-gacha-public-cn-outer.hygxbgd.com/api/v1/gacha/public/activities?region=cn&lang=sc",
-            "fetched_at": "2026-12-05T17:34:19+08:00"
+            "fetched_at": "2026-12-06T00:21:58+08:00"
           }
         ],
         "evidence": "2026-12-04 06:00:00 UTC+8 ~ 2027-01-05 05:59:59 当季奇物「乌有雨」已开启，开启期间内，种星人可在服装奇兑时用 小星线 ，奇兑当季服饰「 乌有雨 」。 ※一般情况下本季物品均适用基础概率，如触发保底以具体规则为准。 〓服装奇造规则〓 在当季奇物「乌有雨」中： 单次奇造获得 100个小星线 基础概率为 2.0000% ，综合概率（含保底）为 1.8664",
@@ -189,14 +189,14 @@
         "start_at": "2026-12-04T06:00:00+08:00",
         "end_at": "2027-01-13T05:59:59+08:00",
         "status": "进行中",
-        "days_remaining": 39,
+        "days_remaining": 38,
         "confidence": "high",
         "sources": [
           {
             "id": "planet-gacha",
             "tier": "L0",
             "url": "https://prod-gacha-public-cn-outer.hygxbgd.com/api/v1/gacha/public/activities?region=cn&lang=sc",
-            "fetched_at": "2026-12-05T17:34:19+08:00"
+            "fetched_at": "2026-12-06T00:21:58+08:00"
           }
         ],
         "evidence": "2026-12-04 06:00:00 UTC+8 ~ 2027-01-13 05:59:59 当季奇物「寻梦星河」已起航！开启期间，种星人使用奇物海哨可「星海唤舟」，获得全新服饰套装「 寻梦星河 」及当季服饰单品。集齐「 寻梦星河 」全套服饰可获得套装奇巧。 ※一般情况下本季物品均适用基础概率，如触发保底以具体规则为准。 〓星海唤舟规则〓 【套装服饰】 在当季奇物「寻梦星河」中，「 寻梦星河 」",
@@ -216,14 +216,14 @@
         "start_at": "2026-12-04T06:00:00+08:00",
         "end_at": "2027-01-13T05:59:59+08:00",
         "status": "进行中",
-        "days_remaining": 39,
+        "days_remaining": 38,
         "confidence": "high",
         "sources": [
           {
             "id": "planet-gacha",
             "tier": "L0",
             "url": "https://prod-gacha-public-cn-outer.hygxbgd.com/api/v1/gacha/public/activities?region=cn&lang=sc",
-            "fetched_at": "2026-12-05T17:34:19+08:00"
+            "fetched_at": "2026-12-06T00:21:58+08:00"
           }
         ],
         "evidence": "2026-12-04 06:00:00 UTC+8 ~ 2027-01-13 05:59:59 当季奇物「寻梦星辰」已起航！开启期间，种星人使用奇物海哨可「星海唤舟」，获得全新服饰套装「 寻梦星辰 」及当季服饰单品。集齐「 寻梦星辰 」全套服饰可获得套装奇巧。 ※一般情况下本季物品均适用基础概率，如触发保底以具体规则为准。 〓星海唤舟规则〓 【套装服饰】 在当季奇物「寻梦星辰」中，「 寻梦星辰 」",
@@ -243,14 +243,14 @@
         "start_at": "2026-12-04T06:00:00+08:00",
         "end_at": "2027-02-24T05:29:59+08:00",
         "status": "进行中",
-        "days_remaining": 81,
+        "days_remaining": 80,
         "confidence": "high",
         "sources": [
           {
             "id": "planet-gacha",
             "tier": "L0",
             "url": "https://prod-gacha-public-cn-outer.hygxbgd.com/api/v1/gacha/public/activities?region=cn&lang=sc",
-            "fetched_at": "2026-12-05T17:34:19+08:00"
+            "fetched_at": "2026-12-06T00:21:58+08:00"
           }
         ],
         "evidence": "2026-12-04 06:00:00 UTC+8 ~ 2027-02-24 05:29:59 UTC+8 当季奇物「花野栖居」已起航！开启期间，种星人使用奇物海哨可「星海唤舟」，获得全新主题家具「 花野栖居 」。 ※一般情况下本季物品均适用基础概率，如触发保底以具体规则为准。 〓星海唤舟规则〓 在当季奇物「花野栖居」中， 奇迹品质的家具 的基础概率为 1.4000% ，综合概率（含保底）为 2.",
@@ -259,49 +259,49 @@
     ],
     "sources": [
       {
+        "title": "《小憩，再出发》中场花絮 | 星海潮声",
+        "url": "https://www.bilibili.com/video/BV1QjCwzHEXs",
+        "type": "official_community",
+        "claims": [],
+        "checked_at": "2026-12-06T00:21:58+08:00"
+      },
+      {
+        "title": "好好休息，爱你老己",
+        "url": "https://www.bilibili.com/opus/1278342791699628039",
+        "type": "official_community",
+        "claims": [],
+        "checked_at": "2026-12-06T00:21:58+08:00"
+      },
+      {
         "title": "星海旅行指南：出发，探索更大的星海",
         "url": "https://www.bilibili.com/opus/1278280194747006996",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-05T17:34:19+08:00"
+        "checked_at": "2026-12-06T00:21:58+08:00"
       },
       {
         "title": "每天来点小惊喜，把快乐带回家！",
         "url": "https://www.bilibili.com/opus/1278205462265724937",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-05T17:34:19+08:00"
+        "checked_at": "2026-12-06T00:21:58+08:00"
       },
       {
         "title": "向我们走来的是---冬日暖宝宝！",
         "url": "https://www.bilibili.com/video/BV1zdkszFEzY",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-05T17:34:19+08:00"
+        "checked_at": "2026-12-06T00:21:58+08:00"
       },
       {
         "title": "​星海相遇，创想生活~",
         "url": "https://www.bilibili.com/opus/1278171961544933378",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-05T17:34:19+08:00"
-      },
-      {
-        "title": "《小憩，再出发》首日花絮 | 舞起来！",
-        "url": "https://www.bilibili.com/video/BV1rok4zTEG5",
-        "type": "official_community",
-        "claims": [],
-        "checked_at": "2026-12-05T17:34:19+08:00"
-      },
-      {
-        "title": "杏鲍菇，上桌啦！",
-        "url": "https://www.bilibili.com/opus/1277970957088063491",
-        "type": "official_community",
-        "claims": [],
-        "checked_at": "2026-12-05T17:34:19+08:00"
+        "checked_at": "2026-12-06T00:21:58+08:00"
       }
     ],
-    "facts_checked_at": "2026-12-05T17:34:19+08:00",
+    "facts_checked_at": "2026-12-06T00:21:58+08:00",
     "pact_banners": [],
     "icon_url_fallback": "https://i2.hdslb.com/bfs/face/1038ad4682a9784daaade52b8172766b492aeca2.jpg",
     "icon_url_local": "https://i2.hdslb.com/bfs/face/1038ad4682a9784daaade52b8172766b492aeca2.jpg",

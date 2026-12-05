@@ -1,9 +1,9 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-05T17:34:19+08:00",
-  "generated_at_utc": "2026-12-05T09:34:19.000Z",
-  "count": 24,
+  "generated_at": "2026-12-06T00:21:58+08:00",
+  "generated_at_utc": "2026-12-05T16:21:58.000Z",
+  "count": 23,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
@@ -470,39 +470,6 @@
           "url": "https://i0.hdslb.com/bfs/new_dyn/3b08b654503b0d30722f87e079d1af8a3493265644980448.gif",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/3b08b654503b0d30722f87e079d1af8a3493265644980448.gif",
           "local": "https://i0.hdslb.com/bfs/new_dyn/3b08b654503b0d30722f87e079d1af8a3493265644980448.gif"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1267425953343078403",
-      "game_key": "bluearchive",
-      "game_name": "蔚蓝档案",
-      "title": "#蔚蓝档案# //////////档案启封//////////",
-      "summary": "#蔚蓝档案#\n//////////档案启封//////////\n■ 美咲（泳装）\n\n看上去沉着冷静的阿里乌斯战术小队成员。\n虽然正极力装作镇定，但还是无法掩饰自己的兴奋。只要提到这一点，她就会非常生气，不过……\n\n“这就是，夏天的大海吗……”",
-      "url": "https://www.bilibili.com/opus/1267425953343078403",
-      "published_at": "2026-11-06T11:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/3437b521703a954a80398e1188c2bfe03493265644980448.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/3437b521703a954a80398e1188c2bfe03493265644980448.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/3437b521703a954a80398e1188c2bfe03493265644980448.png"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/0b1d21d834af2bed2476926a5e809b183493265644980448.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/0b1d21d834af2bed2476926a5e809b183493265644980448.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/0b1d21d834af2bed2476926a5e809b183493265644980448.png"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/2404070128de7b4b73471693795f1c793493265644980448.gif",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/2404070128de7b4b73471693795f1c793493265644980448.gif",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/2404070128de7b4b73471693795f1c793493265644980448.gif"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/4e98d4966e8bf99eebd234f0b8b6a4453493265644980448.gif",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/4e98d4966e8bf99eebd234f0b8b6a4453493265644980448.gif",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/4e98d4966e8bf99eebd234f0b8b6a4453493265644980448.gif"
         }
       ],
       "cover": null

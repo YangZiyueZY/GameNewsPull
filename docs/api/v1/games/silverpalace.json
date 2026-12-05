@@ -1,8 +1,8 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-05T17:34:19+08:00",
-  "generated_at_utc": "2026-12-05T09:34:19.000Z",
+  "generated_at": "2026-12-06T00:21:58+08:00",
+  "generated_at_utc": "2026-12-05T16:21:58.000Z",
   "count": 1,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
@@ -29,7 +29,7 @@
     "release": {
       "label": "全球公测定档 2026 年 12 月 14 日",
       "date": "2026-12-14T00:00:00+08:00",
-      "days_until": 9
+      "days_until": 8
     },
     "events": [
       {
@@ -72,10 +72,10 @@
     "birthdays": [],
     "current_version": "尚未上线",
     "current_content": [
-      "隐藏的书页丨「血洗礼之谜」",
-      "隐藏的书页丨「爱与死之谜」",
-      "隐藏的书页丨「隐秘齿轮之谜」",
-      "隐藏的书页丨「异鳞漂泊之谜」"
+      "亲爱的侦探，《白银之城》将与雷蛇开展联动，更多最新联动信息请关注@白银之城 @Razer雷蛇 官方账号！",
+      "1.0版本PV | 焚尽灰姑娘",
+      "公测前瞻特别节目 直播预告",
+      "隐藏的书页丨「血洗礼之谜」"
     ],
     "current_version_days": 0,
     "current_version_started_at": null,
@@ -84,61 +84,69 @@
     "next_version_kind": null,
     "next_content": [],
     "days_to_next_version": null,
-    "preview_status": "尚未发布",
-    "preview_title": null,
-    "preview_start_at": null,
-    "preview_replay_url": null,
-    "preview_images": [],
+    "preview_status": "已发布",
+    "preview_title": "《白银之城》公测前瞻特别节目回顾",
+    "preview_start_at": "2026-12-05T20:30:06+08:00",
+    "preview_replay_url": "https://www.bilibili.com/video/BV1A1kpzFEUC",
+    "preview_images": [
+      "https://i2.hdslb.com/bfs/archive/36adbb956d1ddf0d2247691b0cf36a9098d7fe09.jpg"
+    ],
     "up_banners": [],
     "current_up_characters": [],
     "seasonal_curios": [],
     "sources": [
       {
+        "title": "亲爱的侦探，《白银之城》将与雷蛇开展联动，更多最新联动信息请关注@白银之城 @Razer雷蛇 官方账号！",
+        "url": "https://www.bilibili.com/opus/1278338176795017238",
+        "type": "official_community",
+        "claims": [],
+        "checked_at": "2026-12-06T00:21:58+08:00"
+      },
+      {
+        "title": "《白银之城》公测前瞻特别节目回顾",
+        "url": "https://www.bilibili.com/video/BV1A1kpzFEUC",
+        "type": "official_community",
+        "claims": [],
+        "checked_at": "2026-12-06T00:21:58+08:00"
+      },
+      {
+        "title": "《白银之城》公测前瞻特别节目 情报汇总",
+        "url": "https://www.bilibili.com/opus/1278330448005562423",
+        "type": "official_community",
+        "claims": [],
+        "checked_at": "2026-12-06T00:21:58+08:00"
+      },
+      {
+        "title": "《白银之城》1.0版本PV | 焚尽灰姑娘",
+        "url": "https://www.bilibili.com/video/BV1V51qztEEx",
+        "type": "official_community",
+        "claims": [],
+        "checked_at": "2026-12-06T00:21:58+08:00"
+      },
+      {
+        "title": "《白银之城》公测前瞻特别节目 直播预告",
+        "url": "https://www.bilibili.com/opus/1278295654462914578",
+        "type": "official_community",
+        "claims": [],
+        "checked_at": "2026-12-06T00:21:58+08:00"
+      },
+      {
         "title": "同谋情报 |「蓝舌·军师」",
         "url": "https://www.bilibili.com/opus/1278233832669052946",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-05T17:34:19+08:00"
-      },
-      {
-        "title": "角色扉页 |「灰姑娘」",
-        "url": "https://www.bilibili.com/opus/1278187442745114628",
-        "type": "official_community",
-        "claims": [],
-        "checked_at": "2026-12-05T17:34:19+08:00"
-      },
-      {
-        "title": "《白银之城》全球公测倒计时10天",
-        "url": "https://www.bilibili.com/opus/1277831798007529489",
-        "type": "official_community",
-        "claims": [],
-        "checked_at": "2026-12-05T17:34:19+08:00"
-      },
-      {
-        "title": "隐藏的书页丨「血洗礼之谜」",
-        "url": "https://www.bilibili.com/video/BV1EgkCzCE5F",
-        "type": "official_community",
-        "claims": [],
-        "checked_at": "2026-12-05T17:34:19+08:00"
-      },
-      {
-        "title": "同谋情报 |「红蔷薇·舞者」",
-        "url": "https://www.bilibili.com/opus/1277816340421279829",
-        "type": "official_community",
-        "claims": [],
-        "checked_at": "2026-12-05T17:34:19+08:00"
-      },
-      {
-        "title": "角色扉页 |「红蔷薇·舞者」",
-        "url": "https://www.bilibili.com/opus/1277450782865621011",
-        "type": "official_community",
-        "claims": [],
-        "checked_at": "2026-12-05T17:34:19+08:00"
+        "checked_at": "2026-12-06T00:21:58+08:00"
       }
     ],
-    "facts_checked_at": "2026-12-05T17:34:19+08:00",
+    "facts_checked_at": "2026-12-06T00:21:58+08:00",
     "pact_banners": [],
     "icon_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/d46b90c7d46dfe05.jpg",
-    "icon_url_local": "img/d46b90c7d46dfe05.jpg"
+    "icon_url_local": "img/d46b90c7d46dfe05.jpg",
+    "preview_images_fallback": [
+      "https://i2.hdslb.com/bfs/archive/36adbb956d1ddf0d2247691b0cf36a9098d7fe09.jpg"
+    ],
+    "preview_images_local": [
+      "https://i2.hdslb.com/bfs/archive/36adbb956d1ddf0d2247691b0cf36a9098d7fe09.jpg"
+    ]
   }
 }

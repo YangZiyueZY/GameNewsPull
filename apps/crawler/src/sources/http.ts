@@ -86,7 +86,9 @@ export function stripHtml(html: string): string {
   return html
     .replace(/<script[\s\S]*?<\/script>/gi, ' ')
     .replace(/<style[\s\S]*?<\/style>/gi, ' ')
-    .replace(/<br\s*\/?>/gi, '\n')
+    // 鸣潮等站点写成 <br data-eva3-scoped="">，旧正则 <br\s*\/?> 匹配不到带属性的 br，
+    // 整篇正文会被并成一行，行内启发式（池名↔5星角色就近配对）随之错配（3.8 第二期整批丢角色）。
+    .replace(/<br\b[^>]*>/gi, '\n')
     .replace(/<\/(p|div|li|h\d)>/gi, '\n')
     .replace(/<[^>]+>/g, ' ')
     .replace(/&nbsp;/g, ' ')

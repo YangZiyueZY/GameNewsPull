@@ -14,8 +14,12 @@ import type { PoolCandidate, PoolType, SourceAdapter, SourceContext } from '../.
 
 const MENU_URL = 'https://media-cdn-mingchao.kurogame.com/akiwebsite/website2.0/json/G152/zh/ArticleMenu.json';
 const ARTICLE_URL = 'https://media-cdn-mingchao.kurogame.com/akiwebsite/website2.0/json/G152/zh/article';
-/** 单次采集最多展开的公告数（列表里同类公告很多，只取最新几篇） */
-const MAX_ARTICLES = 5;
+/**
+ * 单次采集最多展开的公告数（列表里同类公告很多，只取最新几篇）。
+ * 取 8 篇而不是 5 篇：版本说明常常只写上半池，复刻期次（如 3.8「第二期」）只在 B 站正文里
+ * 留下池名 + 时间，角色名要回到该池首次上线的版本说明才对得上（3.8 第二期 → 3.5 / 3.3）。
+ */
+const MAX_ARTICLES = 8;
 const MAX_POOLS_PER_ARTICLE = 12;
 /** 东八区固定偏移（禁止依赖进程时区） */
 const CST_OFFSET_MS = 8 * 3_600_000;

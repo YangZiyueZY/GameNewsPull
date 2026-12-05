@@ -1,9 +1,9 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-05T17:34:19+08:00",
-  "generated_at_utc": "2026-12-05T09:34:19.000Z",
-  "count": 27,
+  "generated_at": "2026-12-06T00:21:58+08:00",
+  "generated_at_utc": "2026-12-05T16:21:58.000Z",
+  "count": 26,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
@@ -585,22 +585,6 @@
         }
       ],
       "cover": null
-    },
-    {
-      "id": "1267425955549282310",
-      "game_key": "yh",
-      "game_name": "异环",
-      "title": "《异环》特别剧情短片丨X+Y=10KB世界",
-      "summary": "超自然都市开放世界RPG《异环》全新版本「致电，空想迷数」现已开启！立刻下载>>>https://www.biligame.com/detail/?id=111795\n\n和「住在电脑里的你」一起玩，是超乎我想象的最有趣的事了！\n欢声笑语间携手闯关！一切尽在屏幕之内，想怎么乱来都可以，开心就好啦~\n秘密基地中自由自在的缤纷时光，统统刻入档案，留作我们彼此永远的宝物吧！\n——所以，游戏的全流程……直到结局的每一点一滴，都必须好好保存记录才行喔。",
-      "url": "https://www.bilibili.com/video/BV1PWxT6cE4E",
-      "published_at": "2026-11-06T11:00:01+08:00",
-      "type": "video",
-      "images": [],
-      "cover": {
-        "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/bc3562787933c4b5.jpg",
-        "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/bc3562787933c4b5.jpg",
-        "local": "img/bc3562787933c4b5.jpg"
-      }
     }
   ]
 }

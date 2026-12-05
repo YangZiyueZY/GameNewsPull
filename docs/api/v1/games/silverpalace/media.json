@@ -1,14 +1,60 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-05T17:34:19+08:00",
-  "generated_at_utc": "2026-12-05T09:34:19.000Z",
-  "count": 3,
+  "generated_at": "2026-12-06T00:21:58+08:00",
+  "generated_at_utc": "2026-12-05T16:21:58.000Z",
+  "count": 5,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "silverpalace:BV1A1kpzFEUC",
+      "game_name": "白银之城",
+      "game_key": "silverpalace",
+      "category": "preview_program",
+      "category_label": "版本前瞻",
+      "title": "《白银之城》公测前瞻特别节目回顾",
+      "description": "《白银之城》公测前瞻特别节目现已结束，感谢各位侦探的观看！\n本次节目的奖励兑换码有效期为公测开启后 — 12月21日23:59，侦探们请注意及时兑换。\n\n《白银之城》将于2026年12月14日全球同步开启公测，预下载将于12月11日正式开启！\n\n----------------------------------\n▍「疑案开幕」预抽卡活动开启中\n参与网页活动邀请好友预约，即可领取专属游戏道具、更有机会抽5080显卡~\n点击参与>>>https://www.bilibili.com/blackboard/e",
+      "version": null,
+      "bvid": "BV1A1kpzFEUC",
+      "published_at": "2026-12-05T20:30:06+08:00",
+      "duration": "01:10:10",
+      "url": "https://www.bilibili.com/video/BV1A1kpzFEUC",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV1A1kpzFEUC",
+      "poster_url": "https://i2.hdslb.com/bfs/archive/36adbb956d1ddf0d2247691b0cf36a9098d7fe09.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "3546879304403742",
+        "dynamic_url": "https://www.bilibili.com/video/BV1A1kpzFEUC"
+      },
+      "poster_url_fallback": "https://i2.hdslb.com/bfs/archive/36adbb956d1ddf0d2247691b0cf36a9098d7fe09.jpg",
+      "poster_url_local": "https://i2.hdslb.com/bfs/archive/36adbb956d1ddf0d2247691b0cf36a9098d7fe09.jpg"
+    },
+    {
+      "id": "silverpalace:BV1V51qztEEx",
+      "game_name": "白银之城",
+      "game_key": "silverpalace",
+      "category": "version_pv",
+      "category_label": "版本 PV",
+      "title": "《白银之城》1.0版本PV | 焚尽灰姑娘",
+      "description": "城市是一座熔炉，以欲望做薪柴。\n银在穹顶之上流淌，火在灰烬下黯藏。\n而长夜空空如也。\n\n谁将嬗变？谁将不灭？\n找到答案吧，侦探，在一切焚烧殆尽之前。\n\n----------------------------------\n《白银之城》全球公测正式定档2026年12月14日！\n▍「疑案开幕」预抽卡活动开启中\n参与网页活动邀请好友预约，即可领取专属游戏道具、更有机会抽5080显卡~\n点击参与>>>https://www.bilibili.com/blackboard/era/ro7bzXmkZ2XJ8Ela.",
+      "version": null,
+      "bvid": "BV1V51qztEEx",
+      "published_at": "2026-12-05T19:30:06+08:00",
+      "duration": "11:49",
+      "url": "https://www.bilibili.com/video/BV1V51qztEEx",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV1V51qztEEx",
+      "poster_url": "https://i0.hdslb.com/bfs/archive/6edd8d3d4406cc42fab1a152cddee81015d003ea.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "3546879304403742",
+        "dynamic_url": "https://www.bilibili.com/video/BV1V51qztEEx"
+      },
+      "poster_url_fallback": "https://i0.hdslb.com/bfs/archive/6edd8d3d4406cc42fab1a152cddee81015d003ea.jpg",
+      "poster_url_local": "https://i0.hdslb.com/bfs/archive/6edd8d3d4406cc42fab1a152cddee81015d003ea.jpg"
+    },
     {
       "id": "silverpalace:BV1uT17zhEJX",
       "game_name": "白银之城",
