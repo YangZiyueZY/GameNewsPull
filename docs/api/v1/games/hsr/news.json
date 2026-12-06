@@ -1,9 +1,9 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-06T00:21:58+08:00",
-  "generated_at_utc": "2026-12-05T16:21:58.000Z",
-  "count": 24,
+  "generated_at": "2026-12-06T17:14:05+08:00",
+  "generated_at_utc": "2026-12-06T09:14:05.000Z",
+  "count": 23,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
@@ -767,22 +767,6 @@
         }
       ],
       "cover": null
-    },
-    {
-      "id": "1267441529082871929",
-      "game_key": "hsr",
-      "game_name": "崩坏：星穹铁道",
-      "title": "《崩坏：星穹铁道》公益第三卷：「抵达彩色的彼方」",
-      "summary": "「齐乐绒绒大冒险」是《崩坏：星穹铁道》发起的一项公益行动。在行动的第三站，项目组以开拓者的名义向北京尚善公益基金会捐赠100万元，持续投入公益心理咨询、心理健康科普等预防性工作；并联合全国10余家民间抗郁组织，开展600场艺术、运动疗愈等心理关爱服务与活动，预计累计服务12000人次，为参与者提供温暖、专业、无压力的疏导与陪伴。\n ‌\n愿所有深陷心灵难关的人都能被看见，重新找回生活里的色彩和欢愉。\n「齐乐绒绒大冒险」的旅程仍在遥远蓝星中继续前行，温暖和善意也将持续传递。",
-      "url": "https://www.bilibili.com/video/BV1Ly4i6AE5b",
-      "published_at": "2026-11-06T12:00:27+08:00",
-      "type": "video",
-      "images": [],
-      "cover": {
-        "url": "https://i0.hdslb.com/bfs/archive/1c3af10b6a96352fa8fa3cdee87840b0f66b7ef7.jpg",
-        "fallback": "https://i0.hdslb.com/bfs/archive/1c3af10b6a96352fa8fa3cdee87840b0f66b7ef7.jpg",
-        "local": "https://i0.hdslb.com/bfs/archive/1c3af10b6a96352fa8fa3cdee87840b0f66b7ef7.jpg"
-      }
     }
   ]
 }

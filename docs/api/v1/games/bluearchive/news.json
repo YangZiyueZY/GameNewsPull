@@ -1,14 +1,32 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-06T00:21:58+08:00",
-  "generated_at_utc": "2026-12-05T16:21:58.000Z",
-  "count": 23,
+  "generated_at": "2026-12-06T17:14:05+08:00",
+  "generated_at_utc": "2026-12-06T09:14:05.000Z",
+  "count": 24,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "1278558508599476245",
+      "game_key": "bluearchive",
+      "game_name": "蔚蓝档案",
+      "title": "#蔚蓝档案# 【逝水年华的清唱剧篇】第2章（01~11话）即将更新！",
+      "summary": "#蔚蓝档案#\n【逝水年华的清唱剧篇】第2章（01~11话）即将更新！\n老师决定在阿里乌斯分校进行授课，就在一切看似平稳推进之时——不祥的号角声突然响起。\n试图阻挠她们迈出崭新一步的人究竟是……？\n\n■ 更新时间\n12月10日 14:00后\n\n■ 更新剧情\n第01话《无名的志愿服务》\n第02话《号角声》\n第03话《需要救护的地方》\n第04话《灾祸将临》\n第05话《阿里乌斯巴西利卡》\n第06话《迷途的孩子》\n第07话《波塔帕西斯 1》\n第08话《波塔帕西斯 2》\n第09话《Apocrypha》\n第10话《巢》\n第11话《门徒们》",
+      "url": "https://www.bilibili.com/opus/1278558508599476245",
+      "published_at": "2026-12-06T11:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/bf197a1ea2456c547a689b9d2c06b3413493265644980448.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/bf197a1ea2456c547a689b9d2c06b3413493265644980448.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/bf197a1ea2456c547a689b9d2c06b3413493265644980448.jpg"
+        }
+      ],
+      "cover": null
+    },
     {
       "id": "1277074167918755845",
       "game_key": "bluearchive",

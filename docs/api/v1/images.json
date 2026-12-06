@@ -1,9 +1,9 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-06T00:21:58+08:00",
-  "generated_at_utc": "2026-12-05T16:21:58.000Z",
-  "count": 1061,
+  "generated_at": "2026-12-06T17:14:05+08:00",
+  "generated_at_utc": "2026-12-06T09:14:05.000Z",
+  "count": 1078,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
@@ -1415,6 +1415,26 @@
       ]
     },
     {
+      "url": "https://i2.hdslb.com/bfs/archive/9a4a81c7301835a14da8faefb60d04115391d91f.jpg",
+      "fallback": "https://i2.hdslb.com/bfs/archive/9a4a81c7301835a14da8faefb60d04115391d91f.jpg",
+      "local": "https://i2.hdslb.com/bfs/archive/9a4a81c7301835a14da8faefb60d04115391d91f.jpg",
+      "kind": "media_poster",
+      "game_key": "silverpalace",
+      "game_name": "白银之城",
+      "usages": [
+        {
+          "type": "media",
+          "id": "silverpalace:BV1VdCwzREEU",
+          "title": "《白银之城》「代号：贪渎之屋」宣传PV | 贪渎之约"
+        },
+        {
+          "type": "news",
+          "id": "1278543109019402278",
+          "title": "《白银之城》「代号：贪渎之屋」宣传PV | 贪渎之约"
+        }
+      ]
+    },
+    {
       "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/050f6e201b98c6d3.jpg",
       "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/050f6e201b98c6d3.jpg",
       "local": "img/050f6e201b98c6d3.jpg",
@@ -1650,11 +1670,6 @@
         {
           "type": "media",
           "id": "zzz:BV1Zk4i6eEEQ",
-          "title": "《绝区零》赛维里安角色展示 | 督察是怎样练成的"
-        },
-        {
-          "type": "news",
-          "id": "1267441537659174948",
           "title": "《绝区零》赛维里安角色展示 | 督察是怎样练成的"
         }
       ]
@@ -1961,21 +1976,6 @@
           "type": "news",
           "id": "1276764930241986579",
           "title": "古老的帝国翻开新的篇章，人们拾起旧日的碎片，重绘生活的轮廓。"
-        }
-      ]
-    },
-    {
-      "url": "https://i0.hdslb.com/bfs/new_dyn/1ed09b81a43e3aff15f5e6a7b24f72e7161775300.gif",
-      "fallback": "https://i0.hdslb.com/bfs/new_dyn/1ed09b81a43e3aff15f5e6a7b24f72e7161775300.gif",
-      "local": "https://i0.hdslb.com/bfs/new_dyn/1ed09b81a43e3aff15f5e6a7b24f72e7161775300.gif",
-      "kind": "news_image",
-      "game_key": "arknights",
-      "game_name": "明日方舟",
-      "usages": [
-        {
-          "type": "news",
-          "id": "1267534186518937637",
-          "title": "【活动奖励家具】"
         }
       ]
     },
@@ -2325,21 +2325,6 @@
       ]
     },
     {
-      "url": "https://i0.hdslb.com/bfs/new_dyn/520e5eb520475c0c052ae251f749f1cc161775300.jpg",
-      "fallback": "https://i0.hdslb.com/bfs/new_dyn/520e5eb520475c0c052ae251f749f1cc161775300.jpg",
-      "local": "https://i0.hdslb.com/bfs/new_dyn/520e5eb520475c0c052ae251f749f1cc161775300.jpg",
-      "kind": "news_image",
-      "game_key": "arknights",
-      "game_name": "明日方舟",
-      "usages": [
-        {
-          "type": "news",
-          "id": "1267487800928763923",
-          "title": "「卫戍协议：规程」玩法介绍"
-        }
-      ]
-    },
-    {
       "url": "https://i0.hdslb.com/bfs/new_dyn/52d794000b8ff842467b6facbd37b2cc161775300.jpg",
       "fallback": "https://i0.hdslb.com/bfs/new_dyn/52d794000b8ff842467b6facbd37b2cc161775300.jpg",
       "local": "https://i0.hdslb.com/bfs/new_dyn/52d794000b8ff842467b6facbd37b2cc161775300.jpg",
@@ -2396,21 +2381,6 @@
           "type": "news",
           "id": "1277816338249678854",
           "title": "12 月 4 日 星星不愿入睡OST 正式上架各音乐平台"
-        }
-      ]
-    },
-    {
-      "url": "https://i0.hdslb.com/bfs/new_dyn/59045cd44c9f514d3c0e99746e3f801e161775300.jpg",
-      "fallback": "https://i0.hdslb.com/bfs/new_dyn/59045cd44c9f514d3c0e99746e3f801e161775300.jpg",
-      "local": "https://i0.hdslb.com/bfs/new_dyn/59045cd44c9f514d3c0e99746e3f801e161775300.jpg",
-      "kind": "news_image",
-      "game_key": "arknights",
-      "game_name": "明日方舟",
-      "usages": [
-        {
-          "type": "news",
-          "id": "1267503262764892198",
-          "title": "「卫戍协议：规程」常驻奖励系统前瞻"
         }
       ]
     },
@@ -2835,21 +2805,6 @@
       ]
     },
     {
-      "url": "https://i0.hdslb.com/bfs/new_dyn/8a3cba97315f0de2f06743f2c3fd67e0161775300.png",
-      "fallback": "https://i0.hdslb.com/bfs/new_dyn/8a3cba97315f0de2f06743f2c3fd67e0161775300.png",
-      "local": "https://i0.hdslb.com/bfs/new_dyn/8a3cba97315f0de2f06743f2c3fd67e0161775300.png",
-      "kind": "news_image",
-      "game_key": "arknights",
-      "game_name": "明日方舟",
-      "usages": [
-        {
-          "type": "news",
-          "id": "1267534186518937637",
-          "title": "【活动奖励家具】"
-        }
-      ]
-    },
-    {
       "url": "https://i0.hdslb.com/bfs/new_dyn/8b9fdc1578927b6601bdf3976553b0b3161775300.gif",
       "fallback": "https://i0.hdslb.com/bfs/new_dyn/8b9fdc1578927b6601bdf3976553b0b3161775300.gif",
       "local": "https://i0.hdslb.com/bfs/new_dyn/8b9fdc1578927b6601bdf3976553b0b3161775300.gif",
@@ -3086,21 +3041,6 @@
           "type": "news",
           "id": "1276038221815349266",
           "title": "【新增服饰】"
-        }
-      ]
-    },
-    {
-      "url": "https://i0.hdslb.com/bfs/new_dyn/b243b25d812530bf8814c1efa002df72161775300.jpg",
-      "fallback": "https://i0.hdslb.com/bfs/new_dyn/b243b25d812530bf8814c1efa002df72161775300.jpg",
-      "local": "https://i0.hdslb.com/bfs/new_dyn/b243b25d812530bf8814c1efa002df72161775300.jpg",
-      "kind": "news_image",
-      "game_key": "arknights",
-      "game_name": "明日方舟",
-      "usages": [
-        {
-          "type": "news",
-          "id": "1267503262764892198",
-          "title": "「卫戍协议：规程」常驻奖励系统前瞻"
         }
       ]
     },
@@ -3495,21 +3435,6 @@
       ]
     },
     {
-      "url": "https://i0.hdslb.com/bfs/new_dyn/e3c861b70997d12786e326d04eda6bdf161775300.gif",
-      "fallback": "https://i0.hdslb.com/bfs/new_dyn/e3c861b70997d12786e326d04eda6bdf161775300.gif",
-      "local": "https://i0.hdslb.com/bfs/new_dyn/e3c861b70997d12786e326d04eda6bdf161775300.gif",
-      "kind": "news_image",
-      "game_key": "arknights",
-      "game_name": "明日方舟",
-      "usages": [
-        {
-          "type": "news",
-          "id": "1267518724641914903",
-          "title": "【新增卫戍协议终端主题】"
-        }
-      ]
-    },
-    {
       "url": "https://i0.hdslb.com/bfs/new_dyn/ea650e951dd307326a73c9dbd7ba47b8161775300.gif",
       "fallback": "https://i0.hdslb.com/bfs/new_dyn/ea650e951dd307326a73c9dbd7ba47b8161775300.gif",
       "local": "https://i0.hdslb.com/bfs/new_dyn/ea650e951dd307326a73c9dbd7ba47b8161775300.gif",
@@ -3660,21 +3585,6 @@
       ]
     },
     {
-      "url": "https://i0.hdslb.com/bfs/new_dyn/f447fcf4078704966fb3af9ac1674357161775300.jpg",
-      "fallback": "https://i0.hdslb.com/bfs/new_dyn/f447fcf4078704966fb3af9ac1674357161775300.jpg",
-      "local": "https://i0.hdslb.com/bfs/new_dyn/f447fcf4078704966fb3af9ac1674357161775300.jpg",
-      "kind": "news_image",
-      "game_key": "arknights",
-      "game_name": "明日方舟",
-      "usages": [
-        {
-          "type": "news",
-          "id": "1267518724641914903",
-          "title": "【新增卫戍协议终端主题】"
-        }
-      ]
-    },
-    {
       "url": "https://i0.hdslb.com/bfs/new_dyn/f51ecd671f8babeab36b2151be1d147f161775300.png",
       "fallback": "https://i0.hdslb.com/bfs/new_dyn/f51ecd671f8babeab36b2151be1d147f161775300.png",
       "local": "https://i0.hdslb.com/bfs/new_dyn/f51ecd671f8babeab36b2151be1d147f161775300.png",
@@ -3731,21 +3641,6 @@
           "type": "news",
           "id": "1275976374256926743",
           "title": "【新增干员】"
-        }
-      ]
-    },
-    {
-      "url": "https://i0.hdslb.com/bfs/new_dyn/fdeec75e7e46f681c9d81c2e05ca6cb6161775300.jpg",
-      "fallback": "https://i0.hdslb.com/bfs/new_dyn/fdeec75e7e46f681c9d81c2e05ca6cb6161775300.jpg",
-      "local": "https://i0.hdslb.com/bfs/new_dyn/fdeec75e7e46f681c9d81c2e05ca6cb6161775300.jpg",
-      "kind": "news_image",
-      "game_key": "arknights",
-      "game_name": "明日方舟",
-      "usages": [
-        {
-          "type": "news",
-          "id": "1267487800928763923",
-          "title": "「卫戍协议：规程」玩法介绍"
         }
       ]
     },
@@ -6335,6 +6230,21 @@
       ]
     },
     {
+      "url": "https://i0.hdslb.com/bfs/new_dyn/bf197a1ea2456c547a689b9d2c06b3413493265644980448.jpg",
+      "fallback": "https://i0.hdslb.com/bfs/new_dyn/bf197a1ea2456c547a689b9d2c06b3413493265644980448.jpg",
+      "local": "https://i0.hdslb.com/bfs/new_dyn/bf197a1ea2456c547a689b9d2c06b3413493265644980448.jpg",
+      "kind": "news_image",
+      "game_key": "bluearchive",
+      "game_name": "蔚蓝档案",
+      "usages": [
+        {
+          "type": "news",
+          "id": "1278558508599476245",
+          "title": "#蔚蓝档案# 【逝水年华的清唱剧篇】第2章（01~11话）即将更新！"
+        }
+      ]
+    },
+    {
       "url": "https://i0.hdslb.com/bfs/new_dyn/c416809ce6d89d3d5354095f9d8e18103493265644980448.png",
       "fallback": "https://i0.hdslb.com/bfs/new_dyn/c416809ce6d89d3d5354095f9d8e18103493265644980448.png",
       "local": "https://i0.hdslb.com/bfs/new_dyn/c416809ce6d89d3d5354095f9d8e18103493265644980448.png",
@@ -7465,6 +7375,21 @@
       ]
     },
     {
+      "url": "https://i0.hdslb.com/bfs/new_dyn/28a75d09f811c3bc25ce0e71658a3d2d401742377.gif",
+      "fallback": "https://i0.hdslb.com/bfs/new_dyn/28a75d09f811c3bc25ce0e71658a3d2d401742377.gif",
+      "local": "https://i0.hdslb.com/bfs/new_dyn/28a75d09f811c3bc25ce0e71658a3d2d401742377.gif",
+      "kind": "news_image",
+      "game_key": "genshin",
+      "game_name": "原神",
+      "usages": [
+        {
+          "type": "news",
+          "id": "1278573970497470470",
+          "title": "#原神# #安娜丝塔夏# 「我的君主，我那冷峻的女皇啊…」"
+        }
+      ]
+    },
+    {
       "url": "https://i0.hdslb.com/bfs/new_dyn/2b2a4811327c30e04538a0243af38e48401742377.jpg",
       "fallback": "https://i0.hdslb.com/bfs/new_dyn/2b2a4811327c30e04538a0243af38e48401742377.jpg",
       "local": "https://i0.hdslb.com/bfs/new_dyn/2b2a4811327c30e04538a0243af38e48401742377.jpg",
@@ -7495,6 +7420,21 @@
       ]
     },
     {
+      "url": "https://i0.hdslb.com/bfs/new_dyn/2c16c94554e724c26785a9dbba929f8e401742377.gif",
+      "fallback": "https://i0.hdslb.com/bfs/new_dyn/2c16c94554e724c26785a9dbba929f8e401742377.gif",
+      "local": "https://i0.hdslb.com/bfs/new_dyn/2c16c94554e724c26785a9dbba929f8e401742377.gif",
+      "kind": "news_image",
+      "game_key": "genshin",
+      "game_name": "原神",
+      "usages": [
+        {
+          "type": "news",
+          "id": "1278573970497470470",
+          "title": "#原神# #安娜丝塔夏# 「我的君主，我那冷峻的女皇啊…」"
+        }
+      ]
+    },
+    {
       "url": "https://i0.hdslb.com/bfs/new_dyn/3497e61a20337bea4475b9adb69838be401742377.png",
       "fallback": "https://i0.hdslb.com/bfs/new_dyn/3497e61a20337bea4475b9adb69838be401742377.png",
       "local": "https://i0.hdslb.com/bfs/new_dyn/3497e61a20337bea4475b9adb69838be401742377.png",
@@ -7521,6 +7461,21 @@
           "type": "news",
           "id": "1272329947017379840",
           "title": "#原神# #原神7.2版本# #坏灭肇始之时# 旅行者好呀~一起来看看近期都有哪些活动吧！"
+        }
+      ]
+    },
+    {
+      "url": "https://i0.hdslb.com/bfs/new_dyn/37830ca4271ab3e9133b3b5f466b1c2c401742377.jpg",
+      "fallback": "https://i0.hdslb.com/bfs/new_dyn/37830ca4271ab3e9133b3b5f466b1c2c401742377.jpg",
+      "local": "https://i0.hdslb.com/bfs/new_dyn/37830ca4271ab3e9133b3b5f466b1c2c401742377.jpg",
+      "kind": "news_image",
+      "game_key": "genshin",
+      "game_name": "原神",
+      "usages": [
+        {
+          "type": "news",
+          "id": "1278573970497470470",
+          "title": "#原神# #安娜丝塔夏# 「我的君主，我那冷峻的女皇啊…」"
         }
       ]
     },
@@ -7585,6 +7540,36 @@
       ]
     },
     {
+      "url": "https://i0.hdslb.com/bfs/new_dyn/47cc57a2616211ba61973f85265cdf1e401742377.gif",
+      "fallback": "https://i0.hdslb.com/bfs/new_dyn/47cc57a2616211ba61973f85265cdf1e401742377.gif",
+      "local": "https://i0.hdslb.com/bfs/new_dyn/47cc57a2616211ba61973f85265cdf1e401742377.gif",
+      "kind": "news_image",
+      "game_key": "genshin",
+      "game_name": "原神",
+      "usages": [
+        {
+          "type": "news",
+          "id": "1278573970497470470",
+          "title": "#原神# #安娜丝塔夏# 「我的君主，我那冷峻的女皇啊…」"
+        }
+      ]
+    },
+    {
+      "url": "https://i0.hdslb.com/bfs/new_dyn/49200b8ca741a94165a789c47907f67f401742377.gif",
+      "fallback": "https://i0.hdslb.com/bfs/new_dyn/49200b8ca741a94165a789c47907f67f401742377.gif",
+      "local": "https://i0.hdslb.com/bfs/new_dyn/49200b8ca741a94165a789c47907f67f401742377.gif",
+      "kind": "news_image",
+      "game_key": "genshin",
+      "game_name": "原神",
+      "usages": [
+        {
+          "type": "news",
+          "id": "1278573970497470470",
+          "title": "#原神# #安娜丝塔夏# 「我的君主，我那冷峻的女皇啊…」"
+        }
+      ]
+    },
+    {
       "url": "https://i0.hdslb.com/bfs/new_dyn/4afcf04e453773bc4391710cfc230335401742377.jpg",
       "fallback": "https://i0.hdslb.com/bfs/new_dyn/4afcf04e453773bc4391710cfc230335401742377.jpg",
       "local": "https://i0.hdslb.com/bfs/new_dyn/4afcf04e453773bc4391710cfc230335401742377.jpg",
@@ -7631,6 +7616,21 @@
           "type": "news",
           "id": "1273378778045743106",
           "title": "#原神# #莉奈娅# 生活应在每一个当下，而非等待未来的某一天。命运无法改变，可同样不变的，是家人间注定相连的牵绊。"
+        }
+      ]
+    },
+    {
+      "url": "https://i0.hdslb.com/bfs/new_dyn/6b944c89346ff4d1bf5deeb218cdc31f401742377.gif",
+      "fallback": "https://i0.hdslb.com/bfs/new_dyn/6b944c89346ff4d1bf5deeb218cdc31f401742377.gif",
+      "local": "https://i0.hdslb.com/bfs/new_dyn/6b944c89346ff4d1bf5deeb218cdc31f401742377.gif",
+      "kind": "news_image",
+      "game_key": "genshin",
+      "game_name": "原神",
+      "usages": [
+        {
+          "type": "news",
+          "id": "1278573970497470470",
+          "title": "#原神# #安娜丝塔夏# 「我的君主，我那冷峻的女皇啊…」"
         }
       ]
     },
@@ -7770,6 +7770,21 @@
       ]
     },
     {
+      "url": "https://i0.hdslb.com/bfs/new_dyn/92a170ad9aa2e7c7f97c5f57620a8f6c401742377.jpg",
+      "fallback": "https://i0.hdslb.com/bfs/new_dyn/92a170ad9aa2e7c7f97c5f57620a8f6c401742377.jpg",
+      "local": "https://i0.hdslb.com/bfs/new_dyn/92a170ad9aa2e7c7f97c5f57620a8f6c401742377.jpg",
+      "kind": "news_image",
+      "game_key": "genshin",
+      "game_name": "原神",
+      "usages": [
+        {
+          "type": "news",
+          "id": "1278573970497470470",
+          "title": "#原神# #安娜丝塔夏# 「我的君主，我那冷峻的女皇啊…」"
+        }
+      ]
+    },
+    {
       "url": "https://i0.hdslb.com/bfs/new_dyn/98d3695593e4c73c6caa84b419ba6898401742377.jpg",
       "fallback": "https://i0.hdslb.com/bfs/new_dyn/98d3695593e4c73c6caa84b419ba6898401742377.jpg",
       "local": "https://i0.hdslb.com/bfs/new_dyn/98d3695593e4c73c6caa84b419ba6898401742377.jpg",
@@ -7871,6 +7886,21 @@
           "type": "news",
           "id": "1276347459459612676",
           "title": "#原神# #凯亚# #生日快乐# 这一桌菜肴未免太过丰盛了，该不会是你知道我要来，提前准备的吧？"
+        }
+      ]
+    },
+    {
+      "url": "https://i0.hdslb.com/bfs/new_dyn/c2344eb70ef8359e8e998c499191330c401742377.gif",
+      "fallback": "https://i0.hdslb.com/bfs/new_dyn/c2344eb70ef8359e8e998c499191330c401742377.gif",
+      "local": "https://i0.hdslb.com/bfs/new_dyn/c2344eb70ef8359e8e998c499191330c401742377.gif",
+      "kind": "news_image",
+      "game_key": "genshin",
+      "game_name": "原神",
+      "usages": [
+        {
+          "type": "news",
+          "id": "1278573970497470470",
+          "title": "#原神# #安娜丝塔夏# 「我的君主，我那冷峻的女皇啊…」"
         }
       ]
     },
@@ -7980,6 +8010,21 @@
       ]
     },
     {
+      "url": "https://i0.hdslb.com/bfs/new_dyn/e4744b513a6721eb72f9b7503f0b1d4e401742377.gif",
+      "fallback": "https://i0.hdslb.com/bfs/new_dyn/e4744b513a6721eb72f9b7503f0b1d4e401742377.gif",
+      "local": "https://i0.hdslb.com/bfs/new_dyn/e4744b513a6721eb72f9b7503f0b1d4e401742377.gif",
+      "kind": "news_image",
+      "game_key": "genshin",
+      "game_name": "原神",
+      "usages": [
+        {
+          "type": "news",
+          "id": "1278573970497470470",
+          "title": "#原神# #安娜丝塔夏# 「我的君主，我那冷峻的女皇啊…」"
+        }
+      ]
+    },
+    {
       "url": "https://i0.hdslb.com/bfs/new_dyn/ea0a249ac06c0c6a44506e5e3248cbaf3546889200863460.png",
       "fallback": "https://i0.hdslb.com/bfs/new_dyn/ea0a249ac06c0c6a44506e5e3248cbaf3546889200863460.png",
       "local": "https://i0.hdslb.com/bfs/new_dyn/ea0a249ac06c0c6a44506e5e3248cbaf3546889200863460.png",
@@ -8051,6 +8096,21 @@
           "type": "news",
           "id": "1272329947017379840",
           "title": "#原神# #原神7.2版本# #坏灭肇始之时# 旅行者好呀~一起来看看近期都有哪些活动吧！"
+        }
+      ]
+    },
+    {
+      "url": "https://i0.hdslb.com/bfs/new_dyn/fafbbfaeb0b6319a8e60b1ec55111ae9401742377.jpg",
+      "fallback": "https://i0.hdslb.com/bfs/new_dyn/fafbbfaeb0b6319a8e60b1ec55111ae9401742377.jpg",
+      "local": "https://i0.hdslb.com/bfs/new_dyn/fafbbfaeb0b6319a8e60b1ec55111ae9401742377.jpg",
+      "kind": "news_image",
+      "game_key": "genshin",
+      "game_name": "原神",
+      "usages": [
+        {
+          "type": "news",
+          "id": "1278573970497470470",
+          "title": "#原神# #安娜丝塔夏# 「我的君主，我那冷峻的女皇啊…」"
         }
       ]
     },
@@ -10145,6 +10205,21 @@
       ]
     },
     {
+      "url": "https://i0.hdslb.com/bfs/new_dyn/4b623f5a3da5b0cbcdb102eeaa67486e3546622923377024.jpg",
+      "fallback": "https://i0.hdslb.com/bfs/new_dyn/4b623f5a3da5b0cbcdb102eeaa67486e3546622923377024.jpg",
+      "local": "https://i0.hdslb.com/bfs/new_dyn/4b623f5a3da5b0cbcdb102eeaa67486e3546622923377024.jpg",
+      "kind": "news_image",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "usages": [
+        {
+          "type": "news",
+          "id": "1278651279929769988",
+          "title": "种星人社交指南：在星海遇见新朋友"
+        }
+      ]
+    },
+    {
       "url": "https://i0.hdslb.com/bfs/new_dyn/53b44cc8e4d23fe1e5b7917fb0dc825c3546622923377024.jpg",
       "fallback": "https://i0.hdslb.com/bfs/new_dyn/53b44cc8e4d23fe1e5b7917fb0dc825c3546622923377024.jpg",
       "local": "https://i0.hdslb.com/bfs/new_dyn/53b44cc8e4d23fe1e5b7917fb0dc825c3546622923377024.jpg",
@@ -10201,6 +10276,21 @@
           "type": "news",
           "id": "1278342791699628039",
           "title": "好好休息，爱你老己"
+        }
+      ]
+    },
+    {
+      "url": "https://i0.hdslb.com/bfs/new_dyn/564e73ea7074976a2bb7c1ec6d34fbea3546622923377024.jpg",
+      "fallback": "https://i0.hdslb.com/bfs/new_dyn/564e73ea7074976a2bb7c1ec6d34fbea3546622923377024.jpg",
+      "local": "https://i0.hdslb.com/bfs/new_dyn/564e73ea7074976a2bb7c1ec6d34fbea3546622923377024.jpg",
+      "kind": "news_image",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "usages": [
+        {
+          "type": "news",
+          "id": "1278651279929769988",
+          "title": "种星人社交指南：在星海遇见新朋友"
         }
       ]
     },
@@ -10565,6 +10655,21 @@
       ]
     },
     {
+      "url": "https://i0.hdslb.com/bfs/new_dyn/7fa30a97aea4b958f0b5540706a4471b3546622923377024.jpg",
+      "fallback": "https://i0.hdslb.com/bfs/new_dyn/7fa30a97aea4b958f0b5540706a4471b3546622923377024.jpg",
+      "local": "https://i0.hdslb.com/bfs/new_dyn/7fa30a97aea4b958f0b5540706a4471b3546622923377024.jpg",
+      "kind": "news_image",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "usages": [
+        {
+          "type": "news",
+          "id": "1278651279929769988",
+          "title": "种星人社交指南：在星海遇见新朋友"
+        }
+      ]
+    },
+    {
       "url": "https://i0.hdslb.com/bfs/new_dyn/83e4336ce44300136e54a2b5ff8422fa3546622923377024.jpg",
       "fallback": "https://i0.hdslb.com/bfs/new_dyn/83e4336ce44300136e54a2b5ff8422fa3546622923377024.jpg",
       "local": "https://i0.hdslb.com/bfs/new_dyn/83e4336ce44300136e54a2b5ff8422fa3546622923377024.jpg",
@@ -10576,6 +10681,21 @@
           "type": "news",
           "id": "1277182401082032152",
           "title": "《星布谷地》官方周边上新速览"
+        }
+      ]
+    },
+    {
+      "url": "https://i0.hdslb.com/bfs/new_dyn/864b7e29179218415453aefb6017cc673546622923377024.jpg",
+      "fallback": "https://i0.hdslb.com/bfs/new_dyn/864b7e29179218415453aefb6017cc673546622923377024.jpg",
+      "local": "https://i0.hdslb.com/bfs/new_dyn/864b7e29179218415453aefb6017cc673546622923377024.jpg",
+      "kind": "news_image",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "usages": [
+        {
+          "type": "news",
+          "id": "1278651279929769988",
+          "title": "种星人社交指南：在星海遇见新朋友"
         }
       ]
     },
@@ -10606,6 +10726,21 @@
           "type": "news",
           "id": "1277893647642132488",
           "title": "​种星基础指南：从今天开始种星"
+        }
+      ]
+    },
+    {
+      "url": "https://i0.hdslb.com/bfs/new_dyn/93d6a6fb04757c9b40e8450bb5b3f8653546622923377024.jpg",
+      "fallback": "https://i0.hdslb.com/bfs/new_dyn/93d6a6fb04757c9b40e8450bb5b3f8653546622923377024.jpg",
+      "local": "https://i0.hdslb.com/bfs/new_dyn/93d6a6fb04757c9b40e8450bb5b3f8653546622923377024.jpg",
+      "kind": "news_image",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "usages": [
+        {
+          "type": "news",
+          "id": "1278651279929769988",
+          "title": "种星人社交指南：在星海遇见新朋友"
         }
       ]
     },
@@ -10730,6 +10865,21 @@
       ]
     },
     {
+      "url": "https://i0.hdslb.com/bfs/new_dyn/ac102733a1796f4332c6816651c7b0463546622923377024.jpg",
+      "fallback": "https://i0.hdslb.com/bfs/new_dyn/ac102733a1796f4332c6816651c7b0463546622923377024.jpg",
+      "local": "https://i0.hdslb.com/bfs/new_dyn/ac102733a1796f4332c6816651c7b0463546622923377024.jpg",
+      "kind": "news_image",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "usages": [
+        {
+          "type": "news",
+          "id": "1278651279929769988",
+          "title": "种星人社交指南：在星海遇见新朋友"
+        }
+      ]
+    },
+    {
       "url": "https://i0.hdslb.com/bfs/new_dyn/aec4625e1345b4153cb758469f50de843546622923377024.jpg",
       "fallback": "https://i0.hdslb.com/bfs/new_dyn/aec4625e1345b4153cb758469f50de843546622923377024.jpg",
       "local": "https://i0.hdslb.com/bfs/new_dyn/aec4625e1345b4153cb758469f50de843546622923377024.jpg",
@@ -10846,6 +10996,21 @@
           "type": "news",
           "id": "1278342791699628039",
           "title": "好好休息，爱你老己"
+        }
+      ]
+    },
+    {
+      "url": "https://i0.hdslb.com/bfs/new_dyn/c0fc0d54af509544e00a04d89f6287143546622923377024.jpg",
+      "fallback": "https://i0.hdslb.com/bfs/new_dyn/c0fc0d54af509544e00a04d89f6287143546622923377024.jpg",
+      "local": "https://i0.hdslb.com/bfs/new_dyn/c0fc0d54af509544e00a04d89f6287143546622923377024.jpg",
+      "kind": "news_image",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "usages": [
+        {
+          "type": "news",
+          "id": "1278651279929769988",
+          "title": "种星人社交指南：在星海遇见新朋友"
         }
       ]
     },
@@ -11026,6 +11191,21 @@
           "type": "news",
           "id": "1278342791699628039",
           "title": "好好休息，爱你老己"
+        }
+      ]
+    },
+    {
+      "url": "https://i0.hdslb.com/bfs/new_dyn/d5b17f600108d787f66fa4ccaf5e2c863546622923377024.jpg",
+      "fallback": "https://i0.hdslb.com/bfs/new_dyn/d5b17f600108d787f66fa4ccaf5e2c863546622923377024.jpg",
+      "local": "https://i0.hdslb.com/bfs/new_dyn/d5b17f600108d787f66fa4ccaf5e2c863546622923377024.jpg",
+      "kind": "news_image",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "usages": [
+        {
+          "type": "news",
+          "id": "1278651279929769988",
+          "title": "种星人社交指南：在星海遇见新朋友"
         }
       ]
     },
@@ -11300,6 +11480,21 @@
       ]
     },
     {
+      "url": "https://i0.hdslb.com/bfs/new_dyn/f638d96851cf772a12d9f024d8103c9a3546622923377024.jpg",
+      "fallback": "https://i0.hdslb.com/bfs/new_dyn/f638d96851cf772a12d9f024d8103c9a3546622923377024.jpg",
+      "local": "https://i0.hdslb.com/bfs/new_dyn/f638d96851cf772a12d9f024d8103c9a3546622923377024.jpg",
+      "kind": "news_image",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "usages": [
+        {
+          "type": "news",
+          "id": "1278651279929769988",
+          "title": "种星人社交指南：在星海遇见新朋友"
+        }
+      ]
+    },
+    {
       "url": "https://i0.hdslb.com/bfs/new_dyn/fb1b7c233b34555c0604bc28b1b41cd93546622923377024.jpg",
       "fallback": "https://i0.hdslb.com/bfs/new_dyn/fb1b7c233b34555c0604bc28b1b41cd93546622923377024.jpg",
       "local": "https://i0.hdslb.com/bfs/new_dyn/fb1b7c233b34555c0604bc28b1b41cd93546622923377024.jpg",
@@ -11440,6 +11635,21 @@
       ]
     },
     {
+      "url": "https://i0.hdslb.com/bfs/new_dyn/02646d2ccefe229ac7b22dadf6f1c3bf1955897084.jpg",
+      "fallback": "https://i0.hdslb.com/bfs/new_dyn/02646d2ccefe229ac7b22dadf6f1c3bf1955897084.jpg",
+      "local": "https://i0.hdslb.com/bfs/new_dyn/02646d2ccefe229ac7b22dadf6f1c3bf1955897084.jpg",
+      "kind": "news_image",
+      "game_key": "wutheringwaves",
+      "game_name": "鸣潮",
+      "usages": [
+        {
+          "type": "news",
+          "id": "1278558508608913448",
+          "title": "#鸣潮# #鸣潮3.8版本# [风之所向]限时签到活动"
+        }
+      ]
+    },
+    {
       "url": "https://i0.hdslb.com/bfs/new_dyn/04d6453cb72f748d546fe0e760440fd41955897084.jpg",
       "fallback": "https://i0.hdslb.com/bfs/new_dyn/04d6453cb72f748d546fe0e760440fd41955897084.jpg",
       "local": "https://i0.hdslb.com/bfs/new_dyn/04d6453cb72f748d546fe0e760440fd41955897084.jpg",
@@ -11481,21 +11691,6 @@
           "type": "news",
           "id": "1270781181836656645",
           "title": "#鸣潮# #鸣潮3.8版本# #鸣潮莉莉# “愿您的灵魂不再迷惘。”"
-        }
-      ]
-    },
-    {
-      "url": "https://i0.hdslb.com/bfs/new_dyn/0952602defb0fabdc0424983054586ea1955897084.jpg",
-      "fallback": "https://i0.hdslb.com/bfs/new_dyn/0952602defb0fabdc0424983054586ea1955897084.jpg",
-      "local": "https://i0.hdslb.com/bfs/new_dyn/0952602defb0fabdc0424983054586ea1955897084.jpg",
-      "kind": "news_image",
-      "game_key": "wutheringwaves",
-      "game_name": "鸣潮",
-      "usages": [
-        {
-          "type": "news",
-          "id": "1267534429244358677",
-          "title": "#鸣潮# #鸣潮3.8版本# 《鸣潮》3.8版本前瞻通讯将于2026年11月6日19:00正式播出。"
         }
       ]
     },
@@ -14335,6 +14530,21 @@
       ]
     },
     {
+      "url": "https://i0.hdslb.com/bfs/new_dyn/4b9aac0056ec2e3a685715194e5d87bb1636034895.png",
+      "fallback": "https://i0.hdslb.com/bfs/new_dyn/4b9aac0056ec2e3a685715194e5d87bb1636034895.png",
+      "local": "https://i0.hdslb.com/bfs/new_dyn/4b9aac0056ec2e3a685715194e5d87bb1636034895.png",
+      "kind": "news_image",
+      "game_key": "zzz",
+      "game_name": "绝区零",
+      "usages": [
+        {
+          "type": "news",
+          "id": "1278573970504810531",
+          "title": "#绝区零# #长日终尽# #绝区零挽昼# Fairy独家情报丨「带来太阳的人」"
+        }
+      ]
+    },
+    {
       "url": "https://i0.hdslb.com/bfs/new_dyn/4beab4b42c9557de49dcc2b3e2b114611636034895.png",
       "fallback": "https://i0.hdslb.com/bfs/new_dyn/4beab4b42c9557de49dcc2b3e2b114611636034895.png",
       "local": "https://i0.hdslb.com/bfs/new_dyn/4beab4b42c9557de49dcc2b3e2b114611636034895.png",
@@ -14391,6 +14601,21 @@
           "type": "news",
           "id": "1273023154723225608",
           "title": "#绝区零# #绝区零挽昼# #绝区零知更鸟# 养成指南上新丨挽昼&知更鸟养成材料预告"
+        }
+      ]
+    },
+    {
+      "url": "https://i0.hdslb.com/bfs/new_dyn/52cdac1d4d17e33aae8fcbff524b8a9d1636034895.png",
+      "fallback": "https://i0.hdslb.com/bfs/new_dyn/52cdac1d4d17e33aae8fcbff524b8a9d1636034895.png",
+      "local": "https://i0.hdslb.com/bfs/new_dyn/52cdac1d4d17e33aae8fcbff524b8a9d1636034895.png",
+      "kind": "news_image",
+      "game_key": "zzz",
+      "game_name": "绝区零",
+      "usages": [
+        {
+          "type": "news",
+          "id": "1278573970504810531",
+          "title": "#绝区零# #长日终尽# #绝区零挽昼# Fairy独家情报丨「带来太阳的人」"
         }
       ]
     },
@@ -14466,6 +14691,21 @@
           "type": "news",
           "id": "1274870849653964825",
           "title": "#绝区零# #长日终尽# #绝区零挽昼# 代理人机制介绍丨挽昼篇"
+        }
+      ]
+    },
+    {
+      "url": "https://i0.hdslb.com/bfs/new_dyn/5f8e3d8cc2b9517b75e0b9cbbbd6e1521636034895.png",
+      "fallback": "https://i0.hdslb.com/bfs/new_dyn/5f8e3d8cc2b9517b75e0b9cbbbd6e1521636034895.png",
+      "local": "https://i0.hdslb.com/bfs/new_dyn/5f8e3d8cc2b9517b75e0b9cbbbd6e1521636034895.png",
+      "kind": "news_image",
+      "game_key": "zzz",
+      "game_name": "绝区零",
+      "usages": [
+        {
+          "type": "news",
+          "id": "1278573970504810531",
+          "title": "#绝区零# #长日终尽# #绝区零挽昼# Fairy独家情报丨「带来太阳的人」"
         }
       ]
     },
@@ -15235,6 +15475,21 @@
       ]
     },
     {
+      "url": "https://i0.hdslb.com/bfs/new_dyn/f7ae43410ea5338d66b4f90a20ca8a6d1636034895.png",
+      "fallback": "https://i0.hdslb.com/bfs/new_dyn/f7ae43410ea5338d66b4f90a20ca8a6d1636034895.png",
+      "local": "https://i0.hdslb.com/bfs/new_dyn/f7ae43410ea5338d66b4f90a20ca8a6d1636034895.png",
+      "kind": "news_image",
+      "game_key": "zzz",
+      "game_name": "绝区零",
+      "usages": [
+        {
+          "type": "news",
+          "id": "1278573970504810531",
+          "title": "#绝区零# #长日终尽# #绝区零挽昼# Fairy独家情报丨「带来太阳的人」"
+        }
+      ]
+    },
+    {
       "url": "https://i0.hdslb.com/bfs/new_dyn/fba1b2e60651b387417f01d9225409d81636034895.png",
       "fallback": "https://i0.hdslb.com/bfs/new_dyn/fba1b2e60651b387417f01d9225409d81636034895.png",
       "local": "https://i0.hdslb.com/bfs/new_dyn/fba1b2e60651b387417f01d9225409d81636034895.png",
@@ -15520,21 +15775,6 @@
       ]
     },
     {
-      "url": "https://i0.hdslb.com/bfs/archive/1c3af10b6a96352fa8fa3cdee87840b0f66b7ef7.jpg",
-      "fallback": "https://i0.hdslb.com/bfs/archive/1c3af10b6a96352fa8fa3cdee87840b0f66b7ef7.jpg",
-      "local": "https://i0.hdslb.com/bfs/archive/1c3af10b6a96352fa8fa3cdee87840b0f66b7ef7.jpg",
-      "kind": "news_cover",
-      "game_key": "hsr",
-      "game_name": "崩坏：星穹铁道",
-      "usages": [
-        {
-          "type": "news",
-          "id": "1267441529082871929",
-          "title": "《崩坏：星穹铁道》公益第三卷：「抵达彩色的彼方」"
-        }
-      ]
-    },
-    {
       "url": "https://i0.hdslb.com/bfs/archive/e846ede98eb27b98a77c8746591e4be4b2a9b993.jpg",
       "fallback": "https://i0.hdslb.com/bfs/archive/e846ede98eb27b98a77c8746591e4be4b2a9b993.jpg",
       "local": "https://i0.hdslb.com/bfs/archive/e846ede98eb27b98a77c8746591e4be4b2a9b993.jpg",
@@ -15816,6 +16056,21 @@
           "type": "news",
           "id": "1268918044336324658",
           "title": "隐藏的书页丨「秩序与罚之谜」"
+        }
+      ]
+    },
+    {
+      "url": "https://i0.hdslb.com/bfs/archive/a1ec2b804380dd5d140f7311f56c6321c51ddca4.jpg",
+      "fallback": "https://i0.hdslb.com/bfs/archive/a1ec2b804380dd5d140f7311f56c6321c51ddca4.jpg",
+      "local": "https://i0.hdslb.com/bfs/archive/a1ec2b804380dd5d140f7311f56c6321c51ddca4.jpg",
+      "kind": "news_cover",
+      "game_key": "silverpalace",
+      "game_name": "白银之城",
+      "usages": [
+        {
+          "type": "news",
+          "id": "1278566263187046440",
+          "title": "隐藏的书页丨「石中流火之谜」"
         }
       ]
     },

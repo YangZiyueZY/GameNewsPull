@@ -1,14 +1,32 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-06T00:21:58+08:00",
-  "generated_at_utc": "2026-12-05T16:21:58.000Z",
+  "generated_at": "2026-12-06T17:14:05+08:00",
+  "generated_at_utc": "2026-12-06T09:14:05.000Z",
   "count": 59,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "1278558508608913448",
+      "game_key": "wutheringwaves",
+      "game_name": "鸣潮",
+      "title": "#鸣潮# #鸣潮3.8版本# [风之所向]限时签到活动",
+      "summary": "#鸣潮# #鸣潮3.8版本# \n[风之所向]限时签到活动 \n✦活动时间✦\n2026年12月7日04:00 ~ 2026年12月21日03:59（服务器时间）\n\n✦开放条件✦\n联觉等级达到8级。\n\n✦说明✦\n- 活动开启期间，每日登录游戏，即可前往活动界面领取对应天数的签到奖励。\n- 活动结束后，若存在可领取但未领取的奖励时，在活动结束后30天内登录游戏，此部分奖励将通过邮件进行补发。\n——————————————————\n《鸣潮》3.8版本「旧梦凋零的百合」已开启！\n下载游戏：https://www.biligame.com/detail/?id=108820",
+      "url": "https://www.bilibili.com/opus/1278558508608913448",
+      "published_at": "2026-12-06T11:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/02646d2ccefe229ac7b22dadf6f1c3bf1955897084.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/02646d2ccefe229ac7b22dadf6f1c3bf1955897084.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/02646d2ccefe229ac7b22dadf6f1c3bf1955897084.jpg"
+        }
+      ],
+      "cover": null
+    },
     {
       "id": "1277817628884205605",
       "game_key": "wutheringwaves",
@@ -1428,24 +1446,6 @@
         "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/ed0971ade0bd28e6.jpg",
         "local": "img/ed0971ade0bd28e6.jpg"
       }
-    },
-    {
-      "id": "1267534429244358677",
-      "game_key": "wutheringwaves",
-      "game_name": "鸣潮",
-      "title": "#鸣潮# #鸣潮3.8版本# 《鸣潮》3.8版本前瞻通讯将于2026年11月6日19:00正式播出。",
-      "summary": "《鸣潮》3.8版本前瞻通讯将于今晚19:00正式播出。\n欢迎漂泊者前往《鸣潮》官方直播间收看，可点击前往直播间： https://live.bilibili.com/27354807\n#鸣潮# #鸣潮3.8版本#\n《鸣潮》3.8版本前瞻通讯将于2026年11月6日19:00正式播出。\n本次通讯将在《鸣潮》官方直播间播出，欢迎漂泊者准时收看！\n\n直播间地址：https://live.bilibili.com/27354807\n——————————————————\n下载游戏：https://www.biligame.com/detail/?id=108820",
-      "url": "https://www.bilibili.com/opus/1267534429244358677",
-      "published_at": "2026-11-06T18:00:57+08:00",
-      "type": "forward",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/0952602defb0fabdc0424983054586ea1955897084.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/0952602defb0fabdc0424983054586ea1955897084.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/0952602defb0fabdc0424983054586ea1955897084.jpg"
-        }
-      ],
-      "cover": null
     }
   ]
 }

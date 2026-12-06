@@ -1,14 +1,77 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-06T00:21:58+08:00",
-  "generated_at_utc": "2026-12-05T16:21:58.000Z",
-  "count": 37,
+  "generated_at": "2026-12-06T17:14:05+08:00",
+  "generated_at_utc": "2026-12-06T09:14:05.000Z",
+  "count": 38,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "1278573970497470470",
+      "game_key": "genshin",
+      "game_name": "原神",
+      "title": "#原神# #安娜丝塔夏# 「我的君主，我那冷峻的女皇啊…」",
+      "summary": "#原神# #安娜丝塔夏# \n\n「我的君主，我那冷峻的女皇啊…」\n那些与你同历苦寒的人，都在追随着你走向长夜的尽头…黎明，将为你俯首。\n「极夜初晓时」活动祈愿将于12月16日7.3版本更新后开启，「霜冕昭苏·安娜丝塔夏(冰)」的祈愿获取概率将大幅提升！",
+      "url": "https://www.bilibili.com/opus/1278573970497470470",
+      "published_at": "2026-12-06T12:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/92a170ad9aa2e7c7f97c5f57620a8f6c401742377.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/92a170ad9aa2e7c7f97c5f57620a8f6c401742377.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/92a170ad9aa2e7c7f97c5f57620a8f6c401742377.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/fafbbfaeb0b6319a8e60b1ec55111ae9401742377.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/fafbbfaeb0b6319a8e60b1ec55111ae9401742377.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/fafbbfaeb0b6319a8e60b1ec55111ae9401742377.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/2c16c94554e724c26785a9dbba929f8e401742377.gif",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/2c16c94554e724c26785a9dbba929f8e401742377.gif",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/2c16c94554e724c26785a9dbba929f8e401742377.gif"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/47cc57a2616211ba61973f85265cdf1e401742377.gif",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/47cc57a2616211ba61973f85265cdf1e401742377.gif",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/47cc57a2616211ba61973f85265cdf1e401742377.gif"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/49200b8ca741a94165a789c47907f67f401742377.gif",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/49200b8ca741a94165a789c47907f67f401742377.gif",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/49200b8ca741a94165a789c47907f67f401742377.gif"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/28a75d09f811c3bc25ce0e71658a3d2d401742377.gif",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/28a75d09f811c3bc25ce0e71658a3d2d401742377.gif",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/28a75d09f811c3bc25ce0e71658a3d2d401742377.gif"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/e4744b513a6721eb72f9b7503f0b1d4e401742377.gif",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/e4744b513a6721eb72f9b7503f0b1d4e401742377.gif",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/e4744b513a6721eb72f9b7503f0b1d4e401742377.gif"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/6b944c89346ff4d1bf5deeb218cdc31f401742377.gif",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/6b944c89346ff4d1bf5deeb218cdc31f401742377.gif",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/6b944c89346ff4d1bf5deeb218cdc31f401742377.gif"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/c2344eb70ef8359e8e998c499191330c401742377.gif",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/c2344eb70ef8359e8e998c499191330c401742377.gif",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/c2344eb70ef8359e8e998c499191330c401742377.gif"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/37830ca4271ab3e9133b3b5f466b1c2c401742377.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/37830ca4271ab3e9133b3b5f466b1c2c401742377.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/37830ca4271ab3e9133b3b5f466b1c2c401742377.jpg"
+        }
+      ],
+      "cover": null
+    },
     {
       "id": "1278295656622981124",
       "game_key": "genshin",

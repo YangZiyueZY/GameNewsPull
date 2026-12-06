@@ -1,8 +1,8 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-06T00:21:58+08:00",
-  "generated_at_utc": "2026-12-05T16:21:58.000Z",
+  "generated_at": "2026-12-06T17:14:05+08:00",
+  "generated_at_utc": "2026-12-06T09:14:05.000Z",
   "count": 1,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
@@ -113,10 +113,10 @@
     ],
     "current_version": "7.3版本",
     "current_content": [
+      "#原神# #安娜丝塔夏# 「我的君主，我那冷峻的女皇啊…」",
       "#原神# #安娜丝塔夏# 有人说，女皇的眼眸里映着至冬每一寸苦寒的大地…她必须做出最正确的决断，哪怕显得冷酷，甚至凌厉。",
       "#原神# #派蒙的工作笔记# #原神周边# #小米原神# #小米原神联动# 夜深了，早些歇息~",
-      "#原神# #原神千星奇域# #奇匠指引# 原神7.3版本即将上线✨",
-      "#原神# #原神提瓦特纪念站# #原神纪念册# 亲爱的旅行者，原神·提瓦特纪念站现已上线！"
+      "#原神# #原神千星奇域# #奇匠指引# 原神7.3版本即将上线✨"
     ],
     "current_version_days": 2,
     "current_version_started_at": "2026-12-04T12:00:00+08:00",
@@ -153,7 +153,7 @@
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1258536659570393096",
-            "fetched_at": "2026-12-06T00:21:58+08:00"
+            "fetched_at": "2026-12-06T17:14:05+08:00"
           }
         ],
         "version": null,
@@ -179,7 +179,7 @@
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1257794489195429889",
-            "fetched_at": "2026-12-06T00:21:58+08:00"
+            "fetched_at": "2026-12-06T17:14:05+08:00"
           }
         ],
         "version": null,
@@ -206,7 +206,7 @@
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1273842634488545282",
-            "fetched_at": "2026-12-06T00:21:58+08:00"
+            "fetched_at": "2026-12-06T17:14:05+08:00"
           }
         ],
         "version": "7.2",
@@ -232,13 +232,13 @@
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1273378778045743106",
-            "fetched_at": "2026-12-06T00:21:58+08:00"
+            "fetched_at": "2026-12-06T17:14:05+08:00"
           },
           {
             "id": "akasha",
             "tier": "L2",
             "url": "https://www.miyoushe.com/ys/article/79660850",
-            "fetched_at": "2026-12-06T00:21:58+08:00"
+            "fetched_at": "2026-12-06T17:14:05+08:00"
           }
         ],
         "version": "7.2",
@@ -253,49 +253,49 @@
     "seasonal_curios": [],
     "sources": [
       {
+        "title": "#原神# #安娜丝塔夏# 「我的君主，我那冷峻的女皇啊…」",
+        "url": "https://www.bilibili.com/opus/1278573970497470470",
+        "type": "official_community",
+        "claims": [],
+        "checked_at": "2026-12-06T17:14:05+08:00"
+      },
+      {
         "title": "#原神# #安娜丝塔夏# 有人说，女皇的眼眸里映着至冬每一寸苦寒的大地…她必须做出最正确的决断，哪怕显得冷酷，甚至凌厉。",
         "url": "https://www.bilibili.com/opus/1278295656622981124",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-06T00:21:58+08:00"
+        "checked_at": "2026-12-06T17:14:05+08:00"
       },
       {
         "title": "#原神# #派蒙的工作笔记# #原神周边# #小米原神# #小米原神联动# 夜深了，早些歇息~",
         "url": "https://www.bilibili.com/opus/1278206001322917893",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-06T00:21:58+08:00"
+        "checked_at": "2026-12-06T17:14:05+08:00"
       },
       {
         "title": "#原神# #原神千星奇域# #奇匠指引# 原神7.3版本即将上线✨",
         "url": "https://www.bilibili.com/opus/1278204223208554501",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-06T00:21:58+08:00"
+        "checked_at": "2026-12-06T17:14:05+08:00"
       },
       {
         "title": "#原神# #原神提瓦特纪念站# #原神纪念册# 亲爱的旅行者，原神·提瓦特纪念站现已上线！",
         "url": "https://www.bilibili.com/opus/1278202885324144662",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-06T00:21:58+08:00"
+        "checked_at": "2026-12-06T17:14:05+08:00"
       },
       {
         "title": "#原神# #原神千星奇域# #千星创作赛# 「千星创作赛·汇星季」活动将于12月16日正式开启~",
         "url": "https://www.bilibili.com/opus/1277981095380385792",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-06T00:21:58+08:00"
-      },
-      {
-        "title": "#原神# #原神千星奇域# #暖冬欢趣乐园游# 千星奇域「暖冬欢趣乐园游」活动即将开启~",
-        "url": "https://www.bilibili.com/opus/1277980648700641281",
-        "type": "official_community",
-        "claims": [],
-        "checked_at": "2026-12-06T00:21:58+08:00"
+        "checked_at": "2026-12-06T17:14:05+08:00"
       }
     ],
-    "facts_checked_at": "2026-12-06T00:21:58+08:00",
+    "facts_checked_at": "2026-12-06T17:14:05+08:00",
     "pact_banners": [],
     "next_node_at": "2026-12-15T14:59:00+08:00",
     "next_node_label": "本期卡池结束（活动祈愿）",

@@ -1,14 +1,37 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-06T00:21:58+08:00",
-  "generated_at_utc": "2026-12-05T16:21:58.000Z",
-  "count": 84,
+  "generated_at": "2026-12-06T17:14:05+08:00",
+  "generated_at_utc": "2026-12-06T09:14:05.000Z",
+  "count": 85,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "silverpalace:BV1VdCwzREEU",
+      "game_name": "白银之城",
+      "game_key": "silverpalace",
+      "category": "promotional_pv",
+      "category_label": "宣传影像",
+      "title": "《白银之城》「代号：贪渎之屋」宣传PV | 贪渎之约",
+      "description": "无主荒屋，欲生白骨。\n“我涉足已深，即便不再前进，折返亦与行至终点同样艰难。”\n\n你早已知晓，一磅欲望与一磅血肉重量相当。\n那么在踏入此境、得到一切之前……\n你打算先失去什么？\n\n----------------------------------\n《白银之城》将于2026年12月14日全球同步开启公测，预下载将于12月11日正式开启！\n▍「疑案开幕」预抽卡活动开启中\n参与网页活动邀请好友预约，即可领取专属游戏道具、更有机会抽5080显卡~\n点击参与>>>https://www.bilibili.com/",
+      "version": null,
+      "bvid": "BV1VdCwzREEU",
+      "published_at": "2026-12-06T10:00:15+08:00",
+      "duration": "10:07",
+      "url": "https://www.bilibili.com/video/BV1VdCwzREEU",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV1VdCwzREEU",
+      "poster_url": "https://i2.hdslb.com/bfs/archive/9a4a81c7301835a14da8faefb60d04115391d91f.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "3546879304403742",
+        "dynamic_url": "https://www.bilibili.com/video/BV1VdCwzREEU"
+      },
+      "poster_url_fallback": "https://i2.hdslb.com/bfs/archive/9a4a81c7301835a14da8faefb60d04115391d91f.jpg",
+      "poster_url_local": "https://i2.hdslb.com/bfs/archive/9a4a81c7301835a14da8faefb60d04115391d91f.jpg"
+    },
     {
       "id": "silverpalace:BV1A1kpzFEUC",
       "game_name": "白银之城",
