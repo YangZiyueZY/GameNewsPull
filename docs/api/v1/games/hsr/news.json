@@ -1,14 +1,32 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-06T17:14:05+08:00",
-  "generated_at_utc": "2026-12-06T09:14:05.000Z",
+  "generated_at": "2026-12-07T18:16:58+08:00",
+  "generated_at_utc": "2026-12-07T10:16:58.000Z",
   "count": 23,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "1279037841965318194",
+      "game_key": "hsr",
+      "game_name": "崩坏：星穹铁道",
+      "title": "#崩坏星穹铁道# #来自胶卷的旅客# 《崩坏：星穹铁道》4.8版本「来自胶卷的旅客」前瞻特别节目将于2026年12月1…",
+      "summary": "#崩坏星穹铁道# #来自胶卷的旅客#\n\n《崩坏：星穹铁道》4.8版本「来自胶卷的旅客」前瞻特别节目将于2026年12月11日19:30正式播出。\n\n「终末幻影再度到访，命运的胁迫如影随形。异象深处，另一片银河的旅者正期盼着你的到来…」\n\n本次节目包含联动特别内容及来自另一片银河的讯息，别忘了跟帕姆一起来看帕~\n\n点击预约直播间：http://live.bilibili.com/27263119",
+      "url": "https://www.bilibili.com/opus/1279037841965318194",
+      "published_at": "2026-12-07T18:00:04+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/81a3a5c1309872bdd28f5572bf96867a1340190821.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/81a3a5c1309872bdd28f5572bf96867a1340190821.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/81a3a5c1309872bdd28f5572bf96867a1340190821.jpg"
+        }
+      ],
+      "cover": null
+    },
     {
       "id": "1276718544632938496",
       "game_key": "hsr",
@@ -729,44 +747,6 @@
         "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/750222c346c7aae4.jpg",
         "local": "img/750222c346c7aae4.jpg"
       }
-    },
-    {
-      "id": "1267812500462632968",
-      "game_key": "hsr",
-      "game_name": "崩坏：星穹铁道",
-      "title": "#崩坏星穹铁道# #此刻将群星付之一笑# 「此刻，将群星付之一笑」4.7版本速览",
-      "summary": "#崩坏星穹铁道# #此刻将群星付之一笑# 「此刻，将群星付之一笑」4.7版本速览 \n\n开拓者好呀！帕姆带来了4.7版本中的新内容速览帕~快来看看都有什么帕！",
-      "url": "https://www.bilibili.com/opus/1267812500462632968",
-      "published_at": "2026-11-07T12:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/039cb1125b0f3fc0b3eaa781cebe18dd1340190821.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/039cb1125b0f3fc0b3eaa781cebe18dd1340190821.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/039cb1125b0f3fc0b3eaa781cebe18dd1340190821.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/c9e8a3037fcc273819f881ba560673e11340190821.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/c9e8a3037fcc273819f881ba560673e11340190821.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/c9e8a3037fcc273819f881ba560673e11340190821.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/87cb2d618229f8dc070dc9fc7e28bc521340190821.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/87cb2d618229f8dc070dc9fc7e28bc521340190821.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/87cb2d618229f8dc070dc9fc7e28bc521340190821.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/19a62ef3ee370215b71445ff7adee17a1340190821.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/19a62ef3ee370215b71445ff7adee17a1340190821.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/19a62ef3ee370215b71445ff7adee17a1340190821.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/139a048dcbbdff93b2f816b4d75fc93f1340190821.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/139a048dcbbdff93b2f816b4d75fc93f1340190821.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/139a048dcbbdff93b2f816b4d75fc93f1340190821.jpg"
-        }
-      ],
-      "cover": null
     }
   ]
 }

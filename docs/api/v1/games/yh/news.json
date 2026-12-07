@@ -1,14 +1,30 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-06T17:14:05+08:00",
-  "generated_at_utc": "2026-12-06T09:14:05.000Z",
-  "count": 26,
+  "generated_at": "2026-12-07T18:16:58+08:00",
+  "generated_at_utc": "2026-12-07T10:16:58.000Z",
+  "count": 27,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "1278929595915042836",
+      "game_key": "yh",
+      "game_name": "异环",
+      "title": "《异环》角色实机战斗丨妮夏",
+      "summary": "超自然都市开放世界RPG《异环》全新版本「绯愿的终幕曲」即将开启！立刻下载>>>https://www.biligame.com/detail/?id=111795\n\n「我已经能控制好我的异能，不会再伤害到身边的人了……如果你不相信，要摸摸看吗？」",
+      "url": "https://www.bilibili.com/video/BV15r1kz5Eod",
+      "published_at": "2026-12-07T11:00:01+08:00",
+      "type": "video",
+      "images": [],
+      "cover": {
+        "url": "https://i2.hdslb.com/bfs/archive/ba25878d698a98e0e6b6185a40e6be148ef70c1c.jpg",
+        "fallback": "https://i2.hdslb.com/bfs/archive/ba25878d698a98e0e6b6185a40e6be148ef70c1c.jpg",
+        "local": "https://i2.hdslb.com/bfs/archive/ba25878d698a98e0e6b6185a40e6be148ef70c1c.jpg"
+      }
+    },
     {
       "id": "1277538030842806329",
       "game_key": "yh",

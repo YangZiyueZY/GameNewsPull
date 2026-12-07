@@ -1,14 +1,67 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-06T17:14:05+08:00",
-  "generated_at_utc": "2026-12-06T09:14:05.000Z",
-  "count": 38,
+  "generated_at": "2026-12-07T18:16:58+08:00",
+  "generated_at_utc": "2026-12-07T10:16:58.000Z",
+  "count": 39,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "1278945055671844889",
+      "game_key": "genshin",
+      "game_name": "原神",
+      "title": "#原神# #达妮卡# 恪尽职守、悉心照料同伴的宫廷女仆长达妮卡，亦能在危急时刻展露锋芒，扫清一切障碍。",
+      "summary": "#原神# #达妮卡# \n\n恪尽职守、悉心照料同伴的宫廷女仆长达妮卡，亦能在危急时刻展露锋芒，扫清一切障碍。\n「奉星执仪」活动祈愿将于12月16日7.3版本更新后开启，「冬宫侍影·达妮卡(雷)」的祈愿获取概率将大幅提升！",
+      "url": "https://www.bilibili.com/opus/1278945055671844889",
+      "published_at": "2026-12-07T12:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/fe68cfc2cca471a9952e28757db125a2401742377.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/fe68cfc2cca471a9952e28757db125a2401742377.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/fe68cfc2cca471a9952e28757db125a2401742377.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/047d65e7f05fe087f3dcda65853311d0401742377.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/047d65e7f05fe087f3dcda65853311d0401742377.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/047d65e7f05fe087f3dcda65853311d0401742377.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/8d9106423ed7941b71a98fcd27b89352401742377.gif",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/8d9106423ed7941b71a98fcd27b89352401742377.gif",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/8d9106423ed7941b71a98fcd27b89352401742377.gif"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/00d130936be18a82a22b54cdd3c67504401742377.gif",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/00d130936be18a82a22b54cdd3c67504401742377.gif",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/00d130936be18a82a22b54cdd3c67504401742377.gif"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/493d3ca7c731c1061d272d1153a995da401742377.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/493d3ca7c731c1061d272d1153a995da401742377.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/493d3ca7c731c1061d272d1153a995da401742377.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/adc13abdf52a6cf18867cfa04afcb9a2401742377.gif",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/adc13abdf52a6cf18867cfa04afcb9a2401742377.gif",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/adc13abdf52a6cf18867cfa04afcb9a2401742377.gif"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/3eb30e078ccb0954eea705c56500735b401742377.gif",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/3eb30e078ccb0954eea705c56500735b401742377.gif",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/3eb30e078ccb0954eea705c56500735b401742377.gif"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/4e895c5d1356fc8aec580b80b7e27af5401742377.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/4e895c5d1356fc8aec580b80b7e27af5401742377.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/4e895c5d1356fc8aec580b80b7e27af5401742377.jpg"
+        }
+      ],
+      "cover": null
+    },
     {
       "id": "1278573970497470470",
       "game_key": "genshin",

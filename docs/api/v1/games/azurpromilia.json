@@ -1,8 +1,8 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-06T17:14:05+08:00",
-  "generated_at_utc": "2026-12-06T09:14:05.000Z",
+  "generated_at": "2026-12-07T18:16:58+08:00",
+  "generated_at_utc": "2026-12-07T10:16:58.000Z",
   "count": 1,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
@@ -72,10 +72,10 @@
     "birthdays": [],
     "current_version": "版本资讯更新中",
     "current_content": [
-      "✦ 奇波图鉴 | 阿玛尔蒂亚 ✦",
-      "星旅指南 | Vol.08",
-      "✦ 奇波图鉴 | 柯瑞夏 ✦",
-      "星旅指南 | Vol.07"
+      "✦ 奇波装扮 | 电锯螳·像素狂想 ✦",
+      "✦ 奇波图鉴 | 电锯螳 ✦",
+      "✦ 奇波装扮 | 森彩灵蝶·嬉意登场 ✦",
+      "✦ 奇波图鉴 | 阿玛尔蒂亚 ✦"
     ],
     "current_version_days": 0,
     "current_version_started_at": null,
@@ -83,7 +83,7 @@
     "next_version_at": null,
     "next_version_kind": null,
     "next_content": [],
-    "days_to_next_version": 11,
+    "days_to_next_version": 10,
     "preview_status": "已发布",
     "preview_title": "《蓝色星原：旅谣》公测前瞻节目回顾",
     "preview_start_at": "2026-11-20T20:30:01+08:00",
@@ -104,14 +104,14 @@
         "start_at": null,
         "end_at": "2026-12-17T03:59:00+08:00",
         "status": "进行中",
-        "days_remaining": 11,
+        "days_remaining": 10,
         "confidence": "low",
         "sources": [
           {
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1274151900107767840",
-            "fetched_at": "2026-12-06T17:14:05+08:00"
+            "fetched_at": "2026-12-07T18:16:58+08:00"
           }
         ],
         "version": null,
@@ -125,49 +125,49 @@
     "seasonal_curios": [],
     "sources": [
       {
+        "title": "✦ 奇波装扮 | 电锯螳·像素狂想 ✦",
+        "url": "https://www.bilibili.com/opus/1279037826987458567",
+        "type": "official_community",
+        "claims": [],
+        "checked_at": "2026-12-07T18:16:58+08:00"
+      },
+      {
+        "title": "互动抽奖",
+        "url": "https://www.bilibili.com/opus/1279022388664598566",
+        "type": "official_community",
+        "claims": [],
+        "checked_at": "2026-12-07T18:16:58+08:00"
+      },
+      {
+        "title": "✦ 奇波图鉴 | 电锯螳 ✦",
+        "url": "https://www.bilibili.com/opus/1278975979455250432",
+        "type": "official_community",
+        "claims": [],
+        "checked_at": "2026-12-07T18:16:58+08:00"
+      },
+      {
+        "title": "✦ 奇波装扮 | 森彩灵蝶·嬉意登场 ✦",
+        "url": "https://www.bilibili.com/opus/1278666741798404134",
+        "type": "official_community",
+        "claims": [],
+        "checked_at": "2026-12-07T18:16:58+08:00"
+      },
+      {
         "title": "✦ 奇波图鉴 | 阿玛尔蒂亚 ✦",
         "url": "https://www.bilibili.com/opus/1278295656618786933",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-06T17:14:05+08:00"
+        "checked_at": "2026-12-07T18:16:58+08:00"
       },
       {
         "title": "互动抽奖",
         "url": "https://www.bilibili.com/opus/1278280209766809702",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-06T17:14:05+08:00"
-      },
-      {
-        "title": "互动抽奖",
-        "url": "https://www.bilibili.com/opus/1277924646592708613",
-        "type": "official_community",
-        "claims": [],
-        "checked_at": "2026-12-06T17:14:05+08:00"
-      },
-      {
-        "title": "互动抽奖",
-        "url": "https://www.bilibili.com/opus/1277909124565172228",
-        "type": "official_community",
-        "claims": [],
-        "checked_at": "2026-12-06T17:14:05+08:00"
-      },
-      {
-        "title": "互动抽奖",
-        "url": "https://www.bilibili.com/opus/1277862747526135816",
-        "type": "official_community",
-        "claims": [],
-        "checked_at": "2026-12-06T17:14:05+08:00"
-      },
-      {
-        "title": "互动抽奖",
-        "url": "https://www.bilibili.com/opus/1277553505571176504",
-        "type": "official_community",
-        "claims": [],
-        "checked_at": "2026-12-06T17:14:05+08:00"
+        "checked_at": "2026-12-07T18:16:58+08:00"
       }
     ],
-    "facts_checked_at": "2026-12-06T17:14:05+08:00",
+    "facts_checked_at": "2026-12-07T18:16:58+08:00",
     "pact_banners": [],
     "next_node_at": "2026-12-17T03:59:00+08:00",
     "next_node_label": "本期卡池结束（桃笺为契）",

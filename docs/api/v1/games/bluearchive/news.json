@@ -1,14 +1,47 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-06T17:14:05+08:00",
-  "generated_at_utc": "2026-12-06T09:14:05.000Z",
+  "generated_at": "2026-12-07T18:16:58+08:00",
+  "generated_at_utc": "2026-12-07T10:16:58.000Z",
   "count": 24,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "1278929593807405075",
+      "game_key": "bluearchive",
+      "game_name": "蔚蓝档案",
+      "title": "#蔚蓝档案# //////////档案启封//////////",
+      "summary": "#蔚蓝档案#\n//////////档案启封//////////\n■ 律\n\n从事不法走私的非官方社团“特殊交易部”的执行责任人。\n其实是特殊交易部最初的建立者，也是特殊交易部的武力担当。性格乐观且单纯，享受着社团活动。\n\n“老师~我来玩啦！”",
+      "url": "https://www.bilibili.com/opus/1278929593807405075",
+      "published_at": "2026-12-07T11:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/874cd73691006173f8244c6ba50997da3493265644980448.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/874cd73691006173f8244c6ba50997da3493265644980448.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/874cd73691006173f8244c6ba50997da3493265644980448.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/22cfb75a1b50fdf37a8b721fdedca33e3493265644980448.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/22cfb75a1b50fdf37a8b721fdedca33e3493265644980448.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/22cfb75a1b50fdf37a8b721fdedca33e3493265644980448.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/510c741352a8e525f6b22e16777b25473493265644980448.gif",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/510c741352a8e525f6b22e16777b25473493265644980448.gif",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/510c741352a8e525f6b22e16777b25473493265644980448.gif"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/608ce0e4b6d6ddf3eeb679bf007a3cf73493265644980448.gif",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/608ce0e4b6d6ddf3eeb679bf007a3cf73493265644980448.gif",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/608ce0e4b6d6ddf3eeb679bf007a3cf73493265644980448.gif"
+        }
+      ],
+      "cover": null
+    },
     {
       "id": "1278558508599476245",
       "game_key": "bluearchive",
@@ -470,24 +503,6 @@
           "url": "https://i0.hdslb.com/bfs/new_dyn/704ae764913db56f92dfefdd6f6785ce3493265644980448.jpg",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/704ae764913db56f92dfefdd6f6785ce3493265644980448.jpg",
           "local": "https://i0.hdslb.com/bfs/new_dyn/704ae764913db56f92dfefdd6f6785ce3493265644980448.jpg"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1267797038522695682",
-      "game_key": "bluearchive",
-      "game_name": "蔚蓝档案",
-      "title": "#蔚蓝档案#​",
-      "summary": "#蔚蓝档案#​\n全新成员&家具互动动作即将更新！在咖啡厅配置“可互动的家具”后，当特定成员来访时，就会与家具产生交互动作！\n\n■ 更新时间\n 11月12日 维护结束后\n\n■ 互动更新\n• 美咲（泳装） & 海滩躺椅和小桌子\n适合躺着享受日光浴的躺椅。\n海边的躺椅仿佛有种闲适的魔力，只要倚靠在上面，绷紧的神经便会自然地松弛下来，\n忘却烦恼和忧虑，享受片刻的安宁。",
-      "url": "https://www.bilibili.com/opus/1267797038522695682",
-      "published_at": "2026-11-07T11:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/3b08b654503b0d30722f87e079d1af8a3493265644980448.gif",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/3b08b654503b0d30722f87e079d1af8a3493265644980448.gif",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/3b08b654503b0d30722f87e079d1af8a3493265644980448.gif"
         }
       ],
       "cover": null
