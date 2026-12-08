@@ -1,8 +1,8 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-07T18:16:58+08:00",
-  "generated_at_utc": "2026-12-07T10:16:58.000Z",
+  "generated_at": "2026-12-08T20:08:41+08:00",
+  "generated_at_utc": "2026-12-08T12:08:41.000Z",
   "count": 1,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
@@ -70,17 +70,17 @@
       }
     ],
     "birthdays": [],
-    "current_version": "3.8版本",
+    "current_version": "4.0版本",
     "current_content": [
+      "晚宴就要开始了……欢迎你的到来，我的贵客。",
+      "#鸣潮# #鸣潮4.0版本# #鸣潮永明的烬焰# 《寰宇人类注疏：纪世通鉴》——新联邦序篇 其一",
       "#鸣潮# #鸣潮3.8版本# [风之所向]限时签到活动",
-      "特别影像记录 | 联邦旧事",
-      "#鸣潮# #鸣潮4.0版本# #鸣潮永明的烬焰# 《鸣潮：永明的烬焰》年度篇章启幕，4.0版本前瞻通讯将于2026年1…",
-      "#鸣潮# #鸣潮3.8版本# 《鸣潮》3.8版本近期活动汇总"
+      "特别影像记录 | 联邦旧事"
     ],
-    "current_version_days": 25,
-    "current_version_started_at": "2026-11-12T12:00:00+08:00",
-    "next_version": "4.0版本",
-    "next_version_at": null,
+    "current_version_days": 0,
+    "current_version_started_at": "2026-12-08T11:00:00+08:00",
+    "next_version": "「永明的烬焰」版本",
+    "next_version_at": "2026-12-22T12:00:00+08:00",
     "next_version_kind": "version",
     "next_content": [],
     "days_to_next_version": 14,
@@ -91,200 +91,55 @@
     "preview_images": [
       "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/ed0971ade0bd28e6.jpg"
     ],
-    "up_banners": [
-      {
-        "label": "第一期",
-        "phase": null,
-        "pool_name": "盛放于昨日梦土的花朵",
-        "pool_type": "limited_character",
-        "pool_type_label": "限定角色",
-        "characters": [
-          "莉莉"
-        ],
-        "start_at": "2026-11-12T11:00:00+08:00",
-        "end_at": "2026-12-03T09:59:00+08:00",
-        "status": "已结束",
-        "days_remaining": null,
-        "confidence": "high",
-        "sources": [
-          {
-            "id": "kuro-site",
-            "tier": "L0",
-            "url": "https://media-cdn-mingchao.kurogame.com/akiwebsite/website2.0/json/G152/zh/article/5779.json",
-            "fetched_at": "2026-12-07T18:16:58+08:00"
-          },
-          {
-            "id": "bili-dynamics",
-            "tier": "L0",
-            "url": "https://www.bilibili.com/opus/1269283956235173890",
-            "fetched_at": "2026-12-07T18:16:58+08:00"
-          }
-        ],
-        "version": "3.8",
-        "note": "公告未给出该池的直接时间（版本说明常见）；同篇维护窗口 2026-11-12T04:00:00+08:00 ~ 2026-11-12T11:00:00+08:00；起点按同篇维护结束时刻 2026-11-12T11:00:00+08:00 近似",
-        "source": "kuro-site"
-      },
-      {
-        "label": "第二期",
-        "phase": null,
-        "pool_name": "牵翎祈万声",
-        "pool_type": "limited_character",
-        "pool_type_label": "限定角色",
-        "characters": [
-          "玄翎"
-        ],
-        "start_at": "2026-12-03T10:00:00+08:00",
-        "end_at": "2026-12-21T11:59:00+08:00",
-        "status": "进行中",
-        "days_remaining": 14,
-        "confidence": "low",
-        "sources": [
-          {
-            "id": "bili-dynamics",
-            "tier": "L0",
-            "url": "https://www.bilibili.com/opus/1277074167887298592",
-            "fetched_at": "2026-12-07T18:16:58+08:00"
-          }
-        ],
-        "version": "3.8",
-        "note": "动态 1277074167887298592；活动时间原文 2026年12月3日10:00 ~ 2026年12月21日11:59；同名池复刻：角色沿用「3.5 牵翎祈万声」的 UP（kuro-site）",
-        "source": "bili-dynamics"
-      },
-      {
-        "label": "第二期",
-        "phase": null,
-        "pool_name": "斟雨祝荷风",
-        "pool_type": "limited_character",
-        "pool_type_label": "限定角色",
-        "characters": [
-          "穗穗"
-        ],
-        "start_at": "2026-12-03T10:00:00+08:00",
-        "end_at": "2026-12-21T11:59:00+08:00",
-        "status": "进行中",
-        "days_remaining": 14,
-        "confidence": "low",
-        "sources": [
-          {
-            "id": "bili-dynamics",
-            "tier": "L0",
-            "url": "https://www.bilibili.com/opus/1277074167887298592",
-            "fetched_at": "2026-12-07T18:16:58+08:00"
-          }
-        ],
-        "version": "3.8",
-        "note": "动态 1277074167887298592；活动时间原文 2026年12月3日10:00 ~ 2026年12月21日11:59；同名池复刻：角色沿用「3.5 斟雨祝荷风」的 UP（kuro-site）",
-        "source": "bili-dynamics"
-      },
-      {
-        "label": "第二期",
-        "phase": null,
-        "pool_name": "雪色所映千般未来",
-        "pool_type": "limited_character",
-        "pool_type_label": "限定角色",
-        "characters": [
-          "绯雪"
-        ],
-        "start_at": "2026-12-03T10:00:00+08:00",
-        "end_at": "2026-12-21T11:59:00+08:00",
-        "status": "进行中",
-        "days_remaining": 14,
-        "confidence": "low",
-        "sources": [
-          {
-            "id": "bili-dynamics",
-            "tier": "L0",
-            "url": "https://www.bilibili.com/opus/1277074167887298592",
-            "fetched_at": "2026-12-07T18:16:58+08:00"
-          }
-        ],
-        "version": "3.8",
-        "note": "动态 1277074167887298592；活动时间原文 2026年12月3日10:00 ~ 2026年12月21日11:59；同名池复刻：角色沿用「3.3 雪色所映千般未来」的 UP（kuro-site）",
-        "source": "bili-dynamics"
-      },
-      {
-        "label": "第一期",
-        "phase": null,
-        "pool_name": "符文烁醒之刻",
-        "pool_type": "limited_character",
-        "pool_type_label": "限定角色",
-        "characters": [
-          "西格莉卡"
-        ],
-        "start_at": null,
-        "end_at": "2026-12-03T09:59:00+08:00",
-        "status": "已结束",
-        "days_remaining": null,
-        "confidence": "low",
-        "sources": [
-          {
-            "id": "bili-dynamics",
-            "tier": "L0",
-            "url": "https://www.bilibili.com/opus/1269283956235173890",
-            "fetched_at": "2026-12-07T18:16:58+08:00"
-          }
-        ],
-        "version": "3.8",
-        "note": "动态 1269283956235173890；活动时间原文 3.8版本更新后 ~ 2026年12月3日09:59；起点为「版本更新后」等相对表述，start_at=null；同名池复刻：角色沿用「3.2 符文烁醒之刻」的 UP（kuro-site）",
-        "source": "bili-dynamics"
-      }
-    ],
-    "current_up_characters": [
-      "玄翎",
-      "穗穗",
-      "绯雪"
-    ],
+    "up_banners": [],
+    "current_up_characters": [],
     "seasonal_curios": [],
     "sources": [
+      {
+        "title": "晚宴就要开始了……欢迎你的到来，我的贵客。",
+        "url": "https://www.bilibili.com/video/BV1AXkfzcEK4",
+        "type": "official_community",
+        "claims": [],
+        "checked_at": "2026-12-08T20:08:41+08:00"
+      },
+      {
+        "title": "#鸣潮# #鸣潮4.0版本# #鸣潮永明的烬焰# 《寰宇人类注疏：纪世通鉴》——新联邦序篇 其一",
+        "url": "https://www.bilibili.com/opus/1279300678952419330",
+        "type": "official_community",
+        "claims": [],
+        "checked_at": "2026-12-08T20:08:41+08:00"
+      },
       {
         "title": "#鸣潮# #鸣潮3.8版本# [风之所向]限时签到活动",
         "url": "https://www.bilibili.com/opus/1278558508608913448",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-07T18:16:58+08:00"
+        "checked_at": "2026-12-08T20:08:41+08:00"
       },
       {
         "title": "《鸣潮》特别影像记录 | 联邦旧事",
         "url": "https://www.bilibili.com/video/BV1t5kHzhEGx",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-07T18:16:58+08:00"
+        "checked_at": "2026-12-08T20:08:41+08:00"
       },
       {
         "title": "#鸣潮# #鸣潮4.0版本# #鸣潮永明的烬焰# 《鸣潮：永明的烬焰》年度篇章启幕，4.0版本前瞻通讯将于2026年1…",
         "url": "https://www.bilibili.com/opus/1277816349013311539",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-07T18:16:58+08:00"
+        "checked_at": "2026-12-08T20:08:41+08:00"
       },
       {
         "title": "#鸣潮# #鸣潮3.8版本# #鸣潮穗穗# 互动抽奖",
         "url": "https://www.bilibili.com/opus/1277460785842356245",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-07T18:16:58+08:00"
-      },
-      {
-        "title": "#鸣潮# #鸣潮3.8版本# #鸣潮秧秧# #鸣潮秧秧玄翎#互动抽奖",
-        "url": "https://www.bilibili.com/opus/1277445272413143175",
-        "type": "official_community",
-        "claims": [],
-        "checked_at": "2026-12-07T18:16:58+08:00"
-      },
-      {
-        "title": "#鸣潮# #鸣潮3.8版本# 《鸣潮》3.8版本近期活动汇总",
-        "url": "https://www.bilibili.com/opus/1277182401069449224",
-        "type": "official_community",
-        "claims": [],
-        "checked_at": "2026-12-07T18:16:58+08:00"
+        "checked_at": "2026-12-08T20:08:41+08:00"
       }
     ],
-    "facts_checked_at": "2026-12-07T18:16:58+08:00",
+    "facts_checked_at": "2026-12-08T20:08:41+08:00",
     "pact_banners": [],
-    "next_node_at": "2026-12-21T11:59:00+08:00",
-    "next_node_label": "本期卡池结束（牵翎祈万声）",
-    "next_node_kind": "pool_end",
-    "next_node_source": "bili-dynamics",
     "icon_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/9f52c0849d371e3e.jpg",
     "icon_url_local": "img/9f52c0849d371e3e.jpg",
     "preview_images_fallback": [

@@ -1,14 +1,48 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-07T18:16:58+08:00",
-  "generated_at_utc": "2026-12-07T10:16:58.000Z",
-  "count": 54,
+  "generated_at": "2026-12-08T20:08:41+08:00",
+  "generated_at_utc": "2026-12-08T12:08:41.000Z",
+  "count": 53,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "1279316323368697872",
+      "game_key": "wutheringwaves",
+      "game_name": "鸣潮",
+      "title": "晚宴就要开始了……欢迎你的到来，我的贵客。",
+      "summary": "晚宴就要开始了……欢迎你的到来，我的贵客。\n《鸣潮：永明的烬焰》年度篇章即将启幕，4.0版本前瞻通讯将于2026年12月11日19:00正式播出。\n前瞻预约请前往：https://www.bilibili.com/opus/1277816349013311539",
+      "url": "https://www.bilibili.com/video/BV1AXkfzcEK4",
+      "published_at": "2026-12-08T12:00:43+08:00",
+      "type": "video",
+      "images": [],
+      "cover": {
+        "url": "https://i1.hdslb.com/bfs/archive/bba7d973de25b34f696fb8eb62c811c1b9378e83.jpg",
+        "fallback": "https://i1.hdslb.com/bfs/archive/bba7d973de25b34f696fb8eb62c811c1b9378e83.jpg",
+        "local": "https://i1.hdslb.com/bfs/archive/bba7d973de25b34f696fb8eb62c811c1b9378e83.jpg"
+      }
+    },
+    {
+      "id": "1279300678952419330",
+      "game_key": "wutheringwaves",
+      "game_name": "鸣潮",
+      "title": "#鸣潮# #鸣潮4.0版本# #鸣潮永明的烬焰# 《寰宇人类注疏：纪世通鉴》——新联邦序篇 其一",
+      "summary": "#鸣潮# #鸣潮4.0版本# #鸣潮永明的烬焰# \n《寰宇人类注疏：纪世通鉴》——新联邦序篇 其一\n新联邦，诞生于共鸣者战争的废墟之上，是资本、科技与工业文明高度繁荣的国度。在这里，资本驱动着城市扩张，技术重塑着人们的生活方式，而自由与野心共同推动着这片“新世界”不断向前。\n在踏上新联邦的土地之前，漂泊者们不妨先来了解一下这片土地的全新情报吧。\n——————————————————\n下载游戏：https://www.biligame.com/detail/?id=108820",
+      "url": "https://www.bilibili.com/opus/1279300678952419330",
+      "published_at": "2026-12-08T11:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/ed9edffd8cf63eeaadad4fa5470c20681955897084.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/ed9edffd8cf63eeaadad4fa5470c20681955897084.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/ed9edffd8cf63eeaadad4fa5470c20681955897084.png"
+        }
+      ],
+      "cover": null
+    },
     {
       "id": "1278558508608913448",
       "game_key": "wutheringwaves",
@@ -1272,58 +1306,6 @@
           "url": "https://i0.hdslb.com/bfs/new_dyn/924f999a742b09e9f2d499a33ab82c5e1955897084.png",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/924f999a742b09e9f2d499a33ab82c5e1955897084.png",
           "local": "https://i0.hdslb.com/bfs/new_dyn/924f999a742b09e9f2d499a33ab82c5e1955897084.png"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1268168168836169801",
-      "game_key": "wutheringwaves",
-      "game_name": "鸣潮",
-      "title": "《鸣潮》共鸣者战斗演示 | 莉莉",
-      "summary": "“晚安，我的噩梦。”\n\n中文CV \n莉莉：醋醋\n\n日文CV \n莉莉：高森奈津美\n\n英文CV \n莉莉：Yasmine Meaden\n\n韩文CV \n莉莉：김이안",
-      "url": "https://www.bilibili.com/video/BV1xK4x6EETN",
-      "published_at": "2026-11-08T11:00:11+08:00",
-      "type": "video",
-      "images": [],
-      "cover": {
-        "url": "https://i2.hdslb.com/bfs/archive/d6f8871dfcb13789b83176dc6bfc93636217318d.jpg",
-        "fallback": "https://i2.hdslb.com/bfs/archive/d6f8871dfcb13789b83176dc6bfc93636217318d.jpg",
-        "local": "https://i2.hdslb.com/bfs/archive/d6f8871dfcb13789b83176dc6bfc93636217318d.jpg"
-      }
-    },
-    {
-      "id": "1267874354414223367",
-      "game_key": "wutheringwaves",
-      "game_name": "鸣潮",
-      "title": "《鸣潮》3.8版本更新维护预告",
-      "summary": "亲爱的漂泊者：\n为了提供全新游戏内容以及更好的游戏体验，我们将在近期进行3.8版本「旧梦凋零的百合」的更新维护。\n版本更新维护期间您将暂时无法登录游戏，还请注意时间安排。同时本次更新资源量较多，建议漂泊者在Wi-Fi环境下进行更新。由此带来的不便，还请漂泊者理解。\n\n【维护时间＆补偿说明】\n✦更新维护时间：2026年11月12日04:00 ~ 2026年11月12日11:00（UTC+8）\n✦更新维护补偿：星声*300、结晶溶剂*2\n✦补偿领取条件：2026年11月12日04:00（UTC+8）前创建角色且解锁【邮件】功能，补偿邮件领取有效期至下个版本更新维护前\n※根据当日维护实际进程，维护时间可能出现延长的情况，项目组会对应实际情况进行追加说明公告和补偿调整。\n\n【客户端更新方式】\n在版本更新维护正式开始后，可按照下列客户端更新方法进行更新。\n✦PC：关闭游戏后，重启启动器，点击【更新】\n✦安卓：进入游戏，按照更新弹窗引导提示进行更新\n✦iOS：前往App Store进行下载/更新\n✦Mac：前往App Store进行下载/更新\n✦鸿蒙：前往应用市场进行下载/更新\n\n【预下载开放说明",
-      "url": "https://www.bilibili.com/opus/1267874354414223367",
-      "published_at": "2026-11-07T16:00:02+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/c52a0979ff9df1a3f4757a34131173471955897084.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/c52a0979ff9df1a3f4757a34131173471955897084.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/c52a0979ff9df1a3f4757a34131173471955897084.png"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1267843424225067029",
-      "game_key": "wutheringwaves",
-      "game_name": "鸣潮",
-      "title": "#鸣潮# #鸣潮3.8版本# #鸣潮绯雪# 未来前路漫长，但，她值得更多为之一笑的瞬间。",
-      "summary": "#鸣潮# #鸣潮3.8版本# #鸣潮绯雪#\n未来前路漫长，但，她值得更多为之一笑的瞬间。\n——————————————————\n《鸣潮》3.8版本「旧梦凋零的百合」将于11月12日正式开启！\n下载游戏：https://www.biligame.com/detail/?id=108820",
-      "url": "https://www.bilibili.com/opus/1267843424225067029",
-      "published_at": "2026-11-07T14:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/b635cc490fae2c5de44acd4b2c39af941955897084.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/b635cc490fae2c5de44acd4b2c39af941955897084.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/b635cc490fae2c5de44acd4b2c39af941955897084.jpg"
         }
       ],
       "cover": null

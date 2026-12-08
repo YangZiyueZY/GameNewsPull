@@ -1,9 +1,9 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-07T18:16:58+08:00",
-  "generated_at_utc": "2026-12-07T10:16:58.000Z",
-  "count": 8,
+  "generated_at": "2026-12-08T20:08:41+08:00",
+  "generated_at_utc": "2026-12-08T12:08:41.000Z",
+  "count": 7,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
@@ -159,22 +159,6 @@
         }
       ],
       "cover": null
-    },
-    {
-      "id": "1268183759528656936",
-      "game_key": "nexusanima",
-      "game_name": "崩坏：因缘精灵",
-      "title": "传奇影像丨强大无需多言",
-      "summary": "「强大」的僭主，位面「最高峰」的主人。\n#崩坏因缘精灵# #幸福测试#\n出镜明星因缘师：刃\n本片由英雄传奇影业强势出品。\n\n*游戏研发中，非最终品质。\n出镜明星因缘师：刃\n本片由英雄传奇影业强势出品。\n\n*游戏研发中，非最终品质。",
-      "url": "https://www.bilibili.com/video/BV1zs486QEwf",
-      "published_at": "2026-11-08T12:00:41+08:00",
-      "type": "forward",
-      "images": [],
-      "cover": {
-        "url": "https://i0.hdslb.com/bfs/archive/70517f4b1905ffd149058cac99651885f4fe6ccd.jpg",
-        "fallback": "https://i0.hdslb.com/bfs/archive/70517f4b1905ffd149058cac99651885f4fe6ccd.jpg",
-        "local": "https://i0.hdslb.com/bfs/archive/70517f4b1905ffd149058cac99651885f4fe6ccd.jpg"
-      }
     }
   ]
 }

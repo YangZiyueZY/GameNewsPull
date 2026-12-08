@@ -1,14 +1,37 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-07T18:16:58+08:00",
-  "generated_at_utc": "2026-12-07T10:16:58.000Z",
-  "count": 14,
+  "generated_at": "2026-12-08T20:08:41+08:00",
+  "generated_at_utc": "2026-12-08T12:08:41.000Z",
+  "count": 15,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "genshin:BV1vjkXzhEKC",
+      "game_name": "原神",
+      "game_key": "genshin",
+      "category": "short_film",
+      "category_label": "动画短片",
+      "title": "《原神》特别公益行动纪录短片-「信」",
+      "description": "童年有那么多值得高兴的事，\n但也有一些心事，等待被听见。\n——————\n2026年9月，《原神》发起特别公益行动「拾音邮局」，向中国儿童少年基金会捐赠人民币100万元，支持开展「共同成长计划」困境儿童关爱公益项目。\n截至目前，张家界市永定区、慈利县的6个「拾音邮局」主题儿童关爱服务阵地已全部建成投用，阵地内配置了新的桌椅、书籍和文体用品，供孩子们学习、活动。今年10月，项目还组织孩子们前往长沙开展研学实践，走进湖南省博物馆、省科技馆和隆平水稻博物馆，也登上橘子洲、到访韶山，在新的风景里认识世界。\n与此同时",
+      "version": null,
+      "bvid": "BV1vjkXzhEKC",
+      "published_at": "2026-12-08T12:00:10+08:00",
+      "duration": "07:26",
+      "url": "https://www.bilibili.com/video/BV1vjkXzhEKC",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV1vjkXzhEKC",
+      "poster_url": "https://i2.hdslb.com/bfs/archive/4bb03e8a4c2f947fef8dd49d7e2f03c2a1bad2ff.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "401742377",
+        "dynamic_url": "https://www.bilibili.com/video/BV1vjkXzhEKC"
+      },
+      "poster_url_fallback": "https://i2.hdslb.com/bfs/archive/4bb03e8a4c2f947fef8dd49d7e2f03c2a1bad2ff.jpg",
+      "poster_url_local": "https://i2.hdslb.com/bfs/archive/4bb03e8a4c2f947fef8dd49d7e2f03c2a1bad2ff.jpg"
+    },
     {
       "id": "genshin:BV1X4kpz3EHV",
       "game_name": "原神",

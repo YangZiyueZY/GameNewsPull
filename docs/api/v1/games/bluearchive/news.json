@@ -1,14 +1,32 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-07T18:16:58+08:00",
-  "generated_at_utc": "2026-12-07T10:16:58.000Z",
+  "generated_at": "2026-12-08T20:08:41+08:00",
+  "generated_at_utc": "2026-12-08T12:08:41.000Z",
   "count": 24,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "1279300678923059209",
+      "game_key": "bluearchive",
+      "game_name": "蔚蓝档案",
+      "title": "#蔚蓝档案# 全新成员&家具互动动作即将更新！在咖啡厅配置“可互动的家具”后，当特定成员来访时，就会与家具产生交互动作！",
+      "summary": "#蔚蓝档案#\n全新成员&家具互动动作即将更新！在咖啡厅配置“可互动的家具”后，当特定成员来访时，就会与家具产生交互动作！\n\n■ 更新时间\n 12月10日 14:00后\n\n■ 互动更新\n• 律 & 雕刻工作台\n放置雕刻石材的工作台。\n有句话说，雕像本来就在石头里，雕刻只是把不需要的部分去掉，\n对于这张桌子的主人来说，这句话或许是真的。",
+      "url": "https://www.bilibili.com/opus/1279300678923059209",
+      "published_at": "2026-12-08T11:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/6dd206cc156d9ab9881b8437b002eceb3493265644980448.gif",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/6dd206cc156d9ab9881b8437b002eceb3493265644980448.gif",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/6dd206cc156d9ab9881b8437b002eceb3493265644980448.gif"
+        }
+      ],
+      "cover": null
+    },
     {
       "id": "1278929593807405075",
       "game_key": "bluearchive",
@@ -485,24 +503,6 @@
           "url": "https://i0.hdslb.com/bfs/new_dyn/c416809ce6d89d3d5354095f9d8e18103493265644980448.png",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/c416809ce6d89d3d5354095f9d8e18103493265644980448.png",
           "local": "https://i0.hdslb.com/bfs/new_dyn/c416809ce6d89d3d5354095f9d8e18103493265644980448.png"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1268168123746353219",
-      "game_key": "bluearchive",
-      "game_name": "蔚蓝档案",
-      "title": "#蔚蓝档案# 【逝水年华的清唱剧篇】第1章（01~12话）即将更新！",
-      "summary": "#蔚蓝档案#\n【逝水年华的清唱剧篇】第1章（01~12话）即将更新！\n洗脑、背叛……在种种事件接连袭向阿里乌斯之时，仍有学员选择留在学院。\n她们究竟怀着怎样的想法留在这里呢？而老师又能向她们传达些什么……？ \n\n■ 更新时间\n11月12日 维护结束后\n\n■ 主线更新助力\n包含各等级的战术教育光盘选择券、各等级的技术笔记选择券、活动报告书、熟练证书、信用积分等。\n\n■ 更新剧情\n第01话《枷锁》\n第02话《学员的本分！》\n第03话《新的开始》\n第04话《江河汇聚之处》\n第05话《最后的晚餐（？）》\n第06话《对面的椅子》\n第07话《口琴》\n第08话《阿里乌斯式》\n第09话《上课时间》\n第10话《伤痕与印记》\n第11话《现场学习 1》\n第12话《现场学习 2》",
-      "url": "https://www.bilibili.com/opus/1268168123746353219",
-      "published_at": "2026-11-08T11:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/704ae764913db56f92dfefdd6f6785ce3493265644980448.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/704ae764913db56f92dfefdd6f6785ce3493265644980448.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/704ae764913db56f92dfefdd6f6785ce3493265644980448.jpg"
         }
       ],
       "cover": null

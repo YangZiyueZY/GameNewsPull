@@ -1,14 +1,44 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-07T18:16:58+08:00",
-  "generated_at_utc": "2026-12-07T10:16:58.000Z",
-  "count": 53,
+  "generated_at": "2026-12-08T20:08:41+08:00",
+  "generated_at_utc": "2026-12-08T12:08:41.000Z",
+  "count": 54,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "1279416658091311106",
+      "game_key": "azurlane",
+      "game_name": "碧蓝航线",
+      "title": "#碧蓝航线# ◆强制更新维护注意◆",
+      "summary": "#碧蓝航线#\n◆强制更新维护注意◆\n为了支持未来的新功能和更好的游戏体验，12月10日港区改建将为强制更新，需重新下载游戏客户端。\n改建维护过程中，指挥官可进入游戏根据提示进行下载更新：\n\n■ iOS最新客户端大小约为3GB，覆盖安装客户端后还需加载约17GB资源；\n  安卓最新客户端大小约为2GB，覆盖安装客户端后还需加载约18GB资源；\n  HarmonyOS NEXT最新客户端大小约为2GB，覆盖安装客户端后还需加载约18GB资源；\n■ 本次强制更新主要优化内容如下：\n1.动态立绘换装新增交互提示功能支持，后续版本部分动态立绘换装将陆续适配该功能；\n2.优化了待机状态的可设置内容及切换条件，后续版本将陆续实装更多可配置待机动画；\n3.新增更多场景变化、服饰/部位互动、体感交互、角色表情表现等功能支持，后续版本新增立绘将陆续适配该功能；\n4.对部分界面新增了更多的显示动效功能支持，以便于后续版本提供更加丰富的动效展示效果；\n※为了给指挥官带来更加丰富的游戏体验，本次更新还为后续内容新增了功能支持，导致需要加载的资源量较大，给大家带来了不便非常抱歉，更多详细新增及优化内容将于本次维护",
+      "url": "https://www.bilibili.com/opus/1279416658091311106",
+      "published_at": "2026-12-08T18:30:04+08:00",
+      "type": "dynamic",
+      "images": [],
+      "cover": null
+    },
+    {
+      "id": "1279408931445145640",
+      "game_key": "azurlane",
+      "game_name": "碧蓝航线",
+      "title": "「作战准备：黑日」即将开启！12月10日10:00港区改建",
+      "summary": "各位亲爱的指挥官：\n司令部将于12月10日10:00~17:00对以下港区进行为期7小时的改造建设（如有变动将会另行发布通知）。改建期间将暂时无法进入港区，还请各位指挥官提前做好下线准备，给各位带来的不便敬请谅解。 \n    本次改建为强制更新，改建维护过程中，指挥官可进入游戏根据提示进行下载更新：\n■ iOS最新客户端大小约为3GB，覆盖安装客户端后还需加载约17GB资源；\n  安卓最新客户端大小约为2GB，覆盖安装客户端后还需加载约18GB资源；\n...",
+      "url": "https://www.bilibili.com/opus/1279408931445145640",
+      "published_at": "2026-12-08T18:00:05+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/6074fac243b473e52d369fae03083f7c233114659.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/6074fac243b473e52d369fae03083f7c233114659.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/6074fac243b473e52d369fae03083f7c233114659.jpg"
+        }
+      ],
+      "cover": null
+    },
     {
       "id": "1277944171538153478",
       "game_key": "azurlane",
@@ -981,34 +1011,6 @@
           "url": "https://i0.hdslb.com/bfs/new_dyn/2834c0f42eb21d1a48b3d47aa7bc8f45233114659.gif",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/2834c0f42eb21d1a48b3d47aa7bc8f45233114659.gif",
           "local": "https://i0.hdslb.com/bfs/new_dyn/2834c0f42eb21d1a48b3d47aa7bc8f45233114659.gif"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1267827962287226912",
-      "game_key": "azurlane",
-      "game_name": "碧蓝航线",
-      "title": "#碧蓝航线# #2.5次元的诱惑# 美莉艾拉 天使空降队换装「献给幸运的你」参上~",
-      "summary": "#碧蓝航线# #2.5次元的诱惑#\n美莉艾拉 天使空降队换装「献给幸运的你」参上~\n将于下次维护后限时贩售登场！动态立绘同期实装~\n“幸运舰……是这么叫的吧？能够穿上这么有说法的服装，从某种意义上来说，或许也算是一种幸运呢♪”\n※实装效果以游戏内为准",
-      "url": "https://www.bilibili.com/opus/1267827962287226912",
-      "published_at": "2026-11-07T13:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/86f40c5e1cb8c3fd805ed9417d363d80233114659.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/86f40c5e1cb8c3fd805ed9417d363d80233114659.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/86f40c5e1cb8c3fd805ed9417d363d80233114659.png"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/3dd38313e45df034871fb78ef1cbe7fc233114659.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/3dd38313e45df034871fb78ef1cbe7fc233114659.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/3dd38313e45df034871fb78ef1cbe7fc233114659.png"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/fc3389b38375a629bb546dd3eefe5d59233114659.gif",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/fc3389b38375a629bb546dd3eefe5d59233114659.gif",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/fc3389b38375a629bb546dd3eefe5d59233114659.gif"
         }
       ],
       "cover": null

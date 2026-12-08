@@ -1,9 +1,9 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-07T18:16:58+08:00",
-  "generated_at_utc": "2026-12-07T10:16:58.000Z",
-  "count": 56,
+  "generated_at": "2026-12-08T20:08:41+08:00",
+  "generated_at_utc": "2026-12-08T12:08:41.000Z",
+  "count": 55,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
@@ -1077,24 +1077,6 @@
         "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/79c099277f968648.jpg",
         "local": "img/79c099277f968648.jpg"
       }
-    },
-    {
-      "id": "1267812500413349910",
-      "game_key": "endfield",
-      "game_name": "明日方舟：终末地",
-      "title": "#明日方舟终末地##丹青渡# 11 月 7 日 危机合约浸蓝测试作战OST 正式上架QQ音乐、网易云音乐及酷狗音乐等平…",
-      "summary": "#明日方舟终末地##丹青渡#\n11 月 7 日 危机合约浸蓝测试作战OST 正式上架QQ音乐、网易云音乐及酷狗音乐等平台，欢迎管理员收听。\n\n【专辑介绍】\n以愤怒的灵魂为燃料，烧干淹没视线的浊蓝之海。\n【歌曲列表】\n颠覆海洋\n靛蓝色躁动\n啜饮苦难之时\n无声浪涌",
-      "url": "https://www.bilibili.com/opus/1267812500413349910",
-      "published_at": "2026-11-07T12:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/a821acf8e2d8633010cf0ad9ae1c74e71265652806.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/a821acf8e2d8633010cf0ad9ae1c74e71265652806.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/a821acf8e2d8633010cf0ad9ae1c74e71265652806.png"
-        }
-      ],
-      "cover": null
     }
   ]
 }

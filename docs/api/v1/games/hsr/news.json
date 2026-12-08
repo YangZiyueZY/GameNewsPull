@@ -1,9 +1,9 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-07T18:16:58+08:00",
-  "generated_at_utc": "2026-12-07T10:16:58.000Z",
-  "count": 23,
+  "generated_at": "2026-12-08T20:08:41+08:00",
+  "generated_at_utc": "2026-12-08T12:08:41.000Z",
+  "count": 22,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
@@ -731,22 +731,6 @@
         }
       ],
       "cover": null
-    },
-    {
-      "id": "1268183639307321496",
-      "game_key": "hsr",
-      "game_name": "崩坏：星穹铁道",
-      "title": "《崩坏：星穹铁道》星神★阿哈角色PV——「让骰子飞」",
-      "summary": "「你这妙计叫什么名字？」\n「打BOSS，直接用BOSS打——此计名为BOSS直拼。」\n \n中文CV：\n星神★阿哈——子音\n男开拓者——秦且歌\n来古士——赵君毅\n银狼——Hanser\n黄泉——菊花花\n ‌\n日文CV：\n星神★阿哈——户松遥\n男开拓者——榎木淳弥\n来古士——唐户俊太郎\n银狼——阿澄佳奈\n黄泉——泽城美雪\n ‌\n英文CV：\n星神★阿哈——Amber Lee Connors\n男开拓者——Shaun Mendum\n来古士——Blythe Melin\n银狼——Melissa Fahn\n黄泉——Alle",
-      "url": "https://www.bilibili.com/video/BV1tS4n6CEoJ",
-      "published_at": "2026-11-08T12:00:13+08:00",
-      "type": "video",
-      "images": [],
-      "cover": {
-        "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/750222c346c7aae4.jpg",
-        "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/750222c346c7aae4.jpg",
-        "local": "img/750222c346c7aae4.jpg"
-      }
     }
   ]
 }
