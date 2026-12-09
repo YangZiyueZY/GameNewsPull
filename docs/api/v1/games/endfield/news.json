@@ -1,14 +1,48 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-08T20:08:41+08:00",
-  "generated_at_utc": "2026-12-08T12:08:41.000Z",
-  "count": 55,
+  "generated_at": "2026-12-09T21:18:37+08:00",
+  "generated_at_utc": "2026-12-09T13:18:37.000Z",
+  "count": 56,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "1279673052630614020",
+      "game_key": "endfield",
+      "game_name": "明日方舟：终末地",
+      "title": "#明日方舟终末地##电影流浪地球3# 《明日方舟：终末地》很荣幸携手@电影流浪地球，将为大家带来活动玩法、场景与联动装…",
+      "summary": "#明日方舟终末地##电影流浪地球3#\n《明日方舟：终末地》很荣幸携手@电影流浪地球，将为大家带来活动玩法、场景与联动装饰物品等内容，敬请期待。",
+      "url": "https://www.bilibili.com/opus/1279673052630614020",
+      "published_at": "2026-12-09T11:05:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/d7e98135fe1d0692a35ddfdcff004fef1265652806.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/d7e98135fe1d0692a35ddfdcff004fef1265652806.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/d7e98135fe1d0692a35ddfdcff004fef1265652806.jpg"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1279671813497946128",
+      "game_key": "endfield",
+      "game_name": "明日方舟：终末地",
+      "title": "已感知数据接触……正在创建频道……",
+      "summary": "已感知数据接触……正在创建频道……\n频道Talos-Ⅱ建立完成……进行调试……调试完成……开始通信。",
+      "url": "https://www.bilibili.com/video/BV1PVCvzYExS",
+      "published_at": "2026-12-09T11:00:12+08:00",
+      "type": "video",
+      "images": [],
+      "cover": {
+        "url": "https://i0.hdslb.com/bfs/archive/00495342a58a3439ea16125423bd0bbcb909a25e.jpg",
+        "fallback": "https://i0.hdslb.com/bfs/archive/00495342a58a3439ea16125423bd0bbcb909a25e.jpg",
+        "local": "https://i0.hdslb.com/bfs/archive/00495342a58a3439ea16125423bd0bbcb909a25e.jpg"
+      }
+    },
     {
       "id": "1278202885323096102",
       "game_key": "endfield",
@@ -1061,22 +1095,6 @@
         }
       ],
       "cover": null
-    },
-    {
-      "id": "1268539232549339142",
-      "game_key": "endfield",
-      "game_name": "明日方舟：终末地",
-      "title": "《明日方舟：终末地》过场动画 - 长明",
-      "summary": "奔霆逐天光，风色入人间。",
-      "url": "https://www.bilibili.com/video/BV1W34z6pEkT",
-      "published_at": "2026-11-09T11:00:06+08:00",
-      "type": "video",
-      "images": [],
-      "cover": {
-        "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/79c099277f968648.jpg",
-        "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/79c099277f968648.jpg",
-        "local": "img/79c099277f968648.jpg"
-      }
     }
   ]
 }

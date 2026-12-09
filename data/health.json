@@ -1,7 +1,7 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-08T20:09:37+08:00",
-  "checked_at_utc": "2026-12-08T12:09:37.715Z",
+  "checked_at": "2026-12-09T21:20:32+08:00",
+  "checked_at_utc": "2026-12-09T13:20:32.665Z",
   "stale_since": null,
   "reason": null,
   "games": [
@@ -11,19 +11,19 @@
       "pages": 2,
       "fetched": 24,
       "parsed": 24,
-      "inserted": 4,
+      "inserted": 2,
       "coverage": 100,
-      "opus": "13/13"
+      "opus": "12/12"
     },
     {
       "name": "绝区零",
       "mid": "1636034895",
-      "pages": 2,
-      "fetched": 25,
-      "parsed": 25,
-      "inserted": 2,
+      "pages": 1,
+      "fetched": 13,
+      "parsed": 13,
+      "inserted": 0,
       "coverage": 100,
-      "opus": "11/11"
+      "opus": "4/4"
     },
     {
       "name": "崩坏：星穹铁道",
@@ -58,22 +58,22 @@
     {
       "name": "明日方舟",
       "mid": "161775300",
-      "pages": 1,
-      "fetched": 13,
-      "parsed": 13,
-      "inserted": 0,
+      "pages": 2,
+      "fetched": 25,
+      "parsed": 25,
+      "inserted": 3,
       "coverage": 100,
-      "opus": "12/12"
+      "opus": "23/23"
     },
     {
       "name": "明日方舟：终末地",
       "mid": "1265652806",
-      "pages": 1,
-      "fetched": 13,
-      "parsed": 13,
-      "inserted": 0,
+      "pages": 2,
+      "fetched": 25,
+      "parsed": 25,
+      "inserted": 2,
       "coverage": 100,
-      "opus": "4/4"
+      "opus": "12/12"
     },
     {
       "name": "鸣潮",
@@ -81,7 +81,7 @@
       "pages": 2,
       "fetched": 24,
       "parsed": 24,
-      "inserted": 2,
+      "inserted": 1,
       "coverage": 100,
       "opus": "14/14"
     },
@@ -91,9 +91,9 @@
       "pages": 2,
       "fetched": 24,
       "parsed": 24,
-      "inserted": 1,
+      "inserted": 2,
       "coverage": 100,
-      "opus": "21/21"
+      "opus": "22/22"
     },
     {
       "name": "蓝色星原：旅谣",
@@ -101,9 +101,9 @@
       "pages": 2,
       "fetched": 25,
       "parsed": 25,
-      "inserted": 4,
+      "inserted": 3,
       "coverage": 100,
-      "opus": "16/16"
+      "opus": "15/15"
     },
     {
       "name": "白银之城",
@@ -113,7 +113,7 @@
       "parsed": 24,
       "inserted": 3,
       "coverage": 100,
-      "opus": "12/12"
+      "opus": "13/13"
     },
     {
       "name": "碧蓝航线",
@@ -121,26 +121,38 @@
       "pages": 2,
       "fetched": 24,
       "parsed": 24,
-      "inserted": 3,
+      "inserted": 2,
       "coverage": 100,
-      "opus": "22/22"
+      "opus": "21/21"
     },
     {
       "name": "异环",
       "mid": "3546636978489848",
-      "pages": 1,
-      "fetched": 12,
-      "parsed": 12,
-      "inserted": 0,
+      "pages": 2,
+      "fetched": 24,
+      "parsed": 24,
+      "inserted": 5,
       "coverage": 100,
-      "opus": "8/8"
+      "opus": "17/17"
     }
   ],
   "failed_games": [],
   "endpoint_check": {},
-  "store_count": 1450,
-  "feed_generated_at": "2026-12-08T20:08:41+08:00",
+  "store_count": 1475,
+  "feed_generated_at": "2026-12-09T21:18:37+08:00",
   "banner_warnings": [
+    "[wutheringwaves] 「但愿长圆如此夜」字典未收录（官方源，已保留）: 心",
+    "[wutheringwaves] 「余心所向九死未悔」字典未收录（官方源，已保留）: 锁暝",
+    "[wutheringwaves] 「仙风玉影水天清」字典未收录（官方源，已保留）: 清宵",
+    "[wutheringwaves] 「身赴三途」字典未收录（官方源，已保留）: 景燃",
+    "[wutheringwaves] 「牵翎祈万声」字典未收录（官方源，已保留）: 玄翎",
+    "[wutheringwaves] 「斟雨祝荷风」字典未收录（官方源，已保留）: 穗穗",
+    "[wutheringwaves] 「显影于明日」字典未收录（官方源，已保留）: 洛瑟菈",
+    "[wutheringwaves] 「雪色所映千般未来」字典未收录（官方源，已保留）: 绯雪",
+    "[wutheringwaves] 「予明日以谎言」字典未收录（官方源，已保留）: 达妮娅",
+    "[wutheringwaves] 「符文烁醒之刻」字典未收录（官方源，已保留）: 西格莉卡",
+    "[wutheringwaves] 「飞星自春天启航」字典未收录（官方源，已保留）: 爱弥斯",
+    "[wutheringwaves] 「逾此长冬」字典未收录（官方源，已保留）: 赫斯",
     "[azurpromilia] 角色字典覆盖不足(3 条)，已跳过名单校验并降级置信度",
     "[bluearchive] 「夏日炎炎 笑靥未改」字典未收录（官方源，已保留）: 野宫",
     "[bluearchive] 「指挥室通知监视员，迅速前往滑梯」字典未收录（官方源，已保留）: 康娜",
@@ -162,6 +174,7 @@
     "[arknights] 「常驻标准寻访」字典未收录（社区源，已保留并降级为 low）: 老鲤",
     "[arknights] 「常驻标准寻访」字典未收录（社区源，已保留并降级为 low）: 赫德雷、司霆惊蛰",
     "[hsr] 「行于流逝的岸、比阳光更明亮的、拂晓之前」字典未收录（社区源，已保留并降级为 low）: 丹恒•饮月、景元",
+    "[wutheringwaves] 「第一期」结束时间由 bili-dynamics(L0)补齐",
     "[hsr] 「其二」以 L0 源为基础，合并结构化源补充角色: 丹恒•饮月、景元",
     "[zzz] 「3.4 版本」开始时间由 akasha(L2)补齐",
     "[genshin] 「7.2 版本」结束时间由 akasha(L2)补齐",
@@ -175,20 +188,17 @@
     "[genshin] 「7.2 武器祈愿」开始时间由 bili-dynamics(L0)补齐",
     "[genshin] 「7.2 武器祈愿」结束时间由 bili-dynamics(L0)补齐",
     "[hsr] 「其二」开始时间由 akasha(L2)补齐",
+    "[wutheringwaves] 「第二期」缺 UP 角色，按同名池沿用「3.5 牵翎祈万声」: 玄翎",
+    "[wutheringwaves] 「第二期」缺 UP 角色，按同名池沿用「3.5 斟雨祝荷风」: 穗穗",
+    "[wutheringwaves] 「第二期」缺 UP 角色，按同名池沿用「3.3 雪色所映千般未来」: 绯雪",
+    "[wutheringwaves] 「第一期」缺 UP 角色，按同名池沿用「3.2 符文烁醒之刻」: 西格莉卡",
     "[genshin] 丢弃无 UP 角色的卡池: 7.2 版本",
     "[genshin] 丢弃无 UP 角色的卡池: 7.2 版本",
     "[genshin] 丢弃无 UP 角色的卡池: 7.2 版本",
     "[genshin] 丢弃无起止时间的卡池: 7.2 活动祈愿",
     "[petitplanet] 未解析到卡池，up_banners 置空",
     "[endfield] 丢弃无起止时间的卡池: 重构寻访1",
-    "[wutheringwaves] 丢弃无 UP 角色的卡池: 第二期",
-    "[wutheringwaves] 丢弃无 UP 角色的卡池: 第二期",
-    "[wutheringwaves] 丢弃无 UP 角色的卡池: 第二期",
-    "[wutheringwaves] 丢弃无 UP 角色的卡池: 第一期",
-    "[wutheringwaves] 丢弃无 UP 角色的卡池: 第一期",
-    "[wutheringwaves] 未解析到卡池，up_banners 置空",
-    "[节点告警] 以下游戏既无版本日期也无卡池排期，页面只能显示「暂未公布」: petitplanet",
-    "[信源告警] kuro-site 本轮 0 条（上轮 27 条），可能失效"
+    "[节点告警] 以下游戏既无版本日期也无卡池排期，页面只能显示「暂未公布」: petitplanet"
   ],
   "banner_sources": [
     {
@@ -198,7 +208,7 @@
     },
     {
       "id": "kuro-site",
-      "candidates": 0,
+      "candidates": 27,
       "ok": true
     },
     {
@@ -229,7 +239,7 @@
     },
     {
       "id": "akasha",
-      "candidates": 18,
+      "candidates": 20,
       "ok": true
     },
     {
@@ -265,9 +275,9 @@
   "trigger": {
     "event": "schedule",
     "schedule": "30 1 * * *",
-    "at_utc": "2026-12-08T12:07:49Z",
-    "at_cst": "2026-12-08T20:07:49+08:00",
-    "expected_utc": "2026-12-08T01:30:00Z",
-    "offset_minutes": 638
+    "at_utc": "2026-12-09T13:17:40Z",
+    "at_cst": "2026-12-09T21:17:40+08:00",
+    "expected_utc": "2026-12-09T01:30:00Z",
+    "offset_minutes": 708
   }
 }

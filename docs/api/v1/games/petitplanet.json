@@ -1,8 +1,8 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-08T20:08:41+08:00",
-  "generated_at_utc": "2026-12-08T12:08:41.000Z",
+  "generated_at": "2026-12-09T21:18:37+08:00",
+  "generated_at_utc": "2026-12-09T13:18:37.000Z",
   "count": 1,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
@@ -39,7 +39,7 @@
         "status": "进行中",
         "start_at": "2026-12-04T00:00:00+08:00",
         "end_at": "2026-12-13T23:59:00+08:00",
-        "days_remaining": 6,
+        "days_remaining": 5,
         "note": "官方动态自动识别",
         "url": "https://www.bilibili.com/opus/1277831800139284505",
         "source": "official"
@@ -72,10 +72,10 @@
     "birthdays": [],
     "current_version": "版本资讯更新中",
     "current_content": [
+      "这颗星球，好热闹！",
+      "​种星进阶指南：从第一桶碎钱开始",
       "友邻指南：认识友邻，开启星球生活",
-      "抬头！有小可爱在和你打招呼！👋",
-      "星球建设指南：把喜欢的生活摆进星球里",
-      "冬天的花语是一起玩雪！"
+      "抬头！有小可爱在和你打招呼！👋"
     ],
     "current_version_days": 0,
     "current_version_started_at": null,
@@ -108,14 +108,14 @@
         "start_at": "2026-12-04T06:00:00+08:00",
         "end_at": "2027-01-05T05:59:59+08:00",
         "status": "进行中",
-        "days_remaining": 28,
+        "days_remaining": 27,
         "confidence": "high",
         "sources": [
           {
             "id": "planet-gacha",
             "tier": "L0",
             "url": "https://prod-gacha-public-cn-outer.hygxbgd.com/api/v1/gacha/public/activities?region=cn&lang=sc",
-            "fetched_at": "2026-12-08T20:08:41+08:00"
+            "fetched_at": "2026-12-09T21:18:37+08:00"
           }
         ],
         "evidence": "2026-12-04 06:00:00 UTC+8 ~ 2027-01-05 05:59:59 当季奇物「云摇晴空」已开启，开启期间内，种星人可在服装奇兑时用 小星线 ，奇兑当季服饰「 云摇晴空 」。 ※一般情况下本季物品均适用基础概率，如触发保底以具体规则为准。 〓服装奇造规则〓 在当季奇物「云摇晴空」中： 单次奇造获得 100个小星线 基础概率为 2.0000% ，综合概率（含保底）为 1.8",
@@ -135,14 +135,14 @@
         "start_at": "2026-12-04T06:00:00+08:00",
         "end_at": "2027-01-05T05:59:59+08:00",
         "status": "进行中",
-        "days_remaining": 28,
+        "days_remaining": 27,
         "confidence": "high",
         "sources": [
           {
             "id": "planet-gacha",
             "tier": "L0",
             "url": "https://prod-gacha-public-cn-outer.hygxbgd.com/api/v1/gacha/public/activities?region=cn&lang=sc",
-            "fetched_at": "2026-12-08T20:08:41+08:00"
+            "fetched_at": "2026-12-09T21:18:37+08:00"
           }
         ],
         "evidence": "2026-12-04 06:00:00 UTC+8 ~ 2027-01-05 05:59:59 当季奇物「露芽星」已开启，开启期间内，种星人可在奇兑好礼时用 小积木 ，奇兑当季家具「 露芽星 」。 ※一般情况下本季物品均适用基础概率，如触发保底以具体规则为准。 〓家具奇造规则〓 在当季奇物「露芽星」中： 单次奇造获得 100个小积木 基础概率为 2.0000% ，综合概率（含保底）为 1.8664",
@@ -162,14 +162,14 @@
         "start_at": "2026-12-04T06:00:00+08:00",
         "end_at": "2027-01-05T05:59:59+08:00",
         "status": "进行中",
-        "days_remaining": 28,
+        "days_remaining": 27,
         "confidence": "high",
         "sources": [
           {
             "id": "planet-gacha",
             "tier": "L0",
             "url": "https://prod-gacha-public-cn-outer.hygxbgd.com/api/v1/gacha/public/activities?region=cn&lang=sc",
-            "fetched_at": "2026-12-08T20:08:41+08:00"
+            "fetched_at": "2026-12-09T21:18:37+08:00"
           }
         ],
         "evidence": "2026-12-04 06:00:00 UTC+8 ~ 2027-01-05 05:59:59 当季奇物「乌有雨」已开启，开启期间内，种星人可在服装奇兑时用 小星线 ，奇兑当季服饰「 乌有雨 」。 ※一般情况下本季物品均适用基础概率，如触发保底以具体规则为准。 〓服装奇造规则〓 在当季奇物「乌有雨」中： 单次奇造获得 100个小星线 基础概率为 2.0000% ，综合概率（含保底）为 1.8664",
@@ -189,14 +189,14 @@
         "start_at": "2026-12-04T06:00:00+08:00",
         "end_at": "2027-01-13T05:59:59+08:00",
         "status": "进行中",
-        "days_remaining": 36,
+        "days_remaining": 35,
         "confidence": "high",
         "sources": [
           {
             "id": "planet-gacha",
             "tier": "L0",
             "url": "https://prod-gacha-public-cn-outer.hygxbgd.com/api/v1/gacha/public/activities?region=cn&lang=sc",
-            "fetched_at": "2026-12-08T20:08:41+08:00"
+            "fetched_at": "2026-12-09T21:18:37+08:00"
           }
         ],
         "evidence": "2026-12-04 06:00:00 UTC+8 ~ 2027-01-13 05:59:59 当季奇物「寻梦星河」已起航！开启期间，种星人使用奇物海哨可「星海唤舟」，获得全新服饰套装「 寻梦星河 」及当季服饰单品。集齐「 寻梦星河 」全套服饰可获得套装奇巧。 ※一般情况下本季物品均适用基础概率，如触发保底以具体规则为准。 〓星海唤舟规则〓 【套装服饰】 在当季奇物「寻梦星河」中，「 寻梦星河 」",
@@ -216,14 +216,14 @@
         "start_at": "2026-12-04T06:00:00+08:00",
         "end_at": "2027-01-13T05:59:59+08:00",
         "status": "进行中",
-        "days_remaining": 36,
+        "days_remaining": 35,
         "confidence": "high",
         "sources": [
           {
             "id": "planet-gacha",
             "tier": "L0",
             "url": "https://prod-gacha-public-cn-outer.hygxbgd.com/api/v1/gacha/public/activities?region=cn&lang=sc",
-            "fetched_at": "2026-12-08T20:08:41+08:00"
+            "fetched_at": "2026-12-09T21:18:37+08:00"
           }
         ],
         "evidence": "2026-12-04 06:00:00 UTC+8 ~ 2027-01-13 05:59:59 当季奇物「寻梦星辰」已起航！开启期间，种星人使用奇物海哨可「星海唤舟」，获得全新服饰套装「 寻梦星辰 」及当季服饰单品。集齐「 寻梦星辰 」全套服饰可获得套装奇巧。 ※一般情况下本季物品均适用基础概率，如触发保底以具体规则为准。 〓星海唤舟规则〓 【套装服饰】 在当季奇物「寻梦星辰」中，「 寻梦星辰 」",
@@ -243,14 +243,14 @@
         "start_at": "2026-12-04T06:00:00+08:00",
         "end_at": "2027-02-24T05:29:59+08:00",
         "status": "进行中",
-        "days_remaining": 78,
+        "days_remaining": 77,
         "confidence": "high",
         "sources": [
           {
             "id": "planet-gacha",
             "tier": "L0",
             "url": "https://prod-gacha-public-cn-outer.hygxbgd.com/api/v1/gacha/public/activities?region=cn&lang=sc",
-            "fetched_at": "2026-12-08T20:08:41+08:00"
+            "fetched_at": "2026-12-09T21:18:37+08:00"
           }
         ],
         "evidence": "2026-12-04 06:00:00 UTC+8 ~ 2027-02-24 05:29:59 UTC+8 当季奇物「花野栖居」已起航！开启期间，种星人使用奇物海哨可「星海唤舟」，获得全新主题家具「 花野栖居 」。 ※一般情况下本季物品均适用基础概率，如触发保底以具体规则为准。 〓星海唤舟规则〓 在当季奇物「花野栖居」中， 奇迹品质的家具 的基础概率为 1.4000% ，综合概率（含保底）为 2.",
@@ -259,49 +259,49 @@
     ],
     "sources": [
       {
+        "title": "这颗星球，好热闹！",
+        "url": "https://www.bilibili.com/opus/1279780175524921347",
+        "type": "official_community",
+        "claims": [],
+        "checked_at": "2026-12-09T21:18:37+08:00"
+      },
+      {
+        "title": "​种星进阶指南：从第一桶碎钱开始",
+        "url": "https://www.bilibili.com/opus/1279764535404658692",
+        "type": "official_community",
+        "claims": [],
+        "checked_at": "2026-12-09T21:18:37+08:00"
+      },
+      {
         "title": "友邻指南：认识友邻，开启星球生活",
         "url": "https://www.bilibili.com/opus/1279393450232381444",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-08T20:08:41+08:00"
+        "checked_at": "2026-12-09T21:18:37+08:00"
       },
       {
         "title": "抬头！有小可爱在和你打招呼！👋",
         "url": "https://www.bilibili.com/opus/1279048235832311813",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-08T20:08:41+08:00"
+        "checked_at": "2026-12-09T21:18:37+08:00"
       },
       {
         "title": "星球建设指南：把喜欢的生活摆进星球里",
         "url": "https://www.bilibili.com/opus/1279022365063249925",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-08T20:08:41+08:00"
+        "checked_at": "2026-12-09T21:18:37+08:00"
       },
       {
         "title": "冬天的花语是一起玩雪！",
         "url": "https://www.bilibili.com/opus/1278914131927236632",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-08T20:08:41+08:00"
-      },
-      {
-        "title": "《小憩，再出发》落幕花絮 | 大家的休息日",
-        "url": "https://www.bilibili.com/video/BV1N4C3ziEq6",
-        "type": "official_community",
-        "claims": [],
-        "checked_at": "2026-12-08T20:08:41+08:00"
-      },
-      {
-        "title": "小憩一下，向更远的星海出发！",
-        "url": "https://www.bilibili.com/opus/1278713127400112144",
-        "type": "official_community",
-        "claims": [],
-        "checked_at": "2026-12-08T20:08:41+08:00"
+        "checked_at": "2026-12-09T21:18:37+08:00"
       }
     ],
-    "facts_checked_at": "2026-12-08T20:08:41+08:00",
+    "facts_checked_at": "2026-12-09T21:18:37+08:00",
     "pact_banners": [],
     "icon_url_fallback": "https://i2.hdslb.com/bfs/face/1038ad4682a9784daaade52b8172766b492aeca2.jpg",
     "icon_url_local": "https://i2.hdslb.com/bfs/face/1038ad4682a9784daaade52b8172766b492aeca2.jpg",

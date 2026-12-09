@@ -1,8 +1,8 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-08T20:08:41+08:00",
-  "generated_at_utc": "2026-12-08T12:08:41.000Z",
+  "generated_at": "2026-12-09T21:18:37+08:00",
+  "generated_at_utc": "2026-12-09T13:18:37.000Z",
   "count": 1,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
@@ -58,26 +58,26 @@
       }
     ],
     "birthdays": [],
-    "current_version": "1.5版本",
+    "current_version": "1.6版本",
     "current_content": [
-      "角色实机战斗丨妮夏",
-      "1.6版本前瞻特别节目丨开播预告",
-      "同人创作指引1.0",
-      "Exe Blue light现已上架音乐平台！"
+      "异能者群像丨造访格赫罗斯岛",
+      "1.6版本前瞻特别节目回顾",
+      "1.6版本前瞻特别节目回顾",
+      "角色实机战斗丨妮夏"
     ],
-    "current_version_days": 33,
-    "current_version_started_at": "2026-11-05T12:00:00+08:00",
-    "next_version": "1.6版本",
+    "current_version_days": 0,
+    "current_version_started_at": "2026-12-17T12:00:00+08:00",
+    "next_version": "2.0版本",
     "next_version_at": null,
     "next_version_kind": "version",
     "next_content": [],
-    "days_to_next_version": 15,
+    "days_to_next_version": 14,
     "preview_status": "已发布",
-    "preview_title": "《异环》1.5版本前瞻特别节目回顾",
-    "preview_start_at": "2026-10-28T20:05:01+08:00",
-    "preview_replay_url": "https://www.bilibili.com/video/BV1AtxT6tETW",
+    "preview_title": "《异环》1.6版本前瞻特别节目回顾",
+    "preview_start_at": "2026-12-09T20:05:00+08:00",
+    "preview_replay_url": "https://www.bilibili.com/video/BV13DkZzkEDD",
     "preview_images": [
-      "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/9dcffaa31bb48599.jpg"
+      "https://i2.hdslb.com/bfs/archive/d1578ac0e1afa5aa83ee238140ae0afff303e5e9.jpg"
     ],
     "up_banners": [],
     "current_up_characters": [
@@ -87,49 +87,49 @@
     "seasonal_curios": [],
     "sources": [
       {
+        "title": "《异环》格赫罗斯岛印象集",
+        "url": "https://www.bilibili.com/opus/1279814170237206547",
+        "type": "official_community",
+        "claims": [],
+        "checked_at": "2026-12-09T21:18:37+08:00"
+      },
+      {
+        "title": "《异环》异能者群像丨造访格赫罗斯岛",
+        "url": "https://www.bilibili.com/video/BV13DkZzkE2w",
+        "type": "official_community",
+        "claims": [],
+        "checked_at": "2026-12-09T21:18:37+08:00"
+      },
+      {
+        "title": "《异环》1.6版本前瞻特别节目回顾",
+        "url": "https://www.bilibili.com/opus/1279812467280576535",
+        "type": "official_community",
+        "claims": [],
+        "checked_at": "2026-12-09T21:18:37+08:00"
+      },
+      {
+        "title": "德沃夏克印象 | 辛刻莱",
+        "url": "https://www.bilibili.com/opus/1279812211734216741",
+        "type": "official_community",
+        "claims": [],
+        "checked_at": "2026-12-09T21:18:37+08:00"
+      },
+      {
+        "title": "《异环》1.6版本前瞻特别节目回顾",
+        "url": "https://www.bilibili.com/video/BV13DkZzkEDD",
+        "type": "official_community",
+        "claims": [],
+        "checked_at": "2026-12-09T21:18:37+08:00"
+      },
+      {
         "title": "《异环》角色实机战斗丨妮夏",
         "url": "https://www.bilibili.com/opus/1278931846489440262",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-08T20:08:41+08:00"
-      },
-      {
-        "title": "《异环》角色实机战斗丨妮夏",
-        "url": "https://www.bilibili.com/video/BV15r1kz5Eod",
-        "type": "official_community",
-        "claims": [],
-        "checked_at": "2026-12-08T20:08:41+08:00"
-      },
-      {
-        "title": "《异环》角色实机战斗丨Exe",
-        "url": "https://www.bilibili.com/opus/1278759274726555648",
-        "type": "official_community",
-        "claims": [],
-        "checked_at": "2026-12-08T20:08:41+08:00"
-      },
-      {
-        "title": "《异环》1.6版本前瞻特别节目丨开播预告",
-        "url": "https://www.bilibili.com/opus/1277538030842806329",
-        "type": "official_community",
-        "claims": [],
-        "checked_at": "2026-12-08T20:08:41+08:00"
-      },
-      {
-        "title": "《异环》同人创作指引1.0",
-        "url": "https://www.bilibili.com/opus/1277067989620883458",
-        "type": "official_community",
-        "claims": [],
-        "checked_at": "2026-12-08T20:08:41+08:00"
-      },
-      {
-        "title": "《异环》Exe Blue light现已上架音乐平台！",
-        "url": "https://www.bilibili.com/opus/1276710596756111385",
-        "type": "official_community",
-        "claims": [],
-        "checked_at": "2026-12-08T20:08:41+08:00"
+        "checked_at": "2026-12-09T21:18:37+08:00"
       }
     ],
-    "facts_checked_at": "2026-12-08T20:08:41+08:00",
+    "facts_checked_at": "2026-12-09T21:18:37+08:00",
     "pact_banners": [
       {
         "label": "1.5 电子人之梦",
@@ -150,13 +150,13 @@
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1274492117307097144",
-            "fetched_at": "2026-12-08T20:08:41+08:00"
+            "fetched_at": "2026-12-09T21:18:37+08:00"
           },
           {
             "id": "nte-site",
             "tier": "L0",
             "url": "https://nte.perfectworld.com/cn/article/news/gamenews/20261109/264946.html",
-            "fetched_at": "2026-12-08T20:08:41+08:00"
+            "fetched_at": "2026-12-09T21:18:37+08:00"
           }
         ],
         "version": "1.5",
@@ -182,13 +182,13 @@
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1266374545351114759",
-            "fetched_at": "2026-12-08T20:08:41+08:00"
+            "fetched_at": "2026-12-09T21:18:37+08:00"
           },
           {
             "id": "nte-site",
             "tier": "L0",
             "url": "https://nte.perfectworld.com/cn/article/news/gamenews/20261109/264946.html",
-            "fetched_at": "2026-12-08T20:08:41+08:00"
+            "fetched_at": "2026-12-09T21:18:37+08:00"
           }
         ],
         "version": "1.5",
@@ -207,20 +207,20 @@
         "start_at": "2026-12-02T11:00:00+08:00",
         "end_at": "2026-12-23T05:59:00+08:00",
         "status": "进行中",
-        "days_remaining": 15,
+        "days_remaining": 14,
         "confidence": "high",
         "sources": [
           {
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1274182795947671576",
-            "fetched_at": "2026-12-08T20:08:41+08:00"
+            "fetched_at": "2026-12-09T21:18:37+08:00"
           },
           {
             "id": "nte-site",
             "tier": "L0",
             "url": "https://nte.perfectworld.com/cn/article/news/gamenews/20261201/265319.html",
-            "fetched_at": "2026-12-08T20:08:41+08:00"
+            "fetched_at": "2026-12-09T21:18:37+08:00"
           }
         ],
         "version": null,
@@ -239,20 +239,20 @@
         "start_at": "2026-12-02T11:00:00+08:00",
         "end_at": "2026-12-23T05:59:00+08:00",
         "status": "进行中",
-        "days_remaining": 15,
+        "days_remaining": 14,
         "confidence": "high",
         "sources": [
           {
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1274120948395540484",
-            "fetched_at": "2026-12-08T20:08:41+08:00"
+            "fetched_at": "2026-12-09T21:18:37+08:00"
           },
           {
             "id": "nte-site",
             "tier": "L0",
             "url": "https://nte.perfectworld.com/cn/article/news/gamenews/20261201/265319.html",
-            "fetched_at": "2026-12-08T20:08:41+08:00"
+            "fetched_at": "2026-12-09T21:18:37+08:00"
           }
         ],
         "version": null,
@@ -267,10 +267,10 @@
     "icon_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/633672ebf3738e81.jpg",
     "icon_url_local": "img/633672ebf3738e81.jpg",
     "preview_images_fallback": [
-      "https://yangziyuezy.github.io/GameNewsPull/img/9dcffaa31bb48599.jpg"
+      "https://i2.hdslb.com/bfs/archive/d1578ac0e1afa5aa83ee238140ae0afff303e5e9.jpg"
     ],
     "preview_images_local": [
-      "img/9dcffaa31bb48599.jpg"
+      "https://i2.hdslb.com/bfs/archive/d1578ac0e1afa5aa83ee238140ae0afff303e5e9.jpg"
     ]
   }
 }

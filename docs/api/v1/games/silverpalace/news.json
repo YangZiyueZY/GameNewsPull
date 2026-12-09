@@ -1,14 +1,32 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-08T20:08:41+08:00",
-  "generated_at_utc": "2026-12-08T12:08:41.000Z",
+  "generated_at": "2026-12-09T21:18:37+08:00",
+  "generated_at_utc": "2026-12-09T13:18:37.000Z",
   "count": 20,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "1279671764138328083",
+      "game_key": "silverpalace",
+      "game_name": "白银之城",
+      "title": "厄什栗·魔法一夜",
+      "summary": "#白银之城##白银之城突袭上线##白银之城预抽卡送5080# \n接受命运之人的邀约，换上崭新的裙子。我是否有资格穿上它呢，如果我只是恰巧从旧日幸存，获得了你的垂青？\n让我悄悄地把这一刻藏在心中，不去告诉命运，当它是魔法的指引，属于我，属于今夜。\n\n----------------------------------\n《白银之城》将于2026年12月14日全球同步开启公测，预下载将于12月11日正式开启！\n▍「疑案开幕」预抽卡活动开启中\n参与网页活动邀请好友预约，即可领取专属游戏道具、更有机会抽5080显卡~\n点击参与>>>https://www.bilibili.com/blackboard/era/ro7bzXmkZ2XJ8Ela.html\n▍预约里程碑活动开启中\n解锁至对应阶段且官方社区与渠道关注数达标后，即可获得四星角色「考狄莱·坏学生」、【演绎弹】×20 等奖励。\n点击前往预约>>>https://www.biligame.com/detail/?id=114678",
+      "url": "https://www.bilibili.com/opus/1279671764138328083",
+      "published_at": "2026-12-09T11:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/1d7de5b36ce31fad65e4b5263c33f6423546879304403742.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/1d7de5b36ce31fad65e4b5263c33f6423546879304403742.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/1d7de5b36ce31fad65e4b5263c33f6423546879304403742.png"
+        }
+      ],
+      "cover": null
+    },
     {
       "id": "1279316140852510728",
       "game_key": "silverpalace",
@@ -359,22 +377,6 @@
         "url": "https://i0.hdslb.com/bfs/archive/943dd692832da8eb21a39ee669079ddea47b6a48.jpg",
         "fallback": "https://i0.hdslb.com/bfs/archive/943dd692832da8eb21a39ee669079ddea47b6a48.jpg",
         "local": "https://i0.hdslb.com/bfs/archive/943dd692832da8eb21a39ee669079ddea47b6a48.jpg"
-      }
-    },
-    {
-      "id": "1268546959134687301",
-      "game_key": "silverpalace",
-      "game_name": "白银之城",
-      "title": "隐藏的书页丨「闪光灯之谜」",
-      "summary": "隐藏的书页 Hidden Pages\n\n—— 闪光灯之谜 ——\n\n照下证据，照下案情。照下焦点人物，和耸动的阴影。照下一成不变的街区，平凡、意外，还有齐聚的你我。当然还要照下自己的表情，它看起来比想象得要更加幸福。\n\n记录非虚构的一切，用照片对抗时间的洪流。当往事随风而去，相机的闪光，将成为记忆的灯塔。\n\n----------------------------------\n《白银之城》全球公测正式定档2026年12月14日！\n▍「疑案开幕」预抽卡活动开启中\n参与网页活动邀请好友预约，即可领取专属游戏道具",
-      "url": "https://www.bilibili.com/video/BV1ECWH6dE69",
-      "published_at": "2026-11-09T11:30:05+08:00",
-      "type": "video",
-      "images": [],
-      "cover": {
-        "url": "https://i2.hdslb.com/bfs/archive/998a7c20d7ebae78916dfaf10e4806028faf5d95.jpg",
-        "fallback": "https://i2.hdslb.com/bfs/archive/998a7c20d7ebae78916dfaf10e4806028faf5d95.jpg",
-        "local": "https://i2.hdslb.com/bfs/archive/998a7c20d7ebae78916dfaf10e4806028faf5d95.jpg"
       }
     }
   ]

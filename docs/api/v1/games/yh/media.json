@@ -1,14 +1,37 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-08T20:08:41+08:00",
-  "generated_at_utc": "2026-12-08T12:08:41.000Z",
-  "count": 7,
+  "generated_at": "2026-12-09T21:18:37+08:00",
+  "generated_at_utc": "2026-12-09T13:18:37.000Z",
+  "count": 8,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "yh:BV13DkZzkEDD",
+      "game_name": "异环",
+      "game_key": "yh",
+      "category": "preview_program",
+      "category_label": "版本前瞻",
+      "title": "《异环》1.6版本前瞻特别节目回顾",
+      "description": "《异环》1.6版本「绯愿的终幕曲」将于12月17日版本更新后开启！立刻下载>>>https://www.biligame.com/detail/?id=111795\n1.6版本前瞻特别节目现已结束，感谢各位鉴定师的收看~",
+      "version": null,
+      "bvid": "BV13DkZzkEDD",
+      "published_at": "2026-12-09T20:05:00+08:00",
+      "duration": "37:38",
+      "url": "https://www.bilibili.com/video/BV13DkZzkEDD",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV13DkZzkEDD",
+      "poster_url": "https://i2.hdslb.com/bfs/archive/d1578ac0e1afa5aa83ee238140ae0afff303e5e9.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "3546636978489848",
+        "dynamic_url": "https://www.bilibili.com/video/BV13DkZzkEDD"
+      },
+      "poster_url_fallback": "https://i2.hdslb.com/bfs/archive/d1578ac0e1afa5aa83ee238140ae0afff303e5e9.jpg",
+      "poster_url_local": "https://i2.hdslb.com/bfs/archive/d1578ac0e1afa5aa83ee238140ae0afff303e5e9.jpg"
+    },
     {
       "id": "yh:BV1wYsq6kEeg",
       "game_name": "异环",

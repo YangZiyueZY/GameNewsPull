@@ -1,14 +1,30 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-08T20:08:41+08:00",
-  "generated_at_utc": "2026-12-08T12:08:41.000Z",
-  "count": 53,
+  "generated_at": "2026-12-09T21:18:37+08:00",
+  "generated_at_utc": "2026-12-09T13:18:37.000Z",
+  "count": 49,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "1279687292581052453",
+      "game_key": "wutheringwaves",
+      "game_name": "鸣潮",
+      "title": "呜呼，干杯！准备好一起大显身手了吗？",
+      "summary": "呜呼，干杯！准备好一起大显身手了吗？\n《鸣潮：永明的烬焰》年度篇章即将启幕，4.0版本前瞻通讯将于2026年12月11日19:00正式播出。\n前瞻预约请前往：https://www.bilibili.com/opus/1277816349013311539",
+      "url": "https://www.bilibili.com/video/BV15QCezmEur",
+      "published_at": "2026-12-09T12:00:16+08:00",
+      "type": "video",
+      "images": [],
+      "cover": {
+        "url": "https://i0.hdslb.com/bfs/archive/570c0538a5e53e40da6fb12c0a45ad87fb9e8e52.jpg",
+        "fallback": "https://i0.hdslb.com/bfs/archive/570c0538a5e53e40da6fb12c0a45ad87fb9e8e52.jpg",
+        "local": "https://i0.hdslb.com/bfs/archive/570c0538a5e53e40da6fb12c0a45ad87fb9e8e52.jpg"
+      }
+    },
     {
       "id": "1279316323368697872",
       "game_key": "wutheringwaves",
@@ -1198,114 +1214,6 @@
           "url": "https://i0.hdslb.com/bfs/new_dyn/b31166834e064842cad984e38f19f3d61955897084.png",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/b31166834e064842cad984e38f19f3d61955897084.png",
           "local": "https://i0.hdslb.com/bfs/new_dyn/b31166834e064842cad984e38f19f3d61955897084.png"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1268655173042962432",
-      "game_key": "wutheringwaves",
-      "game_name": "鸣潮",
-      "title": "#鸣潮# #鸣潮3.8版本# 《鸣潮》版本资讯 | 3.8版本「旧梦凋零的百合」11月12日即将更新",
-      "summary": "#鸣潮# #鸣潮3.8版本# \n《鸣潮》版本资讯 | 3.8版本「旧梦凋零的百合」11月12日即将更新\n漂泊者可查看活动笔记，快速了解新版本活动的日程安排！\n——————————————————\n下载游戏：https://www.biligame.com/detail/?id=108820",
-      "url": "https://www.bilibili.com/opus/1268655173042962432",
-      "published_at": "2026-11-09T18:30:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/5ed82202c74a5e538e4dc6ee5a7f01771955897084.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/5ed82202c74a5e538e4dc6ee5a7f01771955897084.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/5ed82202c74a5e538e4dc6ee5a7f01771955897084.png"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/d1419ad09e342c90c26d66e21958ef7b1955897084.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/d1419ad09e342c90c26d66e21958ef7b1955897084.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/d1419ad09e342c90c26d66e21958ef7b1955897084.png"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/d83e92582fc4c7c6e5d19b54b81044b41955897084.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/d83e92582fc4c7c6e5d19b54b81044b41955897084.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/d83e92582fc4c7c6e5d19b54b81044b41955897084.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/cf7b0692f061a3f649e38594170de1fc1955897084.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/cf7b0692f061a3f649e38594170de1fc1955897084.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/cf7b0692f061a3f649e38594170de1fc1955897084.png"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/4f677f59cd5518c10a2c3f3bbb50fde11955897084.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/4f677f59cd5518c10a2c3f3bbb50fde11955897084.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/4f677f59cd5518c10a2c3f3bbb50fde11955897084.jpg"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1268647442086101016",
-      "game_key": "wutheringwaves",
-      "game_name": "鸣潮",
-      "title": "#鸣潮# #鸣潮3.8版本# #鸣潮莉莉# 一份在车厢角落积了灰的文件。",
-      "summary": "#鸣潮# #鸣潮3.8版本# #鸣潮莉莉#\n一份在车厢角落积了灰的文件。\n或许，它早已被乘客们所遗忘。\n——————————————————\n《鸣潮》3.8版本「旧梦凋零的百合」将于11月12日正式开启！\n下载游戏：https://www.biligame.com/detail/?id=108820",
-      "url": "https://www.bilibili.com/opus/1268647442086101016",
-      "published_at": "2026-11-09T18:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/b8c59fa89cfaec83d66d488c5da56a3e1955897084.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/b8c59fa89cfaec83d66d488c5da56a3e1955897084.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/b8c59fa89cfaec83d66d488c5da56a3e1955897084.png"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1268585600968032278",
-      "game_key": "wutheringwaves",
-      "game_name": "鸣潮",
-      "title": "《鸣潮》先约电台EP3.8——莉莉《Lily Grace》",
-      "summary": "穿过长夜，涤荡哀痛，弥合于一场馥郁的梦中。\n《鸣潮》先约电台EP3.8——莉莉《Lily Grace》现已正式上架QQ音乐、酷狗音乐、酷我音乐等平台，欢迎漂泊者前往收听！\n\n出品：鸣潮先约电台\n演唱：Aurora Sky\n制作人：Aurora Sky, Lucien X\n作曲：Aurora Sky, Lucien X\n作词：Oil Li\n编曲：Aurora Sky, Lucien X, TN163\n弦乐编配：TN163, Lucien X\n吉他：Lucien X, TN163\n和声编写：Aurora Sk",
-      "url": "https://www.bilibili.com/video/BV1QZ4b6gECu",
-      "published_at": "2026-11-09T14:00:02+08:00",
-      "type": "video",
-      "images": [],
-      "cover": {
-        "url": "https://i2.hdslb.com/bfs/archive/9c3bd5dd4ec49302839a7edca5a810fea6bc7dba.jpg",
-        "fallback": "https://i2.hdslb.com/bfs/archive/9c3bd5dd4ec49302839a7edca5a810fea6bc7dba.jpg",
-        "local": "https://i2.hdslb.com/bfs/archive/9c3bd5dd4ec49302839a7edca5a810fea6bc7dba.jpg"
-      }
-    },
-    {
-      "id": "1268523747026927632",
-      "game_key": "wutheringwaves",
-      "game_name": "鸣潮",
-      "title": "#鸣潮# #鸣潮3.8版本# #鸣潮莉莉# 绮梦余香 | 前调",
-      "summary": "#鸣潮# #鸣潮3.8版本# #鸣潮莉莉#\n绮梦余香 | 前调 \n硝烟、灰烬与铁锈。\n——————————————————\n《鸣潮》3.8版本「旧梦凋零的百合」将于11月12日正式开启！\n下载游戏：https://www.biligame.com/detail/?id=108820",
-      "url": "https://www.bilibili.com/opus/1268523747026927632",
-      "published_at": "2026-11-09T10:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/6b6ca99192791ff960fde1831cdb5ba81955897084.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/6b6ca99192791ff960fde1831cdb5ba81955897084.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/6b6ca99192791ff960fde1831cdb5ba81955897084.png"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1268276356888657976",
-      "game_key": "wutheringwaves",
-      "game_name": "鸣潮",
-      "title": "#鸣潮# #鸣潮3.8版本# #鸣潮莉莉# 《寰宇人类注疏：万端造物》——安魂",
-      "summary": "#鸣潮# #鸣潮3.8版本# #鸣潮莉莉#\n《寰宇人类注疏：万端造物》——安魂\n快被揉碎的花沉醉于梦的温柔，冻结了思绪，凝结了愿景，最后凋零于绮丽的幻梦摇篮。\n它等待，等待……一直等待着，从一声祈祷、一场意外、一种可能性里，再次绽放，得到安息。\n——————————————————\n《鸣潮》3.8版本「旧梦凋零的百合」将于11月12日正式开启！\n下载游戏：https://www.biligame.com/detail/?id=108820",
-      "url": "https://www.bilibili.com/opus/1268276356888657976",
-      "published_at": "2026-11-08T18:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/924f999a742b09e9f2d499a33ab82c5e1955897084.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/924f999a742b09e9f2d499a33ab82c5e1955897084.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/924f999a742b09e9f2d499a33ab82c5e1955897084.png"
         }
       ],
       "cover": null

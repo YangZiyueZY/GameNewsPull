@@ -1,14 +1,32 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-08T20:08:41+08:00",
-  "generated_at_utc": "2026-12-08T12:08:41.000Z",
+  "generated_at": "2026-12-09T21:18:37+08:00",
+  "generated_at_utc": "2026-12-09T13:18:37.000Z",
   "count": 53,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "1279779997319430167",
+      "game_key": "azurpromilia",
+      "game_name": "蓝色星原：旅谣",
+      "title": "普罗米利亚日常 -「“疾”中生智忒拉拉」",
+      "summary": "普罗米利亚日常 -「“疾”中生智忒拉拉」\n\n为了治忒拉拉的磕伤，璐璐卡精心准备了一碗药。 \n面对妹妹的关心，忒拉拉当然十分感动，但那碗药的味道……忒拉拉用眼睛都能“尝”出来啦！ \n\n———————————————————\n《蓝色星原：旅谣》11/26正式公测！\n顶级美术！海量福利！各种美少女角色、全新载具、灵子、星彩奇波等奖励等你拿！ \n✦《蓝色星原：旅谣》下载地址：https://www.biligame.com/detail/?id=111392&spm_id_from=333.1369.0.0\n#蓝色星原旅谣# #蓝色星原旅谣公测#",
+      "url": "https://www.bilibili.com/opus/1279779997319430167",
+      "published_at": "2026-12-09T18:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/defcf0607325a6958f08be2e8e3a9efb3546569016085336.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/defcf0607325a6958f08be2e8e3a9efb3546569016085336.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/defcf0607325a6958f08be2e8e3a9efb3546569016085336.jpg"
+        }
+      ],
+      "cover": null
+    },
     {
       "id": "1279408912134570004",
       "game_key": "azurpromilia",
@@ -1177,24 +1195,6 @@
           "url": "https://i0.hdslb.com/bfs/new_dyn/fab715a556822f8bb5c1471b9d6630c93546569016085336.png",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/fab715a556822f8bb5c1471b9d6630c93546569016085336.png",
           "local": "https://i0.hdslb.com/bfs/new_dyn/fab715a556822f8bb5c1471b9d6630c93546569016085336.png"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1268276356921163793",
-      "game_key": "azurpromilia",
-      "game_name": "蓝色星原：旅谣",
-      "title": "帕米巡记 | Vol.09 探索寻秘",
-      "summary": "帕米巡记 | Vol.09 探索寻秘\n\n隐蔽的谜题，在普罗米利亚的探索中揭开新的秘密。\n\n「别怕，保持队形，我们出发。」 \n\n———————————————————\n✦《蓝色星原：旅谣》预约地址：https://www.biligame.com/detail/?id=111392&spm_id_from=333.1369.0.0 \n#蓝色星原旅谣# #蓝色星原1126正式公测# #缇缇# #诺诺#",
-      "url": "https://www.bilibili.com/opus/1268276356921163793",
-      "published_at": "2026-11-08T18:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/65a4afe90b8473e90e0db487054606fb3546569016085336.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/65a4afe90b8473e90e0db487054606fb3546569016085336.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/65a4afe90b8473e90e0db487054606fb3546569016085336.png"
         }
       ],
       "cover": null
