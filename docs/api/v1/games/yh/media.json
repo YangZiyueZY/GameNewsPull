@@ -1,14 +1,37 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-09T21:18:37+08:00",
-  "generated_at_utc": "2026-12-09T13:18:37.000Z",
-  "count": 8,
+  "generated_at": "2026-12-10T23:45:10+08:00",
+  "generated_at_utc": "2026-12-10T15:45:10.000Z",
+  "count": 9,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "yh:BV1GSkZzVE8q",
+      "game_name": "异环",
+      "game_key": "yh",
+      "category": "version_pv",
+      "category_label": "版本 PV",
+      "title": "《异环》1.6版本PV丨绯愿的终幕曲",
+      "description": "超自然都市开放世界RPG《异环》全新版本「绯愿的终幕曲」即将开启！立刻下载>>>https://www.biligame.com/detail/?id=111795\n「欢迎回到您的舞台，公主殿下。」\n「我期待……你的结局。」",
+      "version": null,
+      "bvid": "BV1GSkZzVE8q",
+      "published_at": "2026-12-10T11:00:01+08:00",
+      "duration": "09:59",
+      "url": "https://www.bilibili.com/video/BV1GSkZzVE8q",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV1GSkZzVE8q",
+      "poster_url": "https://i0.hdslb.com/bfs/archive/89019e64ec53a152fed79366252eb3af7ece510e.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "3546636978489848",
+        "dynamic_url": "https://www.bilibili.com/video/BV1GSkZzVE8q"
+      },
+      "poster_url_fallback": "https://i0.hdslb.com/bfs/archive/89019e64ec53a152fed79366252eb3af7ece510e.jpg",
+      "poster_url_local": "https://i0.hdslb.com/bfs/archive/89019e64ec53a152fed79366252eb3af7ece510e.jpg"
+    },
     {
       "id": "yh:BV13DkZzkEDD",
       "game_name": "异环",

@@ -1,8 +1,8 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-09T21:18:37+08:00",
-  "generated_at_utc": "2026-12-09T13:18:37.000Z",
+  "generated_at": "2026-12-10T23:45:10+08:00",
+  "generated_at_utc": "2026-12-10T15:45:10.000Z",
   "count": 1,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
@@ -15,11 +15,21 @@
       "count": 4,
       "birthdays": [
         {
+          "character": "恰斯卡",
+          "month_day": "12-10",
+          "next_at": "2026-12-10T00:00:00+08:00",
+          "days_until": 0,
+          "days_since": 0,
+          "state": "today",
+          "url": "https://www.bilibili.com/opus/1280058311207550995",
+          "source": "official"
+        },
+        {
           "character": "妮露",
           "month_day": "12-03",
           "next_at": "2027-12-03T00:00:00+08:00",
-          "days_until": 359,
-          "days_since": 6,
+          "days_until": 358,
+          "days_since": 7,
           "state": "recent",
           "url": "https://www.bilibili.com/opus/1277460714995318790",
           "source": "official"
@@ -28,8 +38,8 @@
           "character": "甘雨",
           "month_day": "12-02",
           "next_at": "2027-12-02T00:00:00+08:00",
-          "days_until": 358,
-          "days_since": 7,
+          "days_until": 357,
+          "days_since": 8,
           "state": "recent",
           "url": "https://www.bilibili.com/opus/1277089629759078408",
           "source": "official"
@@ -38,20 +48,10 @@
           "character": "凯亚",
           "month_day": "11-30",
           "next_at": "2027-11-30T00:00:00+08:00",
-          "days_until": 356,
-          "days_since": 9,
+          "days_until": 355,
+          "days_since": 10,
           "state": "recent",
           "url": "https://www.bilibili.com/opus/1276347459459612676",
-          "source": "official"
-        },
-        {
-          "character": "砂糖",
-          "month_day": "11-26",
-          "next_at": "2027-11-26T00:00:00+08:00",
-          "days_until": 352,
-          "days_since": 13,
-          "state": "recent",
-          "url": "https://www.bilibili.com/opus/1274863118730657797",
           "source": "official"
         }
       ]

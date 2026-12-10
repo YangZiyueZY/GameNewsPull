@@ -1,8 +1,8 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-09T21:18:37+08:00",
-  "generated_at_utc": "2026-12-09T13:18:37.000Z",
+  "generated_at": "2026-12-10T23:45:10+08:00",
+  "generated_at_utc": "2026-12-10T15:45:10.000Z",
   "count": 1,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
@@ -72,18 +72,18 @@
     "birthdays": [],
     "current_version": "「雪山降临1101」版本",
     "current_content": [
+      "#123罗德岛！？##明日方舟# 明日方舟官方四格漫画《123罗德岛！？》",
       "【中坚寻访】",
       "//【冰原信使】&【时代】系列，新装限时上架",
-      "[明日方舟]12月09日16:00闪断更新公告",
-      "12 月 4 日 星星不愿入睡OST 正式上架各音乐平台"
+      "[明日方舟]12月09日16:00闪断更新公告"
     ],
-    "current_version_days": 17,
+    "current_version_days": 18,
     "current_version_started_at": "2026-11-22T12:00:00+08:00",
     "next_version": "暂未公布",
     "next_version_at": null,
     "next_version_kind": null,
     "next_content": [],
-    "days_to_next_version": 8,
+    "days_to_next_version": 7,
     "preview_status": "已发布",
     "preview_title": "《明日方舟》限定干员「塔露拉」前瞻PV",
     "preview_start_at": "2026-10-29T11:00:04+08:00",
@@ -112,7 +112,7 @@
             "id": "prts-smw",
             "tier": "L2",
             "url": "https://prts.wiki/w/%E5%8D%A1%E6%B1%A0%E4%B8%80%E8%A7%88%2F%E5%B8%B8%E9%A9%BB%E6%A0%87%E5%87%86%E5%AF%BB%E8%AE%BF%2F2026",
-            "fetched_at": "2026-12-09T21:18:37+08:00"
+            "fetched_at": "2026-12-10T23:45:10+08:00"
           }
         ],
         "version": null,
@@ -139,7 +139,7 @@
             "id": "prts-smw",
             "tier": "L2",
             "url": "https://prts.wiki/w/%E5%8D%A1%E6%B1%A0%E4%B8%80%E8%A7%88%2F%E5%B8%B8%E9%A9%BB%E6%A0%87%E5%87%86%E5%AF%BB%E8%AE%BF%2F2026",
-            "fetched_at": "2026-12-09T21:18:37+08:00"
+            "fetched_at": "2026-12-10T23:45:10+08:00"
           }
         ],
         "version": null,
@@ -159,14 +159,14 @@
         "start_at": "2026-12-03T04:00:00+08:00",
         "end_at": "2026-12-17T03:59:00+08:00",
         "status": "进行中",
-        "days_remaining": 8,
+        "days_remaining": 7,
         "confidence": "low",
         "sources": [
           {
             "id": "prts-smw",
             "tier": "L2",
             "url": "https://prts.wiki/w/%E5%8D%A1%E6%B1%A0%E4%B8%80%E8%A7%88%2F%E5%B8%B8%E9%A9%BB%E6%A0%87%E5%87%86%E5%AF%BB%E8%AE%BF%2F2026",
-            "fetched_at": "2026-12-09T21:18:37+08:00"
+            "fetched_at": "2026-12-10T23:45:10+08:00"
           }
         ],
         "version": null,
@@ -181,49 +181,49 @@
     "seasonal_curios": [],
     "sources": [
       {
+        "title": "#123罗德岛！？##明日方舟# 明日方舟官方四格漫画《123罗德岛！？》",
+        "url": "https://www.bilibili.com/opus/1280042849301168144",
+        "type": "official_community",
+        "claims": [],
+        "checked_at": "2026-12-10T23:45:10+08:00"
+      },
+      {
         "title": "【中坚寻访】",
         "url": "https://www.bilibili.com/opus/1279827909811372032",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-09T21:18:37+08:00"
+        "checked_at": "2026-12-10T23:45:10+08:00"
       },
       {
         "title": "//【冰原信使】&【时代】系列，新装限时上架",
         "url": "https://www.bilibili.com/opus/1279749073508761600",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-09T21:18:37+08:00"
+        "checked_at": "2026-12-10T23:45:10+08:00"
       },
       {
         "title": "[明日方舟]12月09日16:00闪断更新公告",
         "url": "https://www.bilibili.com/opus/1279671764105822216",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-09T21:18:37+08:00"
+        "checked_at": "2026-12-10T23:45:10+08:00"
       },
       {
         "title": "12 月 4 日 星星不愿入睡OST 正式上架各音乐平台",
         "url": "https://www.bilibili.com/opus/1277816338249678854",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-09T21:18:37+08:00"
+        "checked_at": "2026-12-10T23:45:10+08:00"
       },
       {
         "title": "#123罗德岛！？##明日方舟# 明日方舟官方四格漫画《123罗德岛！？》",
         "url": "https://www.bilibili.com/opus/1277808607294914566",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-09T21:18:37+08:00"
-      },
-      {
-        "title": "#123罗德岛！？##明日方舟# 明日方舟官方四格漫画《123罗德岛！？》",
-        "url": "https://www.bilibili.com/opus/1277445253114101763",
-        "type": "official_community",
-        "claims": [],
-        "checked_at": "2026-12-09T21:18:37+08:00"
+        "checked_at": "2026-12-10T23:45:10+08:00"
       }
     ],
-    "facts_checked_at": "2026-12-09T21:18:37+08:00",
+    "facts_checked_at": "2026-12-10T23:45:10+08:00",
     "pact_banners": [],
     "next_node_at": "2026-12-17T03:59:00+08:00",
     "next_node_label": "本期卡池结束（常驻标准寻访）",

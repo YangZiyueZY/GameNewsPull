@@ -1,14 +1,46 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-09T21:18:37+08:00",
-  "generated_at_utc": "2026-12-09T13:18:37.000Z",
-  "count": 49,
+  "generated_at": "2026-12-10T23:45:10+08:00",
+  "generated_at_utc": "2026-12-10T15:45:10.000Z",
+  "count": 47,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "1280151200590725282",
+      "game_key": "wutheringwaves",
+      "game_name": "鸣潮",
+      "title": "鸣潮×卡士丨醇香对味，共鸣加倍",
+      "summary": "鸣潮×卡士 联动即将开启，联动酸奶套餐即将于12月11日正式开售。\n更多情报，敬请留意后续官方情报及卡士相关公告。",
+      "url": "https://www.bilibili.com/video/BV1sFC7zEEDR",
+      "published_at": "2026-12-10T18:00:28+08:00",
+      "type": "video",
+      "images": [],
+      "cover": {
+        "url": "https://i1.hdslb.com/bfs/archive/62e33393f7f3448189aeeeaa0368cae3fb3de0fc.jpg",
+        "fallback": "https://i1.hdslb.com/bfs/archive/62e33393f7f3448189aeeeaa0368cae3fb3de0fc.jpg",
+        "local": "https://i1.hdslb.com/bfs/archive/62e33393f7f3448189aeeeaa0368cae3fb3de0fc.jpg"
+      }
+    },
+    {
+      "id": "1280058390616211490",
+      "game_key": "wutheringwaves",
+      "game_name": "鸣潮",
+      "title": "试制机甲已就绪，代号「隧铠」。",
+      "summary": "试制机甲已就绪，代号「隧铠」。\n《鸣潮：永明的烬焰》年度篇章即将启幕，4.0版本前瞻通讯将于2026年12月11日19:00正式播出。\n前瞻预约请前往：https://www.bilibili.com/opus/1277816349013311539",
+      "url": "https://www.bilibili.com/video/BV18xCLzXE3Y",
+      "published_at": "2026-12-10T12:00:19+08:00",
+      "type": "video",
+      "images": [],
+      "cover": {
+        "url": "https://i1.hdslb.com/bfs/archive/3be979b9cab602fe54fd8be3c1817f5405c4d8c6.jpg",
+        "fallback": "https://i1.hdslb.com/bfs/archive/3be979b9cab602fe54fd8be3c1817f5405c4d8c6.jpg",
+        "local": "https://i1.hdslb.com/bfs/archive/3be979b9cab602fe54fd8be3c1817f5405c4d8c6.jpg"
+      }
+    },
     {
       "id": "1279687292581052453",
       "game_key": "wutheringwaves",
@@ -1124,96 +1156,6 @@
           "url": "https://i0.hdslb.com/bfs/new_dyn/51b4ea4afbc011be0a158fdf077759501955897084.png",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/51b4ea4afbc011be0a158fdf077759501955897084.png",
           "local": "https://i0.hdslb.com/bfs/new_dyn/51b4ea4afbc011be0a158fdf077759501955897084.png"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1269033989161615363",
-      "game_key": "wutheringwaves",
-      "game_name": "鸣潮",
-      "title": "#鸣潮# #鸣潮3.8版本# 全息战略挑战即将更新！",
-      "summary": "#鸣潮# #鸣潮3.8版本#\n全息战略挑战即将更新！\n\n<全息战略·演武>是考验战斗能力的最佳场所，为漂泊者提供最强大的对手。\n如今，新的「全息战略·天傀劫煞」挑战将于3.8版本更新。\n——————————————————\n《鸣潮》3.8版本「旧梦凋零的百合」将于11月12日正式开启！\n下载游戏：https://www.biligame.com/detail/?id=108820",
-      "url": "https://www.bilibili.com/opus/1269033989161615363",
-      "published_at": "2026-11-10T19:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/5847e3c40bbd4aed48f2e65cc52446c91955897084.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/5847e3c40bbd4aed48f2e65cc52446c91955897084.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/5847e3c40bbd4aed48f2e65cc52446c91955897084.jpg"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1269018527251038217",
-      "game_key": "wutheringwaves",
-      "game_name": "鸣潮",
-      "title": "#鸣潮# #鸣潮3.8版本# #鸣潮西格莉卡# 档案回顾 | 语义解现——西格莉卡",
-      "summary": "#鸣潮# #鸣潮3.8版本# #鸣潮西格莉卡#\n档案回顾 | 语义解现——西格莉卡\n\n星炬学院的学生西格莉卡，罗伊符文的共鸣者。\n为了满足大家的期待，为了成为一位合格的昭日者，她总是用尽全力。\n——————————————————\n《鸣潮》3.8版本「旧梦凋零的百合」将于11月12日正式开启！\n下载游戏：https://www.biligame.com/detail/?id=108820",
-      "url": "https://www.bilibili.com/opus/1269018527251038217",
-      "published_at": "2026-11-10T18:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/d2d2558977a9aff5c3886122f7258e411955897084.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/d2d2558977a9aff5c3886122f7258e411955897084.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/d2d2558977a9aff5c3886122f7258e411955897084.png"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/e22046ef7af43a8d2def4ea2050140f11955897084.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/e22046ef7af43a8d2def4ea2050140f11955897084.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/e22046ef7af43a8d2def4ea2050140f11955897084.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/2f719d5c955a874aba7c7bcf3aa77dc21955897084.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/2f719d5c955a874aba7c7bcf3aa77dc21955897084.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/2f719d5c955a874aba7c7bcf3aa77dc21955897084.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/fc57ec865b75c221295207c0d0c49a0a1955897084.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/fc57ec865b75c221295207c0d0c49a0a1955897084.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/fc57ec865b75c221295207c0d0c49a0a1955897084.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/bd0458d7b09794e0976bef1b3c1281b31955897084.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/bd0458d7b09794e0976bef1b3c1281b31955897084.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/bd0458d7b09794e0976bef1b3c1281b31955897084.png"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1268910309078204457",
-      "game_key": "wutheringwaves",
-      "game_name": "鸣潮",
-      "title": "《鸣潮》共鸣者「莉莉」PV |  忘记恐惧",
-      "summary": "“至少这样……我能救下一个人。”\n\n中文CV \n莉莉：醋醋\n\n日文CV \n莉莉：高森奈津美\n\n英文CV \n莉莉：Yasmine Meaden\n\n韩文CV \n莉莉：김이안",
-      "url": "https://www.bilibili.com/video/BV1VmW46bEfC",
-      "published_at": "2026-11-10T11:00:04+08:00",
-      "type": "video",
-      "images": [],
-      "cover": {
-        "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/c6443e52c7a4dcec.jpg",
-        "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/c6443e52c7a4dcec.jpg",
-        "local": "img/c6443e52c7a4dcec.jpg"
-      }
-    },
-    {
-      "id": "1268894832213884952",
-      "game_key": "wutheringwaves",
-      "game_name": "鸣潮",
-      "title": "#鸣潮# #鸣潮3.8版本# #鸣潮莉莉# 绮梦余香 | 中调",
-      "summary": "#鸣潮# #鸣潮3.8版本# #鸣潮莉莉#\n绮梦余香 | 中调 \n祈祷、祝福与归程的愿望。\n——————————————————\n《鸣潮》3.8版本「旧梦凋零的百合」将于11月12日正式开启！\n下载游戏：https://www.biligame.com/detail/?id=108820",
-      "url": "https://www.bilibili.com/opus/1268894832213884952",
-      "published_at": "2026-11-10T10:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/b31166834e064842cad984e38f19f3d61955897084.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/b31166834e064842cad984e38f19f3d61955897084.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/b31166834e064842cad984e38f19f3d61955897084.png"
         }
       ],
       "cover": null

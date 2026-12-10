@@ -1,14 +1,37 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-09T21:18:37+08:00",
-  "generated_at_utc": "2026-12-09T13:18:37.000Z",
-  "count": 6,
+  "generated_at": "2026-12-10T23:45:10+08:00",
+  "generated_at_utc": "2026-12-10T15:45:10.000Z",
+  "count": 7,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "petitplanet:BV1E2CizfEsy",
+      "game_name": "星布谷地",
+      "game_key": "petitplanet",
+      "category": "promotional_pv",
+      "category_label": "宣传影像",
+      "title": "《星布谷地》沐雪季PV | 冬日得闲时",
+      "description": "让星星被落雪覆盖，我们于此刻相逢，\n把脚步放慢、心情放松——\n难得是，冬日得闲时~\n\n《星布谷地》「沐雪季」将于2026年12月11日 06:00:00 (UTC+8)正式开启！\n雪落星海，开启温暖冬日奇遇！\n\n⚝──✧─冬日得闲时─✧──⚝\n➤「沐雪季」即将开启，在bilibili搜索《星布谷地》>>立即下载，共度暖冬~",
+      "version": null,
+      "bvid": "BV1E2CizfEsy",
+      "published_at": "2026-12-10T10:00:01+08:00",
+      "duration": "02:07",
+      "url": "https://www.bilibili.com/video/BV1E2CizfEsy",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV1E2CizfEsy",
+      "poster_url": "https://i1.hdslb.com/bfs/archive/088d64c9f01341d4e54486196d27ac5f44e6b088.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "3546622923377024",
+        "dynamic_url": "https://www.bilibili.com/video/BV1E2CizfEsy"
+      },
+      "poster_url_fallback": "https://i1.hdslb.com/bfs/archive/088d64c9f01341d4e54486196d27ac5f44e6b088.jpg",
+      "poster_url_local": "https://i1.hdslb.com/bfs/archive/088d64c9f01341d4e54486196d27ac5f44e6b088.jpg"
+    },
     {
       "id": "petitplanet:BV11AkizNEpy",
       "game_name": "星布谷地",

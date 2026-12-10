@@ -1,14 +1,48 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-09T21:18:37+08:00",
-  "generated_at_utc": "2026-12-09T13:18:37.000Z",
-  "count": 30,
+  "generated_at": "2026-12-10T23:45:10+08:00",
+  "generated_at_utc": "2026-12-10T15:45:10.000Z",
+  "count": 32,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "1280042851427680274",
+      "game_key": "yh",
+      "game_name": "异环",
+      "title": "《异环》1.6版本PV丨绯愿的终幕曲",
+      "summary": "超自然都市开放世界RPG《异环》全新版本「绯愿的终幕曲」即将开启！立刻下载>>>https://www.biligame.com/detail/?id=111795\n「欢迎回到您的舞台，公主殿下。」\n「我期待……你的结局。」",
+      "url": "https://www.bilibili.com/video/BV1GSkZzVE8q",
+      "published_at": "2026-12-10T11:00:01+08:00",
+      "type": "video",
+      "images": [],
+      "cover": {
+        "url": "https://i0.hdslb.com/bfs/archive/89019e64ec53a152fed79366252eb3af7ece510e.jpg",
+        "fallback": "https://i0.hdslb.com/bfs/archive/89019e64ec53a152fed79366252eb3af7ece510e.jpg",
+        "local": "https://i0.hdslb.com/bfs/archive/89019e64ec53a152fed79366252eb3af7ece510e.jpg"
+      }
+    },
+    {
+      "id": "1280027387413659687",
+      "game_key": "yh",
+      "game_name": "异环",
+      "title": "轨外之境「铸心环线」特别路线即将开启",
+      "summary": "#绯愿的终幕曲# #异环#\n​亲爱的乘客，欢迎乘坐海特洛市异象列车「幽灵号」。特别路线「铸心环线」即将开放，列车即将启程，祝您旅途愉快。\n▸活动时间：2026/12/11 5:00:00 - 2026/12/25 4:59:59\n▸活动奖励：「铸心环线」特别路线开启期间，完成挑战即有机会获得[环石] [方斯] [行车日志]等奖励！\n▸参与条件：完成正篇任务「序章 - 全新的目的地 - 前往『伊波恩古董店』」。\n*更多信息请点击游戏内活动详情查看。",
+      "url": "https://www.bilibili.com/opus/1280027387413659687",
+      "published_at": "2026-12-10T10:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/7bddbadaac47e8bbeba34fd882c2876f3546636978489848.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/7bddbadaac47e8bbeba34fd882c2876f3546636978489848.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/7bddbadaac47e8bbeba34fd882c2876f3546636978489848.jpg"
+        }
+      ],
+      "cover": null
+    },
     {
       "id": "1279813495889592375",
       "game_key": "yh",

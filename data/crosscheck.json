@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T21:20:33+08:00",
+  "generated_at": "2026-12-10T23:47:33+08:00",
   "sources_checked": 6,
   "games": [
     {
@@ -12,13 +12,22 @@
           "status": "agree",
           "claims": [
             {
+              "source_id": "planet-cms",
+              "tier": "L0",
+              "value": "2026-12-04",
+              "status": "agree",
+              "raw": "公测定档PV | 《星布谷地》12月4日全球上线！",
+              "url": "https://planet.mihoyo.com/news?tab=0&detail=167134",
+              "at": "2026-10-30T09:41:46+08:00"
+            },
+            {
               "source_id": "planet-hoyo",
               "tier": "L0",
               "value": "2026-12-04",
               "status": "agree",
               "raw": "居谷地，见繁星。星布谷地12月4日正式公测！",
               "url": "https://planet.hoyoverse.com/zh-cn/",
-              "at": "2026-12-09T21:20:33+08:00"
+              "at": "2026-12-10T23:47:33+08:00"
             },
             {
               "source_id": "appstore-cn",
@@ -43,26 +52,35 @@
         },
         {
           "field": "next_version",
-          "feed_value": "暂未公布",
-          "status": "feed_behind",
+          "feed_value": "2026-12-11",
+          "status": "agree",
           "claims": [
             {
               "source_id": "planet-hoyo",
               "tier": "L0",
               "value": "1.0 版本「沐雪季：冬日得闲时」",
-              "status": "info",
+              "status": "agree",
               "raw": "《星布谷地》官网-1.0全新版本「沐雪季：冬日得闲时」12月11日正式开启 | 《星布谷地》12月4日正式公测！ | 居谷地，见繁星。星布谷地12月4日正式公测！",
               "url": "https://planet.hoyoverse.com/zh-cn/",
               "at": "2026-12-11T00:00:00+08:00"
             }
           ],
-          "note": "官方已公布下个版本档期，feed 仍写「暂未公布」——需要在 curation/games 配置或动态解析里补上"
+          "note": null
         },
         {
           "field": "news",
-          "feed_value": "2026-12-09T18:00:42+08:00",
+          "feed_value": "2026-12-10T11:00:00+08:00",
           "status": "agree",
           "claims": [
+            {
+              "source_id": "planet-cms",
+              "tier": "L0",
+              "value": "2026-12-09T19:04:18+08:00",
+              "status": "agree",
+              "raw": "该源最新条目时间",
+              "url": "https://planet.mihoyo.com/news",
+              "at": "2026-12-09T19:04:18+08:00"
+            },
             {
               "source_id": "appstore-cn",
               "tier": "L1",
@@ -86,19 +104,19 @@
         }
       ],
       "notes": [
-        "HoYoverse 全球官网（服务端渲染 meta） 最近活动时间 2026-12-09 21:20（活跃度参考，不计入新鲜度）",
-        "bwiki 星布谷地 WIKI（B 站官方 WIKI 平台） 最近活动时间 2026-12-09 20:42（活跃度参考，不计入新鲜度）",
-        "App Store 国区（米哈游发行主体）：3.64 / 3448 条（version 1.0.0，bundle com.miHoYo.Planet）"
+        "HoYoverse 全球官网（服务端渲染 meta） 最近活动时间 2026-12-10 23:47（活跃度参考，不计入新鲜度）",
+        "bwiki 星布谷地 WIKI（B 站官方 WIKI 平台） 最近活动时间 2026-12-10 21:09（活跃度参考，不计入新鲜度）",
+        "App Store 国区（米哈游发行主体）：3.61 / 3682 条（version 1.0.0，bundle com.miHoYo.Planet）"
       ],
       "sources": [
         {
           "id": "planet-cms",
           "name": "星布谷地官网公告（米哈游 CMS）",
           "tier": "L0",
-          "ok": false,
-          "items": 0,
-          "claims": 0,
-          "error": "fetch failed"
+          "ok": true,
+          "items": 30,
+          "claims": 1,
+          "error": null
         },
         {
           "id": "planet-hoyo",
@@ -132,7 +150,7 @@
           "name": "游民星空《星布谷地》专区",
           "tier": "L3",
           "ok": true,
-          "items": 36,
+          "items": 37,
           "claims": 2,
           "error": null
         },
@@ -150,6 +168,6 @@
     }
   ],
   "conflicts": 0,
-  "feed_behind": 1,
+  "feed_behind": 0,
   "ok": true
 }

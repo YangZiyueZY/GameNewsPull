@@ -1,8 +1,8 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-09T21:18:37+08:00",
-  "generated_at_utc": "2026-12-09T13:18:37.000Z",
+  "generated_at": "2026-12-10T23:45:10+08:00",
+  "generated_at_utc": "2026-12-10T15:45:10.000Z",
   "count": 1,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
@@ -29,7 +29,7 @@
     "release": {
       "label": "全球公测定档 2026 年 12 月 14 日",
       "date": "2026-12-14T00:00:00+08:00",
-      "days_until": 5
+      "days_until": 4
     },
     "events": [
       {
@@ -72,10 +72,10 @@
     "birthdays": [],
     "current_version": "尚未上线",
     "current_content": [
+      "液银马匹·夜驰 实机演示",
+      "公测特别影像 | 帷幕之后",
       "厄什栗·魔法一夜",
-      "「乌鸦的归来」白银之城公测快闪活动详情",
-      "隐藏的书页丨「生无回之谜」",
-      "隐藏的书页丨「石中流火之谜」"
+      "「乌鸦的归来」白银之城公测快闪活动详情"
     ],
     "current_version_days": 0,
     "current_version_started_at": null,
@@ -96,49 +96,49 @@
     "seasonal_curios": [],
     "sources": [
       {
+        "title": "液银马匹·夜驰 实机演示",
+        "url": "https://www.bilibili.com/video/BV1wmC7zjEAu",
+        "type": "official_community",
+        "claims": [],
+        "checked_at": "2026-12-10T23:45:10+08:00"
+      },
+      {
+        "title": "互动抽奖 #白银之城##白银之城突袭上线##白银之城预抽卡送5080#",
+        "url": "https://www.bilibili.com/opus/1280089318727090177",
+        "type": "official_community",
+        "claims": [],
+        "checked_at": "2026-12-10T23:45:10+08:00"
+      },
+      {
+        "title": "同谋情报 |「红蔷薇·舞者」",
+        "url": "https://www.bilibili.com/opus/1280089305796050944",
+        "type": "official_community",
+        "claims": [],
+        "checked_at": "2026-12-10T23:45:10+08:00"
+      },
+      {
+        "title": "《白银之城》全平台预约人数3500万达成",
+        "url": "https://www.bilibili.com/opus/1280058326242033671",
+        "type": "official_community",
+        "claims": [],
+        "checked_at": "2026-12-10T23:45:10+08:00"
+      },
+      {
+        "title": "《白银之城》公测特别影像 | 帷幕之后",
+        "url": "https://www.bilibili.com/video/BV1dYCqz4EnG",
+        "type": "official_community",
+        "claims": [],
+        "checked_at": "2026-12-10T23:45:10+08:00"
+      },
+      {
         "title": "角色扉页 |「红蔷薇·舞者」",
         "url": "https://www.bilibili.com/opus/1279718182012059653",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-09T21:18:37+08:00"
-      },
-      {
-        "title": "《白银之城》全球公测倒计时5天",
-        "url": "https://www.bilibili.com/opus/1279687228174368784",
-        "type": "official_community",
-        "claims": [],
-        "checked_at": "2026-12-09T21:18:37+08:00"
-      },
-      {
-        "title": "厄什栗·魔法一夜",
-        "url": "https://www.bilibili.com/opus/1279671764138328083",
-        "type": "official_community",
-        "claims": [],
-        "checked_at": "2026-12-09T21:18:37+08:00"
-      },
-      {
-        "title": "「乌鸦的归来」白银之城公测快闪活动详情",
-        "url": "https://www.bilibili.com/opus/1279316140852510728",
-        "type": "official_community",
-        "claims": [],
-        "checked_at": "2026-12-09T21:18:37+08:00"
-      },
-      {
-        "title": "隐藏的书页丨「生无回之谜」",
-        "url": "https://www.bilibili.com/video/BV1xRk9zWEZ5",
-        "type": "official_community",
-        "claims": [],
-        "checked_at": "2026-12-09T21:18:37+08:00"
-      },
-      {
-        "title": "同谋情报 |「绊生·清道夫」",
-        "url": "https://www.bilibili.com/opus/1279300681088368641",
-        "type": "official_community",
-        "claims": [],
-        "checked_at": "2026-12-09T21:18:37+08:00"
+        "checked_at": "2026-12-10T23:45:10+08:00"
       }
     ],
-    "facts_checked_at": "2026-12-09T21:18:37+08:00",
+    "facts_checked_at": "2026-12-10T23:45:10+08:00",
     "pact_banners": [],
     "icon_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/d46b90c7d46dfe05.jpg",
     "icon_url_local": "img/d46b90c7d46dfe05.jpg",

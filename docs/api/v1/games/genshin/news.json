@@ -1,14 +1,92 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-09T21:18:37+08:00",
-  "generated_at_utc": "2026-12-09T13:18:37.000Z",
-  "count": 43,
+  "generated_at": "2026-12-10T23:45:10+08:00",
+  "generated_at_utc": "2026-12-10T15:45:10.000Z",
+  "count": 47,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "1280188038548291620",
+      "game_key": "genshin",
+      "game_name": "原神",
+      "title": "小米手环11原神定制版宣传视频",
+      "summary": "[原神_哇][原神_哇]\n「你叫了我的名字，对吗？」\n \n亲爱的旅行者，小米×原神 联动现已开启，全新定制礼盒正式开售！礼盒内含有小米手环11原神定制版、PVC毛绒包挂、Q版表情包贴纸、明信片。\n手环共有4款定制表盘及2款定制动画，腕带提取经典「降魔杵」纹样，细节满满。毛绒小魈戴着毛茸茸的头套，萌趣十足，眼睛首次采用开眼结构，更添精致灵动。表情包贴纸收录了Q版魈的多个可爱表情，明信片则采用全新绘图——魈身着家居服，眼含笑意地倚窗休憩，隐去降魔时的锋芒，多了几分闲适。\n更多细节，我们在视频中一一呈现。",
+      "url": "https://www.bilibili.com/video/BV1AyC7zEEXe",
+      "published_at": "2026-12-10T20:23:25+08:00",
+      "type": "forward",
+      "images": [],
+      "cover": {
+        "url": "https://i1.hdslb.com/bfs/archive/e5a91eec428af89396065ddab44f3c0b4003d46e.jpg",
+        "fallback": "https://i1.hdslb.com/bfs/archive/e5a91eec428af89396065ddab44f3c0b4003d46e.jpg",
+        "local": "https://i1.hdslb.com/bfs/archive/e5a91eec428af89396065ddab44f3c0b4003d46e.jpg"
+      }
+    },
+    {
+      "id": "1280058351999254599",
+      "game_key": "genshin",
+      "game_name": "原神",
+      "title": "《原神》安娜丝塔夏角色PV——「一夜安眠」",
+      "summary": "极夜如未融冰，折射着遥远黎明的光。\n为那些徘徊在苦寒与仇恨之中的生命，带来一夜安眠。\n \n中文CV：\n「丑角」皮耶罗——符冲\n安娜丝塔夏·费奥多罗夫娜·雪奈茨娜娅——刘校妤\n \n日文CV：\n「丑角」皮耶罗——间宫康弘\n安娜丝塔夏·费奥多罗夫娜·雪奈茨娜娅——户松遥\n \n《原神》bilibili服下载地址： https://www.biligame.com/detail/?id=103496",
+      "url": "https://www.bilibili.com/video/BV15dCizXEmN",
+      "published_at": "2026-12-10T12:00:10+08:00",
+      "type": "video",
+      "images": [],
+      "cover": {
+        "url": "https://i0.hdslb.com/bfs/archive/3dce24b7e6ec5c1f3538a73aae01a71d12774f48.jpg",
+        "fallback": "https://i0.hdslb.com/bfs/archive/3dce24b7e6ec5c1f3538a73aae01a71d12774f48.jpg",
+        "local": "https://i0.hdslb.com/bfs/archive/3dce24b7e6ec5c1f3538a73aae01a71d12774f48.jpg"
+      }
+    },
+    {
+      "id": "1280058311207550995",
+      "game_key": "genshin",
+      "game_name": "原神",
+      "title": "#原神# #恰斯卡# #生日快乐# 只要一有空闲，我就会回来陪陪家人们。",
+      "summary": "#原神# #恰斯卡# #生日快乐# \n\n只要一有空闲，我就会回来陪陪家人们。\n哪怕什么事都不做，只是坐在这里消磨时间，都会让人感到放松和快乐。\n看这小家伙期待的眼神，是想让你陪它一起玩「飞行游戏」呢。\n正好现在风速适宜，你们两个要不要来比拼一下？我来当裁判。",
+      "url": "https://www.bilibili.com/opus/1280058311207550995",
+      "published_at": "2026-12-10T12:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/1e3218ffe5b696d4ce45bde680947751401742377.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/1e3218ffe5b696d4ce45bde680947751401742377.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/1e3218ffe5b696d4ce45bde680947751401742377.jpg"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1280042849289633816",
+      "game_key": "genshin",
+      "game_name": "原神",
+      "title": "#原神# #瑞幸联名原神# #原神瑞幸联动# 亲爱的旅行者，茶会将启，请查收这份赴约指南。",
+      "summary": "#原神# #瑞幸联名原神# #原神瑞幸联动# \n\n亲爱的旅行者，茶会将启，请查收这份赴约指南。\n瑞幸咖啡×原神全新联动将于12月14日正式上线，联动周边获取攻略及更多活动详情，请见下方长图~",
+      "url": "https://www.bilibili.com/opus/1280042849289633816",
+      "published_at": "2026-12-10T11:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/1e7aee28028088984139d90e238b3117401742377.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/1e7aee28028088984139d90e238b3117401742377.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/1e7aee28028088984139d90e238b3117401742377.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/ff9967c44b9ef5d860acb5068825f0b1401742377.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/ff9967c44b9ef5d860acb5068825f0b1401742377.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/ff9967c44b9ef5d860acb5068825f0b1401742377.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/932fcdde6e436b9aebade0d84474ca71401742377.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/932fcdde6e436b9aebade0d84474ca71401742377.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/932fcdde6e436b9aebade0d84474ca71401742377.jpg"
+        }
+      ],
+      "cover": null
+    },
     {
       "id": "1279687266837463060",
       "game_key": "genshin",

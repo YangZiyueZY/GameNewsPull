@@ -1,8 +1,8 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-09T21:18:37+08:00",
-  "generated_at_utc": "2026-12-09T13:18:37.000Z",
+  "generated_at": "2026-12-10T23:45:10+08:00",
+  "generated_at_utc": "2026-12-10T15:45:10.000Z",
   "count": 1,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
@@ -33,18 +33,6 @@
     },
     "events": [
       {
-        "id": "curated:bluearchive-reprint-recruit",
-        "title": "限时复刻招募【银装素裹，一樽星月】等",
-        "category": "event",
-        "status": "进行中",
-        "start_at": "2026-11-26T00:00:00+08:00",
-        "end_at": "2026-12-10T13:59:00+08:00",
-        "days_remaining": 1,
-        "note": "官方公告：11 月 26 日维护结束后 ~ 12 月 10 日 13:59",
-        "url": "https://www.bilibili.com/opus/1274105486497546261",
-        "source": "curated"
-      },
-      {
         "id": "curated:bluearchive-occult-event",
         "title": "限时活动「我等乃神秘学研究会！~学院之谜与古老咒文~」",
         "category": "event",
@@ -67,15 +55,27 @@
         "note": "官方公告：11 月 26 日开启",
         "url": "https://www.bilibili.com/video/BV1kTs36eEaL",
         "source": "curated"
+      },
+      {
+        "id": "curated:bluearchive-reprint-recruit",
+        "title": "限时复刻招募【银装素裹，一樽星月】等",
+        "category": "event",
+        "status": "已结束",
+        "start_at": "2026-11-26T00:00:00+08:00",
+        "end_at": "2026-12-10T13:59:00+08:00",
+        "days_remaining": null,
+        "note": "官方公告：11 月 26 日维护结束后 ~ 12 月 10 日 13:59",
+        "url": "https://www.bilibili.com/opus/1274105486497546261",
+        "source": "curated"
       }
     ],
     "birthdays": [],
     "current_version": "版本资讯更新中",
     "current_content": [
+      "阿洛娜的日程笔记（第33期）",
       "#蔚蓝档案# 【综合战术测试 • 射击测试】即将开启！",
       "#蔚蓝档案# 限时复刻招募活动即将开启，请老师不要错过哦！",
-      "#蔚蓝档案# 全新成员&家具互动动作即将更新！在咖啡厅配置“可互动的家具”后，当特定成员来访时，就会与家具产生交互动作！",
-      "#蔚蓝档案# //////////档案启封//////////"
+      "#蔚蓝档案# 全新成员&家具互动动作即将更新！在咖啡厅配置“可互动的家具”后，当特定成员来访时，就会与家具产生交互动作！"
     ],
     "current_version_days": 0,
     "current_version_started_at": null,
@@ -83,65 +83,13 @@
     "next_version_at": null,
     "next_version_kind": null,
     "next_content": [],
-    "days_to_next_version": 1,
+    "days_to_next_version": 7,
     "preview_status": "尚未发布",
     "preview_title": null,
     "preview_start_at": null,
     "preview_replay_url": null,
     "preview_images": [],
     "up_banners": [
-      {
-        "label": "夏日炎炎 笑靥未改",
-        "phase": null,
-        "pool_name": "夏日炎炎 笑靥未改",
-        "pool_type": "rerun_character",
-        "pool_type_label": "复刻角色",
-        "characters": [
-          "野宫"
-        ],
-        "start_at": "2026-11-12T14:00:00+08:00",
-        "end_at": "2026-11-26T13:59:00+08:00",
-        "status": "已结束",
-        "days_remaining": null,
-        "confidence": "high",
-        "sources": [
-          {
-            "id": "bili-dynamics",
-            "tier": "L0",
-            "url": "https://www.bilibili.com/opus/1268539208915484704",
-            "fetched_at": "2026-12-09T21:18:37+08:00"
-          }
-        ],
-        "version": null,
-        "note": "动态 1268539208915484704；起点按「维护结束后」当日 14:00 近似；招募时间原文 招募时间 11月12日 维护结束后 ~ 11月26日 13:59",
-        "source": "bili-dynamics"
-      },
-      {
-        "label": "夏空渺渺 遥寄心愿",
-        "phase": null,
-        "pool_name": "夏空渺渺 遥寄心愿",
-        "pool_type": "rerun_character",
-        "pool_type_label": "复刻角色",
-        "characters": [
-          "白子"
-        ],
-        "start_at": "2026-11-12T14:00:00+08:00",
-        "end_at": "2026-11-26T13:59:00+08:00",
-        "status": "已结束",
-        "days_remaining": null,
-        "confidence": "high",
-        "sources": [
-          {
-            "id": "bili-dynamics",
-            "tier": "L0",
-            "url": "https://www.bilibili.com/opus/1268539208915484704",
-            "fetched_at": "2026-12-09T21:18:37+08:00"
-          }
-        ],
-        "version": null,
-        "note": "动态 1268539208915484704；起点按「维护结束后」当日 14:00 近似；招募时间原文 招募时间 11月12日 维护结束后 ~ 11月26日 13:59",
-        "source": "bili-dynamics"
-      },
       {
         "label": "这里是RABBIT 4，凭指尖完成证明",
         "phase": null,
@@ -153,15 +101,15 @@
         ],
         "start_at": "2026-11-26T14:00:00+08:00",
         "end_at": "2026-12-10T13:59:00+08:00",
-        "status": "进行中",
-        "days_remaining": 1,
+        "status": "已结束",
+        "days_remaining": null,
         "confidence": "high",
         "sources": [
           {
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1274105486497546261",
-            "fetched_at": "2026-12-09T21:18:37+08:00"
+            "fetched_at": "2026-12-10T23:45:10+08:00"
           }
         ],
         "version": null,
@@ -179,75 +127,127 @@
         ],
         "start_at": "2026-11-26T14:00:00+08:00",
         "end_at": "2026-12-10T13:59:00+08:00",
-        "status": "进行中",
-        "days_remaining": 1,
+        "status": "已结束",
+        "days_remaining": null,
         "confidence": "high",
         "sources": [
           {
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1274105486497546261",
-            "fetched_at": "2026-12-09T21:18:37+08:00"
+            "fetched_at": "2026-12-10T23:45:10+08:00"
           }
         ],
         "version": null,
         "note": "动态 1274105486497546261；起点按「维护结束后」当日 14:00 近似；招募时间原文 招募时间 11月26日 维护结束后 ~ 12月10日 13:59",
         "source": "bili-dynamics"
+      },
+      {
+        "label": "威震七海的温柔月光",
+        "phase": null,
+        "pool_name": "威震七海的温柔月光",
+        "pool_type": "rerun_character",
+        "pool_type_label": "复刻角色",
+        "characters": [
+          "日奈"
+        ],
+        "start_at": "2026-12-10T14:00:00+08:00",
+        "end_at": "2026-12-17T13:59:00+08:00",
+        "status": "进行中",
+        "days_remaining": 7,
+        "confidence": "high",
+        "sources": [
+          {
+            "id": "bili-dynamics",
+            "tier": "L0",
+            "url": "https://www.bilibili.com/opus/1279671764124696577",
+            "fetched_at": "2026-12-10T23:45:10+08:00"
+          }
+        ],
+        "version": null,
+        "note": "动态 1279671764124696577；招募时间原文 招募时间 12月10日 14:00 ~ 12月17日 13:59",
+        "source": "bili-dynamics"
+      },
+      {
+        "label": "扰乱夏日的无情艳阳",
+        "phase": null,
+        "pool_name": "扰乱夏日的无情艳阳",
+        "pool_type": "rerun_character",
+        "pool_type_label": "复刻角色",
+        "characters": [
+          "伊织"
+        ],
+        "start_at": "2026-12-10T14:00:00+08:00",
+        "end_at": "2026-12-17T13:59:00+08:00",
+        "status": "进行中",
+        "days_remaining": 7,
+        "confidence": "high",
+        "sources": [
+          {
+            "id": "bili-dynamics",
+            "tier": "L0",
+            "url": "https://www.bilibili.com/opus/1279671764124696577",
+            "fetched_at": "2026-12-10T23:45:10+08:00"
+          }
+        ],
+        "version": null,
+        "note": "动态 1279671764124696577；招募时间原文 招募时间 12月10日 14:00 ~ 12月17日 13:59",
+        "source": "bili-dynamics"
       }
     ],
     "current_up_characters": [
-      "美游",
-      "时雨"
+      "日奈",
+      "伊织"
     ],
     "seasonal_curios": [],
     "sources": [
+      {
+        "title": "互动抽奖 #蔚蓝档案# #现在是基沃托斯时间# #基时已到#",
+        "url": "https://www.bilibili.com/opus/1280154980173479958",
+        "type": "official_community",
+        "claims": [],
+        "checked_at": "2026-12-10T23:45:10+08:00"
+      },
+      {
+        "title": "阿洛娜的日程笔记（第33期）",
+        "url": "https://www.bilibili.com/opus/1280151093215494193",
+        "type": "official_community",
+        "claims": [],
+        "checked_at": "2026-12-10T23:45:10+08:00"
+      },
       {
         "title": "#蔚蓝档案# 【综合战术测试 • 射击测试】即将开启！",
         "url": "https://www.bilibili.com/opus/1279718149749473280",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-09T21:18:37+08:00"
+        "checked_at": "2026-12-10T23:45:10+08:00"
       },
       {
         "title": "#蔚蓝档案# 限时复刻招募活动即将开启，请老师不要错过哦！",
         "url": "https://www.bilibili.com/opus/1279671764124696577",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-09T21:18:37+08:00"
+        "checked_at": "2026-12-10T23:45:10+08:00"
       },
       {
         "title": "#蔚蓝档案# 全新成员&家具互动动作即将更新！在咖啡厅配置“可互动的家具”后，当特定成员来访时，就会与家具产生交互动作！",
         "url": "https://www.bilibili.com/opus/1279300678923059209",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-09T21:18:37+08:00"
+        "checked_at": "2026-12-10T23:45:10+08:00"
       },
       {
         "title": "#蔚蓝档案# //////////档案启封//////////",
         "url": "https://www.bilibili.com/opus/1278929593807405075",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-09T21:18:37+08:00"
-      },
-      {
-        "title": "#蔚蓝档案# 【逝水年华的清唱剧篇】第2章（01~11话）即将更新！",
-        "url": "https://www.bilibili.com/opus/1278558508599476245",
-        "type": "official_community",
-        "claims": [],
-        "checked_at": "2026-12-09T21:18:37+08:00"
-      },
-      {
-        "title": "互动抽奖 #蔚蓝档案#",
-        "url": "https://www.bilibili.com/opus/1277452994780069910",
-        "type": "official_community",
-        "claims": [],
-        "checked_at": "2026-12-09T21:18:37+08:00"
+        "checked_at": "2026-12-10T23:45:10+08:00"
       }
     ],
-    "facts_checked_at": "2026-12-09T21:18:37+08:00",
+    "facts_checked_at": "2026-12-10T23:45:10+08:00",
     "pact_banners": [],
-    "next_node_at": "2026-12-10T13:59:00+08:00",
-    "next_node_label": "本期卡池结束（这里是RABBIT 4，凭指尖完成证明）",
+    "next_node_at": "2026-12-17T13:59:00+08:00",
+    "next_node_label": "本期卡池结束（威震七海的温柔月光）",
     "next_node_kind": "pool_end",
     "next_node_source": "bili-dynamics",
     "icon_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/5420ec47013166fa.jpg",

@@ -1,14 +1,47 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-09T21:18:37+08:00",
-  "generated_at_utc": "2026-12-09T13:18:37.000Z",
-  "count": 43,
+  "generated_at": "2026-12-10T23:45:10+08:00",
+  "generated_at_utc": "2026-12-10T15:45:10.000Z",
+  "count": 42,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "1280042849301168144",
+      "game_key": "arknights",
+      "game_name": "明日方舟",
+      "title": "#123罗德岛！？##明日方舟# 明日方舟官方四格漫画《123罗德岛！？》",
+      "summary": "#123罗德岛！？##明日方舟#\n明日方舟官方四格漫画《123罗德岛！？》\n——「初旬」篇",
+      "url": "https://www.bilibili.com/opus/1280042849301168144",
+      "published_at": "2026-12-10T11:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/f858967490ab998d985500dad2ed1f90161775300.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/f858967490ab998d985500dad2ed1f90161775300.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/f858967490ab998d985500dad2ed1f90161775300.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/a1bd7c3e16e87af61c278bda0e2e9c02161775300.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/a1bd7c3e16e87af61c278bda0e2e9c02161775300.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/a1bd7c3e16e87af61c278bda0e2e9c02161775300.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/dda3dca8a1d84a93733aae43bf253aaf161775300.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/dda3dca8a1d84a93733aae43bf253aaf161775300.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/dda3dca8a1d84a93733aae43bf253aaf161775300.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/ce3db2d5a0000eea43e4c5d23d789ea2161775300.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/ce3db2d5a0000eea43e4c5d23d789ea2161775300.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/ce3db2d5a0000eea43e4c5d23d789ea2161775300.jpg"
+        }
+      ],
+      "cover": null
+    },
     {
       "id": "1279827909811372032",
       "game_key": "arknights",
@@ -1112,57 +1145,6 @@
           "url": "https://i0.hdslb.com/bfs/new_dyn/f1cfd1c3104e8a0d78ccc6ce098a98fc161775300.jpg",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/f1cfd1c3104e8a0d78ccc6ce098a98fc161775300.jpg",
           "local": "https://i0.hdslb.com/bfs/new_dyn/f1cfd1c3104e8a0d78ccc6ce098a98fc161775300.jpg"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1268910294100344833",
-      "game_key": "arknights",
-      "game_name": "明日方舟",
-      "title": "11 月 10 日 卫戍协议：规程OST 正式上架各音乐平台",
-      "summary": "11 月 10 日 卫戍协议：规程OST 正式上架各音乐平台\n\n【专辑介绍】\n在模拟中，有无数种可能的境遇，即便身处最恶劣的那一种，您也从未放弃过对胜利的追求。\n\n【歌曲列表】\nKernel Overflow\nEns Inexorabile\nSystematic Violation",
-      "url": "https://www.bilibili.com/opus/1268910294100344833",
-      "published_at": "2026-11-10T11:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/d3d97e49dc0b3a6d95854e28b1dd12c3161775300.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/d3d97e49dc0b3a6d95854e28b1dd12c3161775300.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/d3d97e49dc0b3a6d95854e28b1dd12c3161775300.jpg"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1268902563159212053",
-      "game_key": "arknights",
-      "game_name": "明日方舟",
-      "title": "#123罗德岛！？##明日方舟# 明日方舟官方四格漫画《123罗德岛！？》",
-      "summary": "#123罗德岛！？##明日方舟#\n明日方舟官方四格漫画《123罗德岛！？》\n——「镜匠」篇",
-      "url": "https://www.bilibili.com/opus/1268902563159212053",
-      "published_at": "2026-11-10T10:30:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/b06b5a64adbcbced61831a8fd81d4d22161775300.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/b06b5a64adbcbced61831a8fd81d4d22161775300.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/b06b5a64adbcbced61831a8fd81d4d22161775300.png"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/33c99391b3033538118c0445b2b4679e161775300.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/33c99391b3033538118c0445b2b4679e161775300.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/33c99391b3033538118c0445b2b4679e161775300.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/6d84abdb4e44213024152d92a084d8ff161775300.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/6d84abdb4e44213024152d92a084d8ff161775300.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/6d84abdb4e44213024152d92a084d8ff161775300.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/6b05802f6bcc0aca17b92cbad347b7f0161775300.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/6b05802f6bcc0aca17b92cbad347b7f0161775300.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/6b05802f6bcc0aca17b92cbad347b7f0161775300.jpg"
         }
       ],
       "cover": null

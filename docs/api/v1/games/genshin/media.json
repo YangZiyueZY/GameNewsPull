@@ -1,14 +1,37 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-09T21:18:37+08:00",
-  "generated_at_utc": "2026-12-09T13:18:37.000Z",
-  "count": 16,
+  "generated_at": "2026-12-10T23:45:10+08:00",
+  "generated_at_utc": "2026-12-10T15:45:10.000Z",
+  "count": 17,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "genshin:BV15dCizXEmN",
+      "game_name": "原神",
+      "game_key": "genshin",
+      "category": "character_pv",
+      "category_label": "角色 PV",
+      "title": "《原神》安娜丝塔夏角色PV——「一夜安眠」",
+      "description": "极夜如未融冰，折射着遥远黎明的光。\n为那些徘徊在苦寒与仇恨之中的生命，带来一夜安眠。\n \n中文CV：\n「丑角」皮耶罗——符冲\n安娜丝塔夏·费奥多罗夫娜·雪奈茨娜娅——刘校妤\n \n日文CV：\n「丑角」皮耶罗——间宫康弘\n安娜丝塔夏·费奥多罗夫娜·雪奈茨娜娅——户松遥\n \n《原神》bilibili服下载地址： https://www.biligame.com/detail/?id=103496",
+      "version": null,
+      "bvid": "BV15dCizXEmN",
+      "published_at": "2026-12-10T12:00:10+08:00",
+      "duration": "19:29",
+      "url": "https://www.bilibili.com/video/BV15dCizXEmN",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV15dCizXEmN",
+      "poster_url": "https://i0.hdslb.com/bfs/archive/3dce24b7e6ec5c1f3538a73aae01a71d12774f48.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "401742377",
+        "dynamic_url": "https://www.bilibili.com/video/BV15dCizXEmN"
+      },
+      "poster_url_fallback": "https://i0.hdslb.com/bfs/archive/3dce24b7e6ec5c1f3538a73aae01a71d12774f48.jpg",
+      "poster_url_local": "https://i0.hdslb.com/bfs/archive/3dce24b7e6ec5c1f3538a73aae01a71d12774f48.jpg"
+    },
     {
       "id": "genshin:BV1sgCczqEZx",
       "game_name": "原神",

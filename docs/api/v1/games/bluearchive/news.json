@@ -1,14 +1,32 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-09T21:18:37+08:00",
-  "generated_at_utc": "2026-12-09T13:18:37.000Z",
-  "count": 25,
+  "generated_at": "2026-12-10T23:45:10+08:00",
+  "generated_at_utc": "2026-12-10T15:45:10.000Z",
+  "count": 26,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "1280151093215494193",
+      "game_key": "bluearchive",
+      "game_name": "蔚蓝档案",
+      "title": "阿洛娜的日程笔记（第33期）",
+      "summary": "[图片]\n\"欢迎连接什亭之箱，老师。\"\n老师！阿洛娜有一个特大新闻要报告——红冬学院的出版部好像在筹备一场冬日里的盛大活动哦！而且阿洛娜听说，玲纱和铃美两位同学最近一直在偷偷练习什么\"魔法少女\"的变身台词！阿洛娜也来试试看——变身！草莓蛋糕与梦想的美少女阿洛娜，登场！嘿嘿，感觉不错嘛！\n呼呼，冬天的基沃托斯热闹非凡呢！无论是变身、同人展，还是雪夜里的旗袍与温泉，都在等着老师去见证！\n除此之外，阿洛娜还为老师准备了【青辉石×600】作为本次日程笔记纪念奖励，当前已通过游戏内邮件发放。请老师注意查收！\n...",
+      "url": "https://www.bilibili.com/opus/1280151093215494193",
+      "published_at": "2026-12-10T18:00:03+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/4a20e478eefc00e7c7c0a3773ec41a073493265644980448.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/4a20e478eefc00e7c7c0a3773ec41a073493265644980448.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/4a20e478eefc00e7c7c0a3773ec41a073493265644980448.png"
+        }
+      ],
+      "cover": null
+    },
     {
       "id": "1279718149749473280",
       "game_key": "bluearchive",

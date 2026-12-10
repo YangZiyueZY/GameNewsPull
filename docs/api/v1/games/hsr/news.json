@@ -1,14 +1,32 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-09T21:18:37+08:00",
-  "generated_at_utc": "2026-12-09T13:18:37.000Z",
-  "count": 20,
+  "generated_at": "2026-12-10T23:45:10+08:00",
+  "generated_at_utc": "2026-12-10T15:45:10.000Z",
+  "count": 16,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "1280058311169802259",
+      "game_key": "hsr",
+      "game_name": "崩坏：星穹铁道",
+      "title": "#崩坏星穹铁道# #此刻将群星付之一笑# 「异器盈界」活动说明",
+      "summary": "#崩坏星穹铁道# #此刻将群星付之一笑# 「异器盈界」活动说明 \n\n亲爱的开拓者：\n\n本期「异器盈界」活动时间为2026/12/11 04:00 - 2026/12/23 03:59。\n活动期间将获得一定的双倍奖励次数，挑战并通关「侵蚀隧洞」时，可获得双倍奖励。\n\n※详情可前往游戏内公告查看。",
+      "url": "https://www.bilibili.com/opus/1280058311169802259",
+      "published_at": "2026-12-10T12:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/d433604494e270617027f4884badcea91340190821.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/d433604494e270617027f4884badcea91340190821.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/d433604494e270617027f4884badcea91340190821.png"
+        }
+      ],
+      "cover": null
+    },
     {
       "id": "1279037841965318194",
       "game_key": "hsr",
@@ -564,134 +582,6 @@
           "url": "https://i0.hdslb.com/bfs/new_dyn/e165ccf0bf838f150398647058e8158a1340190821.jpg",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/e165ccf0bf838f150398647058e8158a1340190821.jpg",
           "local": "https://i0.hdslb.com/bfs/new_dyn/e165ccf0bf838f150398647058e8158a1340190821.jpg"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1269010796278448136",
-      "game_key": "hsr",
-      "game_name": "崩坏：星穹铁道",
-      "title": "#崩坏星穹铁道# #星穹铁道音乐# #歌曲无中生有# 歌曲《无中生有 Ex Nihilo》即将上线",
-      "summary": "#崩坏星穹铁道# #星穹铁道音乐# #歌曲无中生有# 歌曲《无中生有 Ex Nihilo》即将上线 \n\n嗨，开拓者：\n\n《崩坏：星穹铁道》二相乐园主题OST《神说要有笑（下篇） Let There Be Laughter (Part 3)》将于11月12日00:00正式上线，收录了48首由HOYO-MiX音乐团队为《崩坏：星穹铁道》创作的原声音乐。\n\n同时专辑包含与「贪欢的神颅」的战斗背景音乐《无中生有 Ex Nihilo》。 \n\n欢迎开拓者前往音乐平台预约。",
-      "url": "https://www.bilibili.com/opus/1269010796278448136",
-      "published_at": "2026-11-10T17:30:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/35b01ca54b0573eda399a6ae762d09cd1340190821.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/35b01ca54b0573eda399a6ae762d09cd1340190821.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/35b01ca54b0573eda399a6ae762d09cd1340190821.jpg"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1268972141624164360",
-      "game_key": "hsr",
-      "game_name": "崩坏：星穹铁道",
-      "title": "#崩坏星穹铁道# #此刻将群星付之一笑# 「星际和平盛典：成名之路」活动介绍",
-      "summary": "#崩坏星穹铁道# #此刻将群星付之一笑# 「星际和平盛典：成名之路」活动介绍 \n\n想成为万众瞩目的秀场新星吗？登上舞台，击败强敌，用你的出色表现赢得欢呼与掌声吧！\n\n※详情可前往游戏内公告查看。",
-      "url": "https://www.bilibili.com/opus/1268972141624164360",
-      "published_at": "2026-11-10T15:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/50e9b13011c16b83bb12f0f2200f777d1340190821.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/50e9b13011c16b83bb12f0f2200f777d1340190821.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/50e9b13011c16b83bb12f0f2200f777d1340190821.jpg"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1268956679711490056",
-      "game_key": "hsr",
-      "game_name": "崩坏：星穹铁道",
-      "title": "#崩坏星穹铁道# #此刻将群星付之一笑# 您有一份「模糊二维马」的遗产请查收（备注：不动产）",
-      "summary": "#崩坏星穹铁道# #此刻将群星付之一笑# 您有一份「模糊二维马」的遗产请查收（备注：不动产） \n\n让《苍天航路绒绒号》烂尾？抱歉，最富责任心的伟大漫画家「模糊二维马」非但做不到，还要画出个美食剧场版！\n她给你留下了一笔亟待继承的遗产，想要得到它，就得先完成这篇旷世奇作，不过，「画」漫画可没有你想象中那么简单……\n\n※详情可前往游戏内公告查看。",
-      "url": "https://www.bilibili.com/opus/1268956679711490056",
-      "published_at": "2026-11-10T14:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/5f5914aa56a059b5fad7c72ee66df2cd1340190821.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/5f5914aa56a059b5fad7c72ee66df2cd1340190821.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/5f5914aa56a059b5fad7c72ee66df2cd1340190821.png"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/857c09bfde62b55a7775e7bde98a3b211340190821.gif",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/857c09bfde62b55a7775e7bde98a3b211340190821.gif",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/857c09bfde62b55a7775e7bde98a3b211340190821.gif"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/83920810a24016b10a9a865e883740a11340190821.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/83920810a24016b10a9a865e883740a11340190821.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/83920810a24016b10a9a865e883740a11340190821.png"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/b1e14e76a4b2542da30d289e32f9affd1340190821.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/b1e14e76a4b2542da30d289e32f9affd1340190821.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/b1e14e76a4b2542da30d289e32f9affd1340190821.png"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/ff5371433968fe00ae0f2de6283d136b1340190821.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/ff5371433968fe00ae0f2de6283d136b1340190821.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/ff5371433968fe00ae0f2de6283d136b1340190821.png"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/9e6f0c11d37935da196b65fb5a95b4c61340190821.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/9e6f0c11d37935da196b65fb5a95b4c61340190821.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/9e6f0c11d37935da196b65fb5a95b4c61340190821.png"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/e5b76f372a6e39dd2a8f0088836a1ac91340190821.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/e5b76f372a6e39dd2a8f0088836a1ac91340190821.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/e5b76f372a6e39dd2a8f0088836a1ac91340190821.png"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/090b5b23b522494a18e04cc56aafdfa61340190821.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/090b5b23b522494a18e04cc56aafdfa61340190821.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/090b5b23b522494a18e04cc56aafdfa61340190821.png"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/6b506751cb866e7d3ba58009f532ab0e1340190821.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/6b506751cb866e7d3ba58009f532ab0e1340190821.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/6b506751cb866e7d3ba58009f532ab0e1340190821.png"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1268925809630904345",
-      "game_key": "hsr",
-      "game_name": "崩坏：星穹铁道",
-      "title": "《崩坏：星穹铁道》走近星穹——「货币战争•入画奇航」特别节目",
-      "summary": "号外号外！「苍天航路绒绒号」即将与「货币战争」展开深度合作！\n绒绒号伙伴强势加入「货币战争」，搭配全新「主角光环」与全新调整的角色、装备与羁绊，带来全新的游玩体验！\n欲知更多详情，还请关注本期的《走近星穹》特别节目！\n \n※画面演示具体数值与机制仅供参考，请开拓者以上线版本为准。\n \n中文CV：\n叽米——刘北辰\n真珠——苏婉\n虚照——子音\n绯英——溯浔",
-      "url": "https://www.bilibili.com/video/BV1ShWx6nEp8",
-      "published_at": "2026-11-10T12:00:13+08:00",
-      "type": "video",
-      "images": [],
-      "cover": {
-        "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/3338aaf10a8f4a44.jpg",
-        "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/3338aaf10a8f4a44.jpg",
-        "local": "img/3338aaf10a8f4a44.jpg"
-      }
-    },
-    {
-      "id": "1268910294088810533",
-      "game_key": "hsr",
-      "game_name": "崩坏：星穹铁道",
-      "title": "#崩坏星穹铁道# #此刻将群星付之一笑# 4.7版本活动跃迁（其一）",
-      "summary": "#崩坏星穹铁道# #此刻将群星付之一笑# 4.7版本活动跃迁（其一） \n\n亲爱的开拓者： \n\n限定5星角色「星神★阿哈（欢愉•量子）」与限定5星光锥「当第一声『阿哈』响起（欢愉）」跃迁成功概率限时提升，4星角色「艾丝妲（同谐•火）」「玲可（丰饶•量子）」「驭空（同谐•虚数）」与4星光锥「宇宙市场趋势（存护）」「天才们的休憩（智识）」「黑夜如影随行（巡猎）」跃迁成功概率限时提升，跃迁时间为 2026/11/11 4.7版本更新后 - 2026/12/22 15:00。 \n限定5星角色「银狼LV.999（欢愉•虚数）」「火花（欢愉•火）」「爻光（欢愉•物理）」与限定5星光锥「欢迎来到银河城（欢愉）」「花花世界迷人眼（欢愉）」「当她决定看见（欢愉）」将会返场，跃迁时间为 2026/11/11 4.7版本更新后 - 2026/12/02 11:59。 \n\n※4.7版本活动跃迁第一期、第二期中，跃迁成功概率限时提升的4星角色、4星光锥不会更替。\n※详情可前往游戏内公告及跃迁系统查看。",
-      "url": "https://www.bilibili.com/opus/1268910294088810533",
-      "published_at": "2026-11-10T11:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/17af75ff546074abc5447d94ced446b91340190821.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/17af75ff546074abc5447d94ced446b91340190821.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/17af75ff546074abc5447d94ced446b91340190821.png"
         }
       ],
       "cover": null

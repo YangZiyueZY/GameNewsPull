@@ -1,8 +1,8 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-09T21:18:37+08:00",
-  "generated_at_utc": "2026-12-09T13:18:37.000Z",
+  "generated_at": "2026-12-10T23:45:10+08:00",
+  "generated_at_utc": "2026-12-10T15:45:10.000Z",
   "count": 1,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
@@ -77,13 +77,13 @@
       "#绝区零# #长日终尽# #绝区零挽昼# Fairy独家情报丨「带来太阳的人」",
       "挽昼高光展示 | 以『挽昼』之名"
     ],
-    "current_version_days": 7,
+    "current_version_days": 8,
     "current_version_started_at": "2026-12-02T12:00:00+08:00",
     "next_version": "3.5版本",
     "next_version_at": null,
     "next_version_kind": "version",
     "next_content": [],
-    "days_to_next_version": 34,
+    "days_to_next_version": 33,
     "preview_status": "已发布",
     "preview_title": "《绝区零》第三季纪念回顾 | 新世界前夜",
     "preview_start_at": "2026-11-21T12:00:30+08:00",
@@ -112,13 +112,13 @@
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1268925755981561865",
-            "fetched_at": "2026-12-09T21:18:37+08:00"
+            "fetched_at": "2026-12-10T23:45:10+08:00"
           },
           {
             "id": "akasha",
             "tier": "L2",
             "url": "https://www.miyoushe.com/zzz/article/79004828",
-            "fetched_at": "2026-12-09T21:18:37+08:00"
+            "fetched_at": "2026-12-10T23:45:10+08:00"
           }
         ],
         "version": "3.3",
@@ -145,13 +145,13 @@
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1271894437347196948",
-            "fetched_at": "2026-12-09T21:18:37+08:00"
+            "fetched_at": "2026-12-10T23:45:10+08:00"
           },
           {
             "id": "akasha",
             "tier": "L2",
             "url": "https://www.miyoushe.com/zzz/article/79450581",
-            "fetched_at": "2026-12-09T21:18:37+08:00"
+            "fetched_at": "2026-12-10T23:45:10+08:00"
           }
         ],
         "version": "3.3",
@@ -171,20 +171,20 @@
         "start_at": "2026-12-02T11:00:00+08:00",
         "end_at": "2027-01-12T14:59:00+08:00",
         "status": "进行中",
-        "days_remaining": 34,
+        "days_remaining": 33,
         "confidence": "high",
         "sources": [
           {
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1276350036406435861",
-            "fetched_at": "2026-12-09T21:18:37+08:00"
+            "fetched_at": "2026-12-10T23:45:10+08:00"
           },
           {
             "id": "akasha",
             "tier": "L2",
             "url": "https://www.miyoushe.com/zzz/article/79855979",
-            "fetched_at": "2026-12-09T21:18:37+08:00"
+            "fetched_at": "2026-12-10T23:45:10+08:00"
           }
         ],
         "version": "3.4",
@@ -199,49 +199,49 @@
     "seasonal_curios": [],
     "sources": [
       {
+        "title": "互动抽奖  #绝区零# #长日终尽#",
+        "url": "https://www.bilibili.com/opus/1280046725479792640",
+        "type": "official_community",
+        "claims": [],
+        "checked_at": "2026-12-10T23:45:10+08:00"
+      },
+      {
+        "title": "互动抽奖 #绝区零# #绝区零仪玄# #生日快乐仪玄#",
+        "url": "https://www.bilibili.com/opus/1280042864355573794",
+        "type": "official_community",
+        "claims": [],
+        "checked_at": "2026-12-10T23:45:10+08:00"
+      },
+      {
         "title": "互动抽奖 #绝区零# #长日终尽# #绝区零挽昼#",
         "url": "https://www.bilibili.com/opus/1279316258935799812",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-09T21:18:37+08:00"
+        "checked_at": "2026-12-10T23:45:10+08:00"
       },
       {
         "title": "决战时刻 | 昼火不熄",
         "url": "https://www.bilibili.com/video/BV1MZkdzFE7M",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-09T21:18:37+08:00"
+        "checked_at": "2026-12-10T23:45:10+08:00"
       },
       {
         "title": "#绝区零# #长日终尽# #绝区零挽昼# 「畅所欲言茶话会!」活动说明",
         "url": "https://www.bilibili.com/opus/1278945055686524933",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-09T21:18:37+08:00"
+        "checked_at": "2026-12-10T23:45:10+08:00"
       },
       {
         "title": "互动抽奖 #绝区零# #长日终尽# #绝区零挽昼#",
         "url": "https://www.bilibili.com/opus/1278933469988126722",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-09T21:18:37+08:00"
-      },
-      {
-        "title": "互动抽奖  #绝区零# #长日终尽# #崩坏星穹铁道# #绝区零星穹铁道联动# #绝区零知更鸟# #绝区零耀嘉音#",
-        "url": "https://www.bilibili.com/opus/1278929604504977433",
-        "type": "official_community",
-        "claims": [],
-        "checked_at": "2026-12-09T21:18:37+08:00"
-      },
-      {
-        "title": "#绝区零# #长日终尽# #绝区零挽昼# Fairy独家情报丨「带来太阳的人」",
-        "url": "https://www.bilibili.com/opus/1278573970504810531",
-        "type": "official_community",
-        "claims": [],
-        "checked_at": "2026-12-09T21:18:37+08:00"
+        "checked_at": "2026-12-10T23:45:10+08:00"
       }
     ],
-    "facts_checked_at": "2026-12-09T21:18:37+08:00",
+    "facts_checked_at": "2026-12-10T23:45:10+08:00",
     "pact_banners": [],
     "next_node_at": "2027-01-12T14:59:00+08:00",
     "next_node_label": "本期卡池结束（代理人调频）",

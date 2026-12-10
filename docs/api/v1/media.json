@@ -1,14 +1,83 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-09T21:18:37+08:00",
-  "generated_at_utc": "2026-12-09T13:18:37.000Z",
-  "count": 88,
+  "generated_at": "2026-12-10T23:45:10+08:00",
+  "generated_at_utc": "2026-12-10T15:45:10.000Z",
+  "count": 91,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "genshin:BV15dCizXEmN",
+      "game_name": "原神",
+      "game_key": "genshin",
+      "category": "character_pv",
+      "category_label": "角色 PV",
+      "title": "《原神》安娜丝塔夏角色PV——「一夜安眠」",
+      "description": "极夜如未融冰，折射着遥远黎明的光。\n为那些徘徊在苦寒与仇恨之中的生命，带来一夜安眠。\n \n中文CV：\n「丑角」皮耶罗——符冲\n安娜丝塔夏·费奥多罗夫娜·雪奈茨娜娅——刘校妤\n \n日文CV：\n「丑角」皮耶罗——间宫康弘\n安娜丝塔夏·费奥多罗夫娜·雪奈茨娜娅——户松遥\n \n《原神》bilibili服下载地址： https://www.biligame.com/detail/?id=103496",
+      "version": null,
+      "bvid": "BV15dCizXEmN",
+      "published_at": "2026-12-10T12:00:10+08:00",
+      "duration": "19:29",
+      "url": "https://www.bilibili.com/video/BV15dCizXEmN",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV15dCizXEmN",
+      "poster_url": "https://i0.hdslb.com/bfs/archive/3dce24b7e6ec5c1f3538a73aae01a71d12774f48.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "401742377",
+        "dynamic_url": "https://www.bilibili.com/video/BV15dCizXEmN"
+      },
+      "poster_url_fallback": "https://i0.hdslb.com/bfs/archive/3dce24b7e6ec5c1f3538a73aae01a71d12774f48.jpg",
+      "poster_url_local": "https://i0.hdslb.com/bfs/archive/3dce24b7e6ec5c1f3538a73aae01a71d12774f48.jpg"
+    },
+    {
+      "id": "yh:BV1GSkZzVE8q",
+      "game_name": "异环",
+      "game_key": "yh",
+      "category": "version_pv",
+      "category_label": "版本 PV",
+      "title": "《异环》1.6版本PV丨绯愿的终幕曲",
+      "description": "超自然都市开放世界RPG《异环》全新版本「绯愿的终幕曲」即将开启！立刻下载>>>https://www.biligame.com/detail/?id=111795\n「欢迎回到您的舞台，公主殿下。」\n「我期待……你的结局。」",
+      "version": null,
+      "bvid": "BV1GSkZzVE8q",
+      "published_at": "2026-12-10T11:00:01+08:00",
+      "duration": "09:59",
+      "url": "https://www.bilibili.com/video/BV1GSkZzVE8q",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV1GSkZzVE8q",
+      "poster_url": "https://i0.hdslb.com/bfs/archive/89019e64ec53a152fed79366252eb3af7ece510e.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "3546636978489848",
+        "dynamic_url": "https://www.bilibili.com/video/BV1GSkZzVE8q"
+      },
+      "poster_url_fallback": "https://i0.hdslb.com/bfs/archive/89019e64ec53a152fed79366252eb3af7ece510e.jpg",
+      "poster_url_local": "https://i0.hdslb.com/bfs/archive/89019e64ec53a152fed79366252eb3af7ece510e.jpg"
+    },
+    {
+      "id": "petitplanet:BV1E2CizfEsy",
+      "game_name": "星布谷地",
+      "game_key": "petitplanet",
+      "category": "promotional_pv",
+      "category_label": "宣传影像",
+      "title": "《星布谷地》沐雪季PV | 冬日得闲时",
+      "description": "让星星被落雪覆盖，我们于此刻相逢，\n把脚步放慢、心情放松——\n难得是，冬日得闲时~\n\n《星布谷地》「沐雪季」将于2026年12月11日 06:00:00 (UTC+8)正式开启！\n雪落星海，开启温暖冬日奇遇！\n\n⚝──✧─冬日得闲时─✧──⚝\n➤「沐雪季」即将开启，在bilibili搜索《星布谷地》>>立即下载，共度暖冬~",
+      "version": null,
+      "bvid": "BV1E2CizfEsy",
+      "published_at": "2026-12-10T10:00:01+08:00",
+      "duration": "02:07",
+      "url": "https://www.bilibili.com/video/BV1E2CizfEsy",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV1E2CizfEsy",
+      "poster_url": "https://i1.hdslb.com/bfs/archive/088d64c9f01341d4e54486196d27ac5f44e6b088.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "3546622923377024",
+        "dynamic_url": "https://www.bilibili.com/video/BV1E2CizfEsy"
+      },
+      "poster_url_fallback": "https://i1.hdslb.com/bfs/archive/088d64c9f01341d4e54486196d27ac5f44e6b088.jpg",
+      "poster_url_local": "https://i1.hdslb.com/bfs/archive/088d64c9f01341d4e54486196d27ac5f44e6b088.jpg"
+    },
     {
       "id": "yh:BV13DkZzkEDD",
       "game_name": "异环",
