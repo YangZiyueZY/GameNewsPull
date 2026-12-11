@@ -1,8 +1,8 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-10T23:45:10+08:00",
-  "generated_at_utc": "2026-12-10T15:45:10.000Z",
+  "generated_at": "2026-12-12T00:55:50+08:00",
+  "generated_at_utc": "2026-12-11T16:55:50.000Z",
   "count": 1,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
@@ -39,7 +39,7 @@
         "status": "进行中",
         "start_at": "2026-12-04T00:00:00+08:00",
         "end_at": "2026-12-13T23:59:00+08:00",
-        "days_remaining": 4,
+        "days_remaining": 2,
         "note": "官方动态自动识别",
         "url": "https://www.bilibili.com/opus/1277831800139284505",
         "source": "official"
@@ -60,7 +60,7 @@
         "id": "curated:petitplanet-1-0-version",
         "title": "1.0 版本「沐雪季：冬日得闲时」开启",
         "category": "event",
-        "status": "即将开始",
+        "status": "进行中",
         "start_at": "2026-12-11T00:00:00+08:00",
         "end_at": null,
         "days_remaining": null,
@@ -70,20 +70,20 @@
       }
     ],
     "birthdays": [],
-    "current_version": "版本资讯更新中",
+    "current_version": "「沐雪季」版本",
     "current_content": [
+      "星布谷地×新华网|首期助农直播即将开启",
+      "✨《星布谷地》「沐雪季」活动日历来啦！",
       "❄「沐雪季」友邻专属互动陪伴赠礼展示❄",
-      "「沐雪季」即将开启，你准备好了么？",
-      "沐雪季PV | 冬日得闲时",
-      "这颗星球，好热闹！"
+      "「沐雪季」即将开启，你准备好了么？"
     ],
-    "current_version_days": 0,
-    "current_version_started_at": null,
-    "next_version": "「沐雪季」版本",
-    "next_version_at": "2026-12-11T12:00:00+08:00",
-    "next_version_kind": "version",
+    "current_version_days": 1,
+    "current_version_started_at": "2026-12-11T12:00:00+08:00",
+    "next_version": "暂未公布",
+    "next_version_at": null,
+    "next_version_kind": null,
     "next_content": [],
-    "days_to_next_version": 1,
+    "days_to_next_version": null,
     "preview_status": "已发布",
     "preview_title": "《星布谷地》公测前瞻特别节目回顾 | 居谷地，见繁星",
     "preview_start_at": "2026-11-01T19:30:01+08:00",
@@ -108,14 +108,14 @@
         "start_at": "2026-12-04T06:00:00+08:00",
         "end_at": "2027-01-05T05:59:59+08:00",
         "status": "进行中",
-        "days_remaining": 26,
+        "days_remaining": 24,
         "confidence": "high",
         "sources": [
           {
             "id": "planet-gacha",
             "tier": "L0",
             "url": "https://prod-gacha-public-cn-outer.hygxbgd.com/api/v1/gacha/public/activities?region=cn&lang=sc",
-            "fetched_at": "2026-12-10T23:45:10+08:00"
+            "fetched_at": "2026-12-12T00:55:50+08:00"
           }
         ],
         "evidence": "2026-12-04 06:00:00 UTC+8 ~ 2027-01-05 05:59:59 当季奇物「云摇晴空」已开启，开启期间内，种星人可在服装奇兑时用 小星线 ，奇兑当季服饰「 云摇晴空 」。 ※一般情况下本季物品均适用基础概率，如触发保底以具体规则为准。 〓服装奇造规则〓 在当季奇物「云摇晴空」中： 单次奇造获得 100个小星线 基础概率为 2.0000% ，综合概率（含保底）为 1.8",
@@ -135,14 +135,14 @@
         "start_at": "2026-12-04T06:00:00+08:00",
         "end_at": "2027-01-05T05:59:59+08:00",
         "status": "进行中",
-        "days_remaining": 26,
+        "days_remaining": 24,
         "confidence": "high",
         "sources": [
           {
             "id": "planet-gacha",
             "tier": "L0",
             "url": "https://prod-gacha-public-cn-outer.hygxbgd.com/api/v1/gacha/public/activities?region=cn&lang=sc",
-            "fetched_at": "2026-12-10T23:45:10+08:00"
+            "fetched_at": "2026-12-12T00:55:50+08:00"
           }
         ],
         "evidence": "2026-12-04 06:00:00 UTC+8 ~ 2027-01-05 05:59:59 当季奇物「露芽星」已开启，开启期间内，种星人可在奇兑好礼时用 小积木 ，奇兑当季家具「 露芽星 」。 ※一般情况下本季物品均适用基础概率，如触发保底以具体规则为准。 〓家具奇造规则〓 在当季奇物「露芽星」中： 单次奇造获得 100个小积木 基础概率为 2.0000% ，综合概率（含保底）为 1.8664",
@@ -162,14 +162,14 @@
         "start_at": "2026-12-04T06:00:00+08:00",
         "end_at": "2027-01-05T05:59:59+08:00",
         "status": "进行中",
-        "days_remaining": 26,
+        "days_remaining": 24,
         "confidence": "high",
         "sources": [
           {
             "id": "planet-gacha",
             "tier": "L0",
             "url": "https://prod-gacha-public-cn-outer.hygxbgd.com/api/v1/gacha/public/activities?region=cn&lang=sc",
-            "fetched_at": "2026-12-10T23:45:10+08:00"
+            "fetched_at": "2026-12-12T00:55:50+08:00"
           }
         ],
         "evidence": "2026-12-04 06:00:00 UTC+8 ~ 2027-01-05 05:59:59 当季奇物「乌有雨」已开启，开启期间内，种星人可在服装奇兑时用 小星线 ，奇兑当季服饰「 乌有雨 」。 ※一般情况下本季物品均适用基础概率，如触发保底以具体规则为准。 〓服装奇造规则〓 在当季奇物「乌有雨」中： 单次奇造获得 100个小星线 基础概率为 2.0000% ，综合概率（含保底）为 1.8664",
@@ -189,14 +189,14 @@
         "start_at": "2026-12-04T06:00:00+08:00",
         "end_at": "2027-01-13T05:59:59+08:00",
         "status": "进行中",
-        "days_remaining": 34,
+        "days_remaining": 32,
         "confidence": "high",
         "sources": [
           {
             "id": "planet-gacha",
             "tier": "L0",
             "url": "https://prod-gacha-public-cn-outer.hygxbgd.com/api/v1/gacha/public/activities?region=cn&lang=sc",
-            "fetched_at": "2026-12-10T23:45:10+08:00"
+            "fetched_at": "2026-12-12T00:55:50+08:00"
           }
         ],
         "evidence": "2026-12-04 06:00:00 UTC+8 ~ 2027-01-13 05:59:59 当季奇物「寻梦星河」已起航！开启期间，种星人使用奇物海哨可「星海唤舟」，获得全新服饰套装「 寻梦星河 」及当季服饰单品。集齐「 寻梦星河 」全套服饰可获得套装奇巧。 ※一般情况下本季物品均适用基础概率，如触发保底以具体规则为准。 〓星海唤舟规则〓 【套装服饰】 在当季奇物「寻梦星河」中，「 寻梦星河 」",
@@ -216,14 +216,14 @@
         "start_at": "2026-12-04T06:00:00+08:00",
         "end_at": "2027-01-13T05:59:59+08:00",
         "status": "进行中",
-        "days_remaining": 34,
+        "days_remaining": 32,
         "confidence": "high",
         "sources": [
           {
             "id": "planet-gacha",
             "tier": "L0",
             "url": "https://prod-gacha-public-cn-outer.hygxbgd.com/api/v1/gacha/public/activities?region=cn&lang=sc",
-            "fetched_at": "2026-12-10T23:45:10+08:00"
+            "fetched_at": "2026-12-12T00:55:50+08:00"
           }
         ],
         "evidence": "2026-12-04 06:00:00 UTC+8 ~ 2027-01-13 05:59:59 当季奇物「寻梦星辰」已起航！开启期间，种星人使用奇物海哨可「星海唤舟」，获得全新服饰套装「 寻梦星辰 」及当季服饰单品。集齐「 寻梦星辰 」全套服饰可获得套装奇巧。 ※一般情况下本季物品均适用基础概率，如触发保底以具体规则为准。 〓星海唤舟规则〓 【套装服饰】 在当季奇物「寻梦星辰」中，「 寻梦星辰 」",
@@ -243,14 +243,14 @@
         "start_at": "2026-12-04T06:00:00+08:00",
         "end_at": "2027-02-24T05:29:59+08:00",
         "status": "进行中",
-        "days_remaining": 76,
+        "days_remaining": 74,
         "confidence": "high",
         "sources": [
           {
             "id": "planet-gacha",
             "tier": "L0",
             "url": "https://prod-gacha-public-cn-outer.hygxbgd.com/api/v1/gacha/public/activities?region=cn&lang=sc",
-            "fetched_at": "2026-12-10T23:45:10+08:00"
+            "fetched_at": "2026-12-12T00:55:50+08:00"
           }
         ],
         "evidence": "2026-12-04 06:00:00 UTC+8 ~ 2027-02-24 05:29:59 UTC+8 当季奇物「花野栖居」已起航！开启期间，种星人使用奇物海哨可「星海唤舟」，获得全新主题家具「 花野栖居 」。 ※一般情况下本季物品均适用基础概率，如触发保底以具体规则为准。 〓星海唤舟规则〓 在当季奇物「花野栖居」中， 奇迹品质的家具 的基础概率为 1.4000% ，综合概率（含保底）为 2.",
@@ -259,49 +259,49 @@
     ],
     "sources": [
       {
+        "title": "《星布谷地》好礼派送，感谢种星人支持！",
+        "url": "https://www.bilibili.com/opus/1280576569871433753",
+        "type": "official_community",
+        "claims": [],
+        "checked_at": "2026-12-12T00:55:50+08:00"
+      },
+      {
+        "title": "星布谷地×新华网|首期助农直播即将开启",
+        "url": "https://www.bilibili.com/opus/1280491243875336193",
+        "type": "official_community",
+        "claims": [],
+        "checked_at": "2026-12-12T00:55:50+08:00"
+      },
+      {
+        "title": "✨《星布谷地》「沐雪季」活动日历来啦！",
+        "url": "https://www.bilibili.com/opus/1280413934509096968",
+        "type": "official_community",
+        "claims": [],
+        "checked_at": "2026-12-12T00:55:50+08:00"
+      },
+      {
         "title": "❄「沐雪季」友邻专属互动陪伴赠礼展示❄",
         "url": "https://www.bilibili.com/opus/1280042849327382533",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-10T23:45:10+08:00"
+        "checked_at": "2026-12-12T00:55:50+08:00"
       },
       {
         "title": "「沐雪季」即将开启，你准备好了么？",
         "url": "https://www.bilibili.com/opus/1280035118354792480",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-10T23:45:10+08:00"
+        "checked_at": "2026-12-12T00:55:50+08:00"
       },
       {
         "title": "《星布谷地》沐雪季PV | 冬日得闲时",
         "url": "https://www.bilibili.com/video/BV1E2CizfEsy",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-10T23:45:10+08:00"
-      },
-      {
-        "title": "这颗星球，好热闹！",
-        "url": "https://www.bilibili.com/opus/1279780175524921347",
-        "type": "official_community",
-        "claims": [],
-        "checked_at": "2026-12-10T23:45:10+08:00"
-      },
-      {
-        "title": "​种星进阶指南：从第一桶碎钱开始",
-        "url": "https://www.bilibili.com/opus/1279764535404658692",
-        "type": "official_community",
-        "claims": [],
-        "checked_at": "2026-12-10T23:45:10+08:00"
-      },
-      {
-        "title": "友邻指南：认识友邻，开启星球生活",
-        "url": "https://www.bilibili.com/opus/1279393450232381444",
-        "type": "official_community",
-        "claims": [],
-        "checked_at": "2026-12-10T23:45:10+08:00"
+        "checked_at": "2026-12-12T00:55:50+08:00"
       }
     ],
-    "facts_checked_at": "2026-12-10T23:45:10+08:00",
+    "facts_checked_at": "2026-12-12T00:55:50+08:00",
     "pact_banners": [],
     "icon_url_fallback": "https://i2.hdslb.com/bfs/face/1038ad4682a9784daaade52b8172766b492aeca2.jpg",
     "icon_url_local": "https://i2.hdslb.com/bfs/face/1038ad4682a9784daaade52b8172766b492aeca2.jpg",

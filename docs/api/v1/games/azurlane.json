@@ -1,8 +1,8 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-10T23:45:10+08:00",
-  "generated_at_utc": "2026-12-10T15:45:10.000Z",
+  "generated_at": "2026-12-12T00:55:50+08:00",
+  "generated_at_utc": "2026-12-11T16:55:50.000Z",
   "count": 1,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
@@ -39,7 +39,7 @@
         "status": "进行中",
         "start_at": "2026-12-01T00:00:00+08:00",
         "end_at": "2026-12-31T23:59:00+08:00",
-        "days_remaining": 22,
+        "days_remaining": 20,
         "note": "官方动态自动识别",
         "url": "https://www.bilibili.com/opus/1276347459444932609",
         "source": "official"
@@ -51,19 +51,31 @@
         "status": "进行中",
         "start_at": "2026-12-01T00:00:00+08:00",
         "end_at": "2027-01-31T23:59:00+08:00",
-        "days_remaining": 53,
+        "days_remaining": 51,
         "note": "官方动态自动识别",
         "url": "https://www.bilibili.com/opus/1276362921292595235",
+        "source": "official"
+      },
+      {
+        "id": "official:1280553091448438839",
+        "title": "◆2026港区冬日快闪活动 情报速递◆",
+        "category": "event",
+        "status": "即将开始",
+        "start_at": "2026-12-18T00:00:00+08:00",
+        "end_at": "2026-12-20T23:59:00+08:00",
+        "days_remaining": null,
+        "note": "官方动态自动识别",
+        "url": "https://www.bilibili.com/opus/1280553091448438839",
         "source": "official"
       }
     ],
     "birthdays": [],
     "current_version": "版本资讯更新中",
     "current_content": [
+      "#碧蓝航线# #碧蓝航线漫展# #港区冬日快闪# ◆2026港区冬日快闪活动 情报速递◆",
       "各位亲爱的指挥官：",
-      "「作战准备：黑日」即将开启！12月10日10:00港区改建",
-      "#碧蓝航线# ◆活动时间注意◆",
-      "#碧蓝航线# ◆强制更新维护注意◆"
+      "#碧蓝航线# #舰船新增# 驱逐舰「空想」参上！",
+      "#碧蓝航线# #舰船新增# 战列舰「诺曼底」参上！"
     ],
     "current_version_days": 0,
     "current_version_started_at": null,
@@ -79,87 +91,55 @@
     "preview_images": [
       "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/8bf2aca13724b9f8.jpg"
     ],
-    "up_banners": [
-      {
-        "label": "Event Construction Pool",
-        "phase": null,
-        "pool_name": "Event Construction Pool",
-        "pool_type": "limited_character",
-        "pool_type_label": "限定角色",
-        "characters": [
-          "莫洛托夫",
-          "锡诺普"
-        ],
-        "start_at": "2026-11-24T23:00:00+08:00",
-        "end_at": "2026-12-10T14:59:00+08:00",
-        "status": "已结束",
-        "days_remaining": null,
-        "confidence": "high",
-        "sources": [
-          {
-            "id": "azurlane-en",
-            "tier": "L0",
-            "url": "https://azurlane.yo-star.com/news/2026/11/23/maintenance-notice-11-24-12-a-m-utc-7-2/",
-            "fetched_at": null
-          }
-        ],
-        "version": null,
-        "note": "server=EN；post=2479；原文区间 Available for a limited time between 11/24 - 12/9, 11:59 P.M. (UTC-7)；start 取维护结束（原文 approximately N hours）",
-        "source": "azurlane-en"
-      }
-    ],
+    "up_banners": [],
     "current_up_characters": [],
     "seasonal_curios": [],
     "sources": [
       {
-        "title": "各位亲爱的指挥官：",
-        "url": "https://www.bilibili.com/opus/1280222638792245289",
+        "title": "#碧蓝航线# #碧蓝航线漫展# #港区冬日快闪# ◆2026港区冬日快闪活动 情报速递◆",
+        "url": "https://www.bilibili.com/opus/1280553091448438839",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-10T23:45:10+08:00"
-      },
-      {
-        "title": "「作战准备：黑日」即将开启！12月10日10:00港区改建",
-        "url": "https://www.bilibili.com/opus/1280135386531627010",
-        "type": "official_community",
-        "claims": [],
-        "checked_at": "2026-12-10T23:45:10+08:00"
-      },
-      {
-        "title": "#碧蓝航线# #冬日暖心快报# 滴嘟滴嘟，送上给指挥官的年末快报资讯~",
-        "url": "https://www.bilibili.com/opus/1280058326196944912",
-        "type": "official_community",
-        "claims": [],
-        "checked_at": "2026-12-10T23:45:10+08:00"
-      },
-      {
-        "title": "#碧蓝航线# ◆活动时间注意◆",
-        "url": "https://www.bilibili.com/opus/1279749548115230728",
-        "type": "official_community",
-        "claims": [],
-        "checked_at": "2026-12-10T23:45:10+08:00"
+        "checked_at": "2026-12-12T00:55:50+08:00"
       },
       {
         "title": "#碧蓝航线#互动抽奖",
-        "url": "https://www.bilibili.com/opus/1279671774845337720",
+        "url": "https://www.bilibili.com/opus/1280550525161439252",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-10T23:45:10+08:00"
+        "checked_at": "2026-12-12T00:55:50+08:00"
       },
       {
-        "title": "#碧蓝航线# ◆强制更新维护注意◆",
-        "url": "https://www.bilibili.com/opus/1279416658091311106",
+        "title": "各位亲爱的指挥官：",
+        "url": "https://www.bilibili.com/opus/1280549756404236293",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-10T23:45:10+08:00"
+        "checked_at": "2026-12-12T00:55:50+08:00"
+      },
+      {
+        "title": "#碧蓝航线# #冬日暖心快报# 暖冬赴约 一舰倾心——《碧蓝航线》冬日暖心快报直播已经圆满结束~",
+        "url": "https://www.bilibili.com/opus/1280549225975775234",
+        "type": "official_community",
+        "claims": [],
+        "checked_at": "2026-12-12T00:55:50+08:00"
+      },
+      {
+        "title": "#碧蓝航线# 【「绮梦安然」指挥官睡衣礼盒暖心上架！】",
+        "url": "https://www.bilibili.com/opus/1280547937442594834",
+        "type": "official_community",
+        "claims": [],
+        "checked_at": "2026-12-12T00:55:50+08:00"
+      },
+      {
+        "title": "#碧蓝航线# #舰船新增# 驱逐舰「空想」参上！",
+        "url": "https://www.bilibili.com/opus/1280546648984911911",
+        "type": "official_community",
+        "claims": [],
+        "checked_at": "2026-12-12T00:55:50+08:00"
       }
     ],
-    "facts_checked_at": "2026-12-10T23:45:10+08:00",
+    "facts_checked_at": "2026-12-12T00:55:50+08:00",
     "pact_banners": [],
-    "next_node_at": null,
-    "next_node_label": null,
-    "next_node_kind": null,
-    "next_node_source": null,
     "icon_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/31f9e1a61dc8469c.jpg",
     "icon_url_local": "img/31f9e1a61dc8469c.jpg",
     "preview_images_fallback": [

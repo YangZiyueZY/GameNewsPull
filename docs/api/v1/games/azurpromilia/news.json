@@ -1,14 +1,32 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-10T23:45:10+08:00",
-  "generated_at_utc": "2026-12-10T15:45:10.000Z",
-  "count": 52,
+  "generated_at": "2026-12-12T00:55:50+08:00",
+  "generated_at_utc": "2026-12-11T16:55:50.000Z",
+  "count": 50,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "1280522470441353218",
+      "game_key": "azurpromilia",
+      "game_name": "蓝色星原：旅谣",
+      "title": "《蓝色星原：旅谣》近期问题修复说明",
+      "summary": "[图片]\n亲爱的星临者，\n这里是《蓝色星原：旅谣》项目组。\n近日，我们收到了星临者关于部分角色与奇波技能效果异常的反馈。反馈中附有截图与伤害对比，指出部分技能的实际表现与文本描述存在不一致的情况。收到反馈后，我们第一时间调取了相关配置进行核对，并确认问题主要源于配置、文本校验和发布前复查环节中的疏漏。\n针对本次问题，我们会重新复盘配置、文本、测试与发布前校验流程中的疏漏，逐步规范技能描述、效果配置与验收确认的标准，尽可能避免类似问题再次发生。同时，我们也会继续排查角色与奇波相关技能中可能存在的其他异常，并在确认后及时同步处理进展。\n...",
+      "url": "https://www.bilibili.com/opus/1280522470441353218",
+      "published_at": "2026-12-11T18:01:11+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/ce4b39baa17fb727206d7772ce74962c3546569016085336.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/ce4b39baa17fb727206d7772ce74962c3546569016085336.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/ce4b39baa17fb727206d7772ce74962c3546569016085336.png"
+        }
+      ],
+      "cover": null
+    },
     {
       "id": "1279779997319430167",
       "game_key": "azurpromilia",
@@ -1105,78 +1123,6 @@
           "url": "https://i0.hdslb.com/bfs/new_dyn/46c7f9b8240c430f192a8c3fe0cbb2ff3546569016085336.jpg",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/46c7f9b8240c430f192a8c3fe0cbb2ff3546569016085336.jpg",
           "local": "https://i0.hdslb.com/bfs/new_dyn/46c7f9b8240c430f192a8c3fe0cbb2ff3546569016085336.jpg"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1270031282660704261",
-      "game_key": "azurpromilia",
-      "game_name": "蓝色星原：旅谣",
-      "title": "《蓝色星原：旅谣》公测预告PV",
-      "summary": "星临者准备好了吗？我们的旅途即将开始！\n\n《蓝色星原：旅谣》11月26日正式公测！\n✦ bilibili预约地址：https://www.biligame.com/detail/?id=111392",
-      "url": "https://www.bilibili.com/video/BV1NdWo6vEQL",
-      "published_at": "2026-11-13T11:30:01+08:00",
-      "type": "video",
-      "images": [],
-      "cover": {
-        "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/bb8f757e1f0c746b.jpg",
-        "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/bb8f757e1f0c746b.jpg",
-        "local": "img/bb8f757e1f0c746b.jpg"
-      }
-    },
-    {
-      "id": "1269760697626001417",
-      "game_key": "azurpromilia",
-      "game_name": "蓝色星原：旅谣",
-      "title": "✦ 奇波图鉴 | 菜鸡 ✦",
-      "summary": "✦ 奇波图鉴 | 菜鸡 ✦ \n \n▘ 种族：异生类-羽形族\n▘ 属性：木\n\n温和友好的菜鸡时常被智慧种族饲养，是非常受欢迎的奇波。\n \n摸摸菜鸡的头，菜鸡会很开心。\n \n「我家菜鸡今天送了我一片它脑袋上的菜叶！」\n「话说，你有没有想过，菜鸡的菜叶，算荤还是算素？」 \n\n———————————————————\n✦《蓝色星原：旅谣》预约地址：https://www.biligame.com/detail/?id=111392&spm_id_from=333.1369.0.0 \n#蓝色星原旅谣# #蓝色星原1126正式公测# #菜鸡#",
-      "url": "https://www.bilibili.com/opus/1269760697626001417",
-      "published_at": "2026-11-12T18:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/9c5bd1ab18e3001be7f3d5bed70b362e3546569016085336.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/9c5bd1ab18e3001be7f3d5bed70b362e3546569016085336.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/9c5bd1ab18e3001be7f3d5bed70b362e3546569016085336.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/96f5cc4a8eee8ed1d9798bc9869f9c013546569016085336.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/96f5cc4a8eee8ed1d9798bc9869f9c013546569016085336.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/96f5cc4a8eee8ed1d9798bc9869f9c013546569016085336.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/5bcc62df8036feedd6a786a42c36b3a73546569016085336.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/5bcc62df8036feedd6a786a42c36b3a73546569016085336.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/5bcc62df8036feedd6a786a42c36b3a73546569016085336.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/e23e298aace74d96aaf6ce672247575b3546569016085336.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/e23e298aace74d96aaf6ce672247575b3546569016085336.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/e23e298aace74d96aaf6ce672247575b3546569016085336.jpg"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1269698850082258965",
-      "game_key": "azurpromilia",
-      "game_name": "蓝色星原：旅谣",
-      "title": "今天坐点啥 | 「乌咪卡」与「飘浮奇蛋」",
-      "summary": "今天坐点啥 | 「乌咪卡」与「飘浮奇蛋」\n\n各位读者大家好呀！我是《今天坐点啥》的主笔寒悠悠~\n\n临近出行却还在纠结坐啥交通工具？\n日常代步想不出便捷的法子？\n\n作为镜花洲最懂机关术的人，对载具制造工艺当然也是了如指掌！所以，入手载具之前的所有疑问，《今天坐点啥》统统可以为您解答！\n\n本期《今天坐点啥》特别邀请了可爱的小帕米，诺诺、佩佩和芃芃，来为大家演示时下流行的两款代步工具：「乌咪卡」和「飘浮奇蛋」。简单来说，星结卡能飘，奇波蛋能跑！\n\n「寒悠悠，本大师答应帮你这个忙啦，不过咱们可先说好，这一期发出去之后你可得请本大师、佩佩还有诺诺吃顿好的！」 \n\n———————————————————\n✦《蓝色星原：旅谣》预约地址：https://www.biligame.com/detail/?id=111392&spm_id_from=333.1369.0.0 \n#蓝色星原旅谣# #蓝色星原1126正式公测# #寒悠悠# #载具#",
-      "url": "https://www.bilibili.com/opus/1269698850082258965",
-      "published_at": "2026-11-12T14:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/7d956c20d7b4bfd8fc3c21fcb37812893546569016085336.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/7d956c20d7b4bfd8fc3c21fcb37812893546569016085336.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/7d956c20d7b4bfd8fc3c21fcb37812893546569016085336.png"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/3b663313842c6bfa5bbee05d2e4000f73546569016085336.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/3b663313842c6bfa5bbee05d2e4000f73546569016085336.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/3b663313842c6bfa5bbee05d2e4000f73546569016085336.png"
         }
       ],
       "cover": null

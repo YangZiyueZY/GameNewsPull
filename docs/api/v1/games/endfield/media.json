@@ -1,14 +1,37 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-10T23:45:10+08:00",
-  "generated_at_utc": "2026-12-10T15:45:10.000Z",
-  "count": 10,
+  "generated_at": "2026-12-12T00:55:50+08:00",
+  "generated_at_utc": "2026-12-11T16:55:50.000Z",
+  "count": 11,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "endfield:BV1VeCWzJEgS",
+      "game_name": "明日方舟：终末地",
+      "game_key": "endfield",
+      "category": "promotional_pv",
+      "category_label": "宣传影像",
+      "title": "《明日方舟：终末地》TGA2026宣传PV",
+      "description": "欢迎回到罗德岛，管理员。\n----------------\n《明日方舟：终末地》2.0全新篇章即将开启\n前往下载：https://www.biligame.com/detail?id=108406",
+      "version": null,
+      "bvid": "BV1VeCWzJEgS",
+      "published_at": "2026-12-11T10:39:07+08:00",
+      "duration": "01:27",
+      "url": "https://www.bilibili.com/video/BV1VeCWzJEgS",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV1VeCWzJEgS",
+      "poster_url": "https://i0.hdslb.com/bfs/archive/a911ae6d4cc4d4850c23c75f8225f1c5bf7590c0.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "1265652806",
+        "dynamic_url": "https://www.bilibili.com/video/BV1VeCWzJEgS"
+      },
+      "poster_url_fallback": "https://i0.hdslb.com/bfs/archive/a911ae6d4cc4d4850c23c75f8225f1c5bf7590c0.jpg",
+      "poster_url_local": "https://i0.hdslb.com/bfs/archive/a911ae6d4cc4d4850c23c75f8225f1c5bf7590c0.jpg"
+    },
     {
       "id": "endfield:BV12B1uzTEkk",
       "game_name": "明日方舟：终末地",

@@ -1,14 +1,60 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-10T23:45:10+08:00",
-  "generated_at_utc": "2026-12-10T15:45:10.000Z",
-  "count": 53,
+  "generated_at": "2026-12-12T00:55:50+08:00",
+  "generated_at_utc": "2026-12-11T16:55:50.000Z",
+  "count": 54,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "1280491243875336193",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "title": "星布谷地×新华网|首期助农直播即将开启",
+      "summary": "《星布谷地》与新华网的首期爱心助农直播「与丰收，一见如菇」，今晚准时开启！\n\n⭐时间：2026年12月11日18:00\n⭐直播间：新华网×星布谷地双官方直播间\n⭐直播亮点前瞻：\n✦菇力全开，专场亮相：福建漳州杏鲍菇主题专场售卖\n✦特邀嘉宾，助力“拉”满：19:15拉宏桑惊喜现身\n✦点滴心意，星海礼赠：助农定制周边随单赠送\n✦爱心助农，你我同行：本场直播售卖所得归属漳州产地\n\n今晚18:00，期待与各位种星人一见如“菇”！\n\n特别鸣谢：漳州市农业农村局、漳州市农科所、漳州高新技术产业开发区农林水局、福建省食用菌推广总站 \n#星布谷地#",
+      "url": "https://www.bilibili.com/opus/1280491243875336193",
+      "published_at": "2026-12-11T16:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/21d8c1d4c7887ffe6440d0cb1b2ea9473546622923377024.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/21d8c1d4c7887ffe6440d0cb1b2ea9473546622923377024.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/21d8c1d4c7887ffe6440d0cb1b2ea9473546622923377024.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/aa71398102b27958827677c5ea1133b73546622923377024.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/aa71398102b27958827677c5ea1133b73546622923377024.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/aa71398102b27958827677c5ea1133b73546622923377024.jpg"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1280413934509096968",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "title": "✨《星布谷地》「沐雪季」活动日历来啦！",
+      "summary": "种星人，你的星球下雪了嘛？❄️\n《星布谷地》「沐雪季」今日正式上线！\n\n落雪有声，陪伴常在。这份热乎乎的活动日历，还请种星人收好~\n愿这个冬天的所有温柔，都在星海与你相遇。🤍 \n\n⚝──✧─冬日得闲时─✧──⚝\n➤「沐雪季」现已开启，前往https://www.biligame.com/detail/?id=116506&sourceType=adPut&sourceFrom=2000040011&spm_id_from=333.337.0.0&spm_id_from=333.1369.0.0 >>立即下载，共度暖冬~\n#星布谷地# #星布谷地正式上线# #星布谷地沐雪季#",
+      "url": "https://www.bilibili.com/opus/1280413934509096968",
+      "published_at": "2026-12-11T11:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/6f52ded3e1f9a6b6c06c21a3545414523546622923377024.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/6f52ded3e1f9a6b6c06c21a3545414523546622923377024.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/6f52ded3e1f9a6b6c06c21a3545414523546622923377024.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/8b93a14ff6c2381bec41275b8ce4d03c3546622923377024.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/8b93a14ff6c2381bec41275b8ce4d03c3546622923377024.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/8b93a14ff6c2381bec41275b8ce4d03c3546622923377024.jpg"
+        }
+      ],
+      "cover": null
+    },
     {
       "id": "1280042849327382533",
       "game_key": "petitplanet",
@@ -1735,22 +1781,6 @@
         "url": "https://i2.hdslb.com/bfs/archive/081f5287024f02b97000fc07e06f76c4aa1876a6.jpg",
         "fallback": "https://i2.hdslb.com/bfs/archive/081f5287024f02b97000fc07e06f76c4aa1876a6.jpg",
         "local": "https://i2.hdslb.com/bfs/archive/081f5287024f02b97000fc07e06f76c4aa1876a6.jpg"
-      }
-    },
-    {
-      "id": "1269637004681805846",
-      "game_key": "petitplanet",
-      "game_name": "星布谷地",
-      "title": "《星布谷地》友邻影像馆 | 缇卡",
-      "summary": "“当~然，我当然是个成熟的大人嗯嗯！”\n\n镜头已捕捉到——缇卡！\n天马行空的想象，从不放弃的试验，\n把幻想一点一点实现的过程，\n是八达达的成熟，也是缇卡的成熟。\n\n“今天、更成熟一点点！”\n\n⚝──✧─居谷地，见繁星─✧──⚝\n➤预约 星布谷地 ，12月4日公测见！\n立即预约，锁定「星空贴贴手灯」&「小星苗」套装等公测好礼。\n➤创作者激励计划现已上线，星海相遇，创想生活。",
-      "url": "https://www.bilibili.com/video/BV1VwWm6DE8h",
-      "published_at": "2026-11-12T10:00:01+08:00",
-      "type": "video",
-      "images": [],
-      "cover": {
-        "url": "https://i1.hdslb.com/bfs/archive/583682c4da7b4182f9d0e85b9a30659c039eb80a.jpg",
-        "fallback": "https://i1.hdslb.com/bfs/archive/583682c4da7b4182f9d0e85b9a30659c039eb80a.jpg",
-        "local": "https://i1.hdslb.com/bfs/archive/583682c4da7b4182f9d0e85b9a30659c039eb80a.jpg"
       }
     }
   ]

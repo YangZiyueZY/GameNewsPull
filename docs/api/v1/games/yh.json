@@ -1,8 +1,8 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-10T23:45:10+08:00",
-  "generated_at_utc": "2026-12-10T15:45:10.000Z",
+  "generated_at": "2026-12-12T00:55:50+08:00",
+  "generated_at_utc": "2026-12-11T16:55:50.000Z",
   "count": 1,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
@@ -71,7 +71,7 @@
     "next_version_at": null,
     "next_version_kind": "version",
     "next_content": [],
-    "days_to_next_version": 13,
+    "days_to_next_version": 11,
     "preview_status": "已发布",
     "preview_title": "《异环》1.6版本前瞻特别节目回顾",
     "preview_start_at": "2026-12-09T20:05:00+08:00",
@@ -91,45 +91,45 @@
         "url": "https://www.bilibili.com/opus/1280053271051894785",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-10T23:45:10+08:00"
+        "checked_at": "2026-12-12T00:55:50+08:00"
       },
       {
         "title": "格赫罗斯印象 | 艾凛",
         "url": "https://www.bilibili.com/opus/1280051875192766486",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-10T23:45:10+08:00"
+        "checked_at": "2026-12-12T00:55:50+08:00"
       },
       {
         "title": "格赫罗斯印象 | 夭夭",
         "url": "https://www.bilibili.com/opus/1280050612440924182",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-10T23:45:10+08:00"
+        "checked_at": "2026-12-12T00:55:50+08:00"
       },
       {
         "title": "格赫罗斯印象 | 莉雪",
         "url": "https://www.bilibili.com/opus/1280049366938157056",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-10T23:45:10+08:00"
+        "checked_at": "2026-12-12T00:55:50+08:00"
       },
       {
         "title": "格赫罗斯印象 | 卡门",
         "url": "https://www.bilibili.com/opus/1280048013995147284",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-10T23:45:10+08:00"
+        "checked_at": "2026-12-12T00:55:50+08:00"
       },
       {
         "title": "格赫罗斯印象 | 梨爱",
         "url": "https://www.bilibili.com/opus/1280046716902440997",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-10T23:45:10+08:00"
+        "checked_at": "2026-12-12T00:55:50+08:00"
       }
     ],
-    "facts_checked_at": "2026-12-10T23:45:10+08:00",
+    "facts_checked_at": "2026-12-12T00:55:50+08:00",
     "pact_banners": [
       {
         "label": "1.5 电子人之梦",
@@ -150,13 +150,13 @@
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1274492117307097144",
-            "fetched_at": "2026-12-10T23:45:10+08:00"
+            "fetched_at": "2026-12-12T00:55:50+08:00"
           },
           {
             "id": "nte-site",
             "tier": "L0",
             "url": "https://nte.perfectworld.com/cn/article/news/gamenews/20261109/264946.html",
-            "fetched_at": "2026-12-10T23:45:10+08:00"
+            "fetched_at": "2026-12-12T00:55:50+08:00"
           }
         ],
         "version": "1.5",
@@ -182,13 +182,13 @@
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1266374545351114759",
-            "fetched_at": "2026-12-10T23:45:10+08:00"
+            "fetched_at": "2026-12-12T00:55:50+08:00"
           },
           {
             "id": "nte-site",
             "tier": "L0",
             "url": "https://nte.perfectworld.com/cn/article/news/gamenews/20261109/264946.html",
-            "fetched_at": "2026-12-10T23:45:10+08:00"
+            "fetched_at": "2026-12-12T00:55:50+08:00"
           }
         ],
         "version": "1.5",
@@ -207,20 +207,20 @@
         "start_at": "2026-12-02T11:00:00+08:00",
         "end_at": "2026-12-23T05:59:00+08:00",
         "status": "进行中",
-        "days_remaining": 13,
+        "days_remaining": 11,
         "confidence": "high",
         "sources": [
           {
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1274182795947671576",
-            "fetched_at": "2026-12-10T23:45:10+08:00"
+            "fetched_at": "2026-12-12T00:55:50+08:00"
           },
           {
             "id": "nte-site",
             "tier": "L0",
             "url": "https://nte.perfectworld.com/cn/article/news/gamenews/20261201/265319.html",
-            "fetched_at": "2026-12-10T23:45:10+08:00"
+            "fetched_at": "2026-12-12T00:55:50+08:00"
           }
         ],
         "version": null,
@@ -239,20 +239,20 @@
         "start_at": "2026-12-02T11:00:00+08:00",
         "end_at": "2026-12-23T05:59:00+08:00",
         "status": "进行中",
-        "days_remaining": 13,
+        "days_remaining": 11,
         "confidence": "high",
         "sources": [
           {
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1274120948395540484",
-            "fetched_at": "2026-12-10T23:45:10+08:00"
+            "fetched_at": "2026-12-12T00:55:50+08:00"
           },
           {
             "id": "nte-site",
             "tier": "L0",
             "url": "https://nte.perfectworld.com/cn/article/news/gamenews/20261201/265319.html",
-            "fetched_at": "2026-12-10T23:45:10+08:00"
+            "fetched_at": "2026-12-12T00:55:50+08:00"
           }
         ],
         "version": null,

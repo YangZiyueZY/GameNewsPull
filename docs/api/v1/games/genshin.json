@@ -1,8 +1,8 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-10T23:45:10+08:00",
-  "generated_at_utc": "2026-12-10T15:45:10.000Z",
+  "generated_at": "2026-12-12T00:55:50+08:00",
+  "generated_at_utc": "2026-12-11T16:55:50.000Z",
   "count": 1,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
@@ -73,10 +73,10 @@
       {
         "character": "恰斯卡",
         "month_day": "12-10",
-        "next_at": "2026-12-10T00:00:00+08:00",
-        "days_until": 0,
-        "days_since": 0,
-        "state": "today",
+        "next_at": "2027-12-10T00:00:00+08:00",
+        "days_until": 363,
+        "days_since": 2,
+        "state": "recent",
         "url": "https://www.bilibili.com/opus/1280058311207550995",
         "source": "official"
       },
@@ -84,8 +84,8 @@
         "character": "妮露",
         "month_day": "12-03",
         "next_at": "2027-12-03T00:00:00+08:00",
-        "days_until": 358,
-        "days_since": 7,
+        "days_until": 356,
+        "days_since": 9,
         "state": "recent",
         "url": "https://www.bilibili.com/opus/1277460714995318790",
         "source": "official"
@@ -94,8 +94,8 @@
         "character": "甘雨",
         "month_day": "12-02",
         "next_at": "2027-12-02T00:00:00+08:00",
-        "days_until": 357,
-        "days_since": 8,
+        "days_until": 355,
+        "days_since": 10,
         "state": "recent",
         "url": "https://www.bilibili.com/opus/1277089629759078408",
         "source": "official"
@@ -104,8 +104,8 @@
         "character": "凯亚",
         "month_day": "11-30",
         "next_at": "2027-11-30T00:00:00+08:00",
-        "days_until": 355,
-        "days_since": 10,
+        "days_until": 353,
+        "days_since": 12,
         "state": "recent",
         "url": "https://www.bilibili.com/opus/1276347459459612676",
         "source": "official"
@@ -113,18 +113,18 @@
     ],
     "current_version": "7.3版本",
     "current_content": [
-      "小米手环11原神定制版宣传视频",
-      "安娜丝塔夏角色PV——「一夜安眠」",
-      "#原神# #瑞幸联名原神# #原神瑞幸联动# 亲爱的旅行者，茶会将启，请查收这份赴约指南。",
-      "达妮卡角色PV——「冰锋海」"
+      "#原神# 欲知天命之数、大道之源，何须远求他方。",
+      "#原神# #原神千星奇域# #角弈赛季# 旅行者好呀，欢迎来到千星奇域。",
+      "#原神# #达妮卡# 作为至冬宫的宫廷女仆长，达妮卡一直将「完美」视作行事标准。不论要招待的客人是谁，不论遇到怎样棘手…",
+      "千星奇域 - 7.3版本卓越套装PV"
     ],
-    "current_version_days": 6,
+    "current_version_days": 8,
     "current_version_started_at": "2026-12-04T12:00:00+08:00",
     "next_version": "7.3版本「她所眷爱的世界」",
     "next_version_at": "2026-12-16T12:00:00+08:00",
     "next_version_kind": "version",
     "next_content": [],
-    "days_to_next_version": 6,
+    "days_to_next_version": 4,
     "preview_status": "已发布",
     "preview_title": "《原神》7.3版本「她所眷爱的世界」前瞻特别节目",
     "preview_start_at": "2026-12-04T21:00:03+08:00",
@@ -153,7 +153,7 @@
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1258536659570393096",
-            "fetched_at": "2026-12-10T23:45:10+08:00"
+            "fetched_at": "2026-12-12T00:55:50+08:00"
           }
         ],
         "version": null,
@@ -170,7 +170,7 @@
           "爱可菲"
         ],
         "start_at": "2026-10-13T18:00:00+08:00",
-        "end_at": "2026-11-24T18:00:00+08:00",
+        "end_at": "2026-11-04T11:00:00+08:00",
         "status": "已结束",
         "days_remaining": null,
         "confidence": "high",
@@ -179,7 +179,7 @@
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1257794489195429889",
-            "fetched_at": "2026-12-10T23:45:10+08:00"
+            "fetched_at": "2026-12-12T00:55:50+08:00"
           }
         ],
         "version": null,
@@ -199,14 +199,14 @@
         "start_at": "2026-11-24T18:00:00+08:00",
         "end_at": "2026-12-15T14:59:00+08:00",
         "status": "进行中",
-        "days_remaining": 5,
+        "days_remaining": 3,
         "confidence": "high",
         "sources": [
           {
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1273842634488545282",
-            "fetched_at": "2026-12-10T23:45:10+08:00"
+            "fetched_at": "2026-12-12T00:55:50+08:00"
           }
         ],
         "version": "7.2",
@@ -214,7 +214,7 @@
         "source": "bili-dynamics"
       },
       {
-        "label": "呀吼吼博物志",
+        "label": "7.2 版本",
         "phase": null,
         "pool_name": "呀吼吼博物志",
         "pool_type": "limited_character",
@@ -223,19 +223,25 @@
           "莉奈娅"
         ],
         "start_at": "2026-11-24T18:00:00+08:00",
-        "end_at": null,
+        "end_at": "2026-12-15T14:59:00+08:00",
         "status": "进行中",
-        "days_remaining": null,
+        "days_remaining": 3,
         "confidence": "high",
         "sources": [
           {
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1273378778045743106",
-            "fetched_at": "2026-12-10T23:45:10+08:00"
+            "fetched_at": "2026-12-12T00:55:50+08:00"
+          },
+          {
+            "id": "akasha",
+            "tier": "L2",
+            "url": "https://www.miyoushe.com/ys/article/79660850",
+            "fetched_at": "2026-12-12T00:55:50+08:00"
           }
         ],
-        "version": null,
+        "version": "7.2",
         "note": "动态 1273378778045743106；祈愿时间原文 将于2026年11月24日18:00开启",
         "source": "bili-dynamics"
       }
@@ -247,49 +253,49 @@
     "seasonal_curios": [],
     "sources": [
       {
+        "title": "#原神# 欲知天命之数、大道之源，何须远求他方。",
+        "url": "https://www.bilibili.com/opus/1280524744623390742",
+        "type": "official_community",
+        "claims": [],
+        "checked_at": "2026-12-12T00:55:50+08:00"
+      },
+      {
+        "title": "#原神# #原神千星奇域# #角弈赛季# 旅行者好呀，欢迎来到千星奇域。",
+        "url": "https://www.bilibili.com/opus/1280522410305519639",
+        "type": "official_community",
+        "claims": [],
+        "checked_at": "2026-12-12T00:55:50+08:00"
+      },
+      {
+        "title": "#原神# #达妮卡# 作为至冬宫的宫廷女仆长，达妮卡一直将「完美」视作行事标准。不论要招待的客人是谁，不论遇到怎样棘手…",
+        "url": "https://www.bilibili.com/opus/1280431973357060103",
+        "type": "official_community",
+        "claims": [],
+        "checked_at": "2026-12-12T00:55:50+08:00"
+      },
+      {
+        "title": "《原神》千星奇域 - 7.3版本卓越套装PV",
+        "url": "https://www.bilibili.com/video/BV11FC7zEEk1",
+        "type": "official_community",
+        "claims": [],
+        "checked_at": "2026-12-12T00:55:50+08:00"
+      },
+      {
         "title": "小米手环11原神定制版宣传视频",
         "url": "https://www.bilibili.com/video/BV1AyC7zEEXe",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-10T23:45:10+08:00"
+        "checked_at": "2026-12-12T00:55:50+08:00"
       },
       {
         "title": "互动抽奖 #原神# #原神7.3版本# #她所眷爱的世界#",
         "url": "https://www.bilibili.com/opus/1280089245702160514",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-10T23:45:10+08:00"
-      },
-      {
-        "title": "互动抽奖 #原神# #安娜丝塔夏# #原神冰之女皇#",
-        "url": "https://www.bilibili.com/opus/1280059610428866567",
-        "type": "official_community",
-        "claims": [],
-        "checked_at": "2026-12-10T23:45:10+08:00"
-      },
-      {
-        "title": "《原神》安娜丝塔夏角色PV——「一夜安眠」",
-        "url": "https://www.bilibili.com/video/BV15dCizXEmN",
-        "type": "official_community",
-        "claims": [],
-        "checked_at": "2026-12-10T23:45:10+08:00"
-      },
-      {
-        "title": "#原神# #恰斯卡# #生日快乐# 只要一有空闲，我就会回来陪陪家人们。",
-        "url": "https://www.bilibili.com/opus/1280058311207550995",
-        "type": "official_community",
-        "claims": [],
-        "checked_at": "2026-12-10T23:45:10+08:00"
-      },
-      {
-        "title": "#原神# #瑞幸联名原神# #原神瑞幸联动# 亲爱的旅行者，茶会将启，请查收这份赴约指南。",
-        "url": "https://www.bilibili.com/opus/1280042849289633816",
-        "type": "official_community",
-        "claims": [],
-        "checked_at": "2026-12-10T23:45:10+08:00"
+        "checked_at": "2026-12-12T00:55:50+08:00"
       }
     ],
-    "facts_checked_at": "2026-12-10T23:45:10+08:00",
+    "facts_checked_at": "2026-12-12T00:55:50+08:00",
     "pact_banners": [],
     "next_node_at": "2026-12-15T14:59:00+08:00",
     "next_node_label": "本期卡池结束（活动祈愿）",

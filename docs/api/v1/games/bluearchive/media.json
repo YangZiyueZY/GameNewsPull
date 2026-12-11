@@ -1,14 +1,37 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-10T23:45:10+08:00",
-  "generated_at_utc": "2026-12-10T15:45:10.000Z",
-  "count": 2,
+  "generated_at": "2026-12-12T00:55:50+08:00",
+  "generated_at_utc": "2026-12-11T16:55:50.000Z",
+  "count": 3,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "bluearchive:BV1HhCazWERz",
+      "game_name": "蔚蓝档案",
+      "game_key": "bluearchive",
+      "category": "promotional_pv",
+      "category_label": "宣传影像",
+      "title": "《蔚蓝档案》限时活动【魔法少女Heavy Caliber～埃拉的野心与正义的资格~】介绍PV",
+      "description": "了阻止游乐园里发生的某起事件，铃美、玲纱与志美子化身魔法少女潜入其中。\n尽管各自心怀迷茫，她们还是选择了出动。毕竟，总得有人挺身而出！\n\n限时活动【魔法少女Heavy Caliber～埃拉的野心与正义的资格~】将于12月17日开启！\n\n点击链接即可前往bilibili游戏中心下载：https://www.biligame.com/detail/?id=109864\n相关更多游戏内容详见后续《蔚蓝档案》官方账号及游戏内公告资讯推送！",
+      "version": null,
+      "bvid": "BV1HhCazWERz",
+      "published_at": "2026-12-11T11:00:01+08:00",
+      "duration": "02:28",
+      "url": "https://www.bilibili.com/video/BV1HhCazWERz",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV1HhCazWERz",
+      "poster_url": "https://i0.hdslb.com/bfs/archive/caaeda2a72c5b125dd1906e3bb508cc3ca7129b1.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "3493265644980448",
+        "dynamic_url": "https://www.bilibili.com/video/BV1HhCazWERz"
+      },
+      "poster_url_fallback": "https://i0.hdslb.com/bfs/archive/caaeda2a72c5b125dd1906e3bb508cc3ca7129b1.jpg",
+      "poster_url_local": "https://i0.hdslb.com/bfs/archive/caaeda2a72c5b125dd1906e3bb508cc3ca7129b1.jpg"
+    },
     {
       "id": "bluearchive:BV1kTs36eEaL",
       "game_name": "蔚蓝档案",

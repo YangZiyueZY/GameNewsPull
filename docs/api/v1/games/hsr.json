@@ -1,8 +1,8 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-10T23:45:10+08:00",
-  "generated_at_utc": "2026-12-10T15:45:10.000Z",
+  "generated_at": "2026-12-12T00:55:50+08:00",
+  "generated_at_utc": "2026-12-11T16:55:50.000Z",
   "count": 1,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
@@ -72,24 +72,24 @@
     "birthdays": [],
     "current_version": "4.7版本「此刻，将群星付之一笑」",
     "current_content": [
-      "#崩坏星穹铁道# #此刻将群星付之一笑# 「异器盈界」活动说明",
-      "#崩坏星穹铁道# #来自胶卷的旅客# 《崩坏：星穹铁道》4.8版本「来自胶卷的旅客」前瞻特别节目将于2026年12月1…",
-      "#崩坏星穹铁道# #此刻将群星付之一笑# 4.7版本活动跃迁（其二）",
-      "#崩坏星穹铁道# #此刻将群星付之一笑# 「帕姆展览馆 | 此刻，将群星付之一笑•其二」"
+      "#崩坏星穹铁道# #来自胶卷的旅客# 4.8版本「来自胶卷的旅客」专题展示页现已上线",
+      "4.8版本PV：「来自胶卷的旅客」",
+      "无名底片PV：「终点站：第1场」",
+      "#星穹铁道绝区零联动# #萌物大乱斗# 「萌物大乱斗」线下展览活动情报"
     ],
-    "current_version_days": 29,
+    "current_version_days": 31,
     "current_version_started_at": "2026-11-11T12:00:00+08:00",
-    "next_version": "4.8版本",
-    "next_version_at": null,
+    "next_version": "4.8版本「来自胶卷的旅客」",
+    "next_version_at": "2026-12-23T12:00:00+08:00",
     "next_version_kind": "version",
     "next_content": [],
-    "days_to_next_version": 12,
+    "days_to_next_version": 11,
     "preview_status": "已发布",
-    "preview_title": "《崩坏：星穹铁道》走近星穹——「货币战争•入画奇航」特别节目",
-    "preview_start_at": "2026-11-10T12:00:13+08:00",
-    "preview_replay_url": "https://www.bilibili.com/video/BV1ShWx6nEp8",
+    "preview_title": "《崩坏：星穹铁道》4.8版本「来自胶卷的旅客」前瞻特别节目",
+    "preview_start_at": "2026-12-11T20:15:02+08:00",
+    "preview_replay_url": "https://www.bilibili.com/video/BV1YzCxz9EE4",
     "preview_images": [
-      "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/3338aaf10a8f4a44.jpg"
+      "https://i0.hdslb.com/bfs/archive/f27f7d0e8ee26f37a4b59ea203838652c644a7e8.jpg"
     ],
     "up_banners": [
       {
@@ -104,20 +104,20 @@
         "start_at": "2026-11-11T11:00:00+08:00",
         "end_at": "2026-12-22T15:00:00+08:00",
         "status": "进行中",
-        "days_remaining": 12,
+        "days_remaining": 10,
         "confidence": "high",
         "sources": [
           {
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1268910294088810533",
-            "fetched_at": "2026-12-10T23:45:10+08:00"
+            "fetched_at": "2026-12-12T00:55:50+08:00"
           },
           {
             "id": "akasha",
             "tier": "L2",
             "url": "https://www.miyoushe.com/sr/article/79466344",
-            "fetched_at": "2026-12-10T23:45:10+08:00"
+            "fetched_at": "2026-12-12T00:55:50+08:00"
           }
         ],
         "version": "4.7",
@@ -145,13 +145,13 @@
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1268910294088810533",
-            "fetched_at": "2026-12-10T23:45:10+08:00"
+            "fetched_at": "2026-12-12T00:55:50+08:00"
           },
           {
             "id": "akasha",
             "tier": "L2",
             "url": "https://www.miyoushe.com/sr/article/79466344",
-            "fetched_at": "2026-12-10T23:45:10+08:00"
+            "fetched_at": "2026-12-12T00:55:50+08:00"
           }
         ],
         "version": "4.7",
@@ -172,20 +172,20 @@
         "start_at": "2026-12-02T12:00:00+08:00",
         "end_at": "2026-12-22T15:00:00+08:00",
         "status": "进行中",
-        "days_remaining": 12,
+        "days_remaining": 10,
         "confidence": "low",
         "sources": [
           {
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1276718544632938496",
-            "fetched_at": "2026-12-10T23:45:10+08:00"
+            "fetched_at": "2026-12-12T00:55:50+08:00"
           },
           {
             "id": "akasha",
             "tier": "L2",
             "url": "https://www.miyoushe.com/sr/article/79878794",
-            "fetched_at": "2026-12-10T23:45:10+08:00"
+            "fetched_at": "2026-12-12T00:55:50+08:00"
           }
         ],
         "version": "4.7",
@@ -211,7 +211,7 @@
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1276718544632938496",
-            "fetched_at": "2026-12-10T23:45:10+08:00"
+            "fetched_at": "2026-12-12T00:55:50+08:00"
           }
         ],
         "version": "4.7",
@@ -227,49 +227,49 @@
     "seasonal_curios": [],
     "sources": [
       {
-        "title": "#崩坏星穹铁道# #此刻将群星付之一笑# 「异器盈界」活动说明",
-        "url": "https://www.bilibili.com/opus/1280058311169802259",
+        "title": "互动抽奖 #星穹铁道无名域# #星穹铁道流萤# 无名底片 | 流萤",
+        "url": "https://www.bilibili.com/opus/1280569848249712727",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-10T23:45:10+08:00"
+        "checked_at": "2026-12-12T00:55:50+08:00"
       },
       {
-        "title": "#崩坏星穹铁道# #来自胶卷的旅客# 《崩坏：星穹铁道》4.8版本「来自胶卷的旅客」前瞻特别节目将于2026年12月1…",
-        "url": "https://www.bilibili.com/opus/1279037841965318194",
+        "title": "互动抽奖 #星穹铁道无名域# #星穹铁道卡芙卡# 无名底片 | 卡芙卡",
+        "url": "https://www.bilibili.com/opus/1280568564008353922",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-10T23:45:10+08:00"
+        "checked_at": "2026-12-12T00:55:50+08:00"
       },
       {
-        "title": "互动抽奖 #崩坏星穹铁道# #星穹铁道无名域#",
-        "url": "https://www.bilibili.com/opus/1278945066428137493",
+        "title": "互动抽奖 #星穹铁道无名域# #星穹铁道玄全# 无名底片 | 玄全",
+        "url": "https://www.bilibili.com/opus/1280567275531796518",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-10T23:45:10+08:00"
+        "checked_at": "2026-12-12T00:55:50+08:00"
       },
       {
-        "title": "#崩坏星穹铁道# #此刻将群星付之一笑# 4.7版本活动跃迁（其二）",
-        "url": "https://www.bilibili.com/opus/1276718544632938496",
+        "title": "互动抽奖 #星穹铁道无名域# #星穹铁道龙晶# 无名底片 | 龙晶",
+        "url": "https://www.bilibili.com/opus/1280565982730911785",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-10T23:45:10+08:00"
+        "checked_at": "2026-12-12T00:55:50+08:00"
       },
       {
-        "title": "#崩坏星穹铁道# #此刻将群星付之一笑# 「帕姆展览馆 | 此刻，将群星付之一笑•其二」",
-        "url": "https://www.bilibili.com/opus/1275976374287335448",
+        "title": "互动抽奖 #星穹铁道无名域# #星穹铁道白塔三世# 无名底片 | 白塔三世",
+        "url": "https://www.bilibili.com/opus/1280564694254354469",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-10T23:45:10+08:00"
+        "checked_at": "2026-12-12T00:55:50+08:00"
       },
       {
-        "title": "互动抽奖 #崩坏星穹铁道# #绝区零# #星穹铁道绝区零联动# 限定5星角色登录即领",
-        "url": "https://www.bilibili.com/opus/1275282404212211721",
+        "title": "互动抽奖 #星穹铁道无名域# #星穹铁道失乡客# 无名底片 | 失乡客",
+        "url": "https://www.bilibili.com/opus/1280563414375071769",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-10T23:45:10+08:00"
+        "checked_at": "2026-12-12T00:55:50+08:00"
       }
     ],
-    "facts_checked_at": "2026-12-10T23:45:10+08:00",
+    "facts_checked_at": "2026-12-12T00:55:50+08:00",
     "pact_banners": [],
     "next_node_at": "2026-12-22T15:00:00+08:00",
     "next_node_label": "本期卡池结束（星神★阿哈）",
@@ -278,10 +278,10 @@
     "icon_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/0f01306058505549.jpg",
     "icon_url_local": "img/0f01306058505549.jpg",
     "preview_images_fallback": [
-      "https://yangziyuezy.github.io/GameNewsPull/img/3338aaf10a8f4a44.jpg"
+      "https://i0.hdslb.com/bfs/archive/f27f7d0e8ee26f37a4b59ea203838652c644a7e8.jpg"
     ],
     "preview_images_local": [
-      "img/3338aaf10a8f4a44.jpg"
+      "https://i0.hdslb.com/bfs/archive/f27f7d0e8ee26f37a4b59ea203838652c644a7e8.jpg"
     ]
   }
 }

@@ -1,14 +1,32 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-10T23:45:10+08:00",
-  "generated_at_utc": "2026-12-10T15:45:10.000Z",
-  "count": 42,
+  "generated_at": "2026-12-12T00:55:50+08:00",
+  "generated_at_utc": "2026-12-11T16:55:50.000Z",
+  "count": 41,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "1280506705790107651",
+      "game_key": "arknights",
+      "game_name": "明日方舟",
+      "title": "SideStory「未许之地」复刻即将开启",
+      "summary": "SideStory「未许之地」复刻即将开启\n\n一、SideStory「未许之地」限时复刻开启\n二、【现实之上六百米】限时寻访复刻开启\n三、【时代】系列，新装限时上架\n四、主题家具限时复刻获取\n\n更多活动内容请持续关注《明日方舟》游戏内公告及官方公告。",
+      "url": "https://www.bilibili.com/opus/1280506705790107651",
+      "published_at": "2026-12-11T17:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/5c2a46757a8dc348806c053d97bf0aec161775300.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/5c2a46757a8dc348806c053d97bf0aec161775300.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/5c2a46757a8dc348806c053d97bf0aec161775300.jpg"
+        }
+      ],
+      "cover": null
+    },
     {
       "id": "1280042849301168144",
       "game_key": "arknights",
@@ -1094,57 +1112,6 @@
           "url": "https://i0.hdslb.com/bfs/new_dyn/9b318936b0b289bc96c93551ae782e1f161775300.jpg",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/9b318936b0b289bc96c93551ae782e1f161775300.jpg",
           "local": "https://i0.hdslb.com/bfs/new_dyn/9b318936b0b289bc96c93551ae782e1f161775300.jpg"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1269358688680804376",
-      "game_key": "arknights",
-      "game_name": "明日方舟",
-      "title": "【中坚甄选开启】",
-      "summary": "【中坚甄选开启】\n活动时间：11月12日 04:00 - 11月26日 03:59\n活动说明：活动期间，玩家可以在当期甄选的干员范围内自主选择并锁定2位六星干员和3位五星干员作为当期【中坚甄选】寻访出现概率提升的干员。相应地，原【高级凭证区】和【通用凭证区】内可兑换的【中坚寻访】中出率上升的干员，在【中坚甄选】期间将转变为：在当期【中坚甄选】寻访获得概率提升的干员范围内自行选定1位六星干员和1位五星干员进入【高级凭证区】和【通用凭证区】内可供兑换\n当期甄选的干员范围：\n★★★★★★（出率2%）：老鲤/艾丽妮/凯尔希/水月/远牙/泥岩/早露/夜莺/斯卡蒂/陈/安洁莉娜/傀影\n★★★★★（出率8%）：濯尘芙蓉/赤冬/绮良/羽毛笔/极光/絮雨/白面鸮/安哲拉/临光/送葬人/槐琥/真理/苇草/四月/断崖/爱丽丝/蜜蜡/石棉/乌有/熔泉/贾维/慑砂/燧石/奥斯塔\n\n注意：【中坚甄选】会继承切换前的常驻【中坚寻访】六星干员获得概率",
-      "url": "https://www.bilibili.com/opus/1269358688680804376",
-      "published_at": "2026-11-11T16:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/23f3fc5448de7024f922963fe132d520161775300.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/23f3fc5448de7024f922963fe132d520161775300.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/23f3fc5448de7024f922963fe132d520161775300.png"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1269281379276816389",
-      "game_key": "arknights",
-      "game_name": "明日方舟",
-      "title": "#123罗德岛！？##明日方舟# 明日方舟官方四格漫画《123罗德岛！？》",
-      "summary": "#123罗德岛！？##明日方舟#\n明日方舟官方四格漫画《123罗德岛！？》\n——「行铃」篇",
-      "url": "https://www.bilibili.com/opus/1269281379276816389",
-      "published_at": "2026-11-11T11:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/3368e0186956ecb0d8ef86bb9416a5ef161775300.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/3368e0186956ecb0d8ef86bb9416a5ef161775300.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/3368e0186956ecb0d8ef86bb9416a5ef161775300.png"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/739a0c48686e41ad92fa00df7911def4161775300.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/739a0c48686e41ad92fa00df7911def4161775300.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/739a0c48686e41ad92fa00df7911def4161775300.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/683bc9e2304f2747ec17367a900af984161775300.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/683bc9e2304f2747ec17367a900af984161775300.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/683bc9e2304f2747ec17367a900af984161775300.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/f1cfd1c3104e8a0d78ccc6ce098a98fc161775300.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/f1cfd1c3104e8a0d78ccc6ce098a98fc161775300.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/f1cfd1c3104e8a0d78ccc6ce098a98fc161775300.jpg"
         }
       ],
       "cover": null

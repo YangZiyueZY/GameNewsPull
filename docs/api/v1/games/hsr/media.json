@@ -1,14 +1,83 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-10T23:45:10+08:00",
-  "generated_at_utc": "2026-12-10T15:45:10.000Z",
-  "count": 7,
+  "generated_at": "2026-12-12T00:55:50+08:00",
+  "generated_at_utc": "2026-12-11T16:55:50.000Z",
+  "count": 10,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "hsr:BV1YzCxz9EE4",
+      "game_name": "崩坏：星穹铁道",
+      "game_key": "hsr",
+      "category": "preview_program",
+      "category_label": "版本前瞻",
+      "title": "《崩坏：星穹铁道》4.8版本「来自胶卷的旅客」前瞻特别节目",
+      "description": "《崩坏：星穹铁道》4.8版本「来自胶卷的旅客」将于2026年12月23日上线，感谢开拓者的支持与陪伴~\n本次特别节目中的一切人物、故事、设定仅为节目包装，均与《崩坏：星穹铁道》原作无关，展示画面与奖励等均为研发中内容，非最终上线版本，请以上线版本为准。\n\n亲爱的开拓者，本次特别节目中的兑换码将于2026年12月14日00:00:00失效，记得尽快兑换哦~",
+      "version": null,
+      "bvid": "BV1YzCxz9EE4",
+      "published_at": "2026-12-11T20:15:02+08:00",
+      "duration": "31:51",
+      "url": "https://www.bilibili.com/video/BV1YzCxz9EE4",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV1YzCxz9EE4",
+      "poster_url": "https://i0.hdslb.com/bfs/archive/f27f7d0e8ee26f37a4b59ea203838652c644a7e8.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "1340190821",
+        "dynamic_url": "https://www.bilibili.com/video/BV1YzCxz9EE4"
+      },
+      "poster_url_fallback": "https://i0.hdslb.com/bfs/archive/f27f7d0e8ee26f37a4b59ea203838652c644a7e8.jpg",
+      "poster_url_local": "https://i0.hdslb.com/bfs/archive/f27f7d0e8ee26f37a4b59ea203838652c644a7e8.jpg"
+    },
+    {
+      "id": "hsr:BV1JsCxzPE2Y",
+      "game_name": "崩坏：星穹铁道",
+      "game_key": "hsr",
+      "category": "version_pv",
+      "category_label": "版本 PV",
+      "title": "《崩坏：星穹铁道》4.8版本PV：「来自胶卷的旅客」",
+      "description": "终末幻影再度到访，命运的胁迫如影随形。异象深处，另一片银河的旅者正期盼着你的到来……\n \n※本视频包含部分开发中内容，实际内容请以正式上线为准\n \n中文CV：\n深瞳——武向彤\n欧泊——Kinsen\n普狸策——宴宁\n艾莲——萧清源\n耀嘉音——小N\n火花——赵爽\n「邦王博士」——小N\n卡芙卡——徐慧\n失乡客——林景\n \n日文CV：\n深瞳——丸山梦乃\n欧泊——岸尾大辅\n普狸策——水野奈美\n艾莲——若山诗音\n耀嘉音——远藤绫\n火花——上田丽奈\n「邦王博士」——长泽美树\n卡芙卡——伊藤静\n失乡客——坂泰斗\n ‌\n英",
+      "version": null,
+      "bvid": "BV1JsCxzPE2Y",
+      "published_at": "2026-12-11T20:10:02+08:00",
+      "duration": "14:35",
+      "url": "https://www.bilibili.com/video/BV1JsCxzPE2Y",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV1JsCxzPE2Y",
+      "poster_url": "https://i0.hdslb.com/bfs/archive/7dd5e0d4362a1e442c515d83df37a83c07ed2035.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "1340190821",
+        "dynamic_url": "https://www.bilibili.com/video/BV1JsCxzPE2Y"
+      },
+      "poster_url_fallback": "https://i0.hdslb.com/bfs/archive/7dd5e0d4362a1e442c515d83df37a83c07ed2035.jpg",
+      "poster_url_local": "https://i0.hdslb.com/bfs/archive/7dd5e0d4362a1e442c515d83df37a83c07ed2035.jpg"
+    },
+    {
+      "id": "hsr:BV19ECLztELy",
+      "game_name": "崩坏：星穹铁道",
+      "game_key": "hsr",
+      "category": "promotional_pv",
+      "category_label": "宣传影像",
+      "title": "《崩坏：星穹铁道》无名底片PV：「终点站：第1场」",
+      "description": "内景。无名域——夜。终末。开拓。\n \n注意！注意！星穹列车将要抵达——\n它自时间的尽头前来，去往宇宙破碎的刹那。\n奴隶，囚徒，登上列车吧！抛下过去的风景，凡人的名讳，它们已无意义。\n只需记得，只需追随——\n祂是「终末」末王，是篡夺未来之人，是无限命运之王！",
+      "version": null,
+      "bvid": "BV19ECLztELy",
+      "published_at": "2026-12-11T20:05:02+08:00",
+      "duration": "10:40",
+      "url": "https://www.bilibili.com/video/BV19ECLztELy",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV19ECLztELy",
+      "poster_url": "https://i0.hdslb.com/bfs/archive/f70f8604dd520789acad9cee68704f8a608d1a5c.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "1340190821",
+        "dynamic_url": "https://www.bilibili.com/video/BV19ECLztELy"
+      },
+      "poster_url_fallback": "https://i0.hdslb.com/bfs/archive/f70f8604dd520789acad9cee68704f8a608d1a5c.jpg",
+      "poster_url_local": "https://i0.hdslb.com/bfs/archive/f70f8604dd520789acad9cee68704f8a608d1a5c.jpg"
+    },
     {
       "id": "hsr:BV1gHWg6GEqj",
       "game_name": "崩坏：星穹铁道",

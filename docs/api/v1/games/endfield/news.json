@@ -1,14 +1,30 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-10T23:45:10+08:00",
-  "generated_at_utc": "2026-12-10T15:45:10.000Z",
-  "count": 56,
+  "generated_at": "2026-12-12T00:55:50+08:00",
+  "generated_at_utc": "2026-12-11T16:55:50.000Z",
+  "count": 54,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "1280408550752911363",
+      "game_key": "endfield",
+      "game_name": "明日方舟：终末地",
+      "title": "《明日方舟：终末地》TGA2026宣传PV",
+      "summary": "欢迎回到罗德岛，管理员。\n----------------\n《明日方舟：终末地》2.0全新篇章即将开启\n前往下载：https://www.biligame.com/detail?id=108406",
+      "url": "https://www.bilibili.com/video/BV1VeCWzJEgS",
+      "published_at": "2026-12-11T10:39:07+08:00",
+      "type": "video",
+      "images": [],
+      "cover": {
+        "url": "https://i0.hdslb.com/bfs/archive/a911ae6d4cc4d4850c23c75f8225f1c5bf7590c0.jpg",
+        "fallback": "https://i0.hdslb.com/bfs/archive/a911ae6d4cc4d4850c23c75f8225f1c5bf7590c0.jpg",
+        "local": "https://i0.hdslb.com/bfs/archive/a911ae6d4cc4d4850c23c75f8225f1c5bf7590c0.jpg"
+      }
+    },
     {
       "id": "1279673052630614020",
       "game_key": "endfield",
@@ -1040,58 +1056,6 @@
           "url": "https://i0.hdslb.com/bfs/new_dyn/caf17bc24d2f513fe989ac20bb19e7fd1265652806.jpg",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/caf17bc24d2f513fe989ac20bb19e7fd1265652806.jpg",
           "local": "https://i0.hdslb.com/bfs/new_dyn/caf17bc24d2f513fe989ac20bb19e7fd1265652806.jpg"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1269675668000473120",
-      "game_key": "endfield",
-      "game_name": "明日方舟：终末地",
-      "title": "铁痕电台游离信号 | 离离剑上尘",
-      "summary": "这里是铁痕电台。错误的频道，正确的质感。\n还真收到我们的信号了？看来画出这个世界的人还舍不得把音乐擦掉。",
-      "url": "https://www.bilibili.com/video/BV1ACWU6rEmF",
-      "published_at": "2026-11-12T12:30:03+08:00",
-      "type": "video",
-      "images": [],
-      "cover": {
-        "url": "https://i1.hdslb.com/bfs/archive/22a3c55cdde15f3299c5efab437f537098348c79.jpg",
-        "fallback": "https://i1.hdslb.com/bfs/archive/22a3c55cdde15f3299c5efab437f537098348c79.jpg",
-        "local": "https://i1.hdslb.com/bfs/archive/22a3c55cdde15f3299c5efab437f537098348c79.jpg"
-      }
-    },
-    {
-      "id": "1269667926289416201",
-      "game_key": "endfield",
-      "game_name": "明日方舟：终末地",
-      "title": "#明日方舟终末地##丹青渡# 「危机合约 浸蓝测试作战」内容更新说明",
-      "summary": "#明日方舟终末地##丹青渡#\n「危机合约 浸蓝测试作战」内容更新说明\n\n▼//更新时间\n2026/11/12 12:00（服务器时间）\n\n▼//更新内容\n新增一批自动解锁的指标，包含以下词条：\n· 「改写：屏蔽」\n· 「环境：时限Ⅲ」\n· 「环境：回声」\n· 「改写：死斗」\n· 「改写：裹附Ⅰ」\n· 「改写：裹附Ⅱ」\n· 「改写：犼群Ⅲ」\n若所属指标集尚未开放，则新增指标仍无法选择，请管理员继续提升指标总计的最高纪录以解锁对应指标集。\n\n▼//开放条件\n· 完成主线任务「第一章 - 进程Ⅱ - 开拓前路」\n· 权限等阶≥30级\n\n▼//活动说明\n· 本次更新为「危机合约 浸蓝测试作战」限时挑战活动的第二阶段内容扩展，所有基础玩法规则、奖励兑换、「圣所评喻」等机制与第一阶段保持一致，管理员可自由组合指标尝试更高的指标总计纪录。\n· 活动期间每3天将会分别追加新的周期任务（服务器时间04:00更新），本期共有7项周期任务，所有挑战与任务开放至活动结束。\n\n▼//注意事项\n· 所有的合约任务和战斗挑战都将于活动结束时关闭。\n· 「机密圣所」将在活动结束后开放至2026年12月02日04:00",
-      "url": "https://www.bilibili.com/opus/1269667926289416201",
-      "published_at": "2026-11-12T12:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/9bebaba2a706076e451521b39a5387541265652806.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/9bebaba2a706076e451521b39a5387541265652806.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/9bebaba2a706076e451521b39a5387541265652806.jpg"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1269296841156984851",
-      "game_key": "endfield",
-      "game_name": "明日方舟：终末地",
-      "title": "#明日方舟终末地##丹青渡# 「密境行者 - 画外遗光」空间组更新说明",
-      "summary": "#明日方舟终末地##丹青渡#\n「密境行者 - 画外遗光」空间组更新说明\n\n▼//活动时间\n2026/11/12 12:00（服务器时间）开放3个协议空间\n2026/11/19 04:00（服务器时间）开放后续3个协议空间\n空间组开启后常驻开放\n\n▼//活动奖励\n活动开放期间，完成空间组挑战，累计可获得【嵌晶玉】【存续的痕迹】等活动奖励。\n\n▼//参与条件\n完成主线任务「第一章 - 进程Ⅱ - 开拓前路」\n\n▼//活动说明\n· 本次「密境行者」解谜活动将更新「画外遗光」空间组挑战，率先开放3个协议空间，并在2026/11/19 04:00（服务器时间）开放后续3个协议空间。\n· 通关协议空间挑战，即可获取对应通关奖励。\n· 通关「画外遗光」空间组的全部协议空间后，即可获取对应蚀刻章；达成该系列全部协议空间的附加目标，并开启所有储藏箱，即可对该蚀刻章进行镀层。\n\n※ 更多活动详细说明，请前往游戏内【活动中心】查看。\n————————\n▼ 「丹青渡」核心章节版本现已开启！\n新干员「明河」登场，全新区域「祀的画」开放！全新活动「危机合约 浸蓝测试作战」现已开启！\n前往下载：https://ww",
-      "url": "https://www.bilibili.com/opus/1269296841156984851",
-      "published_at": "2026-11-11T12:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/8cacb9efa0d8f7a6694c900d272670861265652806.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/8cacb9efa0d8f7a6694c900d272670861265652806.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/8cacb9efa0d8f7a6694c900d272670861265652806.jpg"
         }
       ],
       "cover": null

@@ -1,14 +1,164 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-10T23:45:10+08:00",
-  "generated_at_utc": "2026-12-10T15:45:10.000Z",
-  "count": 47,
+  "generated_at": "2026-12-12T00:55:50+08:00",
+  "generated_at_utc": "2026-12-11T16:55:50.000Z",
+  "count": 48,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "1280524744623390742",
+      "game_key": "genshin",
+      "game_name": "原神",
+      "title": "#原神# 欲知天命之数、大道之源，何须远求他方。",
+      "summary": "#原神# \n\n欲知天命之数、大道之源，何须远求他方。\n岂不闻《连山》《归藏》之典，是皆帝君所传…",
+      "url": "https://www.bilibili.com/opus/1280524744623390742",
+      "published_at": "2026-12-11T18:10:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/6ea431fd3fad29c8702e5f018962cd21401742377.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/6ea431fd3fad29c8702e5f018962cd21401742377.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/6ea431fd3fad29c8702e5f018962cd21401742377.png"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1280522410305519639",
+      "game_key": "genshin",
+      "game_name": "原神",
+      "title": "#原神# #原神千星奇域# #角弈赛季# 旅行者好呀，欢迎来到千星奇域。",
+      "summary": "旅行者好呀！一起来看看「千星奇域」即将上线的内容吧~\n#原神# #原神千星奇域# #角弈赛季#\n\n旅行者好呀，欢迎来到千星奇域。\n「角弈赛季」即将开启，一起来看看新版本中有哪些福利和活动吧！",
+      "url": "https://www.bilibili.com/opus/1280522410305519639",
+      "published_at": "2026-12-11T18:00:57+08:00",
+      "type": "forward",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/52fcdaa2b13b72ca054f57d36ce78c463546889200863460.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/52fcdaa2b13b72ca054f57d36ce78c463546889200863460.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/52fcdaa2b13b72ca054f57d36ce78c463546889200863460.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/62932ca5a643e983d7cacebf748423203546889200863460.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/62932ca5a643e983d7cacebf748423203546889200863460.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/62932ca5a643e983d7cacebf748423203546889200863460.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/6217fcba90ff7998d54fbcfc26efee193546889200863460.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/6217fcba90ff7998d54fbcfc26efee193546889200863460.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/6217fcba90ff7998d54fbcfc26efee193546889200863460.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/d5e2c13010baa34131d5e223cbc71e2a3546889200863460.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/d5e2c13010baa34131d5e223cbc71e2a3546889200863460.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/d5e2c13010baa34131d5e223cbc71e2a3546889200863460.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/71624904de0e61789034e0336cdbcb223546889200863460.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/71624904de0e61789034e0336cdbcb223546889200863460.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/71624904de0e61789034e0336cdbcb223546889200863460.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/8648d85e879fed06fb20a4f940b4da073546889200863460.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/8648d85e879fed06fb20a4f940b4da073546889200863460.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/8648d85e879fed06fb20a4f940b4da073546889200863460.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/699696a093d68ca7a2656ec6aa273bf43546889200863460.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/699696a093d68ca7a2656ec6aa273bf43546889200863460.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/699696a093d68ca7a2656ec6aa273bf43546889200863460.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/743593efa5892f706d9ffbe406a4e0bb3546889200863460.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/743593efa5892f706d9ffbe406a4e0bb3546889200863460.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/743593efa5892f706d9ffbe406a4e0bb3546889200863460.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/16faa6eac60cf675038846ab6405815b3546889200863460.gif",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/16faa6eac60cf675038846ab6405815b3546889200863460.gif",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/16faa6eac60cf675038846ab6405815b3546889200863460.gif"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/cf8aebb1d97c08802a3b9e9b7108327b3546889200863460.gif",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/cf8aebb1d97c08802a3b9e9b7108327b3546889200863460.gif",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/cf8aebb1d97c08802a3b9e9b7108327b3546889200863460.gif"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/603fd7c192ce2d8ffae345d7cc9be0063546889200863460.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/603fd7c192ce2d8ffae345d7cc9be0063546889200863460.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/603fd7c192ce2d8ffae345d7cc9be0063546889200863460.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/5387bbb5298626597eb48f9d047c2d453546889200863460.gif",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/5387bbb5298626597eb48f9d047c2d453546889200863460.gif",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/5387bbb5298626597eb48f9d047c2d453546889200863460.gif"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/7a56eb834b4808a479b14860b30752013546889200863460.gif",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/7a56eb834b4808a479b14860b30752013546889200863460.gif",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/7a56eb834b4808a479b14860b30752013546889200863460.gif"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/a624bed06b665d1ced43688cd4488f6b3546889200863460.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/a624bed06b665d1ced43688cd4488f6b3546889200863460.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/a624bed06b665d1ced43688cd4488f6b3546889200863460.png"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1280431973357060103",
+      "game_key": "genshin",
+      "game_name": "原神",
+      "title": "#原神# #达妮卡# 作为至冬宫的宫廷女仆长，达妮卡一直将「完美」视作行事标准。不论要招待的客人是谁，不论遇到怎样棘手…",
+      "summary": "#原神# #达妮卡# \n\n作为至冬宫的宫廷女仆长，达妮卡一直将「完美」视作行事标准。不论要招待的客人是谁，不论遇到怎样棘手的状况，她总能从容妥帖地应对。\n平日里不苟言笑的她，会因何而露出不一样的表情呢？派蒙打听到了三条线索，一起看看吧~",
+      "url": "https://www.bilibili.com/opus/1280431973357060103",
+      "published_at": "2026-12-11T12:10:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/3a21e33d25fc329cf0b830ccc2bf5af5401742377.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/3a21e33d25fc329cf0b830ccc2bf5af5401742377.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/3a21e33d25fc329cf0b830ccc2bf5af5401742377.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/721452d6f26d7653173d458bcb3af288401742377.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/721452d6f26d7653173d458bcb3af288401742377.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/721452d6f26d7653173d458bcb3af288401742377.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/da4d3fe6c09ef8892822c183d8d821c8401742377.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/da4d3fe6c09ef8892822c183d8d821c8401742377.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/da4d3fe6c09ef8892822c183d8d821c8401742377.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/155715a2465d7cedaa274f52754830dc401742377.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/155715a2465d7cedaa274f52754830dc401742377.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/155715a2465d7cedaa274f52754830dc401742377.jpg"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1280429939665928197",
+      "game_key": "genshin",
+      "game_name": "原神",
+      "title": "《原神》千星奇域 - 7.3版本卓越套装PV",
+      "summary": "[原神_哇][原神_哇]\n#原神# #原神千星奇域# #巧阵角弈#\n《原神》千星奇域 - 7.3版本卓越套装PV\n当晴风掠过庭院，华服轻扬，整片奇域都成了你的秀场。\n\n*奇偶妆容及动作仅供搭配参考，最终请以实机表现为准。",
+      "url": "https://www.bilibili.com/video/BV11FC7zEEk1",
+      "published_at": "2026-12-11T12:02:07+08:00",
+      "type": "forward",
+      "images": [],
+      "cover": {
+        "url": "https://i0.hdslb.com/bfs/archive/4df3d432b1b0a49b4d95a23ef3d3e39ded1b6513.jpg",
+        "fallback": "https://i0.hdslb.com/bfs/archive/4df3d432b1b0a49b4d95a23ef3d3e39ded1b6513.jpg",
+        "local": "https://i0.hdslb.com/bfs/archive/4df3d432b1b0a49b4d95a23ef3d3e39ded1b6513.jpg"
+      }
+    },
     {
       "id": "1280188038548291620",
       "game_key": "genshin",
@@ -988,56 +1138,6 @@
         "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/e3eebea8c5d4918a.jpg",
         "local": "img/e3eebea8c5d4918a.jpg"
       }
-    },
-    {
-      "id": "1269667967082168340",
-      "game_key": "genshin",
-      "game_name": "原神",
-      "title": "《原神》过场动画-「岩与契约」",
-      "summary": "随着象征契约的摩拉在契约之神手中凝成，璃月的试炼已然通过。\n以此为始，判罚之钉的符号消失了第一枚。\n \n中文CV：\n钟离——彭博\n空——鹿喑\n派蒙——多多\n\n日文CV：\n钟离——前野智昭\n空——堀江瞬\n派蒙——古贺葵\n\n《原神》bilibili服下载地址： https://www.biligame.com/detail/?id=103496",
-      "url": "https://www.bilibili.com/video/BV1aTWm6jEL8",
-      "published_at": "2026-11-12T12:00:10+08:00",
-      "type": "video",
-      "images": [],
-      "cover": {
-        "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/4823a669677791df.jpg",
-        "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/4823a669677791df.jpg",
-        "local": "img/4823a669677791df.jpg"
-      }
-    },
-    {
-      "id": "1269660459520229385",
-      "game_key": "genshin",
-      "game_name": "原神",
-      "title": "星境奇景·沪上奇缘 | 欢迎大家来到上海",
-      "summary": "亲爱的旅行者，「原神千星奇域×乐游上海」特别联动关卡将于11月13日正式上线！\n#原神# #原神千星奇域# #千星奇域沪上奇景#\n星境奇景·沪上奇缘 | 欢迎大家来到上海\n「原神千星奇域×乐游上海」特别联动关卡将于11月13日正式上线！\n一起跟随镜头穿行奇域，提前领略独特的沪上风光吧~！\n\n*展示关卡均为创作者作品，最终游玩体验请以奇域内实机表现为准。",
-      "url": "https://www.bilibili.com/video/BV1xtWQ6EEuv",
-      "published_at": "2026-11-12T11:31:02+08:00",
-      "type": "forward",
-      "images": [],
-      "cover": {
-        "url": "https://i2.hdslb.com/bfs/archive/e20621bdc763618902003068f3a0526ca5651ce0.jpg",
-        "fallback": "https://i2.hdslb.com/bfs/archive/e20621bdc763618902003068f3a0526ca5651ce0.jpg",
-        "local": "https://i2.hdslb.com/bfs/archive/e20621bdc763618902003068f3a0526ca5651ce0.jpg"
-      }
-    },
-    {
-      "id": "1269296841156984832",
-      "game_key": "genshin",
-      "game_name": "原神",
-      "title": "#原神# #基尼奇# #生日快乐# 「东西还没熟，别偷吃。」",
-      "summary": "#原神# #基尼奇# #生日快乐# \n\n「东西还没熟，别偷吃。」\n「啊啊啊啊放手啊可恶的绿蜥蜴！我就是来考察一下你有没有在认真干活而已！」\n「火力小了点，不然你想想办法？」\n「那就松开你的手，给伟大圣龙两盆青蜜莓？」\n「成交。」",
-      "url": "https://www.bilibili.com/opus/1269296841156984832",
-      "published_at": "2026-11-11T12:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/9b7fa8cc21de758a5fd41f68be5e4a9c401742377.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/9b7fa8cc21de758a5fd41f68be5e4a9c401742377.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/9b7fa8cc21de758a5fd41f68be5e4a9c401742377.jpg"
-        }
-      ],
-      "cover": null
     }
   ]
 }

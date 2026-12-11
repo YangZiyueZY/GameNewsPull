@@ -1,8 +1,8 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-10T23:45:10+08:00",
-  "generated_at_utc": "2026-12-10T15:45:10.000Z",
+  "generated_at": "2026-12-12T00:55:50+08:00",
+  "generated_at_utc": "2026-12-11T16:55:50.000Z",
   "count": 1,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
@@ -72,18 +72,18 @@
     "birthdays": [],
     "current_version": "3.4版本「长日终尽」",
     "current_content": [
+      "#绝区零# #长日终尽# 「先遣赏金-区域巡防」活动说明",
       "决战时刻 | 昼火不熄",
       "#绝区零# #长日终尽# #绝区零挽昼# 「畅所欲言茶话会!」活动说明",
-      "#绝区零# #长日终尽# #绝区零挽昼# Fairy独家情报丨「带来太阳的人」",
-      "挽昼高光展示 | 以『挽昼』之名"
+      "#绝区零# #长日终尽# #绝区零挽昼# Fairy独家情报丨「带来太阳的人」"
     ],
-    "current_version_days": 8,
+    "current_version_days": 10,
     "current_version_started_at": "2026-12-02T12:00:00+08:00",
     "next_version": "3.5版本",
     "next_version_at": null,
     "next_version_kind": "version",
     "next_content": [],
-    "days_to_next_version": 33,
+    "days_to_next_version": 31,
     "preview_status": "已发布",
     "preview_title": "《绝区零》第三季纪念回顾 | 新世界前夜",
     "preview_start_at": "2026-11-21T12:00:30+08:00",
@@ -92,39 +92,6 @@
       "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/4d70768df59ca5ca.jpg"
     ],
     "up_banners": [
-      {
-        "label": "3.3 版本",
-        "phase": null,
-        "pool_name": "代理人调频",
-        "pool_type": "limited_character",
-        "pool_type_label": "限定角色",
-        "characters": [
-          "菲欧妮",
-          "维琳娜"
-        ],
-        "start_at": "2026-10-21T11:00:00+08:00",
-        "end_at": "2026-11-11T11:59:00+08:00",
-        "status": "已结束",
-        "days_remaining": null,
-        "confidence": "high",
-        "sources": [
-          {
-            "id": "bili-dynamics",
-            "tier": "L0",
-            "url": "https://www.bilibili.com/opus/1268925755981561865",
-            "fetched_at": "2026-12-10T23:45:10+08:00"
-          },
-          {
-            "id": "akasha",
-            "tier": "L2",
-            "url": "https://www.miyoushe.com/zzz/article/79004828",
-            "fetched_at": "2026-12-10T23:45:10+08:00"
-          }
-        ],
-        "version": "3.3",
-        "note": "B 站版本动态只给角色名，时间由 Akasha 日历同池补齐；含复刻",
-        "source": "bili-dynamics"
-      },
       {
         "label": "3.3 版本",
         "phase": null,
@@ -145,13 +112,13 @@
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1271894437347196948",
-            "fetched_at": "2026-12-10T23:45:10+08:00"
+            "fetched_at": "2026-12-12T00:55:50+08:00"
           },
           {
             "id": "akasha",
             "tier": "L2",
             "url": "https://www.miyoushe.com/zzz/article/79450581",
-            "fetched_at": "2026-12-10T23:45:10+08:00"
+            "fetched_at": "2026-12-12T00:55:50+08:00"
           }
         ],
         "version": "3.3",
@@ -171,20 +138,20 @@
         "start_at": "2026-12-02T11:00:00+08:00",
         "end_at": "2027-01-12T14:59:00+08:00",
         "status": "进行中",
-        "days_remaining": 33,
+        "days_remaining": 31,
         "confidence": "high",
         "sources": [
           {
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1276350036406435861",
-            "fetched_at": "2026-12-10T23:45:10+08:00"
+            "fetched_at": "2026-12-12T00:55:50+08:00"
           },
           {
             "id": "akasha",
             "tier": "L2",
             "url": "https://www.miyoushe.com/zzz/article/79855979",
-            "fetched_at": "2026-12-10T23:45:10+08:00"
+            "fetched_at": "2026-12-12T00:55:50+08:00"
           }
         ],
         "version": "3.4",
@@ -199,49 +166,49 @@
     "seasonal_curios": [],
     "sources": [
       {
+        "title": "#绝区零# #长日终尽# 「先遣赏金-区域巡防」活动说明",
+        "url": "https://www.bilibili.com/opus/1280429396330545160",
+        "type": "official_community",
+        "claims": [],
+        "checked_at": "2026-12-12T00:55:50+08:00"
+      },
+      {
+        "title": "互动抽奖  #绝区零# #长日终尽#",
+        "url": "https://www.bilibili.com/opus/1280413945227640932",
+        "type": "official_community",
+        "claims": [],
+        "checked_at": "2026-12-12T00:55:50+08:00"
+      },
+      {
         "title": "互动抽奖  #绝区零# #长日终尽#",
         "url": "https://www.bilibili.com/opus/1280046725479792640",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-10T23:45:10+08:00"
+        "checked_at": "2026-12-12T00:55:50+08:00"
       },
       {
         "title": "互动抽奖 #绝区零# #绝区零仪玄# #生日快乐仪玄#",
         "url": "https://www.bilibili.com/opus/1280042864355573794",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-10T23:45:10+08:00"
+        "checked_at": "2026-12-12T00:55:50+08:00"
       },
       {
         "title": "互动抽奖 #绝区零# #长日终尽# #绝区零挽昼#",
         "url": "https://www.bilibili.com/opus/1279316258935799812",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-10T23:45:10+08:00"
+        "checked_at": "2026-12-12T00:55:50+08:00"
       },
       {
         "title": "决战时刻 | 昼火不熄",
         "url": "https://www.bilibili.com/video/BV1MZkdzFE7M",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-10T23:45:10+08:00"
-      },
-      {
-        "title": "#绝区零# #长日终尽# #绝区零挽昼# 「畅所欲言茶话会!」活动说明",
-        "url": "https://www.bilibili.com/opus/1278945055686524933",
-        "type": "official_community",
-        "claims": [],
-        "checked_at": "2026-12-10T23:45:10+08:00"
-      },
-      {
-        "title": "互动抽奖 #绝区零# #长日终尽# #绝区零挽昼#",
-        "url": "https://www.bilibili.com/opus/1278933469988126722",
-        "type": "official_community",
-        "claims": [],
-        "checked_at": "2026-12-10T23:45:10+08:00"
+        "checked_at": "2026-12-12T00:55:50+08:00"
       }
     ],
-    "facts_checked_at": "2026-12-10T23:45:10+08:00",
+    "facts_checked_at": "2026-12-12T00:55:50+08:00",
     "pact_banners": [],
     "next_node_at": "2027-01-12T14:59:00+08:00",
     "next_node_label": "本期卡池结束（代理人调频）",

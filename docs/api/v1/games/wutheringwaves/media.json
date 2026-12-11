@@ -1,14 +1,129 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-10T23:45:10+08:00",
-  "generated_at_utc": "2026-12-10T15:45:10.000Z",
-  "count": 8,
+  "generated_at": "2026-12-12T00:55:50+08:00",
+  "generated_at_utc": "2026-12-11T16:55:50.000Z",
+  "count": 13,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "wutheringwaves:BV13PCxzUEV9",
+      "game_name": "鸣潮",
+      "game_key": "wutheringwaves",
+      "category": "promotional_pv",
+      "category_label": "宣传影像",
+      "title": "《鸣潮：永明的烬焰》PV｜Time to Dream",
+      "description": "奔向太阳吧，一切才刚开始。\n穿过美丽的谎言，仍不断追寻真相。\n我已在梦的尽头望见一切，\n在那尽头，我们并不孤单。\n\n《鸣潮：永明的烬焰》全新年度篇章12月22日正式开启！\n《鸣潮》先约电台EP4.0《Time to Dream》由先行公约特邀音乐人@ALI_official  及 Lotus Juice 呈现，即将于各平台上线。\n\n出品：鸣潮先约电台\n词曲：LEO\n说唱/说唱作词：Lotus Juice\n编曲：ALI\n演唱：LEO, MOMONADY\n吉他：AIICHIRO CESAR\n贝斯：Ryozo ",
+      "version": null,
+      "bvid": "BV13PCxzUEV9",
+      "published_at": "2026-12-11T20:55:01+08:00",
+      "duration": "01:58",
+      "url": "https://www.bilibili.com/video/BV13PCxzUEV9",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV13PCxzUEV9",
+      "poster_url": "https://i0.hdslb.com/bfs/archive/12fa54a7d6eafb785bf9c5f07e046a979d2d678f.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "1955897084",
+        "dynamic_url": "https://www.bilibili.com/video/BV13PCxzUEV9"
+      },
+      "poster_url_fallback": "https://i0.hdslb.com/bfs/archive/12fa54a7d6eafb785bf9c5f07e046a979d2d678f.jpg",
+      "poster_url_local": "https://i0.hdslb.com/bfs/archive/12fa54a7d6eafb785bf9c5f07e046a979d2d678f.jpg"
+    },
+    {
+      "id": "wutheringwaves:BV1bXCtzXEsd",
+      "game_name": "鸣潮",
+      "game_key": "wutheringwaves",
+      "category": "preview_program",
+      "category_label": "版本前瞻",
+      "title": "《鸣潮》4.0版本内容前瞻",
+      "description": "《鸣潮：永明的烬焰》全新年度篇章12月22日正式开启！一起来看看新版本的内容吧！",
+      "version": null,
+      "bvid": "BV1bXCtzXEsd",
+      "published_at": "2026-12-11T20:50:01+08:00",
+      "duration": "16:43",
+      "url": "https://www.bilibili.com/video/BV1bXCtzXEsd",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV1bXCtzXEsd",
+      "poster_url": "https://i2.hdslb.com/bfs/archive/3f352996d6a3659c2167f440d09e10d17e231a9b.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "1955897084",
+        "dynamic_url": "https://www.bilibili.com/video/BV1bXCtzXEsd"
+      },
+      "poster_url_fallback": "https://i2.hdslb.com/bfs/archive/3f352996d6a3659c2167f440d09e10d17e231a9b.jpg",
+      "poster_url_local": "https://i2.hdslb.com/bfs/archive/3f352996d6a3659c2167f440d09e10d17e231a9b.jpg"
+    },
+    {
+      "id": "wutheringwaves:BV1d9CszsEED",
+      "game_name": "鸣潮",
+      "game_key": "wutheringwaves",
+      "category": "preview_program",
+      "category_label": "版本前瞻",
+      "title": "《鸣潮》4.0版本前瞻通讯 | 回顾影像",
+      "description": "《鸣潮》4.0版本前瞻通讯完整回顾影像已送达，欢迎漂泊者前往观看。\n《鸣潮：永明的烬焰》全新年度篇章12月22日正式开启！",
+      "version": null,
+      "bvid": "BV1d9CszsEED",
+      "published_at": "2026-12-11T20:40:01+08:00",
+      "duration": "01:46:53",
+      "url": "https://www.bilibili.com/video/BV1d9CszsEED",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV1d9CszsEED",
+      "poster_url": "https://i2.hdslb.com/bfs/archive/4a09924626aa127162675487f64144e6d9a1f337.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "1955897084",
+        "dynamic_url": "https://www.bilibili.com/video/BV1d9CszsEED"
+      },
+      "poster_url_fallback": "https://i2.hdslb.com/bfs/archive/4a09924626aa127162675487f64144e6d9a1f337.jpg",
+      "poster_url_local": "https://i2.hdslb.com/bfs/archive/4a09924626aa127162675487f64144e6d9a1f337.jpg"
+    },
+    {
+      "id": "wutheringwaves:BV1jYCxzZERn",
+      "game_name": "鸣潮",
+      "game_key": "wutheringwaves",
+      "category": "preview_program",
+      "category_label": "版本前瞻",
+      "title": "《鸣潮》4.0版本场景前瞻",
+      "description": "《鸣潮：永明的烬焰》全新年度篇章12月22日正式开启！\n全新地区「新联邦·布法罗山脉」即将开启，漂泊者来看看新地区的场景吧！",
+      "version": null,
+      "bvid": "BV1jYCxzZERn",
+      "published_at": "2026-12-11T19:20:02+08:00",
+      "duration": "01:48",
+      "url": "https://www.bilibili.com/video/BV1jYCxzZERn",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV1jYCxzZERn",
+      "poster_url": "https://i2.hdslb.com/bfs/archive/609f9ab589c04f99341a10baa7ce261effb1c9e1.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "1955897084",
+        "dynamic_url": "https://www.bilibili.com/video/BV1jYCxzZERn"
+      },
+      "poster_url_fallback": "https://i2.hdslb.com/bfs/archive/609f9ab589c04f99341a10baa7ce261effb1c9e1.jpg",
+      "poster_url_local": "https://i2.hdslb.com/bfs/archive/609f9ab589c04f99341a10baa7ce261effb1c9e1.jpg"
+    },
+    {
+      "id": "wutheringwaves:BV1BBCEz3E5z",
+      "game_name": "鸣潮",
+      "game_key": "wutheringwaves",
+      "category": "promotional_pv",
+      "category_label": "宣传影像",
+      "title": "《鸣潮》TGA2026宣传视频 | 隧铠充能已完毕",
+      "description": "《鸣潮》TGA2026宣传视频 | 隧铠充能已完毕\n今晚19:00，一起见证新联邦的帷幕拉开。",
+      "version": null,
+      "bvid": "BV1BBCEz3E5z",
+      "published_at": "2026-12-11T10:00:05+08:00",
+      "duration": "04:50",
+      "url": "https://www.bilibili.com/video/BV1BBCEz3E5z",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV1BBCEz3E5z",
+      "poster_url": "https://i1.hdslb.com/bfs/archive/f57ec5a11bc4ec8b3d662a31f56535b38996a720.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "1955897084",
+        "dynamic_url": "https://www.bilibili.com/video/BV1BBCEz3E5z"
+      },
+      "poster_url_fallback": "https://i1.hdslb.com/bfs/archive/f57ec5a11bc4ec8b3d662a31f56535b38996a720.jpg",
+      "poster_url_local": "https://i1.hdslb.com/bfs/archive/f57ec5a11bc4ec8b3d662a31f56535b38996a720.jpg"
+    },
     {
       "id": "wutheringwaves:BV1vFsJ63Eg4",
       "game_name": "鸣潮",

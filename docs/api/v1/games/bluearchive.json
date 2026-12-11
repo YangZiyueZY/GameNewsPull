@@ -1,8 +1,8 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-10T23:45:10+08:00",
-  "generated_at_utc": "2026-12-10T15:45:10.000Z",
+  "generated_at": "2026-12-12T00:55:50+08:00",
+  "generated_at_utc": "2026-12-11T16:55:50.000Z",
   "count": 1,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
@@ -72,10 +72,10 @@
     "birthdays": [],
     "current_version": "版本资讯更新中",
     "current_content": [
+      "限时活动【魔法少女Heavy Caliber～埃拉的野心与正义的资格~】介绍PV",
       "阿洛娜的日程笔记（第33期）",
       "#蔚蓝档案# 【综合战术测试 • 射击测试】即将开启！",
-      "#蔚蓝档案# 限时复刻招募活动即将开启，请老师不要错过哦！",
-      "#蔚蓝档案# 全新成员&家具互动动作即将更新！在咖啡厅配置“可互动的家具”后，当特定成员来访时，就会与家具产生交互动作！"
+      "#蔚蓝档案# 限时复刻招募活动即将开启，请老师不要错过哦！"
     ],
     "current_version_days": 0,
     "current_version_started_at": null,
@@ -83,7 +83,7 @@
     "next_version_at": null,
     "next_version_kind": null,
     "next_content": [],
-    "days_to_next_version": 7,
+    "days_to_next_version": 5,
     "preview_status": "尚未发布",
     "preview_title": null,
     "preview_start_at": null,
@@ -109,7 +109,7 @@
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1274105486497546261",
-            "fetched_at": "2026-12-10T23:45:10+08:00"
+            "fetched_at": "2026-12-12T00:55:50+08:00"
           }
         ],
         "version": null,
@@ -135,7 +135,7 @@
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1274105486497546261",
-            "fetched_at": "2026-12-10T23:45:10+08:00"
+            "fetched_at": "2026-12-12T00:55:50+08:00"
           }
         ],
         "version": null,
@@ -154,14 +154,14 @@
         "start_at": "2026-12-10T14:00:00+08:00",
         "end_at": "2026-12-17T13:59:00+08:00",
         "status": "进行中",
-        "days_remaining": 7,
+        "days_remaining": 5,
         "confidence": "high",
         "sources": [
           {
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1279671764124696577",
-            "fetched_at": "2026-12-10T23:45:10+08:00"
+            "fetched_at": "2026-12-12T00:55:50+08:00"
           }
         ],
         "version": null,
@@ -180,14 +180,14 @@
         "start_at": "2026-12-10T14:00:00+08:00",
         "end_at": "2026-12-17T13:59:00+08:00",
         "status": "进行中",
-        "days_remaining": 7,
+        "days_remaining": 5,
         "confidence": "high",
         "sources": [
           {
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1279671764124696577",
-            "fetched_at": "2026-12-10T23:45:10+08:00"
+            "fetched_at": "2026-12-12T00:55:50+08:00"
           }
         ],
         "version": null,
@@ -202,49 +202,49 @@
     "seasonal_curios": [],
     "sources": [
       {
+        "title": "互动抽奖 #蔚蓝档案#",
+        "url": "https://www.bilibili.com/opus/1280414031143763973",
+        "type": "official_community",
+        "claims": [],
+        "checked_at": "2026-12-12T00:55:50+08:00"
+      },
+      {
+        "title": "《蔚蓝档案》限时活动【魔法少女Heavy Caliber～埃拉的野心与正义的资格~】介绍PV",
+        "url": "https://www.bilibili.com/video/BV1HhCazWERz",
+        "type": "official_community",
+        "claims": [],
+        "checked_at": "2026-12-12T00:55:50+08:00"
+      },
+      {
         "title": "互动抽奖 #蔚蓝档案# #现在是基沃托斯时间# #基时已到#",
         "url": "https://www.bilibili.com/opus/1280154980173479958",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-10T23:45:10+08:00"
+        "checked_at": "2026-12-12T00:55:50+08:00"
       },
       {
         "title": "阿洛娜的日程笔记（第33期）",
         "url": "https://www.bilibili.com/opus/1280151093215494193",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-10T23:45:10+08:00"
+        "checked_at": "2026-12-12T00:55:50+08:00"
       },
       {
         "title": "#蔚蓝档案# 【综合战术测试 • 射击测试】即将开启！",
         "url": "https://www.bilibili.com/opus/1279718149749473280",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-10T23:45:10+08:00"
+        "checked_at": "2026-12-12T00:55:50+08:00"
       },
       {
         "title": "#蔚蓝档案# 限时复刻招募活动即将开启，请老师不要错过哦！",
         "url": "https://www.bilibili.com/opus/1279671764124696577",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-10T23:45:10+08:00"
-      },
-      {
-        "title": "#蔚蓝档案# 全新成员&家具互动动作即将更新！在咖啡厅配置“可互动的家具”后，当特定成员来访时，就会与家具产生交互动作！",
-        "url": "https://www.bilibili.com/opus/1279300678923059209",
-        "type": "official_community",
-        "claims": [],
-        "checked_at": "2026-12-10T23:45:10+08:00"
-      },
-      {
-        "title": "#蔚蓝档案# //////////档案启封//////////",
-        "url": "https://www.bilibili.com/opus/1278929593807405075",
-        "type": "official_community",
-        "claims": [],
-        "checked_at": "2026-12-10T23:45:10+08:00"
+        "checked_at": "2026-12-12T00:55:50+08:00"
       }
     ],
-    "facts_checked_at": "2026-12-10T23:45:10+08:00",
+    "facts_checked_at": "2026-12-12T00:55:50+08:00",
     "pact_banners": [],
     "next_node_at": "2026-12-17T13:59:00+08:00",
     "next_node_label": "本期卡池结束（威震七海的温柔月光）",

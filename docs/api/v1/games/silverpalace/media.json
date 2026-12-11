@@ -1,14 +1,37 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-10T23:45:10+08:00",
-  "generated_at_utc": "2026-12-10T15:45:10.000Z",
-  "count": 6,
+  "generated_at": "2026-12-12T00:55:50+08:00",
+  "generated_at_utc": "2026-12-11T16:55:50.000Z",
+  "count": 7,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "silverpalace:BV1WWCEzQEVr",
+      "game_name": "白银之城",
+      "game_key": "silverpalace",
+      "category": "promotional_pv",
+      "category_label": "宣传影像",
+      "title": "《白银之城》TGA 2026宣传PV | 踏火而行",
+      "description": "若注定至死无闻。若代价唯有此身。\n当以何面目前行？\n\n燃烧吧。自这漫长而可怕的清醒中——\n走入火，走入梦，走入夜的尽头。\n颠覆一切，永不复还。\n\n----------------------------------\n《白银之城》将于2026年12月14日全球同步开启公测，预下载现已开启！\n▍「疑案开幕」预抽卡活动开启中\n参与网页活动邀请好友预约，即可领取专属游戏道具、更有机会抽5080显卡~\n点击参与>>>https://www.bilibili.com/blackboard/era/ro7bzXmkZ2",
+      "version": null,
+      "bvid": "BV1WWCEzQEVr",
+      "published_at": "2026-12-11T11:00:12+08:00",
+      "duration": "06:03",
+      "url": "https://www.bilibili.com/video/BV1WWCEzQEVr",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV1WWCEzQEVr",
+      "poster_url": "https://i0.hdslb.com/bfs/archive/6ce6c463d694d13287dd3216fc58197b34c6e513.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "3546879304403742",
+        "dynamic_url": "https://www.bilibili.com/video/BV1WWCEzQEVr"
+      },
+      "poster_url_fallback": "https://i0.hdslb.com/bfs/archive/6ce6c463d694d13287dd3216fc58197b34c6e513.jpg",
+      "poster_url_local": "https://i0.hdslb.com/bfs/archive/6ce6c463d694d13287dd3216fc58197b34c6e513.jpg"
+    },
     {
       "id": "silverpalace:BV1VdCwzREEU",
       "game_name": "白银之城",

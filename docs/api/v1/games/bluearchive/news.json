@@ -1,14 +1,30 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-10T23:45:10+08:00",
-  "generated_at_utc": "2026-12-10T15:45:10.000Z",
-  "count": 26,
+  "generated_at": "2026-12-12T00:55:50+08:00",
+  "generated_at_utc": "2026-12-11T16:55:50.000Z",
+  "count": 23,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "1280413936623026192",
+      "game_key": "bluearchive",
+      "game_name": "蔚蓝档案",
+      "title": "《蔚蓝档案》限时活动【魔法少女Heavy Caliber～埃拉的野心与正义的资格~】介绍PV",
+      "summary": "了阻止游乐园里发生的某起事件，铃美、玲纱与志美子化身魔法少女潜入其中。\n尽管各自心怀迷茫，她们还是选择了出动。毕竟，总得有人挺身而出！\n\n限时活动【魔法少女Heavy Caliber～埃拉的野心与正义的资格~】将于12月17日开启！\n\n点击链接即可前往bilibili游戏中心下载：https://www.biligame.com/detail/?id=109864\n相关更多游戏内容详见后续《蔚蓝档案》官方账号及游戏内公告资讯推送！",
+      "url": "https://www.bilibili.com/video/BV1HhCazWERz",
+      "published_at": "2026-12-11T11:00:01+08:00",
+      "type": "video",
+      "images": [],
+      "cover": {
+        "url": "https://i0.hdslb.com/bfs/archive/caaeda2a72c5b125dd1906e3bb508cc3ca7129b1.jpg",
+        "fallback": "https://i0.hdslb.com/bfs/archive/caaeda2a72c5b125dd1906e3bb508cc3ca7129b1.jpg",
+        "local": "https://i0.hdslb.com/bfs/archive/caaeda2a72c5b125dd1906e3bb508cc3ca7129b1.jpg"
+      }
+    },
     {
       "id": "1280151093215494193",
       "game_key": "bluearchive",
@@ -459,76 +475,6 @@
           "url": "https://i0.hdslb.com/bfs/new_dyn/e6133a89e4a3800ac864a30dcb852c333493265644980448.jpg",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/e6133a89e4a3800ac864a30dcb852c333493265644980448.jpg",
           "local": "https://i0.hdslb.com/bfs/new_dyn/e6133a89e4a3800ac864a30dcb852c333493265644980448.jpg"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1269741370265829378",
-      "game_key": "bluearchive",
-      "game_name": "蔚蓝档案",
-      "title": "#蔚蓝档案# 老师，维护更新已结束",
-      "summary": "#蔚蓝档案#\n老师，维护更新已结束\n限时复刻活动【Sheside Outside】现已开启！\n主线故事【逝水年华的清唱剧篇】第1章（01~12话）现已更新！ \n\n■ 主线更新助力（1/3）：\n初级战术教育光盘选择券×8、中级战术教育光盘选择券×8、高级战术教育光盘选择券×3、信用积分×2600000\n可领取时间：11月12日 维护结束后 ~ 11月19日 13:59\n\n主线更新助力（2/3）：\n初级技术笔记选择券×45、中级技术笔记选择券×31、高级技术笔记选择券×15\n可领取时间：11月13日 11:00 ~ 11月19日 13:59\n\n主线更新助力（3/3）：\n熟练证书×1200、中级活动报告书×80、高级活动报告书×65\n可领取时间：11月14日 11:00 ~ 11月19日 13:59",
-      "url": "https://www.bilibili.com/opus/1269741370265829378",
-      "published_at": "2026-11-12T16:45:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/dc3c2331874ea30a3cdf6bafab64e9db3493265644980448.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/dc3c2331874ea30a3cdf6bafab64e9db3493265644980448.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/dc3c2331874ea30a3cdf6bafab64e9db3493265644980448.jpg"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1269389614594916361",
-      "game_key": "bluearchive",
-      "game_name": "蔚蓝档案",
-      "title": "《蔚蓝档案》11月12日维护更新说明",
-      "summary": "[图片]\n“欢迎连接【什亭之箱】，老师。”\n为保证更好的游戏体验，我们计划于 11月12日 14:00 开始进行维护更新，预计持续4小时，维护开始后将无法登录游戏，在游戏中的玩家会被系统强制要求下线。\n为确保账号数据正常，请在维护前结束关卡并关闭游戏。开服时间根据实际情况可能会出现提前或延后的情况，请关注官方消息。\n以下是本次维护更新的详细内容：\n■ 维护时间\n11月12日 14:00 ~ 18:00（预计）\n...",
-      "url": "https://www.bilibili.com/opus/1269389614594916361",
-      "published_at": "2026-11-11T18:00:01+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/729ccb1c2ae64f66418902ce24faa9b13493265644980448.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/729ccb1c2ae64f66418902ce24faa9b13493265644980448.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/729ccb1c2ae64f66418902ce24faa9b13493265644980448.jpg"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1269374152715796480",
-      "game_key": "bluearchive",
-      "game_name": "蔚蓝档案",
-      "title": "《蔚蓝档案》【今日几分甜】魔卡少女艾利",
-      "summary": "已经不能再回头了......\n*“命运”仅供参考，最终解释权归艾利所有。\n\n点击链接即可前往bilibili游戏中心下载：https://www.biligame.com/detail/?id=109864",
-      "url": "https://www.bilibili.com/video/BV1exxQ6qEn3",
-      "published_at": "2026-11-11T17:00:01+08:00",
-      "type": "video",
-      "images": [],
-      "cover": {
-        "url": "https://i1.hdslb.com/bfs/archive/7f07aca02fbc000bb0740da24c0e82387401c5d9.jpg",
-        "fallback": "https://i1.hdslb.com/bfs/archive/7f07aca02fbc000bb0740da24c0e82387401c5d9.jpg",
-        "local": "https://i1.hdslb.com/bfs/archive/7f07aca02fbc000bb0740da24c0e82387401c5d9.jpg"
-      }
-    },
-    {
-      "id": "1269281379239067667",
-      "game_key": "bluearchive",
-      "game_name": "蔚蓝档案",
-      "title": "#蔚蓝档案# 在基沃托斯某处的废弃地下圣堂，观测到了因扭曲的神秘而显现的人造天使格里高利。",
-      "summary": "#蔚蓝档案#\n在基沃托斯某处的废弃地下圣堂，观测到了因扭曲的神秘而显现的人造天使格里高利。\n它是被称为“诸圣相通”的人造天使系列的完成形态，是在数秘会的实验中诞生的神秘怪物。\n直到现在，那个怪物仍然在地下圣堂中演奏着管风琴。没有人知道，在旋律的结尾等待着的会是什么……\n\n■ 活动时间\n• 赛季持续时间：11月12日 维护结束后 ~ 11月19日 03:59\n• 排名奖励结算时间：11月19日 04:00 ~ 11月19日 23:59\n• 排名奖励领取时间：11月20日 00:00 ~ 11月26日 13:59\n\n■ 首领\"格里高利\"的信息\n• 地形：室内战\n• 难度：分为8种（NORMAL、HARD、VERYHARD、HARDCORE、EXTREME、INSANE、TORMENT、LUNATIC）\n• 防御类型：轻装甲\n• 攻击类型：神秘（INSANE/TORMENT/LUNATIC）\n\n■ 参加条件\n• 通关任务（普通难度）4-1\n\n■ 关于排名奖励\n• 赛季结束时，将根据排名获得相应的排名奖励\n• 获得的排名越高，可以领取的奖励越丰厚",
-      "url": "https://www.bilibili.com/opus/1269281379239067667",
-      "published_at": "2026-11-11T11:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/fa4e6bd78b4b25f63783bb62f259e73c3493265644980448.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/fa4e6bd78b4b25f63783bb62f259e73c3493265644980448.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/fa4e6bd78b4b25f63783bb62f259e73c3493265644980448.png"
         }
       ],
       "cover": null
