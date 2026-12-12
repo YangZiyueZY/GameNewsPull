@@ -1,14 +1,52 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-12T00:55:50+08:00",
-  "generated_at_utc": "2026-12-11T16:55:50.000Z",
-  "count": 54,
+  "generated_at": "2026-12-12T23:54:25+08:00",
+  "generated_at_utc": "2026-12-12T15:54:25.000Z",
+  "count": 52,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "1280800481561542696",
+      "game_key": "endfield",
+      "game_name": "明日方舟：终末地",
+      "title": "#加油吧！终末地##明日方舟：终末地# 今晚不加班《加油吧！终末地》19话",
+      "summary": "#加油吧！终末地##明日方舟：终末地#\n今晚不加班《加油吧！终末地》19话",
+      "url": "https://www.bilibili.com/opus/1280800481561542696",
+      "published_at": "2026-12-12T12:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/d6a577ecc535c2d45c18e875a2a673721265652806.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/d6a577ecc535c2d45c18e875a2a673721265652806.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/d6a577ecc535c2d45c18e875a2a673721265652806.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/6cc12724533923ed411f819e4da8cecf1265652806.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/6cc12724533923ed411f819e4da8cecf1265652806.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/6cc12724533923ed411f819e4da8cecf1265652806.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/5cb1786ee2b577b68f32c1da00037e641265652806.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/5cb1786ee2b577b68f32c1da00037e641265652806.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/5cb1786ee2b577b68f32c1da00037e641265652806.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/febf97916a01b3d251f33842b067f02a1265652806.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/febf97916a01b3d251f33842b067f02a1265652806.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/febf97916a01b3d251f33842b067f02a1265652806.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/f0dbff3aad4b5b8a2b07d8db53197ca31265652806.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/f0dbff3aad4b5b8a2b07d8db53197ca31265652806.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/f0dbff3aad4b5b8a2b07d8db53197ca31265652806.jpg"
+        }
+      ],
+      "cover": null
+    },
     {
       "id": "1280408550752911363",
       "game_key": "endfield",
@@ -985,80 +1023,6 @@
         "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/b05bfbac05f4ad96.jpg",
         "local": "img/b05bfbac05f4ad96.jpg"
       }
-    },
-    {
-      "id": "1271538814034116615",
-      "game_key": "endfield",
-      "game_name": "明日方舟：终末地",
-      "title": "#明日方舟终末地##丹青渡# 「理智补给」限时活动说明",
-      "summary": "#明日方舟终末地##丹青渡#\n「理智补给」限时活动说明\n\n▼//活动时间\n2026/11/18 04:00 - 2026/11/25 04:00（服务器时间）\n\n▼//活动奖励\n活动期间，每日完成指定任务，可获得【应急理智加强剂】×4、【理智消耗许可】×8。\n\n▼//参与条件\n完成主线任务「第一章 - 进程Ⅱ - 开拓前路」\n\n▼//活动说明\n· 活动期间，每日将固定开放3个理智补给任务，完成任务即可获得奖励。\n· 每日的理智补给任务将于次日04:00（服务器时间）刷新，请管理员及时领取奖励。\n\n※ 更多活动详细说明，请前往游戏内【活动中心】查看。",
-      "url": "https://www.bilibili.com/opus/1271538814034116615",
-      "published_at": "2026-11-17T13:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/73cf71be18410ad41cd0f735df1746a51265652806.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/73cf71be18410ad41cd0f735df1746a51265652806.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/73cf71be18410ad41cd0f735df1746a51265652806.jpg"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1271136845899497543",
-      "game_key": "endfield",
-      "game_name": "明日方舟：终末地",
-      "title": "#明日方舟终末地##穿越甚大蘑境与你相逢# 《明日方舟：终末地》全新版本&2.0揭幕前瞻特别节目即将于11月21日19…",
-      "summary": "#明日方舟终末地##穿越甚大蘑境与你相逢#\n《明日方舟：终末地》全新版本&2.0揭幕前瞻特别节目即将于11月21日19:30播出。\n穿越蘑境，共赴新程。\n蘑菇正在窃窃私语，蜜饼载着新鲜出炉的香气飞过，眼前之人是否真实？\n管理员，一场美味与欢乐的奇妙探险正期待与您同行。\n\n观看地址:\nBilibili：https://live.bilibili.com/1921300321\n\n点击下方【预约直播】",
-      "url": "https://www.bilibili.com/opus/1271136845899497543",
-      "published_at": "2026-11-16T11:00:10+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/d1fb63e04b7d6274d033fdae6a7ae71b1265652806.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/d1fb63e04b7d6274d033fdae6a7ae71b1265652806.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/d1fb63e04b7d6274d033fdae6a7ae71b1265652806.png"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1270410096644456456",
-      "game_key": "endfield",
-      "game_name": "明日方舟：终末地",
-      "title": "#加油吧！终末地##明日方舟：终末地# 任性访客《加油吧！终末地》17话",
-      "summary": "#加油吧！终末地##明日方舟：终末地#\n任性访客《加油吧！终末地》17话",
-      "url": "https://www.bilibili.com/opus/1270410096644456456",
-      "published_at": "2026-11-14T12:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/d9665a8a9312fe4ff0166e0cce84f79f1265652806.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/d9665a8a9312fe4ff0166e0cce84f79f1265652806.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/d9665a8a9312fe4ff0166e0cce84f79f1265652806.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/f4a9a711bc7627608f45f283aa7995e61265652806.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/f4a9a711bc7627608f45f283aa7995e61265652806.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/f4a9a711bc7627608f45f283aa7995e61265652806.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/d8462772b1cbc0ce34cfe90819b02c321265652806.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/d8462772b1cbc0ce34cfe90819b02c321265652806.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/d8462772b1cbc0ce34cfe90819b02c321265652806.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/0a70d5003d9e3fa0c74b210ce9f22e9a1265652806.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/0a70d5003d9e3fa0c74b210ce9f22e9a1265652806.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/0a70d5003d9e3fa0c74b210ce9f22e9a1265652806.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/caf17bc24d2f513fe989ac20bb19e7fd1265652806.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/caf17bc24d2f513fe989ac20bb19e7fd1265652806.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/caf17bc24d2f513fe989ac20bb19e7fd1265652806.jpg"
-        }
-      ],
-      "cover": null
     }
   ]
 }

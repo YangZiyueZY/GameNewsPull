@@ -1,14 +1,85 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-12T00:55:50+08:00",
-  "generated_at_utc": "2026-12-11T16:55:50.000Z",
-  "count": 23,
+  "generated_at": "2026-12-12T23:54:25+08:00",
+  "generated_at_utc": "2026-12-12T15:54:25.000Z",
+  "count": 25,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "1280831405318733830",
+      "game_key": "bluearchive",
+      "game_name": "蔚蓝档案",
+      "title": "#蔚蓝档案# //////////档案启封//////////",
+      "summary": "#蔚蓝档案#\n//////////档案启封//////////\n■ 铃美（魔法）\n\n作为崔尼蒂自警团潜伏行动的一环，她被迫穿上了魔法少女的服装。\n她对魔法少女几乎一无所知，而且也很害怕在众人面前露面，但她还是靠着自己的认真与责任感，努力克服着一切难关。\n\n“这，这不是我的个人爱好……！真的！真的不是！”",
+      "url": "https://www.bilibili.com/opus/1280831405318733830",
+      "published_at": "2026-12-12T14:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/92d286f19abbf12ab4b83b57434d1db03493265644980448.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/92d286f19abbf12ab4b83b57434d1db03493265644980448.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/92d286f19abbf12ab4b83b57434d1db03493265644980448.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/7a29014a96912b6944c53911aa73e7533493265644980448.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/7a29014a96912b6944c53911aa73e7533493265644980448.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/7a29014a96912b6944c53911aa73e7533493265644980448.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/a59f73d70fddf703c6e99af5a684b8ef3493265644980448.gif",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/a59f73d70fddf703c6e99af5a684b8ef3493265644980448.gif",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/a59f73d70fddf703c6e99af5a684b8ef3493265644980448.gif"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/37d2a69d79045b8cd1c3553f5fe191723493265644980448.gif",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/37d2a69d79045b8cd1c3553f5fe191723493265644980448.gif",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/37d2a69d79045b8cd1c3553f5fe191723493265644980448.gif"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1280785019668791297",
+      "game_key": "bluearchive",
+      "game_name": "蔚蓝档案",
+      "title": "#蔚蓝档案# //////////档案启封//////////",
+      "summary": "#蔚蓝档案# \n//////////档案启封//////////\n■ 兰舞\n\n咕咚咕咚头盔团的队长。\n深受部下信赖的领导者。虽然什么事情都愿意尝试，但运气似乎不是特别好。\n\n“就这点本事还敢嘚瑟！”",
+      "url": "https://www.bilibili.com/opus/1280785019668791297",
+      "published_at": "2026-12-12T11:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/376a948eda64774d144c10f4a13429533493265644980448.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/376a948eda64774d144c10f4a13429533493265644980448.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/376a948eda64774d144c10f4a13429533493265644980448.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/b3e41ef0108e655cd0e55853f07ff0d03493265644980448.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/b3e41ef0108e655cd0e55853f07ff0d03493265644980448.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/b3e41ef0108e655cd0e55853f07ff0d03493265644980448.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/88b990e7098fb41ccfdaa78113531e6b3493265644980448.gif",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/88b990e7098fb41ccfdaa78113531e6b3493265644980448.gif",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/88b990e7098fb41ccfdaa78113531e6b3493265644980448.gif"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/ce6bf83d8b43184be88cb62fddcfe7173493265644980448.gif",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/ce6bf83d8b43184be88cb62fddcfe7173493265644980448.gif",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/ce6bf83d8b43184be88cb62fddcfe7173493265644980448.gif"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/4a0409414415151cbf5967ef2236a60a3493265644980448.gif",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/4a0409414415151cbf5967ef2236a60a3493265644980448.gif",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/4a0409414415151cbf5967ef2236a60a3493265644980448.gif"
+        }
+      ],
+      "cover": null
+    },
     {
       "id": "1280413936623026192",
       "game_key": "bluearchive",

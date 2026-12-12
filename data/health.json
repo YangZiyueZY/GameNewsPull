@@ -1,49 +1,49 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-12T00:56:43+08:00",
-  "checked_at_utc": "2026-12-11T16:56:43.911Z",
+  "checked_at": "2026-12-12T23:56:24+08:00",
+  "checked_at_utc": "2026-12-12T15:56:24.373Z",
   "stale_since": null,
   "reason": null,
   "games": [
     {
       "name": "原神",
       "mid": "401742377",
-      "pages": 2,
-      "fetched": 24,
-      "parsed": 24,
-      "inserted": 4,
+      "pages": 1,
+      "fetched": 12,
+      "parsed": 12,
+      "inserted": 0,
       "coverage": 100,
-      "opus": "12/12"
+      "opus": "6/6"
     },
     {
       "name": "绝区零",
       "mid": "1636034895",
-      "pages": 2,
-      "fetched": 25,
-      "parsed": 25,
-      "inserted": 2,
+      "pages": 1,
+      "fetched": 13,
+      "parsed": 13,
+      "inserted": 0,
       "coverage": 100,
-      "opus": "9/9"
+      "opus": "5/5"
     },
     {
       "name": "崩坏：星穹铁道",
       "mid": "1340190821",
-      "pages": 3,
-      "fetched": 35,
-      "parsed": 35,
-      "inserted": 20,
+      "pages": 2,
+      "fetched": 24,
+      "parsed": 24,
+      "inserted": 6,
       "coverage": 100,
-      "opus": "24/24"
+      "opus": "17/17"
     },
     {
       "name": "星布谷地",
       "mid": "3546622923377024",
-      "pages": 2,
-      "fetched": 25,
-      "parsed": 25,
-      "inserted": 3,
+      "pages": 1,
+      "fetched": 13,
+      "parsed": 13,
+      "inserted": 0,
       "coverage": 100,
-      "opus": "19/19"
+      "opus": "11/11"
     },
     {
       "name": "崩坏：因缘精灵",
@@ -61,7 +61,7 @@
       "pages": 2,
       "fetched": 25,
       "parsed": 25,
-      "inserted": 1,
+      "inserted": 2,
       "coverage": 100,
       "opus": "23/23"
     },
@@ -71,19 +71,19 @@
       "pages": 2,
       "fetched": 25,
       "parsed": 25,
-      "inserted": 2,
+      "inserted": 1,
       "coverage": 100,
       "opus": "12/12"
     },
     {
       "name": "鸣潮",
       "mid": "1955897084",
-      "pages": 3,
-      "fetched": 36,
-      "parsed": 36,
-      "inserted": 14,
+      "pages": 2,
+      "fetched": 24,
+      "parsed": 24,
+      "inserted": 4,
       "coverage": 100,
-      "opus": "17/17"
+      "opus": "9/9"
     },
     {
       "name": "蔚蓝档案",
@@ -101,7 +101,7 @@
       "pages": 2,
       "fetched": 25,
       "parsed": 25,
-      "inserted": 1,
+      "inserted": 2,
       "coverage": 100,
       "opus": "16/16"
     },
@@ -111,35 +111,35 @@
       "pages": 2,
       "fetched": 24,
       "parsed": 24,
-      "inserted": 8,
+      "inserted": 11,
       "coverage": 100,
-      "opus": "13/13"
+      "opus": "14/14"
     },
     {
       "name": "碧蓝航线",
       "mid": "233114659",
-      "pages": 3,
-      "fetched": 36,
-      "parsed": 36,
-      "inserted": 13,
+      "pages": 2,
+      "fetched": 24,
+      "parsed": 24,
+      "inserted": 10,
       "coverage": 100,
-      "opus": "31/31"
+      "opus": "23/23"
     },
     {
       "name": "异环",
       "mid": "3546636978489848",
-      "pages": 1,
-      "fetched": 13,
-      "parsed": 13,
-      "inserted": 0,
+      "pages": 2,
+      "fetched": 24,
+      "parsed": 24,
+      "inserted": 1,
       "coverage": 100,
-      "opus": "11/11"
+      "opus": "18/18"
     }
   ],
   "failed_games": [],
   "endpoint_check": {},
-  "store_count": 1584,
-  "feed_generated_at": "2026-12-12T00:55:50+08:00",
+  "store_count": 1623,
+  "feed_generated_at": "2026-12-12T23:54:25+08:00",
   "banner_warnings": [
     "[wutheringwaves] 「但愿长圆如此夜」字典未收录（官方源，已保留）: 心",
     "[wutheringwaves] 「余心所向九死未悔」字典未收录（官方源，已保留）: 锁暝",
@@ -197,8 +197,7 @@
     "[petitplanet] 未解析到卡池，up_banners 置空",
     "[endfield] 丢弃无起止时间的卡池: 重构寻访1",
     "[azurlane] 未解析到卡池，up_banners 置空",
-    "[节点告警] 以下游戏既无版本日期也无卡池排期，页面只能显示「暂未公布」: petitplanet、azurlane",
-    "[信源告警] azurlane-en 本轮 0 条（上轮 1 条），可能失效"
+    "[节点告警] 以下游戏既无版本日期也无卡池排期，页面只能显示「暂未公布」: petitplanet、azurlane"
   ],
   "banner_sources": [
     {
@@ -275,9 +274,9 @@
   "trigger": {
     "event": "schedule",
     "schedule": "30 1 * * *",
-    "at_utc": "2026-12-11T16:54:44Z",
-    "at_cst": "2026-12-12T00:54:44+08:00",
-    "expected_utc": "2026-12-11T01:30:00Z",
-    "offset_minutes": 925
+    "at_utc": "2026-12-12T15:53:36Z",
+    "at_cst": "2026-12-12T23:53:36+08:00",
+    "expected_utc": "2026-12-12T01:30:00Z",
+    "offset_minutes": 864
   }
 }

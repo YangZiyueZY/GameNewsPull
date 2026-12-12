@@ -1,14 +1,37 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-12T00:55:50+08:00",
-  "generated_at_utc": "2026-12-11T16:55:50.000Z",
-  "count": 2,
+  "generated_at": "2026-12-12T23:54:25+08:00",
+  "generated_at_utc": "2026-12-12T15:54:25.000Z",
+  "count": 3,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "azurlane:BV18PCxzmE1p",
+      "game_name": "碧蓝航线",
+      "game_key": "azurlane",
+      "category": "preview_program",
+      "category_label": "版本前瞻",
+      "title": "《碧蓝航线》「暖冬赴约 一舰倾心——冬日暖心快报」直播全程回顾",
+      "description": "《碧蓝航线》「冬日暖心快报」圆满落幕，特意为各位指挥官奉上本次直播的全程回顾视频( •̀ ω •́ )✧\n本次直播福利包含「心智魔方×6、试作型布里MKII×1、物资×5000、石油×4000、心智单元×500、舰艇攻击教材T3×2、舰艇防御教材T3×2、舰艇辅助教材T3×2、威斯克科技箱T4×5」，以上奖励将于12月16日维护后通过游戏邮件的形式进行全服发放，请指挥官注意查收~\n更多福利及活动详情：https://game.bilibili.com/blhx/2026ndfyyjqx/",
+      "version": null,
+      "bvid": "BV18PCxzmE1p",
+      "published_at": "2026-12-12T12:00:14+08:00",
+      "duration": "24:05",
+      "url": "https://www.bilibili.com/video/BV18PCxzmE1p",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV18PCxzmE1p",
+      "poster_url": "https://i2.hdslb.com/bfs/archive/915ada50b49547b2722c75ed76e4b3f7f3e17f76.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "233114659",
+        "dynamic_url": "https://www.bilibili.com/video/BV18PCxzmE1p"
+      },
+      "poster_url_fallback": "https://i2.hdslb.com/bfs/archive/915ada50b49547b2722c75ed76e4b3f7f3e17f76.jpg",
+      "poster_url_local": "https://i2.hdslb.com/bfs/archive/915ada50b49547b2722c75ed76e4b3f7f3e17f76.jpg"
+    },
     {
       "id": "azurlane:BV14QynzPEUj",
       "game_name": "碧蓝航线",

@@ -1,14 +1,62 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-12T00:55:50+08:00",
-  "generated_at_utc": "2026-12-11T16:55:50.000Z",
-  "count": 16,
+  "generated_at": "2026-12-12T23:54:25+08:00",
+  "generated_at_utc": "2026-12-12T15:54:25.000Z",
+  "count": 17,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "1280831424625115206",
+      "game_key": "hsr",
+      "game_name": "崩坏：星穹铁道",
+      "title": "《崩坏：星穹铁道》无名太空狂想：「开拓者•终末」",
+      "summary": "「是我们选择了命运，而非命运选择了我们。」\n \n无命之人，无名之地，选择将道路分成光与影。\n逆时而行吧！「开拓」与「终末」必将交汇——\n此行终抵群星，抑或末路？",
+      "url": "https://www.bilibili.com/video/BV1jvCtzNErj",
+      "published_at": "2026-12-12T14:00:05+08:00",
+      "type": "video",
+      "images": [],
+      "cover": {
+        "url": "https://i1.hdslb.com/bfs/archive/08eec058e7f71660f91e3848b9b2c44721176a46.jpg",
+        "fallback": "https://i1.hdslb.com/bfs/archive/08eec058e7f71660f91e3848b9b2c44721176a46.jpg",
+        "local": "https://i1.hdslb.com/bfs/archive/08eec058e7f71660f91e3848b9b2c44721176a46.jpg"
+      }
+    },
+    {
+      "id": "1280815958470950992",
+      "game_key": "hsr",
+      "game_name": "崩坏：星穹铁道",
+      "title": "《崩坏：星穹铁道》无名太空狂想：「失乡客」",
+      "summary": "「我的名字下挂着不少头衔：『船长』，『钟表匠』，『启行港总督』…但若要论及我是谁，既然无名域…那片宇宙早已挤满了沦落天涯的旅人，就当我是一介『失乡客』吧。」\n \n罗盘直指新世界，终点是至暗的谎言。\n命运要嘲弄他，他却重燃开拓的篝火，向叛者复仇。\n时间的骇浪，更猛烈些！那失乡之人定会再度启航。\n\n中文CV：林景\n日文CV：坂泰斗\n韩文CV：김병현",
+      "url": "https://www.bilibili.com/video/BV1L9CszxEFG",
+      "published_at": "2026-12-12T13:00:04+08:00",
+      "type": "video",
+      "images": [],
+      "cover": {
+        "url": "https://i0.hdslb.com/bfs/archive/a9b79cfc653f7b5f1189baa7d3d3cb9b798a8b44.jpg",
+        "fallback": "https://i0.hdslb.com/bfs/archive/a9b79cfc653f7b5f1189baa7d3d3cb9b798a8b44.jpg",
+        "local": "https://i0.hdslb.com/bfs/archive/a9b79cfc653f7b5f1189baa7d3d3cb9b798a8b44.jpg"
+      }
+    },
+    {
+      "id": "1280800548106272803",
+      "game_key": "hsr",
+      "game_name": "崩坏：星穹铁道",
+      "title": "《崩坏：星穹铁道》无名太空狂想：「流萤•末光」",
+      "summary": "「久别啦。接过无名域的格拉默遗产，我终于能在阳光下，普普通通地和你相见、相识。这一次，不以星核猎手或格拉默女皇的身份，我想自己书写『流萤』的故事。」\n \n飞萤易逝，沉重的宿命依旧如影随形。\n帝国的迷梦付之一炬，万千骑士化为双翼，她向明日支取火焰——\n破茧燃尽之处，即是黎明。\n\n中文CV：宋媛媛\n日文CV：楠木灯\n韩文CV：유혜지",
+      "url": "https://www.bilibili.com/video/BV1DACxzEEy1",
+      "published_at": "2026-12-12T12:00:16+08:00",
+      "type": "video",
+      "images": [],
+      "cover": {
+        "url": "https://i0.hdslb.com/bfs/archive/17888c4b93b89ffaa5e366acc4ce92f5d213d3d4.jpg",
+        "fallback": "https://i0.hdslb.com/bfs/archive/17888c4b93b89ffaa5e366acc4ce92f5d213d3d4.jpg",
+        "local": "https://i0.hdslb.com/bfs/archive/17888c4b93b89ffaa5e366acc4ce92f5d213d3d4.jpg"
+      }
+    },
     {
       "id": "1280559533880508423",
       "game_key": "hsr",
@@ -411,157 +459,6 @@
           "url": "https://i0.hdslb.com/bfs/new_dyn/6578fe945988ce2dedb98506077f0b2b1340190821.png",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/6578fe945988ce2dedb98506077f0b2b1340190821.png",
           "local": "https://i0.hdslb.com/bfs/new_dyn/6578fe945988ce2dedb98506077f0b2b1340190821.png"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1270410096682205192",
-      "game_key": "hsr",
-      "game_name": "崩坏：星穹铁道",
-      "title": "#崩坏星穹铁道# #此刻将群星付之一笑# 欢迎来到乐园 | 来自点星船的邀请函",
-      "summary": "#崩坏星穹铁道# #此刻将群星付之一笑# 欢迎来到乐园 | 来自点星船的邀请函 \n\n社长大人！黑心社长寄来了请柬，说是要邀请全报社的狸猫都去参观点星船呶~\n狸猫们已经洗得香喷喷，就等社长大人发话呶！",
-      "url": "https://www.bilibili.com/opus/1270410096682205192",
-      "published_at": "2026-11-14T12:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/8b07c5c050b5cc7d87f2a54716a5a5451340190821.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/8b07c5c050b5cc7d87f2a54716a5a5451340190821.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/8b07c5c050b5cc7d87f2a54716a5a5451340190821.png"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/08c81dc38142208f16b14f4cb1ffebab1340190821.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/08c81dc38142208f16b14f4cb1ffebab1340190821.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/08c81dc38142208f16b14f4cb1ffebab1340190821.png"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/8531454e6fe284a9847ce0b8cb64d4d51340190821.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/8531454e6fe284a9847ce0b8cb64d4d51340190821.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/8531454e6fe284a9847ce0b8cb64d4d51340190821.png"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/d496dbc189761f2b877bf1c3ac7d9be51340190821.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/d496dbc189761f2b877bf1c3ac7d9be51340190821.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/d496dbc189761f2b877bf1c3ac7d9be51340190821.png"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/7f02192c8260d8e9d99304614f46c1961340190821.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/7f02192c8260d8e9d99304614f46c1961340190821.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/7f02192c8260d8e9d99304614f46c1961340190821.png"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/9ad2566d4f53a8280311c74594967da61340190821.gif",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/9ad2566d4f53a8280311c74594967da61340190821.gif",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/9ad2566d4f53a8280311c74594967da61340190821.gif"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/ae976815b84cf4580f7a4353d1d05dda1340190821.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/ae976815b84cf4580f7a4353d1d05dda1340190821.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/ae976815b84cf4580f7a4353d1d05dda1340190821.png"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/a1fa4625a4e8efab61b77138df9b08531340190821.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/a1fa4625a4e8efab61b77138df9b08531340190821.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/a1fa4625a4e8efab61b77138df9b08531340190821.png"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/8619ff6b1f542d3a2fc6c5c83131886a1340190821.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/8619ff6b1f542d3a2fc6c5c83131886a1340190821.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/8619ff6b1f542d3a2fc6c5c83131886a1340190821.png"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/49b0fe2f6f3cc7d6a48dc72000dd57a01340190821.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/49b0fe2f6f3cc7d6a48dc72000dd57a01340190821.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/49b0fe2f6f3cc7d6a48dc72000dd57a01340190821.png"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/8fe4b5cd069b14015ee5c0910cd9071d1340190821.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/8fe4b5cd069b14015ee5c0910cd9071d1340190821.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/8fe4b5cd069b14015ee5c0910cd9071d1340190821.png"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1270039011488956416",
-      "game_key": "hsr",
-      "game_name": "崩坏：星穹铁道",
-      "title": "#崩坏星穹铁道# #此刻将群星付之一笑# 命运的魔术",
-      "summary": "#崩坏星穹铁道# #此刻将群星付之一笑# 命运的魔术\n\n一副记述了命运的魔术卡牌。\n\n你也可以把它们当做一位朋友的祝福，愿你在未来漫长的旅途中，永远有欢愉相伴。",
-      "url": "https://www.bilibili.com/opus/1270039011488956416",
-      "published_at": "2026-11-13T12:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/eec50cbcf7385a674815281746d912881340190821.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/eec50cbcf7385a674815281746d912881340190821.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/eec50cbcf7385a674815281746d912881340190821.png"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/b52d8564bf8d21f20547cebbc16016fb1340190821.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/b52d8564bf8d21f20547cebbc16016fb1340190821.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/b52d8564bf8d21f20547cebbc16016fb1340190821.png"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/5a12db03f2ed027f429462970cb9dfcd1340190821.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/5a12db03f2ed027f429462970cb9dfcd1340190821.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/5a12db03f2ed027f429462970cb9dfcd1340190821.png"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/dd33032b73afb05da99275e292a96b761340190821.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/dd33032b73afb05da99275e292a96b761340190821.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/dd33032b73afb05da99275e292a96b761340190821.png"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/d861e5e171abeb27cdaaee7fc75b21061340190821.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/d861e5e171abeb27cdaaee7fc75b21061340190821.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/d861e5e171abeb27cdaaee7fc75b21061340190821.png"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/7d5f76d2f72416e46960123076d563371340190821.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/7d5f76d2f72416e46960123076d563371340190821.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/7d5f76d2f72416e46960123076d563371340190821.png"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/66d6f085f0389dde839428a78538b8361340190821.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/66d6f085f0389dde839428a78538b8361340190821.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/66d6f085f0389dde839428a78538b8361340190821.png"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/a0cb3a75530d91d9e01dbf02cfa200291340190821.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/a0cb3a75530d91d9e01dbf02cfa200291340190821.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/a0cb3a75530d91d9e01dbf02cfa200291340190821.png"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/25c1aa00284cb31ddebf723049f90e0c1340190821.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/25c1aa00284cb31ddebf723049f90e0c1340190821.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/25c1aa00284cb31ddebf723049f90e0c1340190821.png"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/d92e504898e46d5c0c2f1ee3e0f70f761340190821.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/d92e504898e46d5c0c2f1ee3e0f70f761340190821.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/d92e504898e46d5c0c2f1ee3e0f70f761340190821.png"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/994ae9b3a7f1a6beb2352bf0ced5c98e1340190821.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/994ae9b3a7f1a6beb2352bf0ced5c98e1340190821.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/994ae9b3a7f1a6beb2352bf0ced5c98e1340190821.png"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/4fb635318c202a8b0c674b1581d680421340190821.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/4fb635318c202a8b0c674b1581d680421340190821.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/4fb635318c202a8b0c674b1581d680421340190821.png"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/2d93151920308e998e54c19faf74ca301340190821.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/2d93151920308e998e54c19faf74ca301340190821.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/2d93151920308e998e54c19faf74ca301340190821.png"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/7315315763f5d410fa77f03a2c99f4ec1340190821.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/7315315763f5d410fa77f03a2c99f4ec1340190821.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/7315315763f5d410fa77f03a2c99f4ec1340190821.png"
         }
       ],
       "cover": null

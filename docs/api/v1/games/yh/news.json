@@ -1,14 +1,32 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-12T00:55:50+08:00",
-  "generated_at_utc": "2026-12-11T16:55:50.000Z",
-  "count": 29,
+  "generated_at": "2026-12-12T23:54:25+08:00",
+  "generated_at_utc": "2026-12-12T15:54:25.000Z",
+  "count": 28,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "1280785019683471363",
+      "game_key": "yh",
+      "game_name": "异环",
+      "title": "海特洛档案丨妮夏",
+      "summary": "#绯愿的终幕曲# #异环妮夏# #异环#\n「掌控能力，约束能力……我不会犯相同的错误。」 \n\n超自然都市开放世界RPG《异环》全新版本「绯愿的终幕曲」即将开启！立刻下载>>>https://www.biligame.com/detail/?id=111795",
+      "url": "https://www.bilibili.com/opus/1280785019683471363",
+      "published_at": "2026-12-12T11:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/fb905e8a9db2fbce343199b8a40d4a393546636978489848.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/fb905e8a9db2fbce343199b8a40d4a393546636978489848.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/fb905e8a9db2fbce343199b8a40d4a393546636978489848.jpg"
+        }
+      ],
+      "cover": null
+    },
     {
       "id": "1280042851427680274",
       "game_key": "yh",
@@ -602,42 +620,6 @@
           "url": "https://i0.hdslb.com/bfs/new_dyn/02a49cbc0f464d20222efa02392ac57a3546636978489848.jpg",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/02a49cbc0f464d20222efa02392ac57a3546636978489848.jpg",
           "local": "https://i0.hdslb.com/bfs/new_dyn/02a49cbc0f464d20222efa02392ac57a3546636978489848.jpg"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1270765719955439618",
-      "game_key": "yh",
-      "game_name": "异环",
-      "title": "海特洛特别资讯 | 绘莉",
-      "summary": "#异环# #异环绘莉#\n「下一出剧目的内容……还请允许我暂时保密。如果您有所期待，就让我们在乐园里再见吧！」",
-      "url": "https://www.bilibili.com/opus/1270765719955439618",
-      "published_at": "2026-11-15T11:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/e8de0996456105cdfdeba5969517c2643546636978489848.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/e8de0996456105cdfdeba5969517c2643546636978489848.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/e8de0996456105cdfdeba5969517c2643546636978489848.jpg"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1270394634738073601",
-      "game_key": "yh",
-      "game_name": "异环",
-      "title": "海特洛特别资讯 | 妮夏",
-      "summary": "#异环# #异环妮夏#\n「报告……E.T.D六队见习队员妮夏，负责信息整理和支援工作，信息通报完毕。」",
-      "url": "https://www.bilibili.com/opus/1270394634738073601",
-      "published_at": "2026-11-14T11:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/23c0d057ce3cf4c6ad2b35878247544d3546636978489848.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/23c0d057ce3cf4c6ad2b35878247544d3546636978489848.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/23c0d057ce3cf4c6ad2b35878247544d3546636978489848.jpg"
         }
       ],
       "cover": null

@@ -1,8 +1,8 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-12T00:55:50+08:00",
-  "generated_at_utc": "2026-12-11T16:55:50.000Z",
+  "generated_at": "2026-12-12T23:54:25+08:00",
+  "generated_at_utc": "2026-12-12T15:54:25.000Z",
   "count": 1,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
@@ -72,10 +72,10 @@
     "birthdays": [],
     "current_version": "4.7版本「此刻，将群星付之一笑」",
     "current_content": [
-      "#崩坏星穹铁道# #来自胶卷的旅客# 4.8版本「来自胶卷的旅客」专题展示页现已上线",
-      "4.8版本PV：「来自胶卷的旅客」",
-      "无名底片PV：「终点站：第1场」",
-      "#星穹铁道绝区零联动# #萌物大乱斗# 「萌物大乱斗」线下展览活动情报"
+      "无名太空狂想：「开拓者•终末」",
+      "无名太空狂想：「失乡客」",
+      "无名太空狂想：「流萤•末光」",
+      "#崩坏星穹铁道# #来自胶卷的旅客# 4.8版本「来自胶卷的旅客」专题展示页现已上线"
     ],
     "current_version_days": 31,
     "current_version_started_at": "2026-11-11T12:00:00+08:00",
@@ -111,13 +111,13 @@
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1268910294088810533",
-            "fetched_at": "2026-12-12T00:55:50+08:00"
+            "fetched_at": "2026-12-12T23:54:25+08:00"
           },
           {
             "id": "akasha",
             "tier": "L2",
             "url": "https://www.miyoushe.com/sr/article/79466344",
-            "fetched_at": "2026-12-12T00:55:50+08:00"
+            "fetched_at": "2026-12-12T23:54:25+08:00"
           }
         ],
         "version": "4.7",
@@ -145,13 +145,13 @@
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1268910294088810533",
-            "fetched_at": "2026-12-12T00:55:50+08:00"
+            "fetched_at": "2026-12-12T23:54:25+08:00"
           },
           {
             "id": "akasha",
             "tier": "L2",
             "url": "https://www.miyoushe.com/sr/article/79466344",
-            "fetched_at": "2026-12-12T00:55:50+08:00"
+            "fetched_at": "2026-12-12T23:54:25+08:00"
           }
         ],
         "version": "4.7",
@@ -179,13 +179,13 @@
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1276718544632938496",
-            "fetched_at": "2026-12-12T00:55:50+08:00"
+            "fetched_at": "2026-12-12T23:54:25+08:00"
           },
           {
             "id": "akasha",
             "tier": "L2",
             "url": "https://www.miyoushe.com/sr/article/79878794",
-            "fetched_at": "2026-12-12T00:55:50+08:00"
+            "fetched_at": "2026-12-12T23:54:25+08:00"
           }
         ],
         "version": "4.7",
@@ -211,7 +211,7 @@
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1276718544632938496",
-            "fetched_at": "2026-12-12T00:55:50+08:00"
+            "fetched_at": "2026-12-12T23:54:25+08:00"
           }
         ],
         "version": "4.7",
@@ -227,49 +227,49 @@
     "seasonal_curios": [],
     "sources": [
       {
-        "title": "互动抽奖 #星穹铁道无名域# #星穹铁道流萤# 无名底片 | 流萤",
-        "url": "https://www.bilibili.com/opus/1280569848249712727",
+        "title": "互动抽奖 #星穹铁道开拓者终末# #崩坏星穹铁道# 「无名太空狂想」",
+        "url": "https://www.bilibili.com/opus/1280831471870803968",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-12T00:55:50+08:00"
+        "checked_at": "2026-12-12T23:54:25+08:00"
       },
       {
-        "title": "互动抽奖 #星穹铁道无名域# #星穹铁道卡芙卡# 无名底片 | 卡芙卡",
-        "url": "https://www.bilibili.com/opus/1280568564008353922",
+        "title": "《崩坏：星穹铁道》无名太空狂想：「开拓者•终末」",
+        "url": "https://www.bilibili.com/video/BV1jvCtzNErj",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-12T00:55:50+08:00"
+        "checked_at": "2026-12-12T23:54:25+08:00"
       },
       {
-        "title": "互动抽奖 #星穹铁道无名域# #星穹铁道玄全# 无名底片 | 玄全",
-        "url": "https://www.bilibili.com/opus/1280567275531796518",
+        "title": "互动抽奖 #星穹铁道失乡客# #崩坏星穹铁道# 「无名太空狂想」",
+        "url": "https://www.bilibili.com/opus/1280816018603638793",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-12T00:55:50+08:00"
+        "checked_at": "2026-12-12T23:54:25+08:00"
       },
       {
-        "title": "互动抽奖 #星穹铁道无名域# #星穹铁道龙晶# 无名底片 | 龙晶",
-        "url": "https://www.bilibili.com/opus/1280565982730911785",
+        "title": "《崩坏：星穹铁道》无名太空狂想：「失乡客」",
+        "url": "https://www.bilibili.com/video/BV1L9CszxEFG",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-12T00:55:50+08:00"
+        "checked_at": "2026-12-12T23:54:25+08:00"
       },
       {
-        "title": "互动抽奖 #星穹铁道无名域# #星穹铁道白塔三世# 无名底片 | 白塔三世",
-        "url": "https://www.bilibili.com/opus/1280564694254354469",
+        "title": "互动抽奖 #星穹铁道流萤末光# #崩坏星穹铁道# 「无名太空狂想」",
+        "url": "https://www.bilibili.com/opus/1280800595375030278",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-12T00:55:50+08:00"
+        "checked_at": "2026-12-12T23:54:25+08:00"
       },
       {
-        "title": "互动抽奖 #星穹铁道无名域# #星穹铁道失乡客# 无名底片 | 失乡客",
-        "url": "https://www.bilibili.com/opus/1280563414375071769",
+        "title": "《崩坏：星穹铁道》无名太空狂想：「流萤•末光」",
+        "url": "https://www.bilibili.com/video/BV1DACxzEEy1",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-12T00:55:50+08:00"
+        "checked_at": "2026-12-12T23:54:25+08:00"
       }
     ],
-    "facts_checked_at": "2026-12-12T00:55:50+08:00",
+    "facts_checked_at": "2026-12-12T23:54:25+08:00",
     "pact_banners": [],
     "next_node_at": "2026-12-22T15:00:00+08:00",
     "next_node_label": "本期卡池结束（星神★阿哈）",

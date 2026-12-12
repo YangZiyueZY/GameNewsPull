@@ -1,8 +1,8 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-12T00:55:50+08:00",
-  "generated_at_utc": "2026-12-11T16:55:50.000Z",
+  "generated_at": "2026-12-12T23:54:25+08:00",
+  "generated_at_utc": "2026-12-12T15:54:25.000Z",
   "count": 1,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
@@ -72,10 +72,10 @@
     "birthdays": [],
     "current_version": "4.0版本",
     "current_content": [
-      "#鸣潮#​",
-      "PV｜Time to Dream",
-      "4.0版本内容前瞻",
-      "#鸣潮# #鸣潮4.0版本# #鸣潮边缘行者联动# 《鸣潮》× 《赛博朋克：边缘行者》联动唤取返场资讯"
+      "#鸣潮# #鸣潮4.0版本# #鸣潮永明的烬焰# #鸣潮年度篇章# ✦走近新联邦✦",
+      "#鸣潮# #鸣潮4.0版本# #鸣潮永明的烬焰# #鸣潮年度篇章# 《寰宇人类注疏：威胁集录》——新联邦·布法罗山脉 …",
+      "#鸣潮# #鸣潮3.8版本# [声弦涤荡]声骸材料限时双倍活动",
+      "#鸣潮# #鸣潮4.0版本# #鸣潮永明的烬焰# #鸣潮年度篇章# 《鸣潮：永明的烬焰》年度篇章12月22日开启，第二…"
     ],
     "current_version_days": 0,
     "current_version_started_at": "2026-12-22T12:00:00+08:00",
@@ -111,13 +111,13 @@
             "id": "kuro-site",
             "tier": "L0",
             "url": "https://media-cdn-mingchao.kurogame.com/akiwebsite/website2.0/json/G152/zh/article/5779.json",
-            "fetched_at": "2026-12-12T00:55:50+08:00"
+            "fetched_at": "2026-12-12T23:54:25+08:00"
           },
           {
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1269283956235173890",
-            "fetched_at": "2026-12-12T00:55:50+08:00"
+            "fetched_at": "2026-12-12T23:54:25+08:00"
           }
         ],
         "version": "3.8",
@@ -143,7 +143,7 @@
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1277074167887298592",
-            "fetched_at": "2026-12-12T00:55:50+08:00"
+            "fetched_at": "2026-12-12T23:54:25+08:00"
           }
         ],
         "version": "3.8",
@@ -169,7 +169,7 @@
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1277074167887298592",
-            "fetched_at": "2026-12-12T00:55:50+08:00"
+            "fetched_at": "2026-12-12T23:54:25+08:00"
           }
         ],
         "version": "3.8",
@@ -195,7 +195,7 @@
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1277074167887298592",
-            "fetched_at": "2026-12-12T00:55:50+08:00"
+            "fetched_at": "2026-12-12T23:54:25+08:00"
           }
         ],
         "version": "3.8",
@@ -221,7 +221,7 @@
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1269283956235173890",
-            "fetched_at": "2026-12-12T00:55:50+08:00"
+            "fetched_at": "2026-12-12T23:54:25+08:00"
           }
         ],
         "version": "3.8",
@@ -237,49 +237,49 @@
     "seasonal_curios": [],
     "sources": [
       {
+        "title": "#鸣潮# #鸣潮4.0版本# #鸣潮永明的烬焰# #鸣潮年度篇章# ✦走近新联邦✦",
+        "url": "https://www.bilibili.com/opus/1280893252804804629",
+        "type": "official_community",
+        "claims": [],
+        "checked_at": "2026-12-12T23:54:25+08:00"
+      },
+      {
+        "title": "#鸣潮# #鸣潮4.0版本# #鸣潮永明的烬焰# #鸣潮年度篇章# 《寰宇人类注疏：威胁集录》——新联邦·布法罗山脉 …",
+        "url": "https://www.bilibili.com/opus/1280877790945607688",
+        "type": "official_community",
+        "claims": [],
+        "checked_at": "2026-12-12T23:54:25+08:00"
+      },
+      {
+        "title": "#鸣潮# #鸣潮3.8版本# [声弦涤荡]声骸材料限时双倍活动",
+        "url": "https://www.bilibili.com/opus/1280862329061244936",
+        "type": "official_community",
+        "claims": [],
+        "checked_at": "2026-12-12T23:54:25+08:00"
+      },
+      {
+        "title": "#鸣潮# #鸣潮4.0版本# #鸣潮永明的烬焰# #鸣潮年度篇章# 《鸣潮：永明的烬焰》年度篇章12月22日开启，第二…",
+        "url": "https://www.bilibili.com/opus/1280831405270499333",
+        "type": "official_community",
+        "claims": [],
+        "checked_at": "2026-12-12T23:54:25+08:00"
+      },
+      {
         "title": "#鸣潮#​",
         "url": "https://www.bilibili.com/opus/1280569841764270086",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-12T00:55:50+08:00"
+        "checked_at": "2026-12-12T23:54:25+08:00"
       },
       {
         "title": "#鸣潮# #鸣潮4.0版本# #鸣潮4.0版本前瞻# #鸣潮永明的烬焰#互动抽奖",
         "url": "https://www.bilibili.com/opus/1280568598424715333",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-12T00:55:50+08:00"
-      },
-      {
-        "title": "《鸣潮：永明的烬焰》PV｜Time to Dream",
-        "url": "https://www.bilibili.com/video/BV13PCxzUEV9",
-        "type": "official_community",
-        "claims": [],
-        "checked_at": "2026-12-12T00:55:50+08:00"
-      },
-      {
-        "title": "《鸣潮》4.0版本内容前瞻",
-        "url": "https://www.bilibili.com/video/BV1bXCtzXEsd",
-        "type": "official_community",
-        "claims": [],
-        "checked_at": "2026-12-12T00:55:50+08:00"
-      },
-      {
-        "title": "#鸣潮# #鸣潮4.0版本# #鸣潮边缘行者联动# 《鸣潮》× 《赛博朋克：边缘行者》联动唤取返场资讯",
-        "url": "https://www.bilibili.com/opus/1280564687811903511",
-        "type": "official_community",
-        "claims": [],
-        "checked_at": "2026-12-12T00:55:50+08:00"
-      },
-      {
-        "title": "《鸣潮》4.0版本前瞻通讯 | 回顾影像",
-        "url": "https://www.bilibili.com/video/BV1d9CszsEED",
-        "type": "official_community",
-        "claims": [],
-        "checked_at": "2026-12-12T00:55:50+08:00"
+        "checked_at": "2026-12-12T23:54:25+08:00"
       }
     ],
-    "facts_checked_at": "2026-12-12T00:55:50+08:00",
+    "facts_checked_at": "2026-12-12T23:54:25+08:00",
     "pact_banners": [],
     "next_node_at": "2026-12-21T11:59:00+08:00",
     "next_node_label": "本期卡池结束（牵翎祈万声）",

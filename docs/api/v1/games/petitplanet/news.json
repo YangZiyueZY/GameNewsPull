@@ -1,9 +1,9 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-12T00:55:50+08:00",
-  "generated_at_utc": "2026-12-11T16:55:50.000Z",
-  "count": 54,
+  "generated_at": "2026-12-12T23:54:25+08:00",
+  "generated_at_utc": "2026-12-12T15:54:25.000Z",
+  "count": 53,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
@@ -1765,22 +1765,6 @@
         "url": "https://i0.hdslb.com/bfs/archive/c2dfb8792ceb1236b3c77eca0429f4d06c8d9c3c.jpg",
         "fallback": "https://i0.hdslb.com/bfs/archive/c2dfb8792ceb1236b3c77eca0429f4d06c8d9c3c.jpg",
         "local": "https://i0.hdslb.com/bfs/archive/c2dfb8792ceb1236b3c77eca0429f4d06c8d9c3c.jpg"
-      }
-    },
-    {
-      "id": "1271492430543192103",
-      "game_key": "petitplanet",
-      "game_name": "星布谷地",
-      "title": "快乐就是 向星海出发",
-      "summary": "不论是晴天、阴天、下雨天，最喜欢和你出去玩的每一天~\n\n⚝──✧─居谷地，见繁星─✧──⚝\n➤预约 星布谷地 ，12月4日公测见！\n立即预约，锁定「星空贴贴手灯」&「小星苗」套装等公测好礼。\n➤创作者激励计划现已上线，星海相遇，创想生活。",
-      "url": "https://www.bilibili.com/video/BV1znsP6rET4",
-      "published_at": "2026-11-17T10:00:01+08:00",
-      "type": "video",
-      "images": [],
-      "cover": {
-        "url": "https://i2.hdslb.com/bfs/archive/081f5287024f02b97000fc07e06f76c4aa1876a6.jpg",
-        "fallback": "https://i2.hdslb.com/bfs/archive/081f5287024f02b97000fc07e06f76c4aa1876a6.jpg",
-        "local": "https://i2.hdslb.com/bfs/archive/081f5287024f02b97000fc07e06f76c4aa1876a6.jpg"
       }
     }
   ]
