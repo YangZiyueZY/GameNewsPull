@@ -1,8 +1,8 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-12T23:54:25+08:00",
-  "generated_at_utc": "2026-12-12T15:54:25.000Z",
+  "generated_at": "2026-12-13T22:49:14+08:00",
+  "generated_at_utc": "2026-12-13T14:49:14.000Z",
   "count": 1,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
@@ -83,7 +83,7 @@
     "next_version_at": "2026-12-17T12:00:00+08:00",
     "next_version_kind": "version",
     "next_content": [],
-    "days_to_next_version": 5,
+    "days_to_next_version": 4,
     "preview_status": "已发布",
     "preview_title": "《蓝色星原：旅谣》公测前瞻节目回顾",
     "preview_start_at": "2026-11-20T20:30:01+08:00",
@@ -104,14 +104,14 @@
         "start_at": null,
         "end_at": "2026-12-17T03:59:00+08:00",
         "status": "进行中",
-        "days_remaining": 5,
+        "days_remaining": 4,
         "confidence": "low",
         "sources": [
           {
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1274151900107767840",
-            "fetched_at": "2026-12-12T23:54:25+08:00"
+            "fetched_at": "2026-12-13T22:49:14+08:00"
           }
         ],
         "version": null,
@@ -129,45 +129,45 @@
         "url": "https://www.bilibili.com/opus/1280885536935903303",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-12T23:54:25+08:00"
+        "checked_at": "2026-12-13T22:49:14+08:00"
       },
       {
         "title": "亲爱的星临者，「祖灵战歌」即将开启。",
         "url": "https://www.bilibili.com/opus/1280831405322928135",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-12T23:54:25+08:00"
+        "checked_at": "2026-12-13T22:49:14+08:00"
       },
       {
         "title": "《蓝色星原：旅谣》近期问题修复说明",
         "url": "https://www.bilibili.com/opus/1280522470441353218",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-12T23:54:25+08:00"
+        "checked_at": "2026-12-13T22:49:14+08:00"
       },
       {
         "title": "互动抽奖",
         "url": "https://www.bilibili.com/opus/1280135639916871716",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-12T23:54:25+08:00"
+        "checked_at": "2026-12-13T22:49:14+08:00"
       },
       {
         "title": "互动抽奖",
         "url": "https://www.bilibili.com/opus/1280089245702160392",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-12T23:54:25+08:00"
+        "checked_at": "2026-12-13T22:49:14+08:00"
       },
       {
         "title": "普罗米利亚日常 -「“疾”中生智忒拉拉」",
         "url": "https://www.bilibili.com/opus/1279779997319430167",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-12T23:54:25+08:00"
+        "checked_at": "2026-12-13T22:49:14+08:00"
       }
     ],
-    "facts_checked_at": "2026-12-12T23:54:25+08:00",
+    "facts_checked_at": "2026-12-13T22:49:14+08:00",
     "pact_banners": [],
     "next_node_at": "2026-12-17T03:59:00+08:00",
     "next_node_label": "本期卡池结束（桃笺为契）",

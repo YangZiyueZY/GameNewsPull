@@ -1,8 +1,8 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-12T23:54:25+08:00",
-  "generated_at_utc": "2026-12-12T15:54:25.000Z",
+  "generated_at": "2026-12-13T22:49:14+08:00",
+  "generated_at_utc": "2026-12-13T14:49:14.000Z",
   "count": 1,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
@@ -39,7 +39,7 @@
         "status": "进行中",
         "start_at": "2026-12-01T00:00:00+08:00",
         "end_at": "2026-12-31T23:59:00+08:00",
-        "days_remaining": 20,
+        "days_remaining": 19,
         "note": "官方动态自动识别",
         "url": "https://www.bilibili.com/opus/1276347459444932609",
         "source": "official"
@@ -51,7 +51,7 @@
         "status": "进行中",
         "start_at": "2026-12-01T00:00:00+08:00",
         "end_at": "2027-01-31T23:59:00+08:00",
-        "days_remaining": 51,
+        "days_remaining": 50,
         "note": "官方动态自动识别",
         "url": "https://www.bilibili.com/opus/1276362921292595235",
         "source": "official"
@@ -100,45 +100,45 @@
         "url": "https://www.bilibili.com/opus/1280900983762714633",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-12T23:54:25+08:00"
+        "checked_at": "2026-12-13T22:49:14+08:00"
       },
       {
         "title": "#碧蓝航线# 圣女贞德换装「演出“魔法”练习中」参上~",
         "url": "https://www.bilibili.com/opus/1280893252844650519",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-12T23:54:25+08:00"
+        "checked_at": "2026-12-13T22:49:14+08:00"
       },
       {
         "title": "#碧蓝航线# 阿尔比恩换装「生涩的游戏时光」参上~",
         "url": "https://www.bilibili.com/opus/1280877790968676354",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-12T23:54:25+08:00"
+        "checked_at": "2026-12-13T22:49:14+08:00"
       },
       {
         "title": "#碧蓝航线# 骑士保罗换装「吧台下，避难中——」参上~",
         "url": "https://www.bilibili.com/opus/1280862329050759172",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-12T23:54:25+08:00"
+        "checked_at": "2026-12-13T22:49:14+08:00"
       },
       {
         "title": "#碧蓝航线# 卡萨尔换装「今夜，大闹一场！」参上~",
         "url": "https://www.bilibili.com/opus/1280846867163250695",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-12T23:54:25+08:00"
+        "checked_at": "2026-12-13T22:49:14+08:00"
       },
       {
         "title": "#碧蓝航线# 乔治·莱格换装「失控边缘」参上~",
         "url": "https://www.bilibili.com/opus/1280831405316636675",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-12T23:54:25+08:00"
+        "checked_at": "2026-12-13T22:49:14+08:00"
       }
     ],
-    "facts_checked_at": "2026-12-12T23:54:25+08:00",
+    "facts_checked_at": "2026-12-13T22:49:14+08:00",
     "pact_banners": [],
     "icon_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/31f9e1a61dc8469c.jpg",
     "icon_url_local": "img/31f9e1a61dc8469c.jpg",
