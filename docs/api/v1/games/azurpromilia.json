@@ -1,8 +1,8 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-14T22:16:11+08:00",
-  "generated_at_utc": "2026-12-14T14:16:11.000Z",
+  "generated_at": "2026-12-15T00:06:29+08:00",
+  "generated_at_utc": "2026-12-14T16:06:29.000Z",
   "count": 1,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
@@ -83,7 +83,7 @@
     "next_version_at": "2026-12-17T12:00:00+08:00",
     "next_version_kind": "version",
     "next_content": [],
-    "days_to_next_version": 3,
+    "days_to_next_version": 2,
     "preview_status": "已发布",
     "preview_title": "《蓝色星原：旅谣》公测前瞻节目回顾",
     "preview_start_at": "2026-11-20T20:30:01+08:00",
@@ -104,14 +104,14 @@
         "start_at": null,
         "end_at": "2026-12-17T03:59:00+08:00",
         "status": "进行中",
-        "days_remaining": 3,
+        "days_remaining": 2,
         "confidence": "low",
         "sources": [
           {
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1274151900107767840",
-            "fetched_at": "2026-12-14T22:16:09+08:00"
+            "fetched_at": "2026-12-15T00:05:58+08:00"
           }
         ],
         "version": null,
@@ -129,45 +129,45 @@
         "url": "https://www.bilibili.com/opus/1255922312955297833",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-14T22:16:11+08:00"
+        "checked_at": "2026-12-15T00:06:29+08:00"
       },
       {
         "title": "亲爱的星临者，感谢您的关注与支持。",
         "url": "https://www.bilibili.com/opus/1256355265002864695",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-14T22:16:11+08:00"
+        "checked_at": "2026-12-15T00:06:29+08:00"
       },
       {
         "title": "《蓝色星原：旅谣》「旅迹测试」正式结束",
         "url": "https://www.bilibili.com/opus/1256370707585040425",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-14T22:16:11+08:00"
+        "checked_at": "2026-12-15T00:06:29+08:00"
       },
       {
         "title": "《蓝色星原：旅谣》「旅迹测试」趣味数据",
         "url": "https://www.bilibili.com/opus/1257089685056913447",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-14T22:16:11+08:00"
+        "checked_at": "2026-12-15T00:06:29+08:00"
       },
       {
         "title": "互动抽奖",
         "url": "https://www.bilibili.com/opus/1258241610370515024",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-14T22:16:11+08:00"
+        "checked_at": "2026-12-15T00:06:29+08:00"
       },
       {
         "title": "《蓝色星原：旅谣》「旅迹测试」项目组来信",
         "url": "https://www.bilibili.com/opus/1258999233980137478",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-14T22:16:11+08:00"
+        "checked_at": "2026-12-15T00:06:29+08:00"
       }
     ],
-    "facts_checked_at": "2026-12-14T22:16:11+08:00",
+    "facts_checked_at": "2026-12-15T00:06:29+08:00",
     "pact_banners": [],
     "next_node_at": "2026-12-17T03:59:00+08:00",
     "next_node_label": "本期卡池结束（桃笺为契）",

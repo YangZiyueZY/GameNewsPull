@@ -1,9 +1,9 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-14T22:16:11+08:00",
-  "generated_at_utc": "2026-12-14T14:16:11.000Z",
-  "count": 3,
+  "generated_at": "2026-12-15T00:06:29+08:00",
+  "generated_at_utc": "2026-12-14T16:06:29.000Z",
+  "count": 4,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
@@ -59,6 +59,24 @@
           "url": "https://i0.hdslb.com/bfs/new_dyn/19d19d1a7728aef7c020cb3d5651b9053546886017387331.jpg",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/19d19d1a7728aef7c020cb3d5651b9053546886017387331.jpg",
           "local": "https://i0.hdslb.com/bfs/new_dyn/19d19d1a7728aef7c020cb3d5651b9053546886017387331.jpg"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1272636607669731348",
+      "game_key": "nexusanima",
+      "game_name": "崩坏：因缘精灵",
+      "title": "#崩坏因缘精灵# #幸福测试# 同行手记丨亨格丽&猪莉哼",
+      "summary": "#崩坏因缘精灵# #幸福测试#\n同行手记丨亨格丽&猪莉哼\n\n因为很喜欢，所以想要吃掉；因为很喜欢，所以也不舍得吃掉。\n\n*游戏研发中，非最终品质。\n\n-------------------\n「幸福测试」 将于11月25日正式开启！\n\n因缘的丝线已将我们连结，春天见！《崩坏：因缘精灵》公测定档2027年春季，App Store现已开放预约！",
+      "url": "https://www.bilibili.com/opus/1272636607669731348",
+      "published_at": "2026-11-20T12:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/f28fa737012790b6d8efb6086c7ec3d43546886017387331.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/f28fa737012790b6d8efb6086c7ec3d43546886017387331.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/f28fa737012790b6d8efb6086c7ec3d43546886017387331.jpg"
         }
       ],
       "cover": null

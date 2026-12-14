@@ -1,9 +1,9 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-14T22:16:11+08:00",
-  "generated_at_utc": "2026-12-14T14:16:11.000Z",
-  "count": 39,
+  "generated_at": "2026-12-15T00:06:29+08:00",
+  "generated_at_utc": "2026-12-14T16:06:29.000Z",
+  "count": 40,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
@@ -1076,6 +1076,39 @@
           "url": "https://i0.hdslb.com/bfs/new_dyn/078f94e6268ded58f2829ff1afe171af161775300.jpg",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/078f94e6268ded58f2829ff1afe171af161775300.jpg",
           "local": "https://i0.hdslb.com/bfs/new_dyn/078f94e6268ded58f2829ff1afe171af161775300.jpg"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1272713917107273761",
+      "game_key": "arknights",
+      "game_name": "明日方舟",
+      "title": "《乌萨斯人那些事》",
+      "summary": "《乌萨斯人那些事》",
+      "url": "https://www.bilibili.com/opus/1272713917107273761",
+      "published_at": "2026-11-20T17:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/83ca4f0963c29cf54ad2de392794a565161775300.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/83ca4f0963c29cf54ad2de392794a565161775300.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/83ca4f0963c29cf54ad2de392794a565161775300.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/0a881ef1e313dae796c3717f1dfcf238161775300.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/0a881ef1e313dae796c3717f1dfcf238161775300.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/0a881ef1e313dae796c3717f1dfcf238161775300.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/368856e077eda034a5cd2f62c938e53b161775300.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/368856e077eda034a5cd2f62c938e53b161775300.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/368856e077eda034a5cd2f62c938e53b161775300.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/219921d12c2af455ba7a1f0c26219b8b161775300.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/219921d12c2af455ba7a1f0c26219b8b161775300.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/219921d12c2af455ba7a1f0c26219b8b161775300.jpg"
         }
       ],
       "cover": null

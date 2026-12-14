@@ -1,146 +1,44 @@
 {
-  "status": "ok",
-  "checked_at": "2026-12-14T22:18:50+08:00",
-  "checked_at_utc": "2026-12-14T14:18:50.264Z",
-  "stale_since": null,
-  "reason": null,
-  "games": [
-    {
-      "name": "原神",
-      "mid": "401742377",
-      "pages": 1,
-      "fetched": 12,
-      "parsed": 12,
-      "inserted": 0,
-      "coverage": 100,
-      "opus": "7/7"
-    },
-    {
-      "name": "绝区零",
-      "mid": "1636034895",
-      "pages": 1,
-      "fetched": 13,
-      "parsed": 13,
-      "inserted": 0,
-      "coverage": 100,
-      "opus": "6/6"
-    },
-    {
-      "name": "崩坏：星穹铁道",
-      "mid": "1340190821",
-      "pages": 1,
-      "fetched": 13,
-      "parsed": 13,
-      "inserted": 0,
-      "coverage": 100,
-      "opus": "9/9"
-    },
-    {
-      "name": "星布谷地",
-      "mid": "3546622923377024",
-      "pages": 1,
-      "fetched": 13,
-      "parsed": 13,
-      "inserted": 0,
-      "coverage": 100,
-      "opus": "11/11"
-    },
-    {
-      "name": "崩坏：因缘精灵",
-      "mid": "3546886017387331",
-      "pages": 1,
-      "fetched": 13,
-      "parsed": 13,
-      "inserted": 0,
-      "coverage": 100,
-      "opus": "10/10"
-    },
-    {
-      "name": "明日方舟",
-      "mid": "161775300",
-      "pages": 1,
-      "fetched": 13,
-      "parsed": 13,
-      "inserted": 0,
-      "coverage": 100,
-      "opus": "13/13"
-    },
-    {
-      "name": "明日方舟：终末地",
-      "mid": "1265652806",
-      "pages": 1,
-      "fetched": 13,
-      "parsed": 13,
-      "inserted": 0,
-      "coverage": 100,
-      "opus": "9/9"
-    },
-    {
-      "name": "鸣潮",
-      "mid": "1955897084",
-      "pages": 1,
-      "fetched": 12,
-      "parsed": 12,
-      "inserted": 0,
-      "coverage": 100,
-      "opus": "8/8"
-    },
-    {
-      "name": "蔚蓝档案",
-      "mid": "3493265644980448",
-      "pages": 1,
-      "fetched": 12,
-      "parsed": 12,
-      "inserted": 0,
-      "coverage": 100,
-      "opus": "11/11"
-    },
-    {
-      "name": "蓝色星原：旅谣",
-      "mid": "3546569016085336",
-      "pages": 1,
-      "fetched": 13,
-      "parsed": 13,
-      "inserted": 0,
-      "coverage": 100,
-      "opus": "6/6"
-    },
-    {
-      "name": "白银之城",
-      "mid": "3546879304403742",
-      "pages": 1,
-      "fetched": 12,
-      "parsed": 12,
-      "inserted": 0,
-      "coverage": 100,
-      "opus": "8/8"
-    },
-    {
-      "name": "碧蓝航线",
-      "mid": "233114659",
-      "pages": 1,
-      "fetched": 12,
-      "parsed": 12,
-      "inserted": 0,
-      "coverage": 100,
-      "opus": "11/11"
-    },
-    {
-      "name": "异环",
-      "mid": "3546636978489848",
-      "pages": 1,
-      "fetched": 13,
-      "parsed": 13,
-      "inserted": 0,
-      "coverage": 100,
-      "opus": "10/10"
-    }
+  "status": "stale",
+  "checked_at": "2026-12-15T00:07:21+08:00",
+  "checked_at_utc": "2026-12-14T16:07:21.801Z",
+  "stale_since": "2026-12-14T22:18:50+08:00",
+  "reason": "部分游戏抓取失败：原神、绝区零、崩坏：星穹铁道、星布谷地、崩坏：因缘精灵、明日方舟、明日方舟：终末地、鸣潮、蔚蓝档案、蓝色星原：旅谣、白银之城、碧蓝航线、异环",
+  "games": [],
+  "failed_games": [
+    "原神",
+    "绝区零",
+    "崩坏：星穹铁道",
+    "星布谷地",
+    "崩坏：因缘精灵",
+    "明日方舟",
+    "明日方舟：终末地",
+    "鸣潮",
+    "蔚蓝档案",
+    "蓝色星原：旅谣",
+    "白银之城",
+    "碧蓝航线",
+    "异环"
   ],
-  "failed_games": [],
-  "endpoint_check": {},
+  "endpoint_check": {
+    "原神": false,
+    "绝区零": false,
+    "崩坏：星穹铁道": false,
+    "星布谷地": false,
+    "崩坏：因缘精灵": false,
+    "明日方舟": false,
+    "明日方舟：终末地": false,
+    "鸣潮": false,
+    "蔚蓝档案": false,
+    "蓝色星原：旅谣": false,
+    "白银之城": false,
+    "碧蓝航线": false,
+    "异环": false
+  },
   "store_count": 1659,
-  "feed_generated_at": "2026-12-14T22:16:11+08:00",
+  "feed_generated_at": "2026-12-15T00:06:29+08:00",
   "banner_warnings": [
+    "B 站动态抓取失败，本次用库存 + 多信源重建",
     "[wutheringwaves] 「但愿长圆如此夜」字典未收录（官方源，已保留）: 心",
     "[wutheringwaves] 「余心所向九死未悔」字典未收录（官方源，已保留）: 锁暝",
     "[wutheringwaves] 「仙风玉影水天清」字典未收录（官方源，已保留）: 清宵",
@@ -265,7 +163,7 @@
   "news_sources": [
     {
       "id": "planet-cms-news",
-      "candidates": 23,
+      "candidates": 0,
       "ok": true
     },
     {
@@ -274,7 +172,7 @@
       "ok": true
     }
   ],
-  "news_dropped": 24,
+  "news_dropped": 21,
   "banner_dict": {
     "added": 0,
     "updated": 0
@@ -295,5 +193,12 @@
     "petitplanet",
     "azurlane"
   ],
-  "trigger": null
+  "trigger": {
+    "event": "schedule",
+    "schedule": "30 1 * * *",
+    "at_utc": "2026-12-14T16:04:57Z",
+    "at_cst": "2026-12-15T00:04:57+08:00",
+    "expected_utc": "2026-12-14T01:30:00Z",
+    "offset_minutes": 875
+  }
 }
