@@ -17,6 +17,7 @@ import { collectCurios, applyCuriosToFeed } from './curios/apply.ts';
 import { CURIO_SOURCES } from './curios/registry.ts';
 import type { SourceContext } from './pools/types.ts';
 import { applyCdn } from './utils/cdnize.ts';
+import { mergeExternalNews } from './sources/news/merge.ts';
 import { buildApiBundle, writeApiBundle } from './extract/api.ts';
 import { nowCstIso } from './utils/datetime.ts';
 
@@ -40,7 +41,7 @@ async function main(): Promise<void> {
     return;
   }
 
-  const allItems: NewsItem[] = [];
+  let allItems: NewsItem[] = [];
   for (const row of store.dynamics as any[]) {
     try {
       const game = GAMES.find(g => g.key === row.game_key) || GAMES.find(g => g.mid === row.mid);
@@ -50,6 +51,14 @@ async function main(): Promise<void> {
     } catch (e: any) {
       console.warn('[rebuild] WARN 跳过无法解析的库存条目', row.id, e.message);
     }
+  }
+
+  // 官网外部资讯：读抓取阶段落盘的 data/external-news.json（离线重建不联网；文件不存在就跳过）
+  const extNews = readJson(path.join(DATA_DIR, 'external-news.json'));
+  if (Array.isArray(extNews?.items) && extNews.items.length) {
+    const merged = mergeExternalNews(allItems, extNews.items as NewsItem[]);
+    allItems = merged.items;
+    log('[news] 官网资讯合并：新增 ' + merged.added.length + ' 条，去重丢弃 ' + merged.dropped.length + ' 条');
   }
 
   // 图标：沿用抓取时缓存的官方头像（store.state.face:<mid>），不联网

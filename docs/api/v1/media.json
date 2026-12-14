@@ -1,14 +1,37 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-14T13:30:26+08:00",
-  "generated_at_utc": "2026-12-14T05:30:26.000Z",
-  "count": 108,
+  "generated_at": "2026-12-14T22:16:11+08:00",
+  "generated_at_utc": "2026-12-14T14:16:11.000Z",
+  "count": 109,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "azurlane:BV1XMCXzfERu",
+      "game_name": "碧蓝航线",
+      "game_key": "azurlane",
+      "category": "preview_program",
+      "category_label": "版本前瞻",
+      "title": "《碧蓝航线》「致我的主角」活动前瞻",
+      "description": "2026年12月16日维护后~2027年1月7日维护，大型活动「致我的主角」开启。详情可查阅维护公告。\n更多信息可前往：https://game.bilibili.com/blhx/2026ndfyyjqx/\n\n>>全新角色登场<<\n诺曼底-海上传奇\n空想-海上传奇\n乔治·莱格-超稀有\n克莱蒙梭·META-超稀有\n卡萨尔-精锐\n骑士保罗-精锐\n\n>>全新改造开启<<\n圣路易斯.改\n\n>>全新换装限时登场<<\n时间：2026年12月16日维护后~2026年12月23日23:59\n空想-「怦然心动！」【双形态",
+      "version": null,
+      "bvid": "BV1XMCXzfERu",
+      "published_at": "2026-12-14T18:01:48+08:00",
+      "duration": "01:45",
+      "url": "https://www.bilibili.com/video/BV1XMCXzfERu",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV1XMCXzfERu",
+      "poster_url": "https://i1.hdslb.com/bfs/archive/b44c785088e54dffd55b6ce1699d147a8358f327.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "233114659",
+        "dynamic_url": "https://www.bilibili.com/video/BV1XMCXzfERu"
+      },
+      "poster_url_fallback": "https://i1.hdslb.com/bfs/archive/b44c785088e54dffd55b6ce1699d147a8358f327.jpg",
+      "poster_url_local": "https://i1.hdslb.com/bfs/archive/b44c785088e54dffd55b6ce1699d147a8358f327.jpg"
+    },
     {
       "id": "genshin:BV1JGCQzMECs",
       "game_name": "原神",

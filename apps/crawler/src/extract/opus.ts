@@ -114,11 +114,24 @@ function clampTitle(title: string): string {
 const TOPIC_ONLY_LINE_RE = /^(?:#[^#\n]{1,24}#\s*)+$/;
 
 /** 正文首个有效行；若该行只有话题标签，则补上下一个有效行，避免标题只有「#原神#」 */
+// 长公告的第一行常是称呼（「各位亲爱的指挥官：」「亲爱的管理员：」），当标题时卡片上看不出内容。
+// 这类称呼行跳过，用下一行正文当标题；话题行 + 正文的组合逻辑保持不变。
+const SALUTATION_LINE_RE = /^(各位|亲爱的|致|尊敬的|敬爱的)[^。！？]{0,16}[：:]$/;
+function isSalutationLine(line: string): boolean {
+  const bare = line.replace(/#[^#\n]{1,30}#/g, '').trim();
+  if (!/[：:]$/.test(bare) || bare.length > 18) return false;
+  const body = bare.replace(/[：:]$/, '');
+  if (body.length <= 4) return false;
+  return SALUTATION_LINE_RE.test(bare) || /(指挥官|老师|侦探|管理员|旅行者|鉴定师|博士|绳匠|开拓者|教授|骑士|觉醒者|种星人)$/.test(body);
+}
+
 function titleFromText(text: string): string {
   const lines = text.split('\n').map(line => line.trim()).filter(Boolean);
   if (!lines.length) return '';
-  const first = lines[0];
-  if (TOPIC_ONLY_LINE_RE.test(first) && lines[1]) return `${first} ${lines[1]}`;
+  let index = 0;
+  if (isSalutationLine(lines[0]) && lines[1]) index = 1;
+  const first = lines[index];
+  if (TOPIC_ONLY_LINE_RE.test(first) && lines[index + 1]) return `${first} ${lines[index + 1]}`;
   return first;
 }
 

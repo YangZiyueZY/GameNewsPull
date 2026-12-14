@@ -1,9 +1,9 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-14T13:30:26+08:00",
-  "generated_at_utc": "2026-12-14T05:30:26.000Z",
-  "count": 37,
+  "generated_at": "2026-12-14T22:16:11+08:00",
+  "generated_at_utc": "2026-12-14T14:16:11.000Z",
+  "count": 40,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
@@ -38,6 +38,28 @@
         }
       ],
       "cover": null
+    },
+    {
+      "id": "sp-site:27",
+      "game_key": "silverpalace",
+      "game_name": "白银之城",
+      "title": "防沉迷系统说明",
+      "summary": "",
+      "url": "https://www.silverpalace.cn/zh-cn/newsDetail?id=27",
+      "published_at": "2026-12-14T11:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://tinystatic.happyelements.cn/official/image/20261204/33e3f7a5de120925fa4af09c0fef4a23.jpg",
+          "fallback": "https://tinystatic.happyelements.cn/official/image/20261204/33e3f7a5de120925fa4af09c0fef4a23.jpg",
+          "local": "https://tinystatic.happyelements.cn/official/image/20261204/33e3f7a5de120925fa4af09c0fef4a23.jpg"
+        }
+      ],
+      "cover": {
+        "url": "https://tinystatic.happyelements.cn/official/image/20261204/33e3f7a5de120925fa4af09c0fef4a23.jpg",
+        "fallback": "https://tinystatic.happyelements.cn/official/image/20261204/33e3f7a5de120925fa4af09c0fef4a23.jpg",
+        "local": "https://tinystatic.happyelements.cn/official/image/20261204/33e3f7a5de120925fa4af09c0fef4a23.jpg"
+      }
     },
     {
       "id": "1281511751768080404",
@@ -341,6 +363,28 @@
       "cover": null
     },
     {
+      "id": "sp-site:24",
+      "game_key": "silverpalace",
+      "game_name": "白银之城",
+      "title": "充值返还领取说明",
+      "summary": "在「二分法：回归」技术测试期间，侦探累计充值的金额将按照「充值返还说明」的规则以哲人石的形式返还至游戏内邮箱，邮件有效期365天。请参与了「二分法：回归」技术测试充值返还的侦探及时登录游戏，领取充值返还邮件。",
+      "url": "https://www.silverpalace.cn/zh-cn/newsDetail?id=24",
+      "published_at": "2026-12-11T11:30:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://fcupload.happyelements.com/official/image/20261203/8af3afd5a0ee51096f6845eddd8588bf.png",
+          "fallback": "https://fcupload.happyelements.com/official/image/20261203/8af3afd5a0ee51096f6845eddd8588bf.png",
+          "local": "https://fcupload.happyelements.com/official/image/20261203/8af3afd5a0ee51096f6845eddd8588bf.png"
+        }
+      ],
+      "cover": {
+        "url": "https://fcupload.happyelements.com/official/image/20261203/8af3afd5a0ee51096f6845eddd8588bf.png",
+        "fallback": "https://fcupload.happyelements.com/official/image/20261203/8af3afd5a0ee51096f6845eddd8588bf.png",
+        "local": "https://fcupload.happyelements.com/official/image/20261203/8af3afd5a0ee51096f6845eddd8588bf.png"
+      }
+    },
+    {
       "id": "1280413983899123713",
       "game_key": "silverpalace",
       "game_name": "白银之城",
@@ -355,24 +399,6 @@
         "fallback": "https://i0.hdslb.com/bfs/archive/6ce6c463d694d13287dd3216fc58197b34c6e513.jpg",
         "local": "https://i0.hdslb.com/bfs/archive/6ce6c463d694d13287dd3216fc58197b34c6e513.jpg"
       }
-    },
-    {
-      "id": "1280406686699356184",
-      "game_key": "silverpalace",
-      "game_name": "白银之城",
-      "title": "《白银之城》预下载开启！",
-      "summary": "#白银之城##白银之城突袭上线##白银之城预抽卡送5080# \n亲爱的侦探，欢迎回到白银城。\n\n《白银之城》已开启PC、iOS、安卓预下载，并将于2026年12月14日11:00正式开服。\n为感谢全球玩家的关注和支持，公测后游戏内将追加开放「开幕签到」活动，参与7日签到即可领取「审视弹」x 10！\n更多活动规则详情，请侦探在活动页面内进行查看。\n\n为了方便侦探更快地熟悉白银城的生活，我们为侦探准备了如下常见问题解答，希望能为您提供一些帮助。\nhttps://www.bilibili.com/opus/1280406222867005457 \n\n----------------------------------\n《白银之城》将于2026年12月14日全球同步开启公测，预下载现已开启！\n▍「疑案开幕」预抽卡活动开启中\n参与网页活动邀请好友预约，即可领取专属游戏道具、更有机会抽5080显卡~\n点击参与>>>https://www.bilibili.com/blackboard/era/ro7bzXmkZ2XJ8Ela.html\n▍预约里程碑奖励现已全部解锁\n公测正式开启后，侦探可通过游戏内",
-      "url": "https://www.bilibili.com/opus/1280406686699356184",
-      "published_at": "2026-12-11T10:31:53+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/94190a03b55600e2ad592d9acde20ef53546879304403742.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/94190a03b55600e2ad592d9acde20ef53546879304403742.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/94190a03b55600e2ad592d9acde20ef53546879304403742.jpg"
-        }
-      ],
-      "cover": null
     },
     {
       "id": "1280406222867005457",
@@ -391,6 +417,50 @@
         }
       ],
       "cover": null
+    },
+    {
+      "id": "sp-site:28",
+      "game_key": "silverpalace",
+      "game_name": "白银之城",
+      "title": "《白银之城》公测常见问题",
+      "summary": "《白银之城》现已开启PC、iOS、安卓预下载，并将于2026年12月14日11:00正式开服。",
+      "url": "https://www.silverpalace.cn/zh-cn/newsDetail?id=28",
+      "published_at": "2026-12-11T10:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://tinystatic.happyelements.cn/official/image/20261207/bc72103b870943dfb732fd6c993313fe.jpg",
+          "fallback": "https://tinystatic.happyelements.cn/official/image/20261207/bc72103b870943dfb732fd6c993313fe.jpg",
+          "local": "https://tinystatic.happyelements.cn/official/image/20261207/bc72103b870943dfb732fd6c993313fe.jpg"
+        }
+      ],
+      "cover": {
+        "url": "https://tinystatic.happyelements.cn/official/image/20261207/bc72103b870943dfb732fd6c993313fe.jpg",
+        "fallback": "https://tinystatic.happyelements.cn/official/image/20261207/bc72103b870943dfb732fd6c993313fe.jpg",
+        "local": "https://tinystatic.happyelements.cn/official/image/20261207/bc72103b870943dfb732fd6c993313fe.jpg"
+      }
+    },
+    {
+      "id": "sp-site:25",
+      "game_key": "silverpalace",
+      "game_name": "白银之城",
+      "title": "公平运营声明",
+      "summary": "感谢您对《白银之城》的关注与支持！为保障本次测试能公平、有序进行，我们将对以下违规行为进行严格监控与处理。",
+      "url": "https://www.silverpalace.cn/zh-cn/newsDetail?id=25",
+      "published_at": "2026-12-11T10:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://tinystatic.happyelements.cn/official/image/20261204/12107c68c72e02bd691ad493c8a0a1b2.png",
+          "fallback": "https://tinystatic.happyelements.cn/official/image/20261204/12107c68c72e02bd691ad493c8a0a1b2.png",
+          "local": "https://tinystatic.happyelements.cn/official/image/20261204/12107c68c72e02bd691ad493c8a0a1b2.png"
+        }
+      ],
+      "cover": {
+        "url": "https://tinystatic.happyelements.cn/official/image/20261204/12107c68c72e02bd691ad493c8a0a1b2.png",
+        "fallback": "https://tinystatic.happyelements.cn/official/image/20261204/12107c68c72e02bd691ad493c8a0a1b2.png",
+        "local": "https://tinystatic.happyelements.cn/official/image/20261204/12107c68c72e02bd691ad493c8a0a1b2.png"
+      }
     },
     {
       "id": "1280151209149202436",
@@ -709,9 +779,9 @@
       "type": "video",
       "images": [],
       "cover": {
-        "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/237fd107d21f80ba.jpg",
-        "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/237fd107d21f80ba.jpg",
-        "local": "img/237fd107d21f80ba.jpg"
+        "url": "https://i2.hdslb.com/bfs/archive/9474c91e2b27b98247b9b178120d7f0dcafeba6f.jpg",
+        "fallback": "https://i2.hdslb.com/bfs/archive/9474c91e2b27b98247b9b178120d7f0dcafeba6f.jpg",
+        "local": "https://i2.hdslb.com/bfs/archive/9474c91e2b27b98247b9b178120d7f0dcafeba6f.jpg"
       }
     },
     {
@@ -725,9 +795,9 @@
       "type": "video",
       "images": [],
       "cover": {
-        "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/e3345418da767981.jpg",
-        "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/e3345418da767981.jpg",
-        "local": "img/e3345418da767981.jpg"
+        "url": "https://i2.hdslb.com/bfs/archive/33a39e14242a63f07cc870cb59b9c84f19ecf1d4.jpg",
+        "fallback": "https://i2.hdslb.com/bfs/archive/33a39e14242a63f07cc870cb59b9c84f19ecf1d4.jpg",
+        "local": "https://i2.hdslb.com/bfs/archive/33a39e14242a63f07cc870cb59b9c84f19ecf1d4.jpg"
       }
     },
     {
@@ -741,9 +811,9 @@
       "type": "video",
       "images": [],
       "cover": {
-        "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/a4ef72a1a36fa4d7.jpg",
-        "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/a4ef72a1a36fa4d7.jpg",
-        "local": "img/a4ef72a1a36fa4d7.jpg"
+        "url": "https://i1.hdslb.com/bfs/archive/9e9b64cd06246189e9a962e722dd1dfd041bf927.jpg",
+        "fallback": "https://i1.hdslb.com/bfs/archive/9e9b64cd06246189e9a962e722dd1dfd041bf927.jpg",
+        "local": "https://i1.hdslb.com/bfs/archive/9e9b64cd06246189e9a962e722dd1dfd041bf927.jpg"
       }
     }
   ]

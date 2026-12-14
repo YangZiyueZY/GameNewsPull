@@ -1,14 +1,57 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-14T13:30:26+08:00",
-  "generated_at_utc": "2026-12-14T05:30:26.000Z",
-  "count": 42,
+  "generated_at": "2026-12-14T22:16:11+08:00",
+  "generated_at_utc": "2026-12-14T14:16:11.000Z",
+  "count": 39,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "1281635423196545028",
+      "game_key": "wutheringwaves",
+      "game_name": "鸣潮",
+      "title": "#鸣潮# #鸣潮4.0版本# #鸣潮永明的烬焰# #鸣潮年度篇章# 《寰宇人类注疏：威胁集录》——刻托",
+      "summary": "#鸣潮# #鸣潮4.0版本# #鸣潮永明的烬焰# #鸣潮年度篇章# \n《寰宇人类注疏：威胁集录》——刻托\n形似沧龙的大型残象，实为回音生物的聚合体。\n——————————————————\n《鸣潮：永明的烬焰》全新年度篇章12月22日正式开启！\n下载游戏：https://www.biligame.com/detail/?id=108820",
+      "url": "https://www.bilibili.com/opus/1281635423196545028",
+      "published_at": "2026-12-14T18:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/e78319d5b6e9b4e69209d2ecf1987ba31955897084.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/e78319d5b6e9b4e69209d2ecf1987ba31955897084.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/e78319d5b6e9b4e69209d2ecf1987ba31955897084.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/0a764d82a257d22e4fc405f3da9919d41955897084.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/0a764d82a257d22e4fc405f3da9919d41955897084.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/0a764d82a257d22e4fc405f3da9919d41955897084.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/1a875f3f57591ec88709f4fb9623a1931955897084.gif",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/1a875f3f57591ec88709f4fb9623a1931955897084.gif",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/1a875f3f57591ec88709f4fb9623a1931955897084.gif"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/b9195aa6c06950b0e5a777a34635f19d1955897084.gif",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/b9195aa6c06950b0e5a777a34635f19d1955897084.gif",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/b9195aa6c06950b0e5a777a34635f19d1955897084.gif"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/513bbea01c3a8bd4cce7fa7311b9d8131955897084.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/513bbea01c3a8bd4cce7fa7311b9d8131955897084.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/513bbea01c3a8bd4cce7fa7311b9d8131955897084.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/674a765f4704c7b0011df1be72b073fb1955897084.gif",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/674a765f4704c7b0011df1be72b073fb1955897084.gif",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/674a765f4704c7b0011df1be72b073fb1955897084.gif"
+        }
+      ],
+      "cover": null
+    },
     {
       "id": "1281527189990277139",
       "game_key": "wutheringwaves",
@@ -827,9 +870,9 @@
       "type": "dynamic",
       "images": [
         {
-          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/2711f864f42a77e6.jpg",
-          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/2711f864f42a77e6.jpg",
-          "local": "img/2711f864f42a77e6.jpg"
+          "url": "https://i0.hdslb.com/bfs/new_dyn/1b8ea19810a5db457714fe988fca96811955897084.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/1b8ea19810a5db457714fe988fca96811955897084.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/1b8ea19810a5db457714fe988fca96811955897084.jpg"
         }
       ],
       "cover": null
@@ -845,14 +888,14 @@
       "type": "dynamic",
       "images": [
         {
-          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/f7b725ef4da2d9ca.png",
-          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/f7b725ef4da2d9ca.png",
-          "local": "img/f7b725ef4da2d9ca.png"
+          "url": "https://i0.hdslb.com/bfs/new_dyn/d3e65664655eb767f89086ff3c816e281955897084.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/d3e65664655eb767f89086ff3c816e281955897084.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/d3e65664655eb767f89086ff3c816e281955897084.png"
         },
         {
-          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/28031a176235e866.png",
-          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/28031a176235e866.png",
-          "local": "img/28031a176235e866.png"
+          "url": "https://i0.hdslb.com/bfs/new_dyn/9b7b94cfc354e9c0b0fb7d150f73e61e1955897084.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/9b7b94cfc354e9c0b0fb7d150f73e61e1955897084.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/9b7b94cfc354e9c0b0fb7d150f73e61e1955897084.png"
         },
         {
           "url": "https://i0.hdslb.com/bfs/new_dyn/17b9af677fcb3de672c5289819b6c35f1955897084.png",
@@ -951,72 +994,6 @@
         "url": "https://i2.hdslb.com/bfs/archive/336534bb7ad630e967560852481755847f0e908b.jpg",
         "fallback": "https://i2.hdslb.com/bfs/archive/336534bb7ad630e967560852481755847f0e908b.jpg",
         "local": "https://i2.hdslb.com/bfs/archive/336534bb7ad630e967560852481755847f0e908b.jpg"
-      }
-    },
-    {
-      "id": "1272730669614628993",
-      "game_key": "wutheringwaves",
-      "game_name": "鸣潮",
-      "title": "《鸣潮》先约电台——群星交错音乐特辑Vol.4",
-      "summary": "鸣潮先约电台《群星交错 音乐特辑 Vol.4》现已正式上架QQ音乐、酷狗音乐、酷我音乐、网易云音乐等平台，欢迎漂泊者前往收听！",
-      "url": "https://www.bilibili.com/video/BV1oYsh67EqR",
-      "published_at": "2026-11-20T18:05:01+08:00",
-      "type": "video",
-      "images": [],
-      "cover": {
-        "url": "https://i2.hdslb.com/bfs/archive/7d2d433bba7b5932d232d8a625424ce2582ff58b.jpg",
-        "fallback": "https://i2.hdslb.com/bfs/archive/7d2d433bba7b5932d232d8a625424ce2582ff58b.jpg",
-        "local": "https://i2.hdslb.com/bfs/archive/7d2d433bba7b5932d232d8a625424ce2582ff58b.jpg"
-      }
-    },
-    {
-      "id": "1272730330324795444",
-      "game_key": "wutheringwaves",
-      "game_name": "鸣潮",
-      "title": "#鸣潮#​",
-      "summary": "#鸣潮#​\n鸣潮先约电台《群星交错 音乐特辑 Vol.4》现已正式上架QQ音乐、酷狗音乐、酷我音乐、网易云音乐等平台，欢迎漂泊者前往收听！\n\n监制/制作统筹Music Supervisor：杨超/肖超逸Grass\n母带工程师 Mastering Engineer:阿烈@Prototype Studio\n专辑统筹 Coordinate:SmileL/小巫\n出品 Produced by:鸣潮先约电台\n——————————————————\n下载游戏：https://www.biligame.com/detail/?id=108820",
-      "url": "https://www.bilibili.com/opus/1272730330324795444",
-      "published_at": "2026-11-20T18:03:42+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/4fe2ba50d9ee90d5c4638f3903efdbeb1955897084.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/4fe2ba50d9ee90d5c4638f3903efdbeb1955897084.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/4fe2ba50d9ee90d5c4638f3903efdbeb1955897084.jpg"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1272621186604335158",
-      "game_key": "wutheringwaves",
-      "game_name": "鸣潮",
-      "title": "《寰宇人类注疏：群星交错》——露希尔",
-      "summary": "“放心，接下来就交给我吧！”",
-      "url": "https://www.bilibili.com/video/BV1bHsv6GEwA",
-      "published_at": "2026-11-20T11:00:10+08:00",
-      "type": "video",
-      "images": [],
-      "cover": {
-        "url": "https://i2.hdslb.com/bfs/archive/541acfc0ce1bb67b7040d44b8e47a6a32399eef5.jpg",
-        "fallback": "https://i2.hdslb.com/bfs/archive/541acfc0ce1bb67b7040d44b8e47a6a32399eef5.jpg",
-        "local": "https://i2.hdslb.com/bfs/archive/541acfc0ce1bb67b7040d44b8e47a6a32399eef5.jpg"
-      }
-    },
-    {
-      "id": "1272250101422620708",
-      "game_key": "wutheringwaves",
-      "game_name": "鸣潮",
-      "title": "《寰宇人类注疏：群星交错》——安娜",
-      "summary": "“漫漫长夜，欲望如醇。”",
-      "url": "https://www.bilibili.com/video/BV19vs468Ejr",
-      "published_at": "2026-11-19T11:00:10+08:00",
-      "type": "video",
-      "images": [],
-      "cover": {
-        "url": "https://i1.hdslb.com/bfs/archive/55b8feeb53515f52dc99e1b817db5940eff69fd3.jpg",
-        "fallback": "https://i1.hdslb.com/bfs/archive/55b8feeb53515f52dc99e1b817db5940eff69fd3.jpg",
-        "local": "https://i1.hdslb.com/bfs/archive/55b8feeb53515f52dc99e1b817db5940eff69fd3.jpg"
       }
     }
   ]

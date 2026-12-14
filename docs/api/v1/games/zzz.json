@@ -1,8 +1,8 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-14T13:30:26+08:00",
-  "generated_at_utc": "2026-12-14T05:30:26.000Z",
+  "generated_at": "2026-12-14T22:16:11+08:00",
+  "generated_at_utc": "2026-12-14T14:16:11.000Z",
   "count": 1,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
@@ -72,10 +72,10 @@
     "birthdays": [],
     "current_version": "3.4版本「长日终尽」",
     "current_content": [
-      "第三季纪念回顾 | 新世界前夜",
-      "3.4版本PV | 长日终尽",
-      "#绝区零# #重返天空的旅程# 「数据悬赏-实战模拟」活动说明",
-      "#绝区零# #长日终尽# #绝区零挽昼# 🎁决战于黎明之前丨薪火之影挑战现已开启"
+      "#绝区零# #重返天空的旅程# #绝区零菲欧妮# #绝区零维琳娜# 3.3版本限时频段（上期）",
+      "#绝区零# #重返天空的旅程# 3.3版本「商城」上新说明",
+      "#绝区零# #重返天空的旅程# 新剧情：主线第三季第四章「重返天空的旅程」",
+      "菲欧妮EP | 1% Battery Girl 低电量女孩"
     ],
     "current_version_days": 12,
     "current_version_started_at": "2026-12-02T12:00:00+08:00",
@@ -85,11 +85,11 @@
     "next_content": [],
     "days_to_next_version": 29,
     "preview_status": "已发布",
-    "preview_title": "《绝区零》第三季纪念回顾 | 新世界前夜",
-    "preview_start_at": "2026-11-21T12:00:30+08:00",
-    "preview_replay_url": "https://www.bilibili.com/video/BV1S4yhzcEgW",
+    "preview_title": "《绝区零》3.4 版本「长日终尽」前瞻特别节目",
+    "preview_start_at": "2026-11-20T19:35:01+08:00",
+    "preview_replay_url": "https://www.bilibili.com/video/BV1WwyWzNEXz",
     "preview_images": [
-      "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/4d70768df59ca5ca.jpg"
+      "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/b464ad7c6ef8c19a.jpg"
     ],
     "up_banners": [
       {
@@ -112,13 +112,13 @@
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1271894437347196948",
-            "fetched_at": "2026-12-14T13:30:27+08:00"
+            "fetched_at": "2026-12-14T22:16:09+08:00"
           },
           {
             "id": "akasha",
             "tier": "L2",
             "url": "https://www.miyoushe.com/zzz/article/79450581",
-            "fetched_at": "2026-12-14T13:30:27+08:00"
+            "fetched_at": "2026-12-14T22:16:09+08:00"
           }
         ],
         "version": "3.3",
@@ -145,13 +145,13 @@
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1276350036406435861",
-            "fetched_at": "2026-12-14T13:30:27+08:00"
+            "fetched_at": "2026-12-14T22:16:09+08:00"
           },
           {
             "id": "akasha",
             "tier": "L2",
             "url": "https://www.miyoushe.com/zzz/article/79855979",
-            "fetched_at": "2026-12-14T13:30:27+08:00"
+            "fetched_at": "2026-12-14T22:16:09+08:00"
           }
         ],
         "version": "3.4",
@@ -166,49 +166,49 @@
     "seasonal_curios": [],
     "sources": [
       {
-        "title": "《绝区零》第三季纪念回顾 | 新世界前夜",
-        "url": "https://www.bilibili.com/video/BV1S4yhzcEgW",
+        "title": "#绝区零# #重返天空的旅程# #绝区零菲欧妮# #绝区零维琳娜# 3.3版本限时频段（上期）",
+        "url": "https://www.bilibili.com/opus/1260792805851136022",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-14T13:30:26+08:00"
+        "checked_at": "2026-12-14T22:16:11+08:00"
       },
       {
-        "title": "《绝区零》3.4 版本「长日终尽」前瞻特别节目",
-        "url": "https://www.bilibili.com/video/BV1WwyWzNEXz",
+        "title": "#绝区零# #重返天空的旅程# 3.3版本「商城」上新说明",
+        "url": "https://www.bilibili.com/opus/1260796671365742598",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-14T13:30:26+08:00"
+        "checked_at": "2026-12-14T22:16:11+08:00"
       },
       {
-        "title": "《绝区零》3.4版本PV | 长日终尽",
-        "url": "https://www.bilibili.com/video/BV1nuyWz8Eji",
+        "title": "#绝区零# #重返天空的旅程# 新剧情：主线第三季第四章「重返天空的旅程」",
+        "url": "https://www.bilibili.com/opus/1260800536842600465",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-14T13:30:26+08:00"
+        "checked_at": "2026-12-14T22:16:11+08:00"
       },
       {
-        "title": "​#绝区零# #长日终尽#",
-        "url": "https://www.bilibili.com/opus/1272636670003380229",
+        "title": "互动抽奖 #绝区零# #重返天空的旅程# #绝区零菲欧妮#",
+        "url": "https://www.bilibili.com/opus/1261132986649149504",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-14T13:30:26+08:00"
+        "checked_at": "2026-12-14T22:16:11+08:00"
       },
       {
-        "title": "互动抽奖  #绝区零#",
-        "url": "https://www.bilibili.com/opus/1272250079986581657",
+        "title": "《绝区零》菲欧妮EP | 1% Battery Girl 低电量女孩",
+        "url": "https://www.bilibili.com/video/BV1SknF6KE5g",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-14T13:30:26+08:00"
+        "checked_at": "2026-12-14T22:16:11+08:00"
       },
       {
-        "title": "互动抽奖 #绝区零# #绝区零妮可# #生日快乐妮可#",
-        "url": "https://www.bilibili.com/opus/1271878994776555603",
+        "title": "#绝区零# #重返天空的旅程# 丽都修葺漫谈Vol.15丨系统优化篇",
+        "url": "https://www.bilibili.com/opus/1261140698243006465",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-14T13:30:26+08:00"
+        "checked_at": "2026-12-14T22:16:11+08:00"
       }
     ],
-    "facts_checked_at": "2026-12-14T13:30:26+08:00",
+    "facts_checked_at": "2026-12-14T22:16:11+08:00",
     "pact_banners": [],
     "next_node_at": "2027-01-12T14:59:00+08:00",
     "next_node_label": "本期卡池结束（代理人调频）",
@@ -217,10 +217,10 @@
     "icon_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/97329efbfc6004aa.jpg",
     "icon_url_local": "img/97329efbfc6004aa.jpg",
     "preview_images_fallback": [
-      "https://yangziyuezy.github.io/GameNewsPull/img/4d70768df59ca5ca.jpg"
+      "https://yangziyuezy.github.io/GameNewsPull/img/b464ad7c6ef8c19a.jpg"
     ],
     "preview_images_local": [
-      "img/4d70768df59ca5ca.jpg"
+      "img/b464ad7c6ef8c19a.jpg"
     ]
   }
 }

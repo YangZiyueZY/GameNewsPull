@@ -67,6 +67,31 @@ test('opus 读取函数：文本、图片、标题、协议升级与去重', () 
   assert.equal(toHttpsUrl(''), '');
 });
 
+test('公告首行是称呼时，标题跳到下一行正文（不再显示「各位亲爱的指挥官：」）', () => {
+  const item = {
+    id_str: '9000000000000000001',
+    type: 'DYNAMIC_TYPE_DRAW',
+    modules: {
+      module_author: { name: '碧蓝航线', pub_ts: 1797213600 },
+      module_dynamic: {
+        desc: {
+          text: [
+            '各位亲爱的指挥官：',
+            '司令部已于19:20进行在线更新，修复了以下问题（不需要停服维护，重新进入游戏后即可生效）。',
+            '1. 修复了部分情况下「作战档案」掉落异常的问题。',
+          ].join('\n'),
+        },
+        major: { draw: { items: [] } },
+      },
+    },
+  };
+  const title = readDynamicTitle(item);
+  assert.ok(title.startsWith('司令部已于19:20进行在线更新'), '应跳过称呼行，用正文首行当标题，实际: ' + title);
+  // 只有称呼一行时仍保留称呼，不能变成空标题
+  const only = { ...item, modules: { ...item.modules, module_dynamic: { desc: { text: '各位亲爱的指挥官：\n' }, major: { draw: { items: [] } } } } };
+  assert.ok(readDynamicTitle(only).length > 0);
+});
+
 test('视频条目不被破坏：normalize 后仍是 video 且保留 bvid/cover', () => {
   const raw = gItems.find((it) => it.id_str === '1270410171844132901')!;
   assert.equal(raw.type, 'DYNAMIC_TYPE_AV');

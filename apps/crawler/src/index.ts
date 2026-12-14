@@ -21,6 +21,8 @@ import { GAMES } from '../config/games.ts';
 import type { GameConfig } from '../config/games.ts';
 import { collectCurios, applyCuriosToFeed } from './curios/apply.ts';
 import { CURIO_SOURCES } from './curios/registry.ts';
+import { collectExternalNews, mergeExternalNews } from './sources/news/registry.ts';
+import type { DroppedNews } from './sources/news/merge.ts';
 import type { CurioSourceStats } from './curios/types.ts';
 
 // DATA_DIR 可能被 CI 指定为别的路径，健康状态与抓取缓存都写在 DATA_DIR 下
@@ -84,6 +86,10 @@ interface HealthReport {
   banner_warnings?: string[];
   /** 每个信源贡献的候选池数量与健康状态 */
   banner_sources?: Array<{ id: string; candidates: number; ok: boolean; error?: string }>;
+  /** 官网外部资讯信源健康（星布谷地 CMS / 白银之城官网资讯列表） */
+  news_sources?: Array<{ id: string; candidates: number; ok: boolean; error?: string }>;
+  /** 官网资讯与 B 站动态重复而被丢弃的条数（去重审计；明细在 data/external-news.json） */
+  news_dropped?: number;
   /** 当季奇物（外观池）信源健康：星布谷地「星海唤舟 / 奇兑」官方概率公示 */
   curio_sources?: Array<{ id: string; candidates: number; ok: boolean; error?: string }>;
   /** 当季奇物管线的告警（信源失败 / 解析为空 / 保留旧值） */
@@ -342,7 +348,17 @@ async function runOnce() {
     bannerWarnings.push('B 站动态抓取失败，本次用库存 + 多信源重建');
   }
 
-  const allItems: NewsItem[] = store.getAllDynamics(5000)
+  // 多信源上下文（卡池 / 外观奖池 / 官网资讯共用）：放在这里，官网资讯合并要先用
+  const sourceCtx: SourceContext = {
+    now: Date.now(),
+    nowCst: nowCstIso(),
+    cacheDir: path.join(DATA_DIR, 'source-cache'),
+    offline: false,
+    dataDir: DATA_DIR,
+    log,
+  };
+
+  let allItems: NewsItem[] = store.getAllDynamics(5000)
     .map(row => {
       try {
         const raw = JSON.parse(row.raw);
@@ -355,6 +371,33 @@ async function runOnce() {
       }
     })
     .filter((item): item is NewsItem => !!item);
+
+  // ——— 外部资讯（官网公告 / 资讯列表）：补 B 站官号没转的官方公告，解决 feed 落后于官网 ——
+  let newsSources: Array<{ id: string; candidates: number; ok: boolean; error?: string }> = [];
+  let newsDropped: DroppedNews[] = [];
+  try {
+    const ext = await collectExternalNews(sourceCtx);
+    newsSources = ext.stats;
+    const mergedNews = mergeExternalNews(allItems, ext.items);
+    allItems = mergedNews.items;
+    newsDropped = mergedNews.dropped;
+    // 落盘：离线重建（rebuild.ts）直接读这份，保证干净 clone 上 feed:rebuild 可复现
+    const extFile = path.join(DATA_DIR, 'external-news.json');
+    fs.mkdirSync(DATA_DIR, { recursive: true });
+    fs.writeFileSync(extFile, JSON.stringify({
+      generated_at: nowCstIso(),
+      sources: ext.stats,
+      items: ext.items,
+      dropped: newsDropped,
+    }, null, 2));
+    const baseDuplicates = newsDropped.filter(d => d.reason === 'near-duplicate-10min').length;
+    log('[news] 官网资讯合并：新增 ' + mergedNews.added.length + ' 条，去重丢弃 ' + newsDropped.length + ' 条' +
+      (baseDuplicates ? '（其中 B 站自身近重复 ' + baseDuplicates + ' 条）' : '') +
+      (newsDropped.length ? '：' + newsDropped.slice(0, 5).map(d => d.title + '←' + d.duplicate_of).join('；') : ''));
+  } catch (e: any) {
+    bannerWarnings.push('官网资讯合并失败: ' + (e?.message ?? e));
+    log('官网资讯合并失败（保留 B 站动态）:', e?.message ?? e);
+  }
 
   // 生日跨运行累积：先读旧簿，再用本次动态学习（只保留有官方根据的角色）
   const previousBirthdays = readBirthdayBook();
@@ -375,14 +418,6 @@ async function runOnce() {
   let feed = buildFeed(allItems, GAMES, icons, { birthdays });
 
   // ——— 多信源卡池（q1–q6）：适配器 → 合并校验 → 写回 up_banners ———
-  const sourceCtx: SourceContext = {
-    now: Date.now(),
-    nowCst: nowCstIso(),
-    cacheDir: path.join(DATA_DIR, 'source-cache'),
-    offline: false,
-    dataDir: DATA_DIR,
-    log,
-  };
   log(`[banners] 信源 ${SOURCE_ADAPTERS.length} 个: ${SOURCE_ADAPTERS.map((a) => a.id + '(' + a.tier + ')').join(', ')}`);
   try {
     const bannerResult = await runBannerPipeline(sourceCtx, SOURCE_ADAPTERS, feed);
@@ -510,6 +545,8 @@ async function runOnce() {
     feed_generated_at: feed.generated_at ?? null,
     banner_warnings: bannerWarnings.length ? bannerWarnings : undefined,
     banner_sources: bannerSources.length ? bannerSources : undefined,
+    news_sources: newsSources.length ? newsSources : undefined,
+    news_dropped: newsDropped.length ? newsDropped.length : undefined,
     banner_dict: bannerDict,
     curio_sources: curioStats.length ? curioStats : undefined,
     curio_warnings: curioWarnings.length ? curioWarnings : undefined,

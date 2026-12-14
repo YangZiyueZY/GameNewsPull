@@ -1,39 +1,39 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-14T13:29:42+08:00",
-  "checked_at_utc": "2026-12-14T05:29:42.697Z",
+  "checked_at": "2026-12-14T22:18:50+08:00",
+  "checked_at_utc": "2026-12-14T14:18:50.264Z",
   "stale_since": null,
   "reason": null,
   "games": [
     {
       "name": "原神",
       "mid": "401742377",
-      "pages": 2,
-      "fetched": 24,
-      "parsed": 24,
-      "inserted": 5,
+      "pages": 1,
+      "fetched": 12,
+      "parsed": 12,
+      "inserted": 0,
       "coverage": 100,
-      "opus": "15/15"
+      "opus": "7/7"
     },
     {
       "name": "绝区零",
       "mid": "1636034895",
-      "pages": 2,
-      "fetched": 25,
-      "parsed": 25,
-      "inserted": 1,
+      "pages": 1,
+      "fetched": 13,
+      "parsed": 13,
+      "inserted": 0,
       "coverage": 100,
-      "opus": "9/9"
+      "opus": "6/6"
     },
     {
       "name": "崩坏：星穹铁道",
       "mid": "1340190821",
-      "pages": 2,
-      "fetched": 24,
-      "parsed": 24,
-      "inserted": 1,
+      "pages": 1,
+      "fetched": 13,
+      "parsed": 13,
+      "inserted": 0,
       "coverage": 100,
-      "opus": "17/17"
+      "opus": "9/9"
     },
     {
       "name": "星布谷地",
@@ -68,52 +68,52 @@
     {
       "name": "明日方舟：终末地",
       "mid": "1265652806",
-      "pages": 2,
-      "fetched": 25,
-      "parsed": 25,
-      "inserted": 3,
-      "coverage": 100,
-      "opus": "11/11"
-    },
-    {
-      "name": "鸣潮",
-      "mid": "1955897084",
-      "pages": 2,
-      "fetched": 24,
-      "parsed": 24,
-      "inserted": 1,
+      "pages": 1,
+      "fetched": 13,
+      "parsed": 13,
+      "inserted": 0,
       "coverage": 100,
       "opus": "9/9"
     },
     {
+      "name": "鸣潮",
+      "mid": "1955897084",
+      "pages": 1,
+      "fetched": 12,
+      "parsed": 12,
+      "inserted": 0,
+      "coverage": 100,
+      "opus": "8/8"
+    },
+    {
       "name": "蔚蓝档案",
       "mid": "3493265644980448",
-      "pages": 2,
-      "fetched": 24,
-      "parsed": 24,
-      "inserted": 1,
+      "pages": 1,
+      "fetched": 12,
+      "parsed": 12,
+      "inserted": 0,
       "coverage": 100,
-      "opus": "22/22"
+      "opus": "11/11"
     },
     {
       "name": "蓝色星原：旅谣",
       "mid": "3546569016085336",
-      "pages": 2,
-      "fetched": 25,
-      "parsed": 25,
-      "inserted": 1,
+      "pages": 1,
+      "fetched": 13,
+      "parsed": 13,
+      "inserted": 0,
       "coverage": 100,
-      "opus": "15/15"
+      "opus": "6/6"
     },
     {
       "name": "白银之城",
       "mid": "3546879304403742",
-      "pages": 2,
-      "fetched": 24,
-      "parsed": 24,
-      "inserted": 4,
+      "pages": 1,
+      "fetched": 12,
+      "parsed": 12,
+      "inserted": 0,
       "coverage": 100,
-      "opus": "16/16"
+      "opus": "8/8"
     },
     {
       "name": "碧蓝航线",
@@ -128,18 +128,18 @@
     {
       "name": "异环",
       "mid": "3546636978489848",
-      "pages": 2,
-      "fetched": 24,
-      "parsed": 24,
-      "inserted": 4,
+      "pages": 1,
+      "fetched": 13,
+      "parsed": 13,
+      "inserted": 0,
       "coverage": 100,
-      "opus": "16/16"
+      "opus": "10/10"
     }
   ],
   "failed_games": [],
   "endpoint_check": {},
-  "store_count": 1644,
-  "feed_generated_at": "2026-12-14T13:28:19+08:00",
+  "store_count": 1659,
+  "feed_generated_at": "2026-12-14T22:16:11+08:00",
   "banner_warnings": [
     "[wutheringwaves] 「但愿长圆如此夜」字典未收录（官方源，已保留）: 心",
     "[wutheringwaves] 「余心所向九死未悔」字典未收录（官方源，已保留）: 锁暝",
@@ -262,6 +262,19 @@
       "ok": true
     }
   ],
+  "news_sources": [
+    {
+      "id": "planet-cms-news",
+      "candidates": 23,
+      "ok": true
+    },
+    {
+      "id": "silverpalace-site-news",
+      "candidates": 13,
+      "ok": true
+    }
+  ],
+  "news_dropped": 24,
   "banner_dict": {
     "added": 0,
     "updated": 0

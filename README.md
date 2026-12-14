@@ -241,7 +241,10 @@ data/image-manifest.json        图片 URL → 本地副本元信息（抓取时
 data/source-cache/              信源离线快照（offline 模式只读本地）
 data/fixtures/                  首屏 + HSR 深度快照（fixture 回归测试用；新游无 fixture 自动跳过）
 data/image-cache.json           图片下载缓存状态
+data/external-news.json         官网资讯源采集结果 + 去重明细（抓取时落盘，离线重建读取）
+data/audit-news.json            资讯体检报告（npm run audit:news 生成）
 scripts/snapshot-fixtures.ts    fixture 抓取脚本（--pages / --game / --out）
+scripts/audit-news.mjs          全站资讯体检（重复 / 错挂 / 坏数据 / 状态与时间不符）
 tests/                          opus / banners / 池裁决 / 图片 / API / 时间离线回归测试
 docs/                           构建产物（Pages 托管源）
   feed.json / feed.rss          资讯 feed（schema_version 4）
@@ -303,9 +306,10 @@ docs/                           构建产物（Pages 托管源）
 | 步骤 | 命令 / 动作 | 说明 |
 |---|---|---|
 | 安装依赖 | `npm ci` | Node 22 + npm 缓存（`cache: npm`） |
-| 回归测试 | `npm test` | 239 个离线用例（时区 / 卡池解析 / 外观奖池 / API 契约 / 交叉验证），失败则本次不产出 |
+| 回归测试 | `npm test` | 260 个离线用例（时区 / 卡池解析 / 外观奖池 / 官网资讯 / API 契约 / 交叉验证），失败则本次不产出 |
 | 抓取与生成 | `npm run crawl:once` | 13 款游戏的 B 站官号 + 各信源 → `data/` 与 `docs/` |
 | 交叉验证 | `npx tsx scripts/crosscheck.ts` | 官网 CMS / 海外官网 / App Store / bwiki / 垂媒 与 feed 逐字段对照 → `data/crosscheck.json`（`continue-on-error`，不阻断发布） |
+| 资讯体检（本地/可选） | `npm run audit:news` | 逐游戏扫描 500 条资讯与卡池/活动字段（重复、错挂、坏链接、跨游戏提及、状态与时间不符…）→ `data/audit-news.json`；`--strict` 时 med 也判失败 |
 | 保住构建产物 | 复制 `docs/img`、`docs/api` → `apps/web/public/` | 防止下一步 vite 清空 `docs/` 时把图片与 API 弄丢 |
 | 构建站点 | `npm run web:build` | 产出 `docs/`（含 `docs/api/v1/*`） |
 | 摘要 + 制品 | 打印 `generated_at` / health，上传 7 天制品 | 便于排查 |
@@ -354,6 +358,8 @@ docs/                           构建产物（Pages 托管源）
 | `nte-guide` | L2 | 异环 | 角色名单（用于角色名校验） |
 | `planet-gacha` | L0 | 星布谷地 | **当季奇物**（外观池）官方概率公示 JSON：期次 / 类型 / 起止，写 `seasonal_curios[]`（独立管线 `src/curios/`） |
 | `silverpalace-site` | L0 | 白银之城 | 官网公告接口（`silverpalace.cn/server/index.php/home/news_list?lang=zh-cn&type=events`）：限时剧目（角色池，如「蝼蚁的复仇」→ 灰姑娘）/ 限时独白（动机池，非角色，按武器池口径丢弃），附基础/综合概率与保底次数 |
+| `planet-cms-news` | L0 | 星布谷地 | **官网资讯**（`content_v2_user/app/26702175a73c4f67/getContentList?iChanId=1262`，发布时间取 `dtStartTime`）→ `feed.news`，补齐 B 站官号没转的「同人周边指引」「旅行季卡说明」等公告（45 天窗口） |
+| `silverpalace-site-news` | L0 | 白银之城 | **官网资讯**（`/home/news_list` 的 announcements / news / events 三分区）→ `feed.news`，与官号动态按标题+日期去重（同日同名、7 天内同名、10 分钟内近重复） |
 | `bili-dynamics-curios` | L0 | 白银之城 | B 站官号正文里的「拾星入夜」有限外观奖池（10 枚珍宝彩蛋、抽满拿全）→ `seasonal_curios[]`，与角色卡池并列但独立 |
 
 失败与降级：
@@ -445,6 +451,29 @@ npx tsx scripts/crosscheck.ts --game petitplanet
 - **口径**：白银之城有三套抽取——角色「限时剧目」、动机「限时独白」、外观「拾星入夜」。动机是道具不是角色，按**武器池先例**不进 `up_banners` / `current_up_characters`（health 里会留一行「丢弃无 UP 角色的卡池: 她心、炉芯」）。
 - **已知限制**：`data/char-names.json` 目前只收了「灰姑娘」1 条，字典 <8 条会强制降置信度 → 卡片上该池显示「待核实」；补到 8 条（或接一个 roster 源）即回 `high`。
 - **测试**：`npm test` 239 用例全绿；`npm run verify:facts` 0 conflict；`data/health.json` 的 `banner_sources` 里 `silverpalace-site`（2 候选）、`curio_sources` 里 `bili-dynamics-curios`（1 候选）均有数。
+
+## 2026-12-14 晚：官网资讯源（消掉 feed_behind）+ 全站资讯体检
+
+**官网资讯源**（`apps/crawler/src/sources/news/`，与卡池信源、外观奖池信源并列；产物落 `data/external-news.json`，离线重建读它）：
+
+| 源 id | 覆盖 | 入口 | 窗口 |
+|---|---|---|---|
+| `planet-cms-news` | 星布谷地 | 米哈游 CMS `getContentList?iChanId=1262`（与交叉验证 `planet-cms` 同源） | 45 天（= B 站抓取窗口） |
+| `silverpalace-site-news` | 白银之城 | 官网 `/home/news_list` 的 announcements / news / events 三分区 | 45 天 |
+
+- **时间口径**：星布谷地用 `dtStartTime`（上线时刻），不用 `dtCreateTime`——实测「公测PV」create 12-02 21:26 / start 12-04 09:00（B 站 12-04 09:00:01），用 create 会把同一件事显示成相差两天的两条。
+- **去重**（`mergeExternalNews`）：同游戏同东八区日历日 → 归一化标题相同，或短标题（≥6 字、长度比 ≥0.6）被包含；跨天但相差 ≤7 天 → 标题完全相同（官网「她心、炉芯」限时独白开场 12-14 vs 官号预告 12-12）；归一化会剥掉话题标签、emoji、标点与**游戏名**（官网「版本日历」= 官号「《白银之城》版本日历」）。
+- **B 站自身近重复**（`dedupeNearDuplicateNews`）：同游戏 + 同类型 + 同标题 + 相隔 ≤10 分钟 + 摘要 Jaccard ≥0.45。实测清掉 12 条（多为「转发抽奖」二次转发、白银之城「预下载开启」1 分 48 秒连发两条）；「异环」视频+动态同标题但 Jaccard 0.35 且类型不同，保留。
+- **标题质量**：长公告首行是称呼（「各位亲爱的指挥官：」「亲爱的管理员：」）时，标题跳到下一行正文（`extract/opus.ts` 的 `titleFromText`）；碧蓝航线 9 条泛化标题归零。
+- **效果**：星布谷地 23 条、白银之城 13 条官网资讯入 feed，合并新增 24 条、去重丢弃 24 条；`verify:facts` 的 `feed_behind` 由 1 变 0（此前 `planet-cms` 12-11 16:34 的「同人周边运行指引」B 站官号没转）。
+
+**全站资讯体检**（`npm run audit:news` → `scripts/audit-news.mjs`，只读产物、不联网，报告写 `data/audit-news.json`）：
+
+- 覆盖 13 款游戏 / 500 条资讯 + 卡池 / 外观奖池 / 活动 / 版本字段：空标题、坏链接、坏时间/未来时间、HTML 残留、乱码、标题即链接、跨游戏误挂、官网条目挂错游戏或域名不符、同日重复、跨天同题、泛化标题、卡池无 UP 角色、起止颠倒、状态与时间不符、`current_up_characters` 与卡池不一致、live 却无下载、超 7 天无更新、官网条目丢失…
+- **本轮结果（2026-12-14 22:20）**：`high=0`、`med=3`、`low=36`、`dup_ids=0`。
+  - `med` 3 条均已人工核对，属正常：因缘精灵处于预约期、最新资讯停在 11-27 的幸福测试；蔚蓝档案同日两条「档案启封」是不同角色（兰舞 / 铃美）；异环「1.6版本前瞻特别节目回顾」是 20:05 视频 + 20:06 动态，内容不同。
+  - `low` 36 条：27 条跨天同题（连载栏目：明日方舟四格漫画、蔚蓝档案档案启封、碧蓝航线维护公告、异环回顾…）、9 条卡池置信度 low（单源/待核实：明日方舟常驻寻访 ×3、星铁其二、鸣潮 4 条、蓝色星原 1 条）。
+  - 已修的真问题：白银之城「预下载开启」重复（近重复去重）、碧蓝航线 9 条泛化标题、星布谷地官网资讯滞后（`feed_behind`）、官网条目时间口径（`dtStartTime`）。
 
 ## 部署到其他静态托管（帽子云 / Cloudflare Pages / Vercel 等）
 

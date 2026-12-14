@@ -1,8 +1,8 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-14T13:30:26+08:00",
-  "generated_at_utc": "2026-12-14T05:30:26.000Z",
+  "generated_at": "2026-12-14T22:16:11+08:00",
+  "generated_at_utc": "2026-12-14T14:16:11.000Z",
   "count": 1,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
@@ -72,10 +72,10 @@
     "birthdays": [],
     "current_version": "4.0版本",
     "current_content": [
-      "在普罗米厄的怀抱下",
-      "#鸣潮# #鸣潮3.8版本# 你知道，梦终有一天会醒，但回忆中的事物会一直闪耀。",
-      "【IGN独家】《鸣潮：永明的烬焰》实机演示",
-      "先约电台——群星交错音乐特辑Vol.4"
+      "啪嗒♪啪嗒♪啪嗒啪嗒啪嗒♪",
+      "先约电台傍晚频道 | 锁暝",
+      "#鸣潮# 朝月良辰",
+      "世界观PV | 超验TRANSCENDO"
     ],
     "current_version_days": 0,
     "current_version_started_at": "2026-12-22T12:00:00+08:00",
@@ -111,13 +111,13 @@
             "id": "kuro-site",
             "tier": "L0",
             "url": "https://media-cdn-mingchao.kurogame.com/akiwebsite/website2.0/json/G152/zh/article/5779.json",
-            "fetched_at": "2026-12-14T13:30:27+08:00"
+            "fetched_at": "2026-12-14T22:16:09+08:00"
           },
           {
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1269283956235173890",
-            "fetched_at": "2026-12-14T13:30:27+08:00"
+            "fetched_at": "2026-12-14T22:16:09+08:00"
           }
         ],
         "version": "3.8",
@@ -143,7 +143,7 @@
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1277074167887298592",
-            "fetched_at": "2026-12-14T13:30:27+08:00"
+            "fetched_at": "2026-12-14T22:16:09+08:00"
           }
         ],
         "version": "3.8",
@@ -169,7 +169,7 @@
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1277074167887298592",
-            "fetched_at": "2026-12-14T13:30:27+08:00"
+            "fetched_at": "2026-12-14T22:16:09+08:00"
           }
         ],
         "version": "3.8",
@@ -195,7 +195,7 @@
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1277074167887298592",
-            "fetched_at": "2026-12-14T13:30:27+08:00"
+            "fetched_at": "2026-12-14T22:16:09+08:00"
           }
         ],
         "version": "3.8",
@@ -221,7 +221,7 @@
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1269283956235173890",
-            "fetched_at": "2026-12-14T13:30:27+08:00"
+            "fetched_at": "2026-12-14T22:16:09+08:00"
           }
         ],
         "version": "3.8",
@@ -237,49 +237,49 @@
     "seasonal_curios": [],
     "sources": [
       {
-        "title": "在普罗米厄的怀抱下",
-        "url": "https://www.bilibili.com/video/BV16Bs26FEAM",
+        "title": "#鸣潮# #鸣潮3.7版本# #鸣潮锁暝#互动抽奖",
+        "url": "https://www.bilibili.com/opus/1262370036001013827",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-14T13:30:26+08:00"
+        "checked_at": "2026-12-14T22:16:11+08:00"
       },
       {
-        "title": "#鸣潮# #鸣潮3.8版本# 你知道，梦终有一天会醒，但回忆中的事物会一直闪耀。",
-        "url": "https://www.bilibili.com/opus/1273749863207534596",
+        "title": "啪嗒♪啪嗒♪啪嗒啪嗒啪嗒♪",
+        "url": "https://www.bilibili.com/video/BV1w5na61EAx",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-14T13:30:26+08:00"
+        "checked_at": "2026-12-14T22:16:11+08:00"
       },
       {
-        "title": "【IGN独家】《鸣潮：永明的烬焰》实机演示",
-        "url": "https://www.bilibili.com/video/BV1jKsq6cEEP",
+        "title": "先约电台傍晚频道 | 锁暝",
+        "url": "https://www.bilibili.com/video/BV1Arnt6rEvX",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-14T13:30:26+08:00"
+        "checked_at": "2026-12-14T22:16:11+08:00"
       },
       {
-        "title": "#鸣潮# #鸣潮永明的烬焰# #鸣潮露希尔#互动抽奖",
-        "url": "https://www.bilibili.com/opus/1273007699332694072",
+        "title": "#鸣潮# 朝月良辰",
+        "url": "https://www.bilibili.com/opus/1262721136687317000",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-14T13:30:26+08:00"
+        "checked_at": "2026-12-14T22:16:11+08:00"
       },
       {
-        "title": "#鸣潮# #鸣潮永明的烬焰# #鸣潮安娜#互动抽奖",
-        "url": "https://www.bilibili.com/opus/1272992258930507959",
+        "title": "《鸣潮》世界观PV | 超验TRANSCENDO",
+        "url": "https://www.bilibili.com/video/BV1p8nh61Efm",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-14T13:30:26+08:00"
+        "checked_at": "2026-12-14T22:16:11+08:00"
       },
       {
-        "title": "《鸣潮》先约电台——群星交错音乐特辑Vol.4",
-        "url": "https://www.bilibili.com/video/BV1oYsh67EqR",
+        "title": "#鸣潮# #鸣潮3.7版本# 登录累计领取10连唤取赠礼！",
+        "url": "https://www.bilibili.com/opus/1262988393168502807",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-14T13:30:26+08:00"
+        "checked_at": "2026-12-14T22:16:11+08:00"
       }
     ],
-    "facts_checked_at": "2026-12-14T13:30:26+08:00",
+    "facts_checked_at": "2026-12-14T22:16:11+08:00",
     "pact_banners": [],
     "next_node_at": "2026-12-21T11:59:00+08:00",
     "next_node_label": "本期卡池结束（牵翎祈万声）",
