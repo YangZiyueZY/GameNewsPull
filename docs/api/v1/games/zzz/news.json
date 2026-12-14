@@ -1,14 +1,32 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-13T22:49:14+08:00",
-  "generated_at_utc": "2026-12-13T14:49:14.000Z",
+  "generated_at": "2026-12-14T13:30:26+08:00",
+  "generated_at_utc": "2026-12-14T05:30:26.000Z",
   "count": 46,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "1281542651872542724",
+      "game_key": "zzz",
+      "game_name": "绝区零",
+      "title": "#绝区零# #长日终尽# 「心意不可思议！」活动说明",
+      "summary": "#绝区零# #长日终尽#\n「心意不可思议！」活动说明\n  \n【活动时间】\n2026/12/16 10:00~2027/01/04 03:59\n \n【参与条件】\n绳网等级≥20级，完成主线第一章·幕间后即可参与。\n \n【活动说明】\n• 活动期间，绳匠可以前往奥蕾莉亚学院的「策划活动的女学生」处参与活动。\n• 活动中，在「策划活动的女学生」处总计可查看14封「心笺留言」；绳匠每天登录游戏，即可立即查看其中的1封；每日首次消耗电量可以获得1张[心意卡]，消耗1张[心意卡]可以再查看1封「心笺留言」。\n• 查看「心笺留言」和对应的头像徽章时，可以获得其所相应的[心意赠礼]，不同留言对应的[心意赠礼]也各不相同；赠礼的详细内容可以在活动界面左下角查看。\n• 查看「心笺留言」，即可获得[菲林]、[邦布券]和各类养成材料奖励。\n   \n—— 欢迎来到罗斯凯利法！——\n▼《绝区零》3.4版本「长日终尽」现已上线！\n限定S级全新虚狩、首位结使代理人「挽昼」&「知更鸟」现已加入调频。\n版本期间，登录即领联动限定S级代理人「知更鸟」及其养成材料，参与签到即可领取加密母带×10、菲林×1840、配饰：「帕姆」",
+      "url": "https://www.bilibili.com/opus/1281542651872542724",
+      "published_at": "2026-12-14T12:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/dcd06e97087042e4c94a5450b499952a1636034895.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/dcd06e97087042e4c94a5450b499952a1636034895.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/dcd06e97087042e4c94a5450b499952a1636034895.jpg"
+        }
+      ],
+      "cover": null
+    },
     {
       "id": "1280429396330545160",
       "game_key": "zzz",
@@ -838,14 +856,14 @@
       "type": "dynamic",
       "images": [
         {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/5b199c213d3ccb08e841b8e593e306a81636034895.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/5b199c213d3ccb08e841b8e593e306a81636034895.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/5b199c213d3ccb08e841b8e593e306a81636034895.png"
+          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/79f0ebf111e6fa7e.png",
+          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/79f0ebf111e6fa7e.png",
+          "local": "img/79f0ebf111e6fa7e.png"
         },
         {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/c4799f31fd87326a1206aea1fd08f1ae1636034895.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/c4799f31fd87326a1206aea1fd08f1ae1636034895.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/c4799f31fd87326a1206aea1fd08f1ae1636034895.png"
+          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/598834827aa08b56.png",
+          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/598834827aa08b56.png",
+          "local": "img/598834827aa08b56.png"
         },
         {
           "url": "https://i0.hdslb.com/bfs/new_dyn/1925d672b6b8a06a33a7cd75962b33951636034895.png",
@@ -896,9 +914,9 @@
       "type": "forward",
       "images": [],
       "cover": {
-        "url": "https://i1.hdslb.com/bfs/archive/e39cfeed4f4210c7ca817b90a161d2be2ae5e4f0.jpg",
-        "fallback": "https://i1.hdslb.com/bfs/archive/e39cfeed4f4210c7ca817b90a161d2be2ae5e4f0.jpg",
-        "local": "https://i1.hdslb.com/bfs/archive/e39cfeed4f4210c7ca817b90a161d2be2ae5e4f0.jpg"
+        "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/58f72a34cda4fb16.jpg",
+        "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/58f72a34cda4fb16.jpg",
+        "local": "img/58f72a34cda4fb16.jpg"
       }
     },
     {
@@ -928,9 +946,9 @@
       "type": "dynamic",
       "images": [
         {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/da379afcf2916277c8fb5317647238311636034895.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/da379afcf2916277c8fb5317647238311636034895.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/da379afcf2916277c8fb5317647238311636034895.jpg"
+          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/0da27a5b05a9f63c.jpg",
+          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/0da27a5b05a9f63c.jpg",
+          "local": "img/0da27a5b05a9f63c.jpg"
         }
       ],
       "cover": null
@@ -1035,34 +1053,6 @@
           "url": "https://i0.hdslb.com/bfs/new_dyn/6571b1a1979e2b176c1b61c717a2f86d1636034895.jpg",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/6571b1a1979e2b176c1b61c717a2f86d1636034895.jpg",
           "local": "https://i0.hdslb.com/bfs/new_dyn/6571b1a1979e2b176c1b61c717a2f86d1636034895.jpg"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1271894437347196948",
-      "game_key": "zzz",
-      "game_name": "绝区零",
-      "title": "#绝区零# #重返天空的旅程# 调频统计工具介绍",
-      "summary": "#绝区零# #重返天空的旅程#\n调频统计工具介绍\n   \n绳匠们好！\n《绝区零》全新调频统计工具现已上线，一起来看看有哪些功能吧！\n欢迎复制评论区链接前往使用~\n   \n—— 欢迎来到罗斯凯利法！——\n▼《绝区零》3.3版本「重返天空的旅程」现已上线！\n限定S级代理人「赛维里安」&「诺姆」现已加入调频&复刻。\nbilibili安卓端下载地址：https://www.biligame.com/detail/?id=108434\nbilibiliPC端下载地址：https://www.biligame.com/detail/?id=111210",
-      "url": "https://www.bilibili.com/opus/1271894437347196948",
-      "published_at": "2026-11-18T12:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/d2eaf42fd0ca70495b3cb4daae2d6c921636034895.gif",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/d2eaf42fd0ca70495b3cb4daae2d6c921636034895.gif",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/d2eaf42fd0ca70495b3cb4daae2d6c921636034895.gif"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/c4f6e9040e4fe2e6f240af511d65d2861636034895.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/c4f6e9040e4fe2e6f240af511d65d2861636034895.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/c4f6e9040e4fe2e6f240af511d65d2861636034895.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/258bcb7392caba69684e5978424de1de1636034895.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/258bcb7392caba69684e5978424de1de1636034895.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/258bcb7392caba69684e5978424de1de1636034895.jpg"
         }
       ],
       "cover": null

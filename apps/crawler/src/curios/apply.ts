@@ -132,9 +132,10 @@ export function applyCuriosToFeed(
         id: c.source.id + ':' + c.pool_name,
         pool_name: c.pool_name,
         kind: c.kind,
-        kind_label: CURIO_KIND_LABEL[c.kind],
+        // 官方措辞优先（kind_name / channel_name），缺失时回落到枚举标签
+        kind_label: c.kind_name || CURIO_KIND_LABEL[c.kind],
         channel: c.channel,
-        channel_label: CURIO_CHANNEL_LABEL[c.channel],
+        channel_label: c.channel_name || CURIO_CHANNEL_LABEL[c.channel],
         items: [...c.items],
         version: c.version,
         start_at: c.start_at,

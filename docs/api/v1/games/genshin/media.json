@@ -1,14 +1,37 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-13T22:49:14+08:00",
-  "generated_at_utc": "2026-12-13T14:49:14.000Z",
-  "count": 17,
+  "generated_at": "2026-12-14T13:30:26+08:00",
+  "generated_at_utc": "2026-12-14T05:30:26.000Z",
+  "count": 18,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "genshin:BV1JGCQzMECs",
+      "game_name": "原神",
+      "game_key": "genshin",
+      "category": "character_pv",
+      "category_label": "角色 PV",
+      "title": "《原神》角色预告-「安娜丝塔夏：破晓」",
+      "description": "黑夜啊！习惯了无边的苦寂，可还记得极星的光！\n \n演唱：polnalyubvi\n \n中文CV：\n安娜丝塔夏·费奥多罗夫娜·雪奈茨娜娅——刘校妤\n\n日文CV：\n安娜丝塔夏·费奥多罗夫娜·雪奈茨娜娅——户松遥\n\n《原神》bilibili服下载地址： https://www.biligame.com/detail/?id=103496",
+      "version": null,
+      "bvid": "BV1JGCQzMECs",
+      "published_at": "2026-12-14T12:00:25+08:00",
+      "duration": "16:34",
+      "url": "https://www.bilibili.com/video/BV1JGCQzMECs",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV1JGCQzMECs",
+      "poster_url": "https://i0.hdslb.com/bfs/archive/aa4ddb4348489af7043fc479d2dd55ac2539d062.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "401742377",
+        "dynamic_url": "https://www.bilibili.com/video/BV1JGCQzMECs"
+      },
+      "poster_url_fallback": "https://i0.hdslb.com/bfs/archive/aa4ddb4348489af7043fc479d2dd55ac2539d062.jpg",
+      "poster_url_local": "https://i0.hdslb.com/bfs/archive/aa4ddb4348489af7043fc479d2dd55ac2539d062.jpg"
+    },
     {
       "id": "genshin:BV15dCizXEmN",
       "game_name": "原神",

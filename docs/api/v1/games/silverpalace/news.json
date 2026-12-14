@@ -1,14 +1,60 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-13T22:49:14+08:00",
-  "generated_at_utc": "2026-12-13T14:49:14.000Z",
-  "count": 34,
+  "generated_at": "2026-12-14T13:30:26+08:00",
+  "generated_at_utc": "2026-12-14T05:30:26.000Z",
+  "count": 37,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "1281535747745120261",
+      "game_key": "silverpalace",
+      "game_name": "白银之城",
+      "title": "游戏充值问题修复说明",
+      "summary": "亲爱的侦探：\n\n2026/12/14 10:00 - 10:40（UTC+8）期间，由于网络波动，导致出现了以下问题。\n · 充值到账延迟\n · 充值未到账\n · 充值页面显示异常\n\n项目组已于2026/12/14 11:05（UTC+8）修复了相关问题。此前已支付未到账的订单正在陆续补发中，遇到充值未到账问题的侦探请耐心等待道具发货。\n若您的订单超过24小时仍未到账，您可以通过游戏内主菜单中的 -「设置」-「账户」-「联系客服」-「前往」按钮进入客服帮助中心提交反馈，或通过客服中心（https://game.bilibili.com/kf）联系我们，我们会在五个工作日内处理您的订单。\n\n对于此次给侦探带来的不便，我们深表歉意。感谢侦探的耐心等待和谅解。\n\n《白银之城》项目组",
+      "url": "https://www.bilibili.com/opus/1281535747745120261",
+      "published_at": "2026-12-14T11:33:13+08:00",
+      "type": "dynamic",
+      "images": [],
+      "cover": null
+    },
+    {
+      "id": "1281527189974548514",
+      "game_key": "silverpalace",
+      "game_name": "白银之城",
+      "title": "《白银之城》公测创作者激励计划开启",
+      "summary": "#白银之城#​\n亲爱的侦探：\n《白银之城》公测创作者激励计划现已开启！\n\n▍活动页面\nhttps://www.bilibili.com/blackboard/era/TGjiYcA2yBwTfQM2.html\n\n▍活动开始\n2026年12月14日 10:00\n\n▍数据截止\n2027年1月25日 23:59\n\n▍结果公示\n2027年2月26日\n\n活动期间选择#白银之城全球公测# 话题进行投稿，即可参与视频激励活动，赢取包含反应釜晶体在内的丰厚瓜分及优选奖励；你也可以选择《白银之城》分区开播，参与直播激励活动，同样有反应釜晶体、贝壳等奖励等你获取。\n\n期待每一位对《白银之城》充满热情的侦探参与创作，我们白银城见！\n\n----------------------------------\n《白银之城》公测现已开启！\n前往下载：https://www.biligame.com/detail/?id=114678",
+      "url": "https://www.bilibili.com/opus/1281527189974548514",
+      "published_at": "2026-12-14T11:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/035f1188646deb45003f929a92d906833546879304403742.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/035f1188646deb45003f929a92d906833546879304403742.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/035f1188646deb45003f929a92d906833546879304403742.jpg"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1281511751768080404",
+      "game_key": "silverpalace",
+      "game_name": "白银之城",
+      "title": "《白银之城》公测PV | 破幕时刻",
+      "summary": "我现在所做的事，远比曾做过的更加伟大。\n我将去往的城市，远比我曾知的更加美好。\n\n繁华不落，谜题应解，线索皆已浮现。\n此刻，开始推演吧，侦探。 \n\n🎁预下载开启后追加的「开幕签到」活动现已开启，各位侦探登录游戏并解锁【城中大事】功能后即可参与活动，完成7日签到即可领取「审视弹」x 10！\n\n----------------------------------\n《白银之城》公测现已开启！\n前往下载：https://www.biligame.com/detail/?id=114678",
+      "url": "https://www.bilibili.com/video/BV1V5CozGEua",
+      "published_at": "2026-12-14T10:00:06+08:00",
+      "type": "video",
+      "images": [],
+      "cover": {
+        "url": "https://i1.hdslb.com/bfs/archive/fb7ee7e5ee36b0d411e501c23895f35774145774.jpg",
+        "fallback": "https://i1.hdslb.com/bfs/archive/fb7ee7e5ee36b0d411e501c23895f35774145774.jpg",
+        "local": "https://i1.hdslb.com/bfs/archive/fb7ee7e5ee36b0d411e501c23895f35774145774.jpg"
+      }
+    },
     {
       "id": "1280908714705944595",
       "game_key": "silverpalace",
@@ -663,9 +709,9 @@
       "type": "video",
       "images": [],
       "cover": {
-        "url": "https://i2.hdslb.com/bfs/archive/9474c91e2b27b98247b9b178120d7f0dcafeba6f.jpg",
-        "fallback": "https://i2.hdslb.com/bfs/archive/9474c91e2b27b98247b9b178120d7f0dcafeba6f.jpg",
-        "local": "https://i2.hdslb.com/bfs/archive/9474c91e2b27b98247b9b178120d7f0dcafeba6f.jpg"
+        "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/237fd107d21f80ba.jpg",
+        "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/237fd107d21f80ba.jpg",
+        "local": "img/237fd107d21f80ba.jpg"
       }
     },
     {
@@ -679,9 +725,9 @@
       "type": "video",
       "images": [],
       "cover": {
-        "url": "https://i2.hdslb.com/bfs/archive/33a39e14242a63f07cc870cb59b9c84f19ecf1d4.jpg",
-        "fallback": "https://i2.hdslb.com/bfs/archive/33a39e14242a63f07cc870cb59b9c84f19ecf1d4.jpg",
-        "local": "https://i2.hdslb.com/bfs/archive/33a39e14242a63f07cc870cb59b9c84f19ecf1d4.jpg"
+        "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/e3345418da767981.jpg",
+        "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/e3345418da767981.jpg",
+        "local": "img/e3345418da767981.jpg"
       }
     },
     {
@@ -695,9 +741,9 @@
       "type": "video",
       "images": [],
       "cover": {
-        "url": "https://i1.hdslb.com/bfs/archive/9e9b64cd06246189e9a962e722dd1dfd041bf927.jpg",
-        "fallback": "https://i1.hdslb.com/bfs/archive/9e9b64cd06246189e9a962e722dd1dfd041bf927.jpg",
-        "local": "https://i1.hdslb.com/bfs/archive/9e9b64cd06246189e9a962e722dd1dfd041bf927.jpg"
+        "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/a4ef72a1a36fa4d7.jpg",
+        "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/a4ef72a1a36fa4d7.jpg",
+        "local": "img/a4ef72a1a36fa4d7.jpg"
       }
     }
   ]

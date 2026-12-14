@@ -1,39 +1,39 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-13T22:49:59+08:00",
-  "checked_at_utc": "2026-12-13T14:49:59.518Z",
+  "checked_at": "2026-12-14T13:29:42+08:00",
+  "checked_at_utc": "2026-12-14T05:29:42.697Z",
   "stale_since": null,
   "reason": null,
   "games": [
     {
       "name": "原神",
       "mid": "401742377",
-      "pages": 1,
-      "fetched": 12,
-      "parsed": 12,
-      "inserted": 0,
+      "pages": 2,
+      "fetched": 24,
+      "parsed": 24,
+      "inserted": 5,
       "coverage": 100,
-      "opus": "6/6"
+      "opus": "15/15"
     },
     {
       "name": "绝区零",
       "mid": "1636034895",
-      "pages": 1,
-      "fetched": 13,
-      "parsed": 13,
-      "inserted": 0,
+      "pages": 2,
+      "fetched": 25,
+      "parsed": 25,
+      "inserted": 1,
       "coverage": 100,
-      "opus": "5/5"
+      "opus": "9/9"
     },
     {
       "name": "崩坏：星穹铁道",
       "mid": "1340190821",
-      "pages": 1,
-      "fetched": 13,
-      "parsed": 13,
-      "inserted": 0,
+      "pages": 2,
+      "fetched": 24,
+      "parsed": 24,
+      "inserted": 1,
       "coverage": 100,
-      "opus": "10/10"
+      "opus": "17/17"
     },
     {
       "name": "星布谷地",
@@ -68,52 +68,52 @@
     {
       "name": "明日方舟：终末地",
       "mid": "1265652806",
-      "pages": 1,
-      "fetched": 13,
-      "parsed": 13,
-      "inserted": 0,
+      "pages": 2,
+      "fetched": 25,
+      "parsed": 25,
+      "inserted": 3,
       "coverage": 100,
-      "opus": "5/5"
+      "opus": "11/11"
     },
     {
       "name": "鸣潮",
       "mid": "1955897084",
-      "pages": 1,
-      "fetched": 12,
-      "parsed": 12,
-      "inserted": 0,
+      "pages": 2,
+      "fetched": 24,
+      "parsed": 24,
+      "inserted": 1,
       "coverage": 100,
-      "opus": "7/7"
+      "opus": "9/9"
     },
     {
       "name": "蔚蓝档案",
       "mid": "3493265644980448",
-      "pages": 1,
-      "fetched": 12,
-      "parsed": 12,
-      "inserted": 0,
+      "pages": 2,
+      "fetched": 24,
+      "parsed": 24,
+      "inserted": 1,
       "coverage": 100,
-      "opus": "10/10"
+      "opus": "22/22"
     },
     {
       "name": "蓝色星原：旅谣",
       "mid": "3546569016085336",
-      "pages": 1,
-      "fetched": 13,
-      "parsed": 13,
-      "inserted": 0,
+      "pages": 2,
+      "fetched": 25,
+      "parsed": 25,
+      "inserted": 1,
       "coverage": 100,
-      "opus": "7/7"
+      "opus": "15/15"
     },
     {
       "name": "白银之城",
       "mid": "3546879304403742",
-      "pages": 1,
-      "fetched": 13,
-      "parsed": 13,
-      "inserted": 0,
+      "pages": 2,
+      "fetched": 24,
+      "parsed": 24,
+      "inserted": 4,
       "coverage": 100,
-      "opus": "9/9"
+      "opus": "16/16"
     },
     {
       "name": "碧蓝航线",
@@ -128,18 +128,18 @@
     {
       "name": "异环",
       "mid": "3546636978489848",
-      "pages": 1,
-      "fetched": 13,
-      "parsed": 13,
-      "inserted": 0,
+      "pages": 2,
+      "fetched": 24,
+      "parsed": 24,
+      "inserted": 4,
       "coverage": 100,
-      "opus": "12/12"
+      "opus": "16/16"
     }
   ],
   "failed_games": [],
   "endpoint_check": {},
-  "store_count": 1623,
-  "feed_generated_at": "2026-12-13T22:49:14+08:00",
+  "store_count": 1644,
+  "feed_generated_at": "2026-12-14T13:28:19+08:00",
   "banner_warnings": [
     "[wutheringwaves] 「但愿长圆如此夜」字典未收录（官方源，已保留）: 心",
     "[wutheringwaves] 「余心所向九死未悔」字典未收录（官方源，已保留）: 锁暝",
@@ -196,6 +196,7 @@
     "[zzz] 丢弃无起止时间的卡池: 3.3 代理人调频",
     "[petitplanet] 未解析到卡池，up_banners 置空",
     "[endfield] 丢弃无起止时间的卡池: 重构寻访1",
+    "[silverpalace] 丢弃无 UP 角色的卡池: 她心、炉芯",
     "[azurlane] 未解析到卡池，up_banners 置空",
     "[节点告警] 以下游戏既无版本日期也无卡池排期，页面只能显示「暂未公布」: petitplanet、azurlane"
   ],
@@ -228,6 +229,11 @@
     {
       "id": "nte-site",
       "candidates": 7,
+      "ok": true
+    },
+    {
+      "id": "silverpalace-site",
+      "candidates": 2,
       "ok": true
     },
     {
@@ -265,18 +271,16 @@
       "id": "planet-gacha",
       "candidates": 6,
       "ok": true
+    },
+    {
+      "id": "bili-dynamics-curios",
+      "candidates": 1,
+      "ok": true
     }
   ],
   "next_node_missing": [
     "petitplanet",
     "azurlane"
   ],
-  "trigger": {
-    "event": "schedule",
-    "schedule": "30 1 * * *",
-    "at_utc": "2026-12-13T14:48:26Z",
-    "at_cst": "2026-12-13T22:48:26+08:00",
-    "expected_utc": "2026-12-13T01:30:00Z",
-    "offset_minutes": 798
-  }
+  "trigger": null
 }

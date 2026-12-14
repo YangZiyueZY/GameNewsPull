@@ -1,8 +1,8 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-13T22:49:14+08:00",
-  "generated_at_utc": "2026-12-13T14:49:14.000Z",
+  "generated_at": "2026-12-14T13:30:26+08:00",
+  "generated_at_utc": "2026-12-14T05:30:26.000Z",
   "count": 1,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
@@ -60,10 +60,10 @@
     "birthdays": [],
     "current_version": "1.6版本",
     "current_content": [
-      "海特洛档案丨妮夏",
-      "1.6版本PV丨绯愿的终幕曲",
-      "轨外之境「铸心环线」特别路线即将开启",
-      "异能者群像丨造访格赫罗斯岛"
+      "曳尔沐角色PV丨我们重归于好",
+      "角色实机战斗丨Exe",
+      "特别剧情短片丨X+Y=10KB世界",
+      "曳尔沐EP丨Here we are again"
     ],
     "current_version_days": 0,
     "current_version_started_at": "2026-12-17T12:00:00+08:00",
@@ -71,13 +71,13 @@
     "next_version_at": null,
     "next_version_kind": "version",
     "next_content": [],
-    "days_to_next_version": 10,
+    "days_to_next_version": 9,
     "preview_status": "已发布",
-    "preview_title": "《异环》1.6版本前瞻特别节目回顾",
-    "preview_start_at": "2026-12-09T20:05:00+08:00",
-    "preview_replay_url": "https://www.bilibili.com/video/BV13DkZzkEDD",
+    "preview_title": "《异环》1.5版本前瞻特别节目回顾",
+    "preview_start_at": "2026-10-28T20:05:01+08:00",
+    "preview_replay_url": "https://www.bilibili.com/video/BV1AtxT6tETW",
     "preview_images": [
-      "https://i2.hdslb.com/bfs/archive/d1578ac0e1afa5aa83ee238140ae0afff303e5e9.jpg"
+      "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/9dcffaa31bb48599.jpg"
     ],
     "up_banners": [],
     "current_up_characters": [
@@ -87,49 +87,49 @@
     "seasonal_curios": [],
     "sources": [
       {
-        "title": "海特洛档案丨妮夏",
-        "url": "https://www.bilibili.com/opus/1280785019683471363",
+        "title": "《异环》曳尔沐角色PV丨我们重归于好",
+        "url": "https://www.bilibili.com/video/BV1NWxT6cEWk",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-13T22:49:14+08:00"
+        "checked_at": "2026-12-14T13:30:26+08:00"
       },
       {
-        "title": "格赫罗斯印象 | 涅米",
-        "url": "https://www.bilibili.com/opus/1280053271051894785",
+        "title": "《异环》角色实机战斗丨Exe",
+        "url": "https://www.bilibili.com/video/BV1Nbsq6LE4G",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-13T22:49:14+08:00"
+        "checked_at": "2026-12-14T13:30:26+08:00"
       },
       {
-        "title": "格赫罗斯印象 | 艾凛",
-        "url": "https://www.bilibili.com/opus/1280051875192766486",
+        "title": "《异环》×北通 联动第二弹 现货发售！",
+        "url": "https://www.bilibili.com/opus/1272821903318319107",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-13T22:49:14+08:00"
+        "checked_at": "2026-12-14T13:30:26+08:00"
       },
       {
-        "title": "格赫罗斯印象 | 夭夭",
-        "url": "https://www.bilibili.com/opus/1280050612440924182",
+        "title": "《异环》曳尔沐角色PV丨我们重归于好",
+        "url": "https://www.bilibili.com/opus/1270966520402411541",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-13T22:49:14+08:00"
+        "checked_at": "2026-12-14T13:30:26+08:00"
       },
       {
-        "title": "格赫罗斯印象 | 莉雪",
-        "url": "https://www.bilibili.com/opus/1280049366938157056",
+        "title": "《异环》曳尔沐EP丨Here we are again",
+        "url": "https://www.bilibili.com/opus/1270966511811428354",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-13T22:49:14+08:00"
+        "checked_at": "2026-12-14T13:30:26+08:00"
       },
       {
-        "title": "格赫罗斯印象 | 卡门",
-        "url": "https://www.bilibili.com/opus/1280048013995147284",
+        "title": "《异环》特别剧情短片丨X+Y=10KB世界",
+        "url": "https://www.bilibili.com/opus/1270966486073081857",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-13T22:49:14+08:00"
+        "checked_at": "2026-12-14T13:30:26+08:00"
       }
     ],
-    "facts_checked_at": "2026-12-13T22:49:14+08:00",
+    "facts_checked_at": "2026-12-14T13:30:26+08:00",
     "pact_banners": [
       {
         "label": "1.5 电子人之梦",
@@ -150,13 +150,13 @@
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1274492117307097144",
-            "fetched_at": "2026-12-13T22:49:14+08:00"
+            "fetched_at": "2026-12-14T13:30:27+08:00"
           },
           {
             "id": "nte-site",
             "tier": "L0",
             "url": "https://nte.perfectworld.com/cn/article/news/gamenews/20261109/264946.html",
-            "fetched_at": "2026-12-13T22:49:14+08:00"
+            "fetched_at": "2026-12-14T13:30:27+08:00"
           }
         ],
         "version": "1.5",
@@ -182,13 +182,13 @@
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1266374545351114759",
-            "fetched_at": "2026-12-13T22:49:14+08:00"
+            "fetched_at": "2026-12-14T13:30:27+08:00"
           },
           {
             "id": "nte-site",
             "tier": "L0",
             "url": "https://nte.perfectworld.com/cn/article/news/gamenews/20261109/264946.html",
-            "fetched_at": "2026-12-13T22:49:14+08:00"
+            "fetched_at": "2026-12-14T13:30:27+08:00"
           }
         ],
         "version": "1.5",
@@ -207,20 +207,20 @@
         "start_at": "2026-12-02T11:00:00+08:00",
         "end_at": "2026-12-23T05:59:00+08:00",
         "status": "进行中",
-        "days_remaining": 10,
+        "days_remaining": 9,
         "confidence": "high",
         "sources": [
           {
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1274182795947671576",
-            "fetched_at": "2026-12-13T22:49:14+08:00"
+            "fetched_at": "2026-12-14T13:30:27+08:00"
           },
           {
             "id": "nte-site",
             "tier": "L0",
             "url": "https://nte.perfectworld.com/cn/article/news/gamenews/20261201/265319.html",
-            "fetched_at": "2026-12-13T22:49:14+08:00"
+            "fetched_at": "2026-12-14T13:30:27+08:00"
           }
         ],
         "version": null,
@@ -239,20 +239,20 @@
         "start_at": "2026-12-02T11:00:00+08:00",
         "end_at": "2026-12-23T05:59:00+08:00",
         "status": "进行中",
-        "days_remaining": 10,
+        "days_remaining": 9,
         "confidence": "high",
         "sources": [
           {
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1274120948395540484",
-            "fetched_at": "2026-12-13T22:49:14+08:00"
+            "fetched_at": "2026-12-14T13:30:27+08:00"
           },
           {
             "id": "nte-site",
             "tier": "L0",
             "url": "https://nte.perfectworld.com/cn/article/news/gamenews/20261201/265319.html",
-            "fetched_at": "2026-12-13T22:49:14+08:00"
+            "fetched_at": "2026-12-14T13:30:27+08:00"
           }
         ],
         "version": null,
@@ -267,10 +267,10 @@
     "icon_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/633672ebf3738e81.jpg",
     "icon_url_local": "img/633672ebf3738e81.jpg",
     "preview_images_fallback": [
-      "https://i2.hdslb.com/bfs/archive/d1578ac0e1afa5aa83ee238140ae0afff303e5e9.jpg"
+      "https://yangziyuezy.github.io/GameNewsPull/img/9dcffaa31bb48599.jpg"
     ],
     "preview_images_local": [
-      "https://i2.hdslb.com/bfs/archive/d1578ac0e1afa5aa83ee238140ae0afff303e5e9.jpg"
+      "img/9dcffaa31bb48599.jpg"
     ]
   }
 }

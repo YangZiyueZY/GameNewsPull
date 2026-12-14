@@ -1,14 +1,47 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-13T22:49:14+08:00",
-  "generated_at_utc": "2026-12-13T14:49:14.000Z",
+  "generated_at": "2026-12-14T13:30:26+08:00",
+  "generated_at_utc": "2026-12-14T05:30:26.000Z",
   "count": 25,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "1281527189969305624",
+      "game_key": "bluearchive",
+      "game_name": "蔚蓝档案",
+      "title": "#蔚蓝档案# //////////档案启封//////////",
+      "summary": "#蔚蓝档案# \n//////////档案启封//////////\n■ 玲纱（魔法）\n\n作为崔尼蒂自警团活动的一环，为了潜伏而穿上魔法少女服装的玲纱。\n据说她从小就是魔法少女动画的狂热粉丝。也正因如此，她现在显得格外兴奋。\n\n“正义的魔法自警团，出动！”",
+      "url": "https://www.bilibili.com/opus/1281527189969305624",
+      "published_at": "2026-12-14T11:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/10218cad92115cb26a2b011fe37062063493265644980448.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/10218cad92115cb26a2b011fe37062063493265644980448.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/10218cad92115cb26a2b011fe37062063493265644980448.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/7cf777918479d4a83a61e0d3aed55faf3493265644980448.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/7cf777918479d4a83a61e0d3aed55faf3493265644980448.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/7cf777918479d4a83a61e0d3aed55faf3493265644980448.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/a7723bf7652e1344241d254cbcf00c243493265644980448.gif",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/a7723bf7652e1344241d254cbcf00c243493265644980448.gif",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/a7723bf7652e1344241d254cbcf00c243493265644980448.gif"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/6f327cac7b6c8685b479b5581881498b3493265644980448.gif",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/6f327cac7b6c8685b479b5581881498b3493265644980448.gif",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/6f327cac7b6c8685b479b5581881498b3493265644980448.gif"
+        }
+      ],
+      "cover": null
+    },
     {
       "id": "1280831405318733830",
       "game_key": "bluearchive",
@@ -271,9 +304,9 @@
       "type": "dynamic",
       "images": [
         {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/44791865bfc6945a5dd6a47cc77eb0913493265644980448.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/44791865bfc6945a5dd6a47cc77eb0913493265644980448.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/44791865bfc6945a5dd6a47cc77eb0913493265644980448.png"
+          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/6a2711eaf078818b.png",
+          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/6a2711eaf078818b.png",
+          "local": "img/6a2711eaf078818b.png"
         }
       ],
       "cover": null
@@ -289,9 +322,9 @@
       "type": "dynamic",
       "images": [
         {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/f932eee42431e06628b7de65b00f707b3493265644980448.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/f932eee42431e06628b7de65b00f707b3493265644980448.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/f932eee42431e06628b7de65b00f707b3493265644980448.png"
+          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/47dced32bb462b7e.png",
+          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/47dced32bb462b7e.png",
+          "local": "img/47dced32bb462b7e.png"
         }
       ],
       "cover": null
@@ -307,9 +340,9 @@
       "type": "dynamic",
       "images": [
         {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/cb030ceca93439d1eb1c92810115dbb63493265644980448.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/cb030ceca93439d1eb1c92810115dbb63493265644980448.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/cb030ceca93439d1eb1c92810115dbb63493265644980448.png"
+          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/30e8a62fe4f9943a.png",
+          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/30e8a62fe4f9943a.png",
+          "local": "img/30e8a62fe4f9943a.png"
         }
       ],
       "cover": null
@@ -325,9 +358,9 @@
       "type": "dynamic",
       "images": [
         {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/9b00cb88bb9a37719a954b4ce519243c3493265644980448.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/9b00cb88bb9a37719a954b4ce519243c3493265644980448.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/9b00cb88bb9a37719a954b4ce519243c3493265644980448.jpg"
+          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/fe5b9ff33f51ceaf.jpg",
+          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/fe5b9ff33f51ceaf.jpg",
+          "local": "img/fe5b9ff33f51ceaf.jpg"
         }
       ],
       "cover": null
@@ -343,9 +376,9 @@
       "type": "dynamic",
       "images": [
         {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/2d12aeb80bae459c6f0c45e817486aae3493265644980448.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/2d12aeb80bae459c6f0c45e817486aae3493265644980448.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/2d12aeb80bae459c6f0c45e817486aae3493265644980448.png"
+          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/1de93f54f895705d.png",
+          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/1de93f54f895705d.png",
+          "local": "img/1de93f54f895705d.png"
         }
       ],
       "cover": null
@@ -361,9 +394,9 @@
       "type": "dynamic",
       "images": [
         {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/846b57b22a5443335e2e4fa51f38396a3493265644980448.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/846b57b22a5443335e2e4fa51f38396a3493265644980448.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/846b57b22a5443335e2e4fa51f38396a3493265644980448.jpg"
+          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/53acd8372e2af433.jpg",
+          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/53acd8372e2af433.jpg",
+          "local": "img/53acd8372e2af433.jpg"
         }
       ],
       "cover": null
@@ -379,9 +412,9 @@
       "type": "dynamic",
       "images": [
         {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/70f4e33cc22d2a434514ea0debad5cb03493265644980448.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/70f4e33cc22d2a434514ea0debad5cb03493265644980448.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/70f4e33cc22d2a434514ea0debad5cb03493265644980448.png"
+          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/c523a9ba4972d0ca.png",
+          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/c523a9ba4972d0ca.png",
+          "local": "img/c523a9ba4972d0ca.png"
         }
       ],
       "cover": null
@@ -397,14 +430,14 @@
       "type": "dynamic",
       "images": [
         {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/7c590c323fe029475f83a8efb5d1d5f53493265644980448.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/7c590c323fe029475f83a8efb5d1d5f53493265644980448.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/7c590c323fe029475f83a8efb5d1d5f53493265644980448.png"
+          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/010fd2481c409c43.png",
+          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/010fd2481c409c43.png",
+          "local": "img/010fd2481c409c43.png"
         },
         {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/a9667f05876ed3fee3d3e12e05e4375d3493265644980448.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/a9667f05876ed3fee3d3e12e05e4375d3493265644980448.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/a9667f05876ed3fee3d3e12e05e4375d3493265644980448.png"
+          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/f7c7cdc9f1f5a261.png",
+          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/f7c7cdc9f1f5a261.png",
+          "local": "img/f7c7cdc9f1f5a261.png"
         }
       ],
       "cover": null
@@ -420,9 +453,9 @@
       "type": "dynamic",
       "images": [
         {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/e5992a43a194f6d2e7039dbe7889ed313493265644980448.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/e5992a43a194f6d2e7039dbe7889ed313493265644980448.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/e5992a43a194f6d2e7039dbe7889ed313493265644980448.png"
+          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/502d5ac7ef22f1cd.png",
+          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/502d5ac7ef22f1cd.png",
+          "local": "img/502d5ac7ef22f1cd.png"
         }
       ],
       "cover": null
@@ -531,24 +564,6 @@
         "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/b0dda776941fd39d.jpg",
         "local": "img/b0dda776941fd39d.jpg"
       }
-    },
-    {
-      "id": "1271878975477514246",
-      "game_key": "bluearchive",
-      "game_name": "蔚蓝档案",
-      "title": "#蔚蓝档案#​",
-      "summary": "#蔚蓝档案#​\n【综合战术测试 • 突破测试】即将开启！\n\n■ 活动简介\n• 综合战术测试是使用3支不同的队伍完成战术测试的一项挑战活动。\n• 综合战术测试有4种类型（射击/防御/突破/护卫），将轮流开放，不同类型的挑战机制也会有所不同。\n• 参与综合战术测试可获得“综合战术测试奖币”并兑换各式各样的奖励。\n\n■ 活动时间\n• 11月19日 14:00 ~ 11月26日 03:59\n\n■ 本次战术测试的信息\n• 类型：突破测试（利用对稻草人的恢复效果打倒敌人）\n• 地形：街区战\n• 防御类型：重装甲\n• 难度：分为4种（第1/2/3/4阶段）\n• 第3阶段：稻草人现在每秒都会减少生命值。\n• 第4阶段：稻草人生命值99%以上时，我方成员造成的伤害提升。稻草人生命值低于99%时，我方成员造成的伤害减少。\n\n■ 参加条件\n• 通关任务（普通难度）5-3\n\n■ 关于奖励\n• 在一场综合战术测试中，总计可以发起3次挑战\n• 将根据3次挑战的分数总和为基准，进行“综合战术奖币和信用积分”的奖励结算\n• 如果在1小时的挑战时间内未完成3次挑战，则“未完成部分”自动以“放弃”处理，并以“已完成部分”",
-      "url": "https://www.bilibili.com/opus/1271878975477514246",
-      "published_at": "2026-11-18T11:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/e6133a89e4a3800ac864a30dcb852c333493265644980448.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/e6133a89e4a3800ac864a30dcb852c333493265644980448.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/e6133a89e4a3800ac864a30dcb852c333493265644980448.jpg"
-        }
-      ],
-      "cover": null
     }
   ]
 }

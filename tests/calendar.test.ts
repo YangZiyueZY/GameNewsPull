@@ -248,8 +248,8 @@ test('没有生日数据的游戏 birthdayItems 返回空（明日方舟 / 终�
 // ——————————————————————— 预约卡 / feed v3 ———————————————————————
 
 test('buildFeed：预约游戏没有正式卡池与版本号，release 用官方档期', () => {
-  // 蓝色星原已于 2026-11-26 公测转 live（决策 q7=A），这里改用仍在预约期的白银之城
-  const feed = buildFeed([], [gameOf('silverpalace')], {}, { now: NOW });
+  // 蓝色星原 2026-11-26、白银之城 2026-12-14 已公测转 live，预约期样例改用崩坏：因缘精灵
+  const feed = buildFeed([], [gameOf('nexusanima')], {}, { now: NOW });
   const game = feed.data.games[0];
   assert.equal(game.stage, 'prelaunch');
   assert.deepEqual(game.up_banners, []);
@@ -259,10 +259,28 @@ test('buildFeed：预约游戏没有正式卡池与版本号，release 用官方
   assert.equal(game.next_version_kind, null);
   assert.equal(game.days_to_next_version, null);
   assert.equal(game.download.available, false);
-  assert.equal(game.release.date, '2026-12-14T00:00:00+08:00');
+  assert.equal(game.release.date, null);
   assert.deepEqual(game.birthdays, []);
   assert.ok(game.events.length >= 2, '预约游戏应有预热里程碑');
   assert.ok(game.events.every((ev) => ev.category === 'prelaunch'));
+});
+
+test('buildFeed：白银之城 2026-12-14 11:00 全球公测后按 live 渲染（乐元素）', () => {
+  const cfg = gameOf('silverpalace');
+  assert.equal(cfg.mid, '3546879304403742');
+  assert.equal(cfg.publisher, 'happyelements');
+  assert.equal(cfg.stage, 'live');
+  const feed = buildFeed([], [cfg], {}, { now: NOW });
+  const game = feed.data.games[0];
+  assert.equal(game.stage, 'live');
+  assert.equal(game.download.available, true);
+  assert.equal(game.release.label, '2026 年 12 月 14 日全球公测');
+  assert.equal(game.release.date, '2026-12-14T11:00:00+08:00');
+  assert.equal(game.official_account.mid, '3546879304403742');
+  // 公测首日：开服 / 创作者激励 / 天幕秀三条人工活动种子（开服后不再走 prelaunch 里程碑口径）
+  assert.ok(game.events.length >= 1);
+  assert.ok(game.events.every((ev) => ev.category === 'event' || ev.category === 'prelaunch'));
+  assert.ok(game.events.some((ev) => ev.title.includes('创作者激励')));
 });
 
 test('buildFeed：蓝色星原公测后按 live 渲染（决策 q7=A）', () => {

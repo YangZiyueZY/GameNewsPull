@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T22:50:00+08:00",
-  "sources_checked": 6,
+  "generated_at": "2026-12-14T13:30:50+08:00",
+  "sources_checked": 9,
   "games": [
     {
       "key": "petitplanet",
@@ -25,9 +25,9 @@
               "tier": "L0",
               "value": "2026-12-04",
               "status": "agree",
-              "raw": "居谷地，见繁星。星布谷地12月4日正式公测！",
+              "raw": "启 | 《星布谷地》12月4日正式公测！ | 居谷地，见繁",
               "url": "https://planet.hoyoverse.com/zh-cn/",
-              "at": "2026-12-13T22:50:00+08:00"
+              "at": "2026-12-14T13:30:50+08:00"
             },
             {
               "source_id": "appstore-cn",
@@ -104,9 +104,9 @@
         }
       ],
       "notes": [
-        "HoYoverse 全球官网（服务端渲染 meta） 最近活动时间 2026-12-13 22:50（活跃度参考，不计入新鲜度）",
-        "bwiki 星布谷地 WIKI（B 站官方 WIKI 平台） 最近活动时间 2026-12-13 22:39（活跃度参考，不计入新鲜度）",
-        "App Store 国区（米哈游发行主体）：3.58 / 4116 条（version 1.0.0，bundle com.miHoYo.Planet）"
+        "HoYoverse 全球官网（服务端渲染 meta） 最近活动时间 2026-12-14 13:30（活跃度参考，不计入新鲜度）",
+        "bwiki 星布谷地 WIKI（B 站官方 WIKI 平台） 最近活动时间 2026-12-14 13:22（活跃度参考，不计入新鲜度）",
+        "App Store 国区（米哈游发行主体）：3.58 / 4065 条（version 1.0.0，bundle com.miHoYo.Planet）"
       ],
       "sources": [
         {
@@ -160,6 +160,106 @@
           "tier": "L3",
           "ok": true,
           "items": 0,
+          "claims": 0,
+          "error": null
+        }
+      ],
+      "ok": true
+    },
+    {
+      "key": "silverpalace",
+      "game_name": "白银之城",
+      "checks": [
+        {
+          "field": "release",
+          "feed_value": "2026-12-14",
+          "status": "agree",
+          "claims": [
+            {
+              "source_id": "sp-site",
+              "tier": "L0",
+              "value": "2026-12-14",
+              "status": "agree",
+              "raw": "城》——全球公测定档12月14日！ | 《白银之城》——全球",
+              "url": "https://silverpalace.leyuansu.com/",
+              "at": "2026-12-14T13:30:50+08:00"
+            },
+            {
+              "source_id": "sp-appstore",
+              "tier": "L1",
+              "value": "2026-12-10",
+              "status": "agree",
+              "raw": "App Store releaseDate=2026-12-10T08:00:00Z",
+              "url": "https://apps.apple.com/cn/app/%E7%99%BD%E9%93%B6%E4%B9%8B%E5%9F%8E/id6758292180?uo=4",
+              "at": "2026-12-10T16:00:00+08:00"
+            }
+          ],
+          "note": null
+        },
+        {
+          "field": "next_version",
+          "feed_value": "暂未公布",
+          "status": "source_missing",
+          "claims": [],
+          "note": null
+        },
+        {
+          "field": "news",
+          "feed_value": "2026-12-14T11:33:13+08:00",
+          "status": "agree",
+          "claims": [
+            {
+              "source_id": "sp-appstore",
+              "tier": "L1",
+              "value": "2026-12-10T16:00:00+08:00",
+              "status": "agree",
+              "raw": "该源最新条目时间",
+              "url": "https://apps.apple.com/cn/app/id6758292180",
+              "at": "2026-12-10T16:00:00+08:00"
+            }
+          ],
+          "note": null
+        }
+      ],
+      "notes": [
+        "《白银之城》国服官网（SSR 标题） 最近活动时间 2026-12-14 13:30（活跃度参考，不计入新鲜度）",
+        "bwiki 白银之城 WIKI（B 站官方 WIKI 平台） 最近活动时间 2026-12-14 00:39（活跃度参考，不计入新鲜度）",
+        "App Store 国区（乐元素发行主体）：4.52 / 2672 条（version 1.0.2，bundle com.happyelements.silverpalace.apple）"
+      ],
+      "sources": [
+        {
+          "id": "yystv-rss",
+          "name": "游研社 RSS（编辑制垂媒）",
+          "tier": "L3",
+          "ok": true,
+          "items": 0,
+          "claims": 0,
+          "error": null
+        },
+        {
+          "id": "sp-site",
+          "name": "《白银之城》国服官网（SSR 标题）",
+          "tier": "L0",
+          "ok": true,
+          "items": 1,
+          "claims": 1,
+          "error": null
+        },
+        {
+          "id": "sp-appstore",
+          "name": "App Store 国区（乐元素发行主体）",
+          "tier": "L1",
+          "ok": true,
+          "items": 1,
+          "claims": 2,
+          "error": null
+        },
+        {
+          "id": "sp-bwiki",
+          "name": "bwiki 白银之城 WIKI（B 站官方 WIKI 平台）",
+          "tier": "L2",
+          "ok": true,
+          "items": 20,
           "claims": 0,
           "error": null
         }

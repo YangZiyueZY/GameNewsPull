@@ -1,8 +1,8 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-13T22:49:14+08:00",
-  "generated_at_utc": "2026-12-13T14:49:14.000Z",
+  "generated_at": "2026-12-14T13:30:26+08:00",
+  "generated_at_utc": "2026-12-14T05:30:26.000Z",
   "count": 1,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
@@ -74,8 +74,8 @@
         "character": "恰斯卡",
         "month_day": "12-10",
         "next_at": "2027-12-10T00:00:00+08:00",
-        "days_until": 362,
-        "days_since": 3,
+        "days_until": 361,
+        "days_since": 4,
         "state": "recent",
         "url": "https://www.bilibili.com/opus/1280058311207550995",
         "source": "official"
@@ -84,8 +84,8 @@
         "character": "妮露",
         "month_day": "12-03",
         "next_at": "2027-12-03T00:00:00+08:00",
-        "days_until": 355,
-        "days_since": 10,
+        "days_until": 354,
+        "days_since": 11,
         "state": "recent",
         "url": "https://www.bilibili.com/opus/1277460714995318790",
         "source": "official"
@@ -94,8 +94,8 @@
         "character": "甘雨",
         "month_day": "12-02",
         "next_at": "2027-12-02T00:00:00+08:00",
-        "days_until": 354,
-        "days_since": 11,
+        "days_until": 353,
+        "days_since": 12,
         "state": "recent",
         "url": "https://www.bilibili.com/opus/1277089629759078408",
         "source": "official"
@@ -104,8 +104,8 @@
         "character": "凯亚",
         "month_day": "11-30",
         "next_at": "2027-11-30T00:00:00+08:00",
-        "days_until": 352,
-        "days_since": 13,
+        "days_until": 351,
+        "days_since": 14,
         "state": "recent",
         "url": "https://www.bilibili.com/opus/1276347459459612676",
         "source": "official"
@@ -113,24 +113,24 @@
     ],
     "current_version": "7.3版本",
     "current_content": [
-      "#原神# 欲知天命之数、大道之源，何须远求他方。",
-      "#原神# #原神千星奇域# #角弈赛季# 旅行者好呀，欢迎来到千星奇域。",
-      "#原神# #达妮卡# 作为至冬宫的宫廷女仆长，达妮卡一直将「完美」视作行事标准。不论要招待的客人是谁，不论遇到怎样棘手…",
-      "千星奇域 - 7.3版本卓越套装PV"
+      "剧情PV-「被赋予的慈爱」",
+      "过场动画-「高天的门扉」",
+      "过场动画-「雷与永恒」",
+      "过场动画-「岩与契约」"
     ],
-    "current_version_days": 9,
+    "current_version_days": 10,
     "current_version_started_at": "2026-12-04T12:00:00+08:00",
     "next_version": "7.3版本「她所眷爱的世界」",
     "next_version_at": "2026-12-16T12:00:00+08:00",
     "next_version_kind": "version",
     "next_content": [],
-    "days_to_next_version": 3,
+    "days_to_next_version": 2,
     "preview_status": "已发布",
-    "preview_title": "《原神》7.3版本「她所眷爱的世界」前瞻特别节目",
-    "preview_start_at": "2026-12-04T21:00:03+08:00",
-    "preview_replay_url": "https://www.bilibili.com/video/BV1X4kpz3EHV",
+    "preview_title": "《原神》7.2版本「坏灭肇始之时」前瞻特别节目",
+    "preview_start_at": "2026-10-23T20:50:01+08:00",
+    "preview_replay_url": "https://www.bilibili.com/video/BV14Enb6LEBX",
     "preview_images": [
-      "https://i0.hdslb.com/bfs/archive/0e665924b732fd0f709589c03fbd2b1f8f445627.jpg"
+      "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/f42d402100f2e69e.jpg"
     ],
     "up_banners": [
       {
@@ -153,7 +153,7 @@
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1258536659570393096",
-            "fetched_at": "2026-12-13T22:49:14+08:00"
+            "fetched_at": "2026-12-14T13:30:27+08:00"
           }
         ],
         "version": null,
@@ -179,7 +179,7 @@
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1257794489195429889",
-            "fetched_at": "2026-12-13T22:49:14+08:00"
+            "fetched_at": "2026-12-14T13:30:27+08:00"
           }
         ],
         "version": null,
@@ -199,14 +199,14 @@
         "start_at": "2026-11-24T18:00:00+08:00",
         "end_at": "2026-12-15T14:59:00+08:00",
         "status": "进行中",
-        "days_remaining": 2,
+        "days_remaining": 1,
         "confidence": "high",
         "sources": [
           {
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1273842634488545282",
-            "fetched_at": "2026-12-13T22:49:14+08:00"
+            "fetched_at": "2026-12-14T13:30:27+08:00"
           }
         ],
         "version": "7.2",
@@ -225,20 +225,20 @@
         "start_at": "2026-11-24T18:00:00+08:00",
         "end_at": "2026-12-15T14:59:00+08:00",
         "status": "进行中",
-        "days_remaining": 2,
+        "days_remaining": 1,
         "confidence": "high",
         "sources": [
           {
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1273378778045743106",
-            "fetched_at": "2026-12-13T22:49:14+08:00"
+            "fetched_at": "2026-12-14T13:30:27+08:00"
           },
           {
             "id": "akasha",
             "tier": "L2",
             "url": "https://www.miyoushe.com/ys/article/79660850",
-            "fetched_at": "2026-12-13T22:49:14+08:00"
+            "fetched_at": "2026-12-14T13:30:27+08:00"
           }
         ],
         "version": "7.2",
@@ -253,49 +253,49 @@
     "seasonal_curios": [],
     "sources": [
       {
-        "title": "#原神# 欲知天命之数、大道之源，何须远求他方。",
-        "url": "https://www.bilibili.com/opus/1280524744623390742",
+        "title": "《原神》剧情PV-「被赋予的慈爱」",
+        "url": "https://www.bilibili.com/video/BV1jiWi6dEQg",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-13T22:49:14+08:00"
+        "checked_at": "2026-12-14T13:30:26+08:00"
       },
       {
-        "title": "#原神# #原神千星奇域# #角弈赛季# 旅行者好呀，欢迎来到千星奇域。",
-        "url": "https://www.bilibili.com/opus/1280522410305519639",
+        "title": "《原神》过场动画-「高天的门扉」",
+        "url": "https://www.bilibili.com/video/BV1oiWi6oEqR",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-13T22:49:14+08:00"
+        "checked_at": "2026-12-14T13:30:26+08:00"
       },
       {
-        "title": "#原神# #达妮卡# 作为至冬宫的宫廷女仆长，达妮卡一直将「完美」视作行事标准。不论要招待的客人是谁，不论遇到怎样棘手…",
-        "url": "https://www.bilibili.com/opus/1280431973357060103",
+        "title": "互动抽奖 #原神# #达妮卡# #冬宫侍影#",
+        "url": "https://www.bilibili.com/opus/1270441069821034503",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-13T22:49:14+08:00"
+        "checked_at": "2026-12-14T13:30:26+08:00"
       },
       {
-        "title": "《原神》千星奇域 - 7.3版本卓越套装PV",
-        "url": "https://www.bilibili.com/video/BV11FC7zEEk1",
+        "title": "互动抽奖 #原神# #安娜丝塔夏# #霜冕昭苏#",
+        "url": "https://www.bilibili.com/opus/1270069971733446680",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-13T22:49:14+08:00"
+        "checked_at": "2026-12-14T13:30:26+08:00"
       },
       {
-        "title": "小米手环11原神定制版宣传视频",
-        "url": "https://www.bilibili.com/video/BV1AyC7zEEXe",
+        "title": "《原神》过场动画-「雷与永恒」",
+        "url": "https://www.bilibili.com/video/BV1zTWd6EE6o",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-13T22:49:14+08:00"
+        "checked_at": "2026-12-14T13:30:26+08:00"
       },
       {
-        "title": "互动抽奖 #原神# #原神7.3版本# #她所眷爱的世界#",
-        "url": "https://www.bilibili.com/opus/1280089245702160514",
+        "title": "互动抽奖 #原神# #原神千星奇域# #千星奇域沪上奇景#",
+        "url": "https://www.bilibili.com/opus/1270024586800398375",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-13T22:49:14+08:00"
+        "checked_at": "2026-12-14T13:30:26+08:00"
       }
     ],
-    "facts_checked_at": "2026-12-13T22:49:14+08:00",
+    "facts_checked_at": "2026-12-14T13:30:26+08:00",
     "pact_banners": [],
     "next_node_at": "2026-12-15T14:59:00+08:00",
     "next_node_label": "本期卡池结束（活动祈愿）",
@@ -304,10 +304,10 @@
     "icon_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/a98c83cc3d922f29.jpg",
     "icon_url_local": "img/a98c83cc3d922f29.jpg",
     "preview_images_fallback": [
-      "https://i0.hdslb.com/bfs/archive/0e665924b732fd0f709589c03fbd2b1f8f445627.jpg"
+      "https://yangziyuezy.github.io/GameNewsPull/img/f42d402100f2e69e.jpg"
     ],
     "preview_images_local": [
-      "https://i0.hdslb.com/bfs/archive/0e665924b732fd0f709589c03fbd2b1f8f445627.jpg"
+      "img/f42d402100f2e69e.jpg"
     ]
   }
 }

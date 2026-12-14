@@ -78,8 +78,10 @@ export function parseHtmlMeta(html: string, source: CrosscheckSource, nowIso: st
     }
   }
 
+  // raw 取命中档期句的上下文（extractDayClaims 已裁 ±10/14 字）：官网 og:description 常只是游戏简介，
+  // 拿它当「定档 12 月 14 日」的证据原文会让人看不出日期从哪来（白银之城国服页即如此）。
   for (const c of extractDayClaims(allText, nowIso)) {
-    claims.push({ field: 'release', value: c.day, raw: ogDesc || headline, at: cstIso(nowIso), url: source.page });
+    claims.push({ field: 'release', value: c.day, raw: c.raw || headline, at: cstIso(nowIso), url: source.page });
   }
   return { source_id: source.id, ok: true, error: null, items, claims };
 }

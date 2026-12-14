@@ -42,6 +42,11 @@ export interface ParsedSource {
   items: SourceItem[];
   claims: EvidenceClaim[];
   note?: string;
+  /**
+   * 该次解析针对哪款游戏（多游戏共享一个源时必须带，如全站 RSS / 垂媒列表）。
+   * 缺省时按「源覆盖的所有游戏」归属，兼容早先的单游戏解析调用。
+   */
+  game_key?: string;
 }
 
 export interface ClaimVerdict {
@@ -172,7 +177,9 @@ export function buildCrosscheckReport(
     const gameSources = sources.filter((s) => s.games.includes(key));
     // 没有登记交叉验证信源的游戏不进报告（避免整站 13 款游戏刷屏「无该源数据」）
     if (!gameSources.length) continue;
-    const gameParsed = parsed.filter((p) => gameSources.some((s) => s.id === p.source_id));
+    const gameParsed = parsed.filter((p) => (p.game_key
+      ? p.game_key === key
+      : gameSources.some((s) => s.id === p.source_id)));
     // 同一源里重复的同一主张（列表页常出现同一篇稿子的多个入口）只保留第一条
     const claimsOf = (field: CrosscheckField): Array<EvidenceClaim & { source_id: string }> => {
       const seen = new Set<string>();

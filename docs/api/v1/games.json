@@ -1,8 +1,8 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-13T22:49:14+08:00",
-  "generated_at_utc": "2026-12-13T14:49:14.000Z",
+  "generated_at": "2026-12-14T13:30:26+08:00",
+  "generated_at_utc": "2026-12-14T05:30:26.000Z",
   "count": 13,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
@@ -75,8 +75,8 @@
           "character": "恰斯卡",
           "month_day": "12-10",
           "next_at": "2027-12-10T00:00:00+08:00",
-          "days_until": 362,
-          "days_since": 3,
+          "days_until": 361,
+          "days_since": 4,
           "state": "recent",
           "url": "https://www.bilibili.com/opus/1280058311207550995",
           "source": "official"
@@ -85,8 +85,8 @@
           "character": "妮露",
           "month_day": "12-03",
           "next_at": "2027-12-03T00:00:00+08:00",
-          "days_until": 355,
-          "days_since": 10,
+          "days_until": 354,
+          "days_since": 11,
           "state": "recent",
           "url": "https://www.bilibili.com/opus/1277460714995318790",
           "source": "official"
@@ -95,8 +95,8 @@
           "character": "甘雨",
           "month_day": "12-02",
           "next_at": "2027-12-02T00:00:00+08:00",
-          "days_until": 354,
-          "days_since": 11,
+          "days_until": 353,
+          "days_since": 12,
           "state": "recent",
           "url": "https://www.bilibili.com/opus/1277089629759078408",
           "source": "official"
@@ -105,8 +105,8 @@
           "character": "凯亚",
           "month_day": "11-30",
           "next_at": "2027-11-30T00:00:00+08:00",
-          "days_until": 352,
-          "days_since": 13,
+          "days_until": 351,
+          "days_since": 14,
           "state": "recent",
           "url": "https://www.bilibili.com/opus/1276347459459612676",
           "source": "official"
@@ -114,24 +114,24 @@
       ],
       "current_version": "7.3版本",
       "current_content": [
-        "#原神# 欲知天命之数、大道之源，何须远求他方。",
-        "#原神# #原神千星奇域# #角弈赛季# 旅行者好呀，欢迎来到千星奇域。",
-        "#原神# #达妮卡# 作为至冬宫的宫廷女仆长，达妮卡一直将「完美」视作行事标准。不论要招待的客人是谁，不论遇到怎样棘手…",
-        "千星奇域 - 7.3版本卓越套装PV"
+        "剧情PV-「被赋予的慈爱」",
+        "过场动画-「高天的门扉」",
+        "过场动画-「雷与永恒」",
+        "过场动画-「岩与契约」"
       ],
-      "current_version_days": 9,
+      "current_version_days": 10,
       "current_version_started_at": "2026-12-04T12:00:00+08:00",
       "next_version": "7.3版本「她所眷爱的世界」",
       "next_version_at": "2026-12-16T12:00:00+08:00",
       "next_version_kind": "version",
       "next_content": [],
-      "days_to_next_version": 3,
+      "days_to_next_version": 2,
       "preview_status": "已发布",
-      "preview_title": "《原神》7.3版本「她所眷爱的世界」前瞻特别节目",
-      "preview_start_at": "2026-12-04T21:00:03+08:00",
-      "preview_replay_url": "https://www.bilibili.com/video/BV1X4kpz3EHV",
+      "preview_title": "《原神》7.2版本「坏灭肇始之时」前瞻特别节目",
+      "preview_start_at": "2026-10-23T20:50:01+08:00",
+      "preview_replay_url": "https://www.bilibili.com/video/BV14Enb6LEBX",
       "preview_images": [
-        "https://i0.hdslb.com/bfs/archive/0e665924b732fd0f709589c03fbd2b1f8f445627.jpg"
+        "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/f42d402100f2e69e.jpg"
       ],
       "up_banners": [
         {
@@ -154,7 +154,7 @@
               "id": "bili-dynamics",
               "tier": "L0",
               "url": "https://www.bilibili.com/opus/1258536659570393096",
-              "fetched_at": "2026-12-13T22:49:14+08:00"
+              "fetched_at": "2026-12-14T13:30:27+08:00"
             }
           ],
           "version": null,
@@ -180,7 +180,7 @@
               "id": "bili-dynamics",
               "tier": "L0",
               "url": "https://www.bilibili.com/opus/1257794489195429889",
-              "fetched_at": "2026-12-13T22:49:14+08:00"
+              "fetched_at": "2026-12-14T13:30:27+08:00"
             }
           ],
           "version": null,
@@ -200,14 +200,14 @@
           "start_at": "2026-11-24T18:00:00+08:00",
           "end_at": "2026-12-15T14:59:00+08:00",
           "status": "进行中",
-          "days_remaining": 2,
+          "days_remaining": 1,
           "confidence": "high",
           "sources": [
             {
               "id": "bili-dynamics",
               "tier": "L0",
               "url": "https://www.bilibili.com/opus/1273842634488545282",
-              "fetched_at": "2026-12-13T22:49:14+08:00"
+              "fetched_at": "2026-12-14T13:30:27+08:00"
             }
           ],
           "version": "7.2",
@@ -226,20 +226,20 @@
           "start_at": "2026-11-24T18:00:00+08:00",
           "end_at": "2026-12-15T14:59:00+08:00",
           "status": "进行中",
-          "days_remaining": 2,
+          "days_remaining": 1,
           "confidence": "high",
           "sources": [
             {
               "id": "bili-dynamics",
               "tier": "L0",
               "url": "https://www.bilibili.com/opus/1273378778045743106",
-              "fetched_at": "2026-12-13T22:49:14+08:00"
+              "fetched_at": "2026-12-14T13:30:27+08:00"
             },
             {
               "id": "akasha",
               "tier": "L2",
               "url": "https://www.miyoushe.com/ys/article/79660850",
-              "fetched_at": "2026-12-13T22:49:14+08:00"
+              "fetched_at": "2026-12-14T13:30:27+08:00"
             }
           ],
           "version": "7.2",
@@ -254,49 +254,49 @@
       "seasonal_curios": [],
       "sources": [
         {
-          "title": "#原神# 欲知天命之数、大道之源，何须远求他方。",
-          "url": "https://www.bilibili.com/opus/1280524744623390742",
+          "title": "《原神》剧情PV-「被赋予的慈爱」",
+          "url": "https://www.bilibili.com/video/BV1jiWi6dEQg",
           "type": "official_community",
           "claims": [],
-          "checked_at": "2026-12-13T22:49:14+08:00"
+          "checked_at": "2026-12-14T13:30:26+08:00"
         },
         {
-          "title": "#原神# #原神千星奇域# #角弈赛季# 旅行者好呀，欢迎来到千星奇域。",
-          "url": "https://www.bilibili.com/opus/1280522410305519639",
+          "title": "《原神》过场动画-「高天的门扉」",
+          "url": "https://www.bilibili.com/video/BV1oiWi6oEqR",
           "type": "official_community",
           "claims": [],
-          "checked_at": "2026-12-13T22:49:14+08:00"
+          "checked_at": "2026-12-14T13:30:26+08:00"
         },
         {
-          "title": "#原神# #达妮卡# 作为至冬宫的宫廷女仆长，达妮卡一直将「完美」视作行事标准。不论要招待的客人是谁，不论遇到怎样棘手…",
-          "url": "https://www.bilibili.com/opus/1280431973357060103",
+          "title": "互动抽奖 #原神# #达妮卡# #冬宫侍影#",
+          "url": "https://www.bilibili.com/opus/1270441069821034503",
           "type": "official_community",
           "claims": [],
-          "checked_at": "2026-12-13T22:49:14+08:00"
+          "checked_at": "2026-12-14T13:30:26+08:00"
         },
         {
-          "title": "《原神》千星奇域 - 7.3版本卓越套装PV",
-          "url": "https://www.bilibili.com/video/BV11FC7zEEk1",
+          "title": "互动抽奖 #原神# #安娜丝塔夏# #霜冕昭苏#",
+          "url": "https://www.bilibili.com/opus/1270069971733446680",
           "type": "official_community",
           "claims": [],
-          "checked_at": "2026-12-13T22:49:14+08:00"
+          "checked_at": "2026-12-14T13:30:26+08:00"
         },
         {
-          "title": "小米手环11原神定制版宣传视频",
-          "url": "https://www.bilibili.com/video/BV1AyC7zEEXe",
+          "title": "《原神》过场动画-「雷与永恒」",
+          "url": "https://www.bilibili.com/video/BV1zTWd6EE6o",
           "type": "official_community",
           "claims": [],
-          "checked_at": "2026-12-13T22:49:14+08:00"
+          "checked_at": "2026-12-14T13:30:26+08:00"
         },
         {
-          "title": "互动抽奖 #原神# #原神7.3版本# #她所眷爱的世界#",
-          "url": "https://www.bilibili.com/opus/1280089245702160514",
+          "title": "互动抽奖 #原神# #原神千星奇域# #千星奇域沪上奇景#",
+          "url": "https://www.bilibili.com/opus/1270024586800398375",
           "type": "official_community",
           "claims": [],
-          "checked_at": "2026-12-13T22:49:14+08:00"
+          "checked_at": "2026-12-14T13:30:26+08:00"
         }
       ],
-      "facts_checked_at": "2026-12-13T22:49:14+08:00",
+      "facts_checked_at": "2026-12-14T13:30:26+08:00",
       "pact_banners": [],
       "next_node_at": "2026-12-15T14:59:00+08:00",
       "next_node_label": "本期卡池结束（活动祈愿）",
@@ -305,10 +305,10 @@
       "icon_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/a98c83cc3d922f29.jpg",
       "icon_url_local": "img/a98c83cc3d922f29.jpg",
       "preview_images_fallback": [
-        "https://i0.hdslb.com/bfs/archive/0e665924b732fd0f709589c03fbd2b1f8f445627.jpg"
+        "https://yangziyuezy.github.io/GameNewsPull/img/f42d402100f2e69e.jpg"
       ],
       "preview_images_local": [
-        "https://i0.hdslb.com/bfs/archive/0e665924b732fd0f709589c03fbd2b1f8f445627.jpg"
+        "img/f42d402100f2e69e.jpg"
       ]
     },
     {
@@ -375,18 +375,18 @@
       "birthdays": [],
       "current_version": "3.4版本「长日终尽」",
       "current_content": [
-        "#绝区零# #长日终尽# 「先遣赏金-区域巡防」活动说明",
-        "决战时刻 | 昼火不熄",
-        "#绝区零# #长日终尽# #绝区零挽昼# 「畅所欲言茶话会!」活动说明",
-        "#绝区零# #长日终尽# #绝区零挽昼# Fairy独家情报丨「带来太阳的人」"
+        "第三季纪念回顾 | 新世界前夜",
+        "3.4版本PV | 长日终尽",
+        "#绝区零# #重返天空的旅程# 「数据悬赏-实战模拟」活动说明",
+        "#绝区零# #长日终尽# #绝区零挽昼# 🎁决战于黎明之前丨薪火之影挑战现已开启"
       ],
-      "current_version_days": 11,
+      "current_version_days": 12,
       "current_version_started_at": "2026-12-02T12:00:00+08:00",
       "next_version": "3.5版本",
       "next_version_at": null,
       "next_version_kind": "version",
       "next_content": [],
-      "days_to_next_version": 30,
+      "days_to_next_version": 29,
       "preview_status": "已发布",
       "preview_title": "《绝区零》第三季纪念回顾 | 新世界前夜",
       "preview_start_at": "2026-11-21T12:00:30+08:00",
@@ -415,13 +415,13 @@
               "id": "bili-dynamics",
               "tier": "L0",
               "url": "https://www.bilibili.com/opus/1271894437347196948",
-              "fetched_at": "2026-12-13T22:49:14+08:00"
+              "fetched_at": "2026-12-14T13:30:27+08:00"
             },
             {
               "id": "akasha",
               "tier": "L2",
               "url": "https://www.miyoushe.com/zzz/article/79450581",
-              "fetched_at": "2026-12-13T22:49:14+08:00"
+              "fetched_at": "2026-12-14T13:30:27+08:00"
             }
           ],
           "version": "3.3",
@@ -441,20 +441,20 @@
           "start_at": "2026-12-02T11:00:00+08:00",
           "end_at": "2027-01-12T14:59:00+08:00",
           "status": "进行中",
-          "days_remaining": 30,
+          "days_remaining": 29,
           "confidence": "high",
           "sources": [
             {
               "id": "bili-dynamics",
               "tier": "L0",
               "url": "https://www.bilibili.com/opus/1276350036406435861",
-              "fetched_at": "2026-12-13T22:49:14+08:00"
+              "fetched_at": "2026-12-14T13:30:27+08:00"
             },
             {
               "id": "akasha",
               "tier": "L2",
               "url": "https://www.miyoushe.com/zzz/article/79855979",
-              "fetched_at": "2026-12-13T22:49:14+08:00"
+              "fetched_at": "2026-12-14T13:30:27+08:00"
             }
           ],
           "version": "3.4",
@@ -469,49 +469,49 @@
       "seasonal_curios": [],
       "sources": [
         {
-          "title": "#绝区零# #长日终尽# 「先遣赏金-区域巡防」活动说明",
-          "url": "https://www.bilibili.com/opus/1280429396330545160",
+          "title": "《绝区零》第三季纪念回顾 | 新世界前夜",
+          "url": "https://www.bilibili.com/video/BV1S4yhzcEgW",
           "type": "official_community",
           "claims": [],
-          "checked_at": "2026-12-13T22:49:14+08:00"
+          "checked_at": "2026-12-14T13:30:26+08:00"
         },
         {
-          "title": "互动抽奖  #绝区零# #长日终尽#",
-          "url": "https://www.bilibili.com/opus/1280413945227640932",
+          "title": "《绝区零》3.4 版本「长日终尽」前瞻特别节目",
+          "url": "https://www.bilibili.com/video/BV1WwyWzNEXz",
           "type": "official_community",
           "claims": [],
-          "checked_at": "2026-12-13T22:49:14+08:00"
+          "checked_at": "2026-12-14T13:30:26+08:00"
         },
         {
-          "title": "互动抽奖  #绝区零# #长日终尽#",
-          "url": "https://www.bilibili.com/opus/1280046725479792640",
+          "title": "《绝区零》3.4版本PV | 长日终尽",
+          "url": "https://www.bilibili.com/video/BV1nuyWz8Eji",
           "type": "official_community",
           "claims": [],
-          "checked_at": "2026-12-13T22:49:14+08:00"
+          "checked_at": "2026-12-14T13:30:26+08:00"
         },
         {
-          "title": "互动抽奖 #绝区零# #绝区零仪玄# #生日快乐仪玄#",
-          "url": "https://www.bilibili.com/opus/1280042864355573794",
+          "title": "​#绝区零# #长日终尽#",
+          "url": "https://www.bilibili.com/opus/1272636670003380229",
           "type": "official_community",
           "claims": [],
-          "checked_at": "2026-12-13T22:49:14+08:00"
+          "checked_at": "2026-12-14T13:30:26+08:00"
         },
         {
-          "title": "互动抽奖 #绝区零# #长日终尽# #绝区零挽昼#",
-          "url": "https://www.bilibili.com/opus/1279316258935799812",
+          "title": "互动抽奖  #绝区零#",
+          "url": "https://www.bilibili.com/opus/1272250079986581657",
           "type": "official_community",
           "claims": [],
-          "checked_at": "2026-12-13T22:49:14+08:00"
+          "checked_at": "2026-12-14T13:30:26+08:00"
         },
         {
-          "title": "决战时刻 | 昼火不熄",
-          "url": "https://www.bilibili.com/video/BV1MZkdzFE7M",
+          "title": "互动抽奖 #绝区零# #绝区零妮可# #生日快乐妮可#",
+          "url": "https://www.bilibili.com/opus/1271878994776555603",
           "type": "official_community",
           "claims": [],
-          "checked_at": "2026-12-13T22:49:14+08:00"
+          "checked_at": "2026-12-14T13:30:26+08:00"
         }
       ],
-      "facts_checked_at": "2026-12-13T22:49:14+08:00",
+      "facts_checked_at": "2026-12-14T13:30:26+08:00",
       "pact_banners": [],
       "next_node_at": "2027-01-12T14:59:00+08:00",
       "next_node_label": "本期卡池结束（代理人调频）",
@@ -590,24 +590,24 @@
       "birthdays": [],
       "current_version": "4.7版本「此刻，将群星付之一笑」",
       "current_content": [
-        "无名太空狂想：「开拓者•终末」",
-        "无名太空狂想：「失乡客」",
-        "无名太空狂想：「流萤•末光」",
-        "#崩坏星穹铁道# #来自胶卷的旅客# 4.8版本「来自胶卷的旅客」专题展示页现已上线"
+        "EP：「无中生有」",
+        "#崩坏星穹铁道# #星穹铁道音乐# #歌曲无中生有# 歌曲《无中生有 Ex Nihilo》即将上线",
+        "星旅一瞬：「皆大欢喜！」",
+        "动画短片：「月下的欢快葬礼」"
       ],
-      "current_version_days": 32,
+      "current_version_days": 33,
       "current_version_started_at": "2026-11-11T12:00:00+08:00",
       "next_version": "4.8版本「来自胶卷的旅客」",
       "next_version_at": "2026-12-23T12:00:00+08:00",
       "next_version_kind": "version",
       "next_content": [],
-      "days_to_next_version": 10,
+      "days_to_next_version": 9,
       "preview_status": "已发布",
-      "preview_title": "《崩坏：星穹铁道》4.8版本「来自胶卷的旅客」前瞻特别节目",
-      "preview_start_at": "2026-12-11T20:15:02+08:00",
-      "preview_replay_url": "https://www.bilibili.com/video/BV1YzCxz9EE4",
+      "preview_title": "《崩坏：星穹铁道》走近星穹——「货币战争•入画奇航」特别节目",
+      "preview_start_at": "2026-11-10T12:00:13+08:00",
+      "preview_replay_url": "https://www.bilibili.com/video/BV1ShWx6nEp8",
       "preview_images": [
-        "https://i0.hdslb.com/bfs/archive/f27f7d0e8ee26f37a4b59ea203838652c644a7e8.jpg"
+        "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/3338aaf10a8f4a44.jpg"
       ],
       "up_banners": [
         {
@@ -622,20 +622,20 @@
           "start_at": "2026-11-11T11:00:00+08:00",
           "end_at": "2026-12-22T15:00:00+08:00",
           "status": "进行中",
-          "days_remaining": 9,
+          "days_remaining": 8,
           "confidence": "high",
           "sources": [
             {
               "id": "bili-dynamics",
               "tier": "L0",
               "url": "https://www.bilibili.com/opus/1268910294088810533",
-              "fetched_at": "2026-12-13T22:49:14+08:00"
+              "fetched_at": "2026-12-14T13:30:27+08:00"
             },
             {
               "id": "akasha",
               "tier": "L2",
               "url": "https://www.miyoushe.com/sr/article/79466344",
-              "fetched_at": "2026-12-13T22:49:14+08:00"
+              "fetched_at": "2026-12-14T13:30:27+08:00"
             }
           ],
           "version": "4.7",
@@ -663,13 +663,13 @@
               "id": "bili-dynamics",
               "tier": "L0",
               "url": "https://www.bilibili.com/opus/1268910294088810533",
-              "fetched_at": "2026-12-13T22:49:14+08:00"
+              "fetched_at": "2026-12-14T13:30:27+08:00"
             },
             {
               "id": "akasha",
               "tier": "L2",
               "url": "https://www.miyoushe.com/sr/article/79466344",
-              "fetched_at": "2026-12-13T22:49:14+08:00"
+              "fetched_at": "2026-12-14T13:30:27+08:00"
             }
           ],
           "version": "4.7",
@@ -690,20 +690,20 @@
           "start_at": "2026-12-02T12:00:00+08:00",
           "end_at": "2026-12-22T15:00:00+08:00",
           "status": "进行中",
-          "days_remaining": 9,
+          "days_remaining": 8,
           "confidence": "low",
           "sources": [
             {
               "id": "bili-dynamics",
               "tier": "L0",
               "url": "https://www.bilibili.com/opus/1276718544632938496",
-              "fetched_at": "2026-12-13T22:49:14+08:00"
+              "fetched_at": "2026-12-14T13:30:27+08:00"
             },
             {
               "id": "akasha",
               "tier": "L2",
               "url": "https://www.miyoushe.com/sr/article/79878794",
-              "fetched_at": "2026-12-13T22:49:14+08:00"
+              "fetched_at": "2026-12-14T13:30:27+08:00"
             }
           ],
           "version": "4.7",
@@ -729,7 +729,7 @@
               "id": "bili-dynamics",
               "tier": "L0",
               "url": "https://www.bilibili.com/opus/1276718544632938496",
-              "fetched_at": "2026-12-13T22:49:14+08:00"
+              "fetched_at": "2026-12-14T13:30:27+08:00"
             }
           ],
           "version": "4.7",
@@ -745,49 +745,49 @@
       "seasonal_curios": [],
       "sources": [
         {
-          "title": "互动抽奖 #星穹铁道开拓者终末# #崩坏星穹铁道# 「无名太空狂想」",
-          "url": "https://www.bilibili.com/opus/1280831471870803968",
+          "title": "互动抽奖 #崩坏星穹铁道# #此刻将群星付之一笑# #歌曲无中生有#",
+          "url": "https://www.bilibili.com/opus/1272313722814070793",
           "type": "official_community",
           "claims": [],
-          "checked_at": "2026-12-13T22:49:14+08:00"
+          "checked_at": "2026-12-14T13:30:26+08:00"
         },
         {
-          "title": "《崩坏：星穹铁道》无名太空狂想：「开拓者•终末」",
-          "url": "https://www.bilibili.com/video/BV1jvCtzNErj",
+          "title": "互动抽奖 #崩坏星穹铁道# #此刻将群星付之一笑# #崩坏：星穹铁道创作者激励计划#",
+          "url": "https://www.bilibili.com/opus/1271942641933615124",
           "type": "official_community",
           "claims": [],
-          "checked_at": "2026-12-13T22:49:14+08:00"
+          "checked_at": "2026-12-14T13:30:26+08:00"
         },
         {
-          "title": "互动抽奖 #星穹铁道失乡客# #崩坏星穹铁道# 「无名太空狂想」",
-          "url": "https://www.bilibili.com/opus/1280816018603638793",
+          "title": "互动抽奖 #崩坏星穹铁道# #此刻将群星付之一笑# #星穹铁道星神阿哈#",
+          "url": "https://www.bilibili.com/opus/1271942637606141953",
           "type": "official_community",
           "claims": [],
-          "checked_at": "2026-12-13T22:49:14+08:00"
+          "checked_at": "2026-12-14T13:30:26+08:00"
         },
         {
-          "title": "《崩坏：星穹铁道》无名太空狂想：「失乡客」",
-          "url": "https://www.bilibili.com/video/BV1L9CszxEFG",
+          "title": "互动抽奖 #崩坏星穹铁道# #1111开启阿哈时刻# 倒计时1天 |「阿哈全明星」",
+          "url": "https://www.bilibili.com/opus/1271571552462176260",
           "type": "official_community",
           "claims": [],
-          "checked_at": "2026-12-13T22:49:14+08:00"
+          "checked_at": "2026-12-14T13:30:26+08:00"
         },
         {
-          "title": "互动抽奖 #星穹铁道流萤末光# #崩坏星穹铁道# 「无名太空狂想」",
-          "url": "https://www.bilibili.com/opus/1280800595375030278",
+          "title": "互动抽奖 #崩坏星穹铁道# #1111开启阿哈时刻# 倒计时4天 |「阿哈全明星」",
+          "url": "https://www.bilibili.com/opus/1271200505944604674",
           "type": "official_community",
           "claims": [],
-          "checked_at": "2026-12-13T22:49:14+08:00"
+          "checked_at": "2026-12-14T13:30:26+08:00"
         },
         {
-          "title": "《崩坏：星穹铁道》无名太空狂想：「流萤•末光」",
-          "url": "https://www.bilibili.com/video/BV1DACxzEEy1",
+          "title": "互动抽奖 #崩坏星穹铁道# #此刻将群星付之一笑# #星穹铁道星神阿哈#",
+          "url": "https://www.bilibili.com/opus/1271200501599305736",
           "type": "official_community",
           "claims": [],
-          "checked_at": "2026-12-13T22:49:14+08:00"
+          "checked_at": "2026-12-14T13:30:26+08:00"
         }
       ],
-      "facts_checked_at": "2026-12-13T22:49:14+08:00",
+      "facts_checked_at": "2026-12-14T13:30:26+08:00",
       "pact_banners": [],
       "next_node_at": "2026-12-22T15:00:00+08:00",
       "next_node_label": "本期卡池结束（星神★阿哈）",
@@ -796,10 +796,10 @@
       "icon_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/0f01306058505549.jpg",
       "icon_url_local": "img/0f01306058505549.jpg",
       "preview_images_fallback": [
-        "https://i0.hdslb.com/bfs/archive/f27f7d0e8ee26f37a4b59ea203838652c644a7e8.jpg"
+        "https://yangziyuezy.github.io/GameNewsPull/img/3338aaf10a8f4a44.jpg"
       ],
       "preview_images_local": [
-        "https://i0.hdslb.com/bfs/archive/f27f7d0e8ee26f37a4b59ea203838652c644a7e8.jpg"
+        "img/3338aaf10a8f4a44.jpg"
       ]
     },
     {
@@ -827,18 +827,6 @@
       },
       "events": [
         {
-          "id": "official:1277831800139284505",
-          "title": "今天，向星布谷地出发！ 🪐",
-          "category": "event",
-          "status": "进行中",
-          "start_at": "2026-12-04T00:00:00+08:00",
-          "end_at": "2026-12-13T23:59:00+08:00",
-          "days_remaining": 1,
-          "note": "官方动态自动识别",
-          "url": "https://www.bilibili.com/opus/1277831800139284505",
-          "source": "official"
-        },
-        {
           "id": "curated:petitplanet-xinghai-xinshang",
           "title": "「星海唤舟」限时上新：服饰套装「寻梦星辰」「寻梦星河」",
           "category": "event",
@@ -861,17 +849,29 @@
           "note": "海外官网标题原文：1.0 全新版本「沐雪季：冬日得闲时」12 月 11 日正式开启",
           "url": "https://planet.hoyoverse.com/zh-cn/",
           "source": "curated"
+        },
+        {
+          "id": "official:1277831800139284505",
+          "title": "今天，向星布谷地出发！ 🪐",
+          "category": "event",
+          "status": "已结束",
+          "start_at": "2026-12-04T00:00:00+08:00",
+          "end_at": "2026-12-13T23:59:00+08:00",
+          "days_remaining": null,
+          "note": "官方动态自动识别",
+          "url": "https://www.bilibili.com/opus/1277831800139284505",
+          "source": "official"
         }
       ],
       "birthdays": [],
       "current_version": "「沐雪季」版本",
       "current_content": [
-        "星布谷地×新华网|首期助农直播即将开启",
-        "✨《星布谷地》「沐雪季」活动日历来啦！",
-        "❄「沐雪季」友邻专属互动陪伴赠礼展示❄",
-        "「沐雪季」即将开启，你准备好了么？"
+        "公测PV | 欢迎你，种星人！",
+        "​今天，向星布谷地出发！ 🪐",
+        "公测常见问题说明",
+        "嘿，准备好「小憩」一场了吗？"
       ],
-      "current_version_days": 2,
+      "current_version_days": 3,
       "current_version_started_at": "2026-12-11T12:00:00+08:00",
       "next_version": "暂未公布",
       "next_version_at": null,
@@ -902,14 +902,14 @@
           "start_at": "2026-12-04T06:00:00+08:00",
           "end_at": "2027-01-05T05:59:59+08:00",
           "status": "进行中",
-          "days_remaining": 23,
+          "days_remaining": 22,
           "confidence": "high",
           "sources": [
             {
               "id": "planet-gacha",
               "tier": "L0",
               "url": "https://prod-gacha-public-cn-outer.hygxbgd.com/api/v1/gacha/public/activities?region=cn&lang=sc",
-              "fetched_at": "2026-12-13T22:49:14+08:00"
+              "fetched_at": "2026-12-14T13:30:27+08:00"
             }
           ],
           "evidence": "2026-12-04 06:00:00 UTC+8 ~ 2027-01-05 05:59:59 当季奇物「云摇晴空」已开启，开启期间内，种星人可在服装奇兑时用 小星线 ，奇兑当季服饰「 云摇晴空 」。 ※一般情况下本季物品均适用基础概率，如触发保底以具体规则为准。 〓服装奇造规则〓 在当季奇物「云摇晴空」中： 单次奇造获得 100个小星线 基础概率为 2.0000% ，综合概率（含保底）为 1.8",
@@ -929,14 +929,14 @@
           "start_at": "2026-12-04T06:00:00+08:00",
           "end_at": "2027-01-05T05:59:59+08:00",
           "status": "进行中",
-          "days_remaining": 23,
+          "days_remaining": 22,
           "confidence": "high",
           "sources": [
             {
               "id": "planet-gacha",
               "tier": "L0",
               "url": "https://prod-gacha-public-cn-outer.hygxbgd.com/api/v1/gacha/public/activities?region=cn&lang=sc",
-              "fetched_at": "2026-12-13T22:49:14+08:00"
+              "fetched_at": "2026-12-14T13:30:27+08:00"
             }
           ],
           "evidence": "2026-12-04 06:00:00 UTC+8 ~ 2027-01-05 05:59:59 当季奇物「露芽星」已开启，开启期间内，种星人可在奇兑好礼时用 小积木 ，奇兑当季家具「 露芽星 」。 ※一般情况下本季物品均适用基础概率，如触发保底以具体规则为准。 〓家具奇造规则〓 在当季奇物「露芽星」中： 单次奇造获得 100个小积木 基础概率为 2.0000% ，综合概率（含保底）为 1.8664",
@@ -956,14 +956,14 @@
           "start_at": "2026-12-04T06:00:00+08:00",
           "end_at": "2027-01-05T05:59:59+08:00",
           "status": "进行中",
-          "days_remaining": 23,
+          "days_remaining": 22,
           "confidence": "high",
           "sources": [
             {
               "id": "planet-gacha",
               "tier": "L0",
               "url": "https://prod-gacha-public-cn-outer.hygxbgd.com/api/v1/gacha/public/activities?region=cn&lang=sc",
-              "fetched_at": "2026-12-13T22:49:14+08:00"
+              "fetched_at": "2026-12-14T13:30:27+08:00"
             }
           ],
           "evidence": "2026-12-04 06:00:00 UTC+8 ~ 2027-01-05 05:59:59 当季奇物「乌有雨」已开启，开启期间内，种星人可在服装奇兑时用 小星线 ，奇兑当季服饰「 乌有雨 」。 ※一般情况下本季物品均适用基础概率，如触发保底以具体规则为准。 〓服装奇造规则〓 在当季奇物「乌有雨」中： 单次奇造获得 100个小星线 基础概率为 2.0000% ，综合概率（含保底）为 1.8664",
@@ -983,14 +983,14 @@
           "start_at": "2026-12-04T06:00:00+08:00",
           "end_at": "2027-01-13T05:59:59+08:00",
           "status": "进行中",
-          "days_remaining": 31,
+          "days_remaining": 30,
           "confidence": "high",
           "sources": [
             {
               "id": "planet-gacha",
               "tier": "L0",
               "url": "https://prod-gacha-public-cn-outer.hygxbgd.com/api/v1/gacha/public/activities?region=cn&lang=sc",
-              "fetched_at": "2026-12-13T22:49:14+08:00"
+              "fetched_at": "2026-12-14T13:30:27+08:00"
             }
           ],
           "evidence": "2026-12-04 06:00:00 UTC+8 ~ 2027-01-13 05:59:59 当季奇物「寻梦星河」已起航！开启期间，种星人使用奇物海哨可「星海唤舟」，获得全新服饰套装「 寻梦星河 」及当季服饰单品。集齐「 寻梦星河 」全套服饰可获得套装奇巧。 ※一般情况下本季物品均适用基础概率，如触发保底以具体规则为准。 〓星海唤舟规则〓 【套装服饰】 在当季奇物「寻梦星河」中，「 寻梦星河 」",
@@ -1010,14 +1010,14 @@
           "start_at": "2026-12-04T06:00:00+08:00",
           "end_at": "2027-01-13T05:59:59+08:00",
           "status": "进行中",
-          "days_remaining": 31,
+          "days_remaining": 30,
           "confidence": "high",
           "sources": [
             {
               "id": "planet-gacha",
               "tier": "L0",
               "url": "https://prod-gacha-public-cn-outer.hygxbgd.com/api/v1/gacha/public/activities?region=cn&lang=sc",
-              "fetched_at": "2026-12-13T22:49:14+08:00"
+              "fetched_at": "2026-12-14T13:30:27+08:00"
             }
           ],
           "evidence": "2026-12-04 06:00:00 UTC+8 ~ 2027-01-13 05:59:59 当季奇物「寻梦星辰」已起航！开启期间，种星人使用奇物海哨可「星海唤舟」，获得全新服饰套装「 寻梦星辰 」及当季服饰单品。集齐「 寻梦星辰 」全套服饰可获得套装奇巧。 ※一般情况下本季物品均适用基础概率，如触发保底以具体规则为准。 〓星海唤舟规则〓 【套装服饰】 在当季奇物「寻梦星辰」中，「 寻梦星辰 」",
@@ -1037,14 +1037,14 @@
           "start_at": "2026-12-04T06:00:00+08:00",
           "end_at": "2027-02-24T05:29:59+08:00",
           "status": "进行中",
-          "days_remaining": 73,
+          "days_remaining": 72,
           "confidence": "high",
           "sources": [
             {
               "id": "planet-gacha",
               "tier": "L0",
               "url": "https://prod-gacha-public-cn-outer.hygxbgd.com/api/v1/gacha/public/activities?region=cn&lang=sc",
-              "fetched_at": "2026-12-13T22:49:14+08:00"
+              "fetched_at": "2026-12-14T13:30:27+08:00"
             }
           ],
           "evidence": "2026-12-04 06:00:00 UTC+8 ~ 2027-02-24 05:29:59 UTC+8 当季奇物「花野栖居」已起航！开启期间，种星人使用奇物海哨可「星海唤舟」，获得全新主题家具「 花野栖居 」。 ※一般情况下本季物品均适用基础概率，如触发保底以具体规则为准。 〓星海唤舟规则〓 在当季奇物「花野栖居」中， 奇迹品质的家具 的基础概率为 1.4000% ，综合概率（含保底）为 2.",
@@ -1053,49 +1053,49 @@
       ],
       "sources": [
         {
-          "title": "《星布谷地》好礼派送，感谢种星人支持！",
-          "url": "https://www.bilibili.com/opus/1280576569871433753",
+          "title": "《星布谷地》公测PV | 欢迎你，种星人！",
+          "url": "https://www.bilibili.com/video/BV11AkizNEpy",
           "type": "official_community",
           "claims": [],
-          "checked_at": "2026-12-13T22:49:14+08:00"
+          "checked_at": "2026-12-14T13:30:26+08:00"
         },
         {
-          "title": "星布谷地×新华网|首期助农直播即将开启",
-          "url": "https://www.bilibili.com/opus/1280491243875336193",
+          "title": "​今天，向星布谷地出发！ 🪐",
+          "url": "https://www.bilibili.com/opus/1277831800139284505",
           "type": "official_community",
           "claims": [],
-          "checked_at": "2026-12-13T22:49:14+08:00"
+          "checked_at": "2026-12-14T13:30:26+08:00"
         },
         {
-          "title": "✨《星布谷地》「沐雪季」活动日历来啦！",
-          "url": "https://www.bilibili.com/opus/1280413934509096968",
+          "title": "咚咚咚~《星布谷地》开门啦！",
+          "url": "https://www.bilibili.com/video/BV15Pkvz1Ejj",
           "type": "official_community",
           "claims": [],
-          "checked_at": "2026-12-13T22:49:14+08:00"
+          "checked_at": "2026-12-14T13:30:26+08:00"
         },
         {
-          "title": "❄「沐雪季」友邻专属互动陪伴赠礼展示❄",
-          "url": "https://www.bilibili.com/opus/1280042849327382533",
+          "title": "《星布谷地》公测常见问题说明",
+          "url": "https://www.bilibili.com/opus/1277762236680503297",
           "type": "official_community",
           "claims": [],
-          "checked_at": "2026-12-13T22:49:14+08:00"
+          "checked_at": "2026-12-14T13:30:26+08:00"
         },
         {
-          "title": "「沐雪季」即将开启，你准备好了么？",
-          "url": "https://www.bilibili.com/opus/1280035118354792480",
+          "title": "嘿，准备好「小憩」一场了吗？",
+          "url": "https://www.bilibili.com/opus/1277599882630135841",
           "type": "official_community",
           "claims": [],
-          "checked_at": "2026-12-13T22:49:14+08:00"
+          "checked_at": "2026-12-14T13:30:26+08:00"
         },
         {
-          "title": "《星布谷地》沐雪季PV | 冬日得闲时",
-          "url": "https://www.bilibili.com/video/BV1E2CizfEsy",
+          "title": "公测福利和活动合集清单来啦✉️",
+          "url": "https://www.bilibili.com/opus/1277538024399306752",
           "type": "official_community",
           "claims": [],
-          "checked_at": "2026-12-13T22:49:14+08:00"
+          "checked_at": "2026-12-14T13:30:26+08:00"
         }
       ],
-      "facts_checked_at": "2026-12-13T22:49:14+08:00",
+      "facts_checked_at": "2026-12-14T13:30:26+08:00",
       "pact_banners": [],
       "icon_url_fallback": "https://i2.hdslb.com/bfs/face/1038ad4682a9784daaade52b8172766b492aeca2.jpg",
       "icon_url_local": "https://i2.hdslb.com/bfs/face/1038ad4682a9784daaade52b8172766b492aeca2.jpg",
@@ -1158,10 +1158,10 @@
       "birthdays": [],
       "current_version": "尚未上线",
       "current_content": [
-        "#崩坏因缘精灵# #幸福测试# 在城市街头与因缘精灵不期而遇。",
-        "#崩坏因缘精灵# #幸福测试# 「幸福测试」正式开启！",
         "#崩坏因缘精灵# #幸福测试# 「幸福测试」资格发放及预下载开启",
-        "#崩坏因缘精灵# #幸福测试# 同行手记丨亨格丽&猪莉哼"
+        "#崩坏因缘精灵# #幸福测试# 同行手记丨亨格丽&猪莉哼",
+        "\"#崩坏因缘精灵# #幸福测试#",
+        "#崩坏因缘精灵# #幸福测试# 同行手记丨帕拉雅雅&寐魔"
       ],
       "current_version_days": 0,
       "current_version_started_at": null,
@@ -1180,49 +1180,49 @@
       "seasonal_curios": [],
       "sources": [
         {
-          "title": "互动抽奖 #崩坏因缘精灵# #幸福测试#",
-          "url": "https://www.bilibili.com/opus/1276378518496739332",
+          "title": "互动抽奖 #崩坏因缘精灵# #幸福测试# #崩坏因缘精灵公测定档#",
+          "url": "https://www.bilibili.com/opus/1267070422448341012",
           "type": "official_community",
           "claims": [],
-          "checked_at": "2026-12-13T22:49:14+08:00"
-        },
-        {
-          "title": "互动抽奖 #崩坏因缘精灵# #幸福测试#",
-          "url": "https://www.bilibili.com/opus/1276378509939310617",
-          "type": "official_community",
-          "claims": [],
-          "checked_at": "2026-12-13T22:49:14+08:00"
-        },
-        {
-          "title": "#崩坏因缘精灵# #幸福测试# 在城市街头与因缘精灵不期而遇。",
-          "url": "https://www.bilibili.com/opus/1275326975196528691",
-          "type": "official_community",
-          "claims": [],
-          "checked_at": "2026-12-13T22:49:14+08:00"
-        },
-        {
-          "title": "互动抽奖 #崩坏因缘精灵# #幸福测试#",
-          "url": "https://www.bilibili.com/opus/1274522989565575171",
-          "type": "official_community",
-          "claims": [],
-          "checked_at": "2026-12-13T22:49:14+08:00"
-        },
-        {
-          "title": "#崩坏因缘精灵# #幸福测试# 「幸福测试」正式开启！",
-          "url": "https://www.bilibili.com/opus/1274461109773926437",
-          "type": "official_community",
-          "claims": [],
-          "checked_at": "2026-12-13T22:49:14+08:00"
+          "checked_at": "2026-12-14T13:30:26+08:00"
         },
         {
           "title": "#崩坏因缘精灵# #幸福测试# 「幸福测试」资格发放及预下载开启",
           "url": "https://www.bilibili.com/opus/1273718939472363542",
           "type": "official_community",
           "claims": [],
-          "checked_at": "2026-12-13T22:49:14+08:00"
+          "checked_at": "2026-12-14T13:30:26+08:00"
+        },
+        {
+          "title": "#崩坏因缘精灵# #幸福测试# 同行手记丨亨格丽&猪莉哼",
+          "url": "https://www.bilibili.com/opus/1272636607669731348",
+          "type": "official_community",
+          "claims": [],
+          "checked_at": "2026-12-14T13:30:26+08:00"
+        },
+        {
+          "title": "\"#崩坏因缘精灵# #幸福测试#",
+          "url": "https://www.bilibili.com/opus/1271894437323079704",
+          "type": "official_community",
+          "claims": [],
+          "checked_at": "2026-12-14T13:30:26+08:00"
+        },
+        {
+          "title": "#崩坏因缘精灵# #幸福测试# 同行手记丨帕拉雅雅&寐魔",
+          "url": "https://www.bilibili.com/opus/1271152267022565397",
+          "type": "official_community",
+          "claims": [],
+          "checked_at": "2026-12-14T13:30:26+08:00"
+        },
+        {
+          "title": "互动抽奖 #崩坏因缘精灵# #幸福测试#",
+          "url": "https://www.bilibili.com/opus/1270039013635391504",
+          "type": "official_community",
+          "claims": [],
+          "checked_at": "2026-12-14T13:30:26+08:00"
         }
       ],
-      "facts_checked_at": "2026-12-13T22:49:14+08:00",
+      "facts_checked_at": "2026-12-14T13:30:26+08:00",
       "pact_banners": [],
       "icon_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/835f9f6b8e4350e9.jpg",
       "icon_url_local": "img/835f9f6b8e4350e9.jpg"
@@ -1291,18 +1291,18 @@
       "birthdays": [],
       "current_version": "「雪山降临1101」版本",
       "current_content": [
-        "【新增服饰】",
+        "SideStory「雪山降临1101」复刻即将于11月22日04:00开启！",
         "#123罗德岛！？##明日方舟# 明日方舟官方四格漫画《123罗德岛！？》",
-        "SideStory「未许之地」复刻即将开启",
-        "#123罗德岛！？##明日方舟# 明日方舟官方四格漫画《123罗德岛！？》"
+        "《乌萨斯人那些事》",
+        "【常驻标准寻访】"
       ],
-      "current_version_days": 21,
+      "current_version_days": 22,
       "current_version_started_at": "2026-11-22T12:00:00+08:00",
       "next_version": "暂未公布",
       "next_version_at": null,
       "next_version_kind": null,
       "next_content": [],
-      "days_to_next_version": 4,
+      "days_to_next_version": 3,
       "preview_status": "已发布",
       "preview_title": "《明日方舟》限定干员「塔露拉」前瞻PV",
       "preview_start_at": "2026-10-29T11:00:04+08:00",
@@ -1331,7 +1331,7 @@
               "id": "prts-smw",
               "tier": "L2",
               "url": "https://prts.wiki/w/%E5%8D%A1%E6%B1%A0%E4%B8%80%E8%A7%88%2F%E5%B8%B8%E9%A9%BB%E6%A0%87%E5%87%86%E5%AF%BB%E8%AE%BF%2F2026",
-              "fetched_at": "2026-12-13T22:49:14+08:00"
+              "fetched_at": "2026-12-14T13:30:27+08:00"
             }
           ],
           "version": null,
@@ -1358,7 +1358,7 @@
               "id": "prts-smw",
               "tier": "L2",
               "url": "https://prts.wiki/w/%E5%8D%A1%E6%B1%A0%E4%B8%80%E8%A7%88%2F%E5%B8%B8%E9%A9%BB%E6%A0%87%E5%87%86%E5%AF%BB%E8%AE%BF%2F2026",
-              "fetched_at": "2026-12-13T22:49:14+08:00"
+              "fetched_at": "2026-12-14T13:30:27+08:00"
             }
           ],
           "version": null,
@@ -1378,14 +1378,14 @@
           "start_at": "2026-12-03T04:00:00+08:00",
           "end_at": "2026-12-17T03:59:00+08:00",
           "status": "进行中",
-          "days_remaining": 4,
+          "days_remaining": 3,
           "confidence": "low",
           "sources": [
             {
               "id": "prts-smw",
               "tier": "L2",
               "url": "https://prts.wiki/w/%E5%8D%A1%E6%B1%A0%E4%B8%80%E8%A7%88%2F%E5%B8%B8%E9%A9%BB%E6%A0%87%E5%87%86%E5%AF%BB%E8%AE%BF%2F2026",
-              "fetched_at": "2026-12-13T22:49:14+08:00"
+              "fetched_at": "2026-12-14T13:30:27+08:00"
             }
           ],
           "version": null,
@@ -1400,49 +1400,49 @@
       "seasonal_curios": [],
       "sources": [
         {
+          "title": "互动抽奖 《明日方舟》× 名创优品「秋意茶话会」合作宣传PV 现已发布",
+          "url": "https://www.bilibili.com/opus/1274136425281880082",
+          "type": "official_community",
+          "claims": [],
+          "checked_at": "2026-12-14T13:30:26+08:00"
+        },
+        {
+          "title": "SideStory「雪山降临1101」复刻即将于11月22日04:00开启！",
+          "url": "https://www.bilibili.com/opus/1273100464188030994",
+          "type": "official_community",
+          "claims": [],
+          "checked_at": "2026-12-14T13:30:26+08:00"
+        },
+        {
+          "title": "#123罗德岛！？##明日方舟# 明日方舟官方四格漫画《123罗德岛！？》",
+          "url": "https://www.bilibili.com/opus/1272992231006928896",
+          "type": "official_community",
+          "claims": [],
+          "checked_at": "2026-12-14T13:30:26+08:00"
+        },
+        {
+          "title": "《乌萨斯人那些事》",
+          "url": "https://www.bilibili.com/opus/1272713917107273761",
+          "type": "official_community",
+          "claims": [],
+          "checked_at": "2026-12-14T13:30:26+08:00"
+        },
+        {
+          "title": "【常驻标准寻访】",
+          "url": "https://www.bilibili.com/opus/1271956284886745094",
+          "type": "official_community",
+          "claims": [],
+          "checked_at": "2026-12-14T13:30:26+08:00"
+        },
+        {
           "title": "【新增服饰】",
-          "url": "https://www.bilibili.com/opus/1280846867197853747",
+          "url": "https://www.bilibili.com/opus/1271940823012868096",
           "type": "official_community",
           "claims": [],
-          "checked_at": "2026-12-13T22:49:14+08:00"
-        },
-        {
-          "title": "#123罗德岛！？##明日方舟# 明日方舟官方四格漫画《123罗德岛！？》",
-          "url": "https://www.bilibili.com/opus/1280785019628945414",
-          "type": "official_community",
-          "claims": [],
-          "checked_at": "2026-12-13T22:49:14+08:00"
-        },
-        {
-          "title": "SideStory「未许之地」复刻即将开启",
-          "url": "https://www.bilibili.com/opus/1280506705790107651",
-          "type": "official_community",
-          "claims": [],
-          "checked_at": "2026-12-13T22:49:14+08:00"
-        },
-        {
-          "title": "#123罗德岛！？##明日方舟# 明日方舟官方四格漫画《123罗德岛！？》",
-          "url": "https://www.bilibili.com/opus/1280042849301168144",
-          "type": "official_community",
-          "claims": [],
-          "checked_at": "2026-12-13T22:49:14+08:00"
-        },
-        {
-          "title": "【中坚寻访】",
-          "url": "https://www.bilibili.com/opus/1279827909811372032",
-          "type": "official_community",
-          "claims": [],
-          "checked_at": "2026-12-13T22:49:14+08:00"
-        },
-        {
-          "title": "//【冰原信使】&【时代】系列，新装限时上架",
-          "url": "https://www.bilibili.com/opus/1279749073508761600",
-          "type": "official_community",
-          "claims": [],
-          "checked_at": "2026-12-13T22:49:14+08:00"
+          "checked_at": "2026-12-14T13:30:26+08:00"
         }
       ],
-      "facts_checked_at": "2026-12-13T22:49:14+08:00",
+      "facts_checked_at": "2026-12-14T13:30:26+08:00",
       "pact_banners": [],
       "next_node_at": "2026-12-17T03:59:00+08:00",
       "next_node_label": "本期卡池结束（常驻标准寻访）",
@@ -1521,18 +1521,18 @@
       "birthdays": [],
       "current_version": "「2027终末回响-镌宇留声」版本",
       "current_content": [
-        "#加油吧！终末地##明日方舟：终末地# 今晚不加班《加油吧！终末地》19话",
-        "TGA2026宣传PV",
-        "#明日方舟终末地##电影流浪地球3# 《明日方舟：终末地》很荣幸携手@电影流浪地球，将为大家带来活动玩法、场景与联动装…",
-        "已感知数据接触……正在创建频道……"
+        "「穿越甚大蘑境与你相逢」版本PV",
+        "「全新版本&2.0揭幕前瞻」特别节目回顾",
+        "特别映像「基石」",
+        "干员影像-「群像：信号预联」"
       ],
-      "current_version_days": 14,
+      "current_version_days": 15,
       "current_version_started_at": "2026-11-29T12:00:00+08:00",
       "next_version": "暂未公布",
       "next_version_at": null,
       "next_version_kind": null,
       "next_content": [],
-      "days_to_next_version": 10,
+      "days_to_next_version": 9,
       "preview_status": "已发布",
       "preview_title": "《明日方舟：终末地》「全新版本&2.0揭幕前瞻」特别节目回顾",
       "preview_start_at": "2026-11-21T20:45:01+08:00",
@@ -1560,7 +1560,7 @@
               "id": "hypergryph-cms",
               "tier": "L0",
               "url": "https://endfield.hypergryph.com/news/8548",
-              "fetched_at": "2026-12-13T22:49:14+08:00"
+              "fetched_at": "2026-12-14T13:30:27+08:00"
             }
           ],
           "version": null,
@@ -1586,7 +1586,7 @@
               "id": "hypergryph-cms",
               "tier": "L0",
               "url": "https://endfield.hypergryph.com/news/7204",
-              "fetched_at": "2026-12-13T22:49:14+08:00"
+              "fetched_at": "2026-12-14T13:30:27+08:00"
             }
           ],
           "version": null,
@@ -1605,14 +1605,14 @@
           "start_at": "2026-11-25T06:00:00+08:00",
           "end_at": "2026-12-23T11:59:00+08:00",
           "status": "进行中",
-          "days_remaining": 10,
+          "days_remaining": 9,
           "confidence": "high",
           "sources": [
             {
               "id": "hypergryph-cms",
               "tier": "L0",
               "url": "https://endfield.hypergryph.com/news/8535",
-              "fetched_at": "2026-12-13T22:49:14+08:00"
+              "fetched_at": "2026-12-14T13:30:27+08:00"
             }
           ],
           "version": null,
@@ -1631,14 +1631,14 @@
           "start_at": "2026-11-25T06:00:00+08:00",
           "end_at": "2026-12-16T11:59:00+08:00",
           "status": "进行中",
-          "days_remaining": 3,
+          "days_remaining": 2,
           "confidence": "high",
           "sources": [
             {
               "id": "hypergryph-cms",
               "tier": "L0",
               "url": "https://endfield.hypergryph.com/news/7201",
-              "fetched_at": "2026-12-13T22:49:14+08:00"
+              "fetched_at": "2026-12-14T13:30:27+08:00"
             }
           ],
           "version": null,
@@ -1653,49 +1653,49 @@
       "seasonal_curios": [],
       "sources": [
         {
-          "title": "#加油吧！终末地##明日方舟：终末地# 今晚不加班《加油吧！终末地》19话",
-          "url": "https://www.bilibili.com/opus/1280800481561542696",
+          "title": "《明日方舟：终末地》「穿越甚大蘑境与你相逢」版本PV",
+          "url": "https://www.bilibili.com/video/BV1nHyazWEDV",
           "type": "official_community",
           "claims": [],
-          "checked_at": "2026-12-13T22:49:14+08:00"
+          "checked_at": "2026-12-14T13:30:26+08:00"
         },
         {
-          "title": "互动抽奖#明日方舟终末地##穿越甚大蘑境与你相逢#",
-          "url": "https://www.bilibili.com/opus/1280416754135203840",
+          "title": "《明日方舟：终末地》「全新版本&2.0揭幕前瞻」特别节目回顾",
+          "url": "https://www.bilibili.com/video/BV1pvyhzdER5",
           "type": "official_community",
           "claims": [],
-          "checked_at": "2026-12-13T22:49:14+08:00"
+          "checked_at": "2026-12-14T13:30:26+08:00"
         },
         {
-          "title": "《明日方舟：终末地》TGA2026宣传PV",
-          "url": "https://www.bilibili.com/video/BV1VeCWzJEgS",
+          "title": "《明日方舟：终末地》特别映像「基石」",
+          "url": "https://www.bilibili.com/video/BV1MMyazPEKy",
           "type": "official_community",
           "claims": [],
-          "checked_at": "2026-12-13T22:49:14+08:00"
+          "checked_at": "2026-12-14T13:30:26+08:00"
         },
         {
-          "title": "#明日方舟终末地##电影流浪地球3# 《明日方舟：终末地》很荣幸携手@电影流浪地球，将为大家带来活动玩法、场景与联动装…",
-          "url": "https://www.bilibili.com/opus/1279673052630614020",
+          "title": "《明日方舟：终末地》干员影像-「群像：信号预联」",
+          "url": "https://www.bilibili.com/video/BV1yGyaz8EXM",
           "type": "official_community",
           "claims": [],
-          "checked_at": "2026-12-13T22:49:14+08:00"
+          "checked_at": "2026-12-14T13:30:26+08:00"
         },
         {
-          "title": "已感知数据接触……正在创建频道……",
-          "url": "https://www.bilibili.com/video/BV1PVCvzYExS",
+          "title": "#明日方舟终末地##穿越甚大蘑境与你相逢# 《明日方舟：终末地》全新版本&2.0揭幕前瞻特别节目即将于11月21日19…",
+          "url": "https://www.bilibili.com/opus/1273069701443878962",
           "type": "official_community",
           "claims": [],
-          "checked_at": "2026-12-13T22:49:14+08:00"
+          "checked_at": "2026-12-14T13:30:26+08:00"
         },
         {
-          "title": "#明日方舟终末地##穿越甚大蘑境与你相逢# //塔卫二畅游指南//特别篇8//",
-          "url": "https://www.bilibili.com/opus/1278202885323096102",
+          "title": "新章揭幕，火种未熄。《明日方舟：终末地》全新版本&2.0揭幕前瞻特别节目即将于11月21日19:30播出。",
+          "url": "https://www.bilibili.com/video/BV1NgsB67EYH",
           "type": "official_community",
           "claims": [],
-          "checked_at": "2026-12-13T22:49:14+08:00"
+          "checked_at": "2026-12-14T13:30:26+08:00"
         }
       ],
-      "facts_checked_at": "2026-12-13T22:49:14+08:00",
+      "facts_checked_at": "2026-12-14T13:30:26+08:00",
       "pact_banners": [],
       "next_node_at": "2026-12-23T11:59:00+08:00",
       "next_node_label": "本期卡池结束（锻砧、行囊与蜜糖）",
@@ -1774,10 +1774,10 @@
       "birthdays": [],
       "current_version": "4.0版本",
       "current_content": [
-        "#鸣潮# #鸣潮4.0版本# #鸣潮永明的烬焰# #鸣潮年度篇章# ✦走近新联邦✦",
-        "#鸣潮# #鸣潮4.0版本# #鸣潮永明的烬焰# #鸣潮年度篇章# 《寰宇人类注疏：威胁集录》——新联邦·布法罗山脉 …",
-        "#鸣潮# #鸣潮3.8版本# [声弦涤荡]声骸材料限时双倍活动",
-        "#鸣潮# #鸣潮4.0版本# #鸣潮永明的烬焰# #鸣潮年度篇章# 《鸣潮：永明的烬焰》年度篇章12月22日开启，第二…"
+        "在普罗米厄的怀抱下",
+        "#鸣潮# #鸣潮3.8版本# 你知道，梦终有一天会醒，但回忆中的事物会一直闪耀。",
+        "【IGN独家】《鸣潮：永明的烬焰》实机演示",
+        "先约电台——群星交错音乐特辑Vol.4"
       ],
       "current_version_days": 0,
       "current_version_started_at": "2026-12-22T12:00:00+08:00",
@@ -1785,13 +1785,13 @@
       "next_version_at": "2026-12-22T12:00:00+08:00",
       "next_version_kind": "version",
       "next_content": [],
-      "days_to_next_version": 9,
+      "days_to_next_version": 8,
       "preview_status": "已发布",
-      "preview_title": "《鸣潮》4.0版本内容前瞻",
-      "preview_start_at": "2026-12-11T20:50:01+08:00",
-      "preview_replay_url": "https://www.bilibili.com/video/BV1bXCtzXEsd",
+      "preview_title": "《鸣潮》3.8版本前瞻通讯 | 回顾影像",
+      "preview_start_at": "2026-11-06T19:40:01+08:00",
+      "preview_replay_url": "https://www.bilibili.com/video/BV1Di4q64EfC",
       "preview_images": [
-        "https://i2.hdslb.com/bfs/archive/3f352996d6a3659c2167f440d09e10d17e231a9b.jpg"
+        "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/ed0971ade0bd28e6.jpg"
       ],
       "up_banners": [
         {
@@ -1813,13 +1813,13 @@
               "id": "kuro-site",
               "tier": "L0",
               "url": "https://media-cdn-mingchao.kurogame.com/akiwebsite/website2.0/json/G152/zh/article/5779.json",
-              "fetched_at": "2026-12-13T22:49:14+08:00"
+              "fetched_at": "2026-12-14T13:30:27+08:00"
             },
             {
               "id": "bili-dynamics",
               "tier": "L0",
               "url": "https://www.bilibili.com/opus/1269283956235173890",
-              "fetched_at": "2026-12-13T22:49:14+08:00"
+              "fetched_at": "2026-12-14T13:30:27+08:00"
             }
           ],
           "version": "3.8",
@@ -1838,14 +1838,14 @@
           "start_at": "2026-12-03T10:00:00+08:00",
           "end_at": "2026-12-21T11:59:00+08:00",
           "status": "进行中",
-          "days_remaining": 8,
+          "days_remaining": 7,
           "confidence": "low",
           "sources": [
             {
               "id": "bili-dynamics",
               "tier": "L0",
               "url": "https://www.bilibili.com/opus/1277074167887298592",
-              "fetched_at": "2026-12-13T22:49:14+08:00"
+              "fetched_at": "2026-12-14T13:30:27+08:00"
             }
           ],
           "version": "3.8",
@@ -1864,14 +1864,14 @@
           "start_at": "2026-12-03T10:00:00+08:00",
           "end_at": "2026-12-21T11:59:00+08:00",
           "status": "进行中",
-          "days_remaining": 8,
+          "days_remaining": 7,
           "confidence": "low",
           "sources": [
             {
               "id": "bili-dynamics",
               "tier": "L0",
               "url": "https://www.bilibili.com/opus/1277074167887298592",
-              "fetched_at": "2026-12-13T22:49:14+08:00"
+              "fetched_at": "2026-12-14T13:30:27+08:00"
             }
           ],
           "version": "3.8",
@@ -1890,14 +1890,14 @@
           "start_at": "2026-12-03T10:00:00+08:00",
           "end_at": "2026-12-21T11:59:00+08:00",
           "status": "进行中",
-          "days_remaining": 8,
+          "days_remaining": 7,
           "confidence": "low",
           "sources": [
             {
               "id": "bili-dynamics",
               "tier": "L0",
               "url": "https://www.bilibili.com/opus/1277074167887298592",
-              "fetched_at": "2026-12-13T22:49:14+08:00"
+              "fetched_at": "2026-12-14T13:30:27+08:00"
             }
           ],
           "version": "3.8",
@@ -1923,7 +1923,7 @@
               "id": "bili-dynamics",
               "tier": "L0",
               "url": "https://www.bilibili.com/opus/1269283956235173890",
-              "fetched_at": "2026-12-13T22:49:14+08:00"
+              "fetched_at": "2026-12-14T13:30:27+08:00"
             }
           ],
           "version": "3.8",
@@ -1939,49 +1939,49 @@
       "seasonal_curios": [],
       "sources": [
         {
-          "title": "#鸣潮# #鸣潮4.0版本# #鸣潮永明的烬焰# #鸣潮年度篇章# ✦走近新联邦✦",
-          "url": "https://www.bilibili.com/opus/1280893252804804629",
+          "title": "在普罗米厄的怀抱下",
+          "url": "https://www.bilibili.com/video/BV16Bs26FEAM",
           "type": "official_community",
           "claims": [],
-          "checked_at": "2026-12-13T22:49:14+08:00"
+          "checked_at": "2026-12-14T13:30:26+08:00"
         },
         {
-          "title": "#鸣潮# #鸣潮4.0版本# #鸣潮永明的烬焰# #鸣潮年度篇章# 《寰宇人类注疏：威胁集录》——新联邦·布法罗山脉 …",
-          "url": "https://www.bilibili.com/opus/1280877790945607688",
+          "title": "#鸣潮# #鸣潮3.8版本# 你知道，梦终有一天会醒，但回忆中的事物会一直闪耀。",
+          "url": "https://www.bilibili.com/opus/1273749863207534596",
           "type": "official_community",
           "claims": [],
-          "checked_at": "2026-12-13T22:49:14+08:00"
+          "checked_at": "2026-12-14T13:30:26+08:00"
         },
         {
-          "title": "#鸣潮# #鸣潮3.8版本# [声弦涤荡]声骸材料限时双倍活动",
-          "url": "https://www.bilibili.com/opus/1280862329061244936",
+          "title": "【IGN独家】《鸣潮：永明的烬焰》实机演示",
+          "url": "https://www.bilibili.com/video/BV1jKsq6cEEP",
           "type": "official_community",
           "claims": [],
-          "checked_at": "2026-12-13T22:49:14+08:00"
+          "checked_at": "2026-12-14T13:30:26+08:00"
         },
         {
-          "title": "#鸣潮# #鸣潮4.0版本# #鸣潮永明的烬焰# #鸣潮年度篇章# 《鸣潮：永明的烬焰》年度篇章12月22日开启，第二…",
-          "url": "https://www.bilibili.com/opus/1280831405270499333",
+          "title": "#鸣潮# #鸣潮永明的烬焰# #鸣潮露希尔#互动抽奖",
+          "url": "https://www.bilibili.com/opus/1273007699332694072",
           "type": "official_community",
           "claims": [],
-          "checked_at": "2026-12-13T22:49:14+08:00"
+          "checked_at": "2026-12-14T13:30:26+08:00"
         },
         {
-          "title": "#鸣潮#​",
-          "url": "https://www.bilibili.com/opus/1280569841764270086",
+          "title": "#鸣潮# #鸣潮永明的烬焰# #鸣潮安娜#互动抽奖",
+          "url": "https://www.bilibili.com/opus/1272992258930507959",
           "type": "official_community",
           "claims": [],
-          "checked_at": "2026-12-13T22:49:14+08:00"
+          "checked_at": "2026-12-14T13:30:26+08:00"
         },
         {
-          "title": "#鸣潮# #鸣潮4.0版本# #鸣潮4.0版本前瞻# #鸣潮永明的烬焰#互动抽奖",
-          "url": "https://www.bilibili.com/opus/1280568598424715333",
+          "title": "《鸣潮》先约电台——群星交错音乐特辑Vol.4",
+          "url": "https://www.bilibili.com/video/BV1oYsh67EqR",
           "type": "official_community",
           "claims": [],
-          "checked_at": "2026-12-13T22:49:14+08:00"
+          "checked_at": "2026-12-14T13:30:26+08:00"
         }
       ],
-      "facts_checked_at": "2026-12-13T22:49:14+08:00",
+      "facts_checked_at": "2026-12-14T13:30:26+08:00",
       "pact_banners": [],
       "next_node_at": "2026-12-21T11:59:00+08:00",
       "next_node_label": "本期卡池结束（牵翎祈万声）",
@@ -1990,10 +1990,10 @@
       "icon_url_fallback": "https://i2.hdslb.com/bfs/face/fcd9d7e3160d552562987e8ae0094254c548d107.jpg",
       "icon_url_local": "https://i2.hdslb.com/bfs/face/fcd9d7e3160d552562987e8ae0094254c548d107.jpg",
       "preview_images_fallback": [
-        "https://i2.hdslb.com/bfs/archive/3f352996d6a3659c2167f440d09e10d17e231a9b.jpg"
+        "https://yangziyuezy.github.io/GameNewsPull/img/ed0971ade0bd28e6.jpg"
       ],
       "preview_images_local": [
-        "https://i2.hdslb.com/bfs/archive/3f352996d6a3659c2167f440d09e10d17e231a9b.jpg"
+        "img/ed0971ade0bd28e6.jpg"
       ]
     },
     {
@@ -2060,10 +2060,10 @@
       "birthdays": [],
       "current_version": "版本资讯更新中",
       "current_content": [
-        "#蔚蓝档案# //////////档案启封//////////",
-        "#蔚蓝档案# //////////档案启封//////////",
-        "限时活动【魔法少女Heavy Caliber～埃拉的野心与正义的资格~】介绍PV",
-        "阿洛娜的日程笔记（第33期）"
+        "#蔚蓝档案# 限时复刻招募活动即将开启，请老师不要错过哦！",
+        "#蔚蓝档案# 全新咖啡厅套装【狂猎校园】即将更新！",
+        "#蔚蓝档案# 全新成员&家具互动动作即将更新！在咖啡厅配置“可互动的家具”后，当特定成员来访时，就会与家具产生交互动作！",
+        "#蔚蓝档案# //////////档案启封//////////"
       ],
       "current_version_days": 0,
       "current_version_started_at": null,
@@ -2071,7 +2071,7 @@
       "next_version_at": null,
       "next_version_kind": null,
       "next_content": [],
-      "days_to_next_version": 4,
+      "days_to_next_version": 3,
       "preview_status": "尚未发布",
       "preview_title": null,
       "preview_start_at": null,
@@ -2097,7 +2097,7 @@
               "id": "bili-dynamics",
               "tier": "L0",
               "url": "https://www.bilibili.com/opus/1274105486497546261",
-              "fetched_at": "2026-12-13T22:49:14+08:00"
+              "fetched_at": "2026-12-14T13:30:27+08:00"
             }
           ],
           "version": null,
@@ -2123,7 +2123,7 @@
               "id": "bili-dynamics",
               "tier": "L0",
               "url": "https://www.bilibili.com/opus/1274105486497546261",
-              "fetched_at": "2026-12-13T22:49:14+08:00"
+              "fetched_at": "2026-12-14T13:30:27+08:00"
             }
           ],
           "version": null,
@@ -2142,14 +2142,14 @@
           "start_at": "2026-12-10T14:00:00+08:00",
           "end_at": "2026-12-17T13:59:00+08:00",
           "status": "进行中",
-          "days_remaining": 4,
+          "days_remaining": 3,
           "confidence": "high",
           "sources": [
             {
               "id": "bili-dynamics",
               "tier": "L0",
               "url": "https://www.bilibili.com/opus/1279671764124696577",
-              "fetched_at": "2026-12-13T22:49:14+08:00"
+              "fetched_at": "2026-12-14T13:30:27+08:00"
             }
           ],
           "version": null,
@@ -2168,14 +2168,14 @@
           "start_at": "2026-12-10T14:00:00+08:00",
           "end_at": "2026-12-17T13:59:00+08:00",
           "status": "进行中",
-          "days_remaining": 4,
+          "days_remaining": 3,
           "confidence": "high",
           "sources": [
             {
               "id": "bili-dynamics",
               "tier": "L0",
               "url": "https://www.bilibili.com/opus/1279671764124696577",
-              "fetched_at": "2026-12-13T22:49:14+08:00"
+              "fetched_at": "2026-12-14T13:30:27+08:00"
             }
           ],
           "version": null,
@@ -2190,49 +2190,49 @@
       "seasonal_curios": [],
       "sources": [
         {
-          "title": "#蔚蓝档案# //////////档案启封//////////",
-          "url": "https://www.bilibili.com/opus/1280831405318733830",
-          "type": "official_community",
-          "claims": [],
-          "checked_at": "2026-12-13T22:49:14+08:00"
-        },
-        {
-          "title": "#蔚蓝档案# //////////档案启封//////////",
-          "url": "https://www.bilibili.com/opus/1280785019668791297",
-          "type": "official_community",
-          "claims": [],
-          "checked_at": "2026-12-13T22:49:14+08:00"
-        },
-        {
           "title": "互动抽奖 #蔚蓝档案#",
-          "url": "https://www.bilibili.com/opus/1280414031143763973",
+          "url": "https://www.bilibili.com/opus/1272250157293895685",
           "type": "official_community",
           "claims": [],
-          "checked_at": "2026-12-13T22:49:14+08:00"
+          "checked_at": "2026-12-14T13:30:26+08:00"
         },
         {
-          "title": "《蔚蓝档案》限时活动【魔法少女Heavy Caliber～埃拉的野心与正义的资格~】介绍PV",
-          "url": "https://www.bilibili.com/video/BV1HhCazWERz",
+          "title": "#蔚蓝档案# 限时复刻招募活动即将开启，请老师不要错过哦！",
+          "url": "https://www.bilibili.com/opus/1274105486497546261",
           "type": "official_community",
           "claims": [],
-          "checked_at": "2026-12-13T22:49:14+08:00"
+          "checked_at": "2026-12-14T13:30:26+08:00"
         },
         {
-          "title": "互动抽奖 #蔚蓝档案# #现在是基沃托斯时间# #基时已到#",
-          "url": "https://www.bilibili.com/opus/1280154980173479958",
+          "title": "#蔚蓝档案# 全新咖啡厅套装【狂猎校园】即将更新！",
+          "url": "https://www.bilibili.com/opus/1273734401369309202",
           "type": "official_community",
           "claims": [],
-          "checked_at": "2026-12-13T22:49:14+08:00"
+          "checked_at": "2026-12-14T13:30:26+08:00"
         },
         {
-          "title": "阿洛娜的日程笔记（第33期）",
-          "url": "https://www.bilibili.com/opus/1280151093215494193",
+          "title": "#蔚蓝档案# 全新成员&家具互动动作即将更新！在咖啡厅配置“可互动的家具”后，当特定成员来访时，就会与家具产生交互动作！",
+          "url": "https://www.bilibili.com/opus/1273363316182351891",
           "type": "official_community",
           "claims": [],
-          "checked_at": "2026-12-13T22:49:14+08:00"
+          "checked_at": "2026-12-14T13:30:26+08:00"
+        },
+        {
+          "title": "#蔚蓝档案# //////////档案启封//////////",
+          "url": "https://www.bilibili.com/opus/1272992231018463249",
+          "type": "official_community",
+          "claims": [],
+          "checked_at": "2026-12-14T13:30:26+08:00"
+        },
+        {
+          "title": "#蔚蓝档案# //////////档案启封//////////",
+          "url": "https://www.bilibili.com/opus/1272621145813680134",
+          "type": "official_community",
+          "claims": [],
+          "checked_at": "2026-12-14T13:30:26+08:00"
         }
       ],
-      "facts_checked_at": "2026-12-13T22:49:14+08:00",
+      "facts_checked_at": "2026-12-14T13:30:26+08:00",
       "pact_banners": [],
       "next_node_at": "2026-12-17T13:59:00+08:00",
       "next_node_label": "本期卡池结束（威震七海的温柔月光）",
@@ -2305,10 +2305,10 @@
       "birthdays": [],
       "current_version": "版本资讯更新中",
       "current_content": [
-        "亲爱的星临者，「祖灵战歌」即将开启。",
-        "近期问题修复说明",
-        "普罗米利亚日常 -「“疾”中生智忒拉拉」",
-        "✦ 奇波装扮 | 星云伊欧·宵火巡游 ✦"
+        "预下载现已开启",
+        "公测常见问题说明",
+        "公测B站UP主激励计划现已开启！",
+        "涂山小玉PV | 一笺桃花"
       ],
       "current_version_days": 0,
       "current_version_started_at": null,
@@ -2316,7 +2316,7 @@
       "next_version_at": "2026-12-17T12:00:00+08:00",
       "next_version_kind": "version",
       "next_content": [],
-      "days_to_next_version": 4,
+      "days_to_next_version": 3,
       "preview_status": "已发布",
       "preview_title": "《蓝色星原：旅谣》公测前瞻节目回顾",
       "preview_start_at": "2026-11-20T20:30:01+08:00",
@@ -2337,14 +2337,14 @@
           "start_at": null,
           "end_at": "2026-12-17T03:59:00+08:00",
           "status": "进行中",
-          "days_remaining": 4,
+          "days_remaining": 3,
           "confidence": "low",
           "sources": [
             {
               "id": "bili-dynamics",
               "tier": "L0",
               "url": "https://www.bilibili.com/opus/1274151900107767840",
-              "fetched_at": "2026-12-13T22:49:14+08:00"
+              "fetched_at": "2026-12-14T13:30:27+08:00"
             }
           ],
           "version": null,
@@ -2359,48 +2359,48 @@
       "sources": [
         {
           "title": "互动抽奖",
-          "url": "https://www.bilibili.com/opus/1280885536935903303",
+          "url": "https://www.bilibili.com/opus/1274106205897228296",
           "type": "official_community",
           "claims": [],
-          "checked_at": "2026-12-13T22:49:14+08:00"
+          "checked_at": "2026-12-14T13:30:26+08:00"
         },
         {
-          "title": "亲爱的星临者，「祖灵战歌」即将开启。",
-          "url": "https://www.bilibili.com/opus/1280831405322928135",
+          "title": "《蓝色星原：旅谣》预下载现已开启 ！！",
+          "url": "https://www.bilibili.com/opus/1274167727012970499",
           "type": "official_community",
           "claims": [],
-          "checked_at": "2026-12-13T22:49:14+08:00"
+          "checked_at": "2026-12-14T13:30:26+08:00"
         },
         {
-          "title": "《蓝色星原：旅谣》近期问题修复说明",
-          "url": "https://www.bilibili.com/opus/1280522470441353218",
+          "title": "《蓝色星原：旅谣》预下载现已开启",
+          "url": "https://www.bilibili.com/opus/1274167331926310949",
           "type": "official_community",
           "claims": [],
-          "checked_at": "2026-12-13T22:49:14+08:00"
-        },
-        {
-          "title": "互动抽奖",
-          "url": "https://www.bilibili.com/opus/1280135639916871716",
-          "type": "official_community",
-          "claims": [],
-          "checked_at": "2026-12-13T22:49:14+08:00"
+          "checked_at": "2026-12-14T13:30:26+08:00"
         },
         {
           "title": "互动抽奖",
-          "url": "https://www.bilibili.com/opus/1280089245702160392",
+          "url": "https://www.bilibili.com/opus/1274151900107767840",
           "type": "official_community",
           "claims": [],
-          "checked_at": "2026-12-13T22:49:14+08:00"
+          "checked_at": "2026-12-14T13:30:26+08:00"
         },
         {
-          "title": "普罗米利亚日常 -「“疾”中生智忒拉拉」",
-          "url": "https://www.bilibili.com/opus/1279779997319430167",
+          "title": "《蓝色星原：旅谣》公测常见问题说明",
+          "url": "https://www.bilibili.com/opus/1274128690074091522",
           "type": "official_community",
           "claims": [],
-          "checked_at": "2026-12-13T22:49:14+08:00"
+          "checked_at": "2026-12-14T13:30:26+08:00"
+        },
+        {
+          "title": "《蓝色星原：旅谣》公测B站UP主激励计划现已开启！",
+          "url": "https://www.bilibili.com/opus/1274113217435533320",
+          "type": "official_community",
+          "claims": [],
+          "checked_at": "2026-12-14T13:30:26+08:00"
         }
       ],
-      "facts_checked_at": "2026-12-13T22:49:14+08:00",
+      "facts_checked_at": "2026-12-14T13:30:26+08:00",
       "pact_banners": [],
       "next_node_at": "2026-12-17T03:59:00+08:00",
       "next_node_label": "本期卡池结束（桃笺为契）",
@@ -2422,75 +2422,75 @@
       "publisher_key": "happyelements",
       "publisher_name": "乐元素",
       "publisher_color": "#ffb3c7",
-      "stage": "prelaunch",
+      "stage": "live",
       "official_account": {
         "mid": "3546879304403742",
         "name": "白银之城",
         "url": "https://space.bilibili.com/3546879304403742"
       },
       "download": {
-        "available": false,
-        "label": "未开放下载 · 预约中",
+        "available": true,
+        "label": "官方下载",
         "url": null
       },
       "release": {
-        "label": "全球公测定档 2026 年 12 月 14 日",
-        "date": "2026-12-14T00:00:00+08:00",
-        "days_until": 1
+        "label": "2026 年 12 月 14 日全球公测",
+        "date": "2026-12-14T11:00:00+08:00",
+        "days_until": 0
       },
       "events": [
         {
-          "id": "curated:silverpalace-hidden-pages",
-          "title": "「隐藏的书页」角色短片系列",
-          "category": "prelaunch",
+          "id": "curated:silverpalace-creator-incentive",
+          "title": "公测创作者激励计划",
+          "category": "event",
           "status": "进行中",
-          "start_at": "2026-11-08T00:00:00+08:00",
-          "end_at": null,
-          "days_remaining": null,
-          "note": "官方连载中，持续更新角色短片",
-          "url": "https://www.bilibili.com/video/BV1ScyXztEMY",
+          "start_at": "2026-12-14T10:00:00+08:00",
+          "end_at": "2027-01-25T23:59:59+08:00",
+          "days_remaining": 43,
+          "note": "官方公告：活动期 12 月 14 日 10:00 ~ 2027 年 1 月 25 日 23:59，结果公示 2027 年 2 月 26 日",
+          "url": "https://t.bilibili.com/1281527189974548514",
           "source": "curated"
         },
         {
-          "id": "curated:silverpalace-release-date",
-          "title": "全球公测定档 2026 年 12 月 14 日",
-          "category": "prelaunch",
+          "id": "curated:silverpalace-launch",
+          "title": "全球公测开服（12 月 14 日 11:00）",
+          "category": "event",
+          "status": "进行中",
+          "start_at": "2026-12-14T11:00:00+08:00",
+          "end_at": null,
+          "days_remaining": null,
+          "note": "官方公告：2026 年 12 月 14 日 11:00（UTC+8）全球同步开服，PC / iOS / 安卓预下载已于 12 月 11 日开启",
+          "url": "https://t.bilibili.com/1280406686699356184",
+          "source": "curated"
+        },
+        {
+          "id": "curated:silverpalace-drone-show",
+          "title": "开城之夜 · 无人机天幕秀（上海）",
+          "category": "event",
           "status": "即将开始",
-          "start_at": "2026-12-14T00:00:00+08:00",
-          "end_at": null,
+          "start_at": "2026-12-14T19:30:00+08:00",
+          "end_at": "2026-12-14T19:50:00+08:00",
           "days_remaining": null,
-          "note": "官方公告：全球公测正式定档 2026 年 12 月 14 日",
-          "url": "https://www.bilibili.com/video/BV1BJnR66Eij",
-          "source": "curated"
-        },
-        {
-          "id": "curated:silverpalace-character-pv",
-          "title": "角色 PV「馨西亚二世：到月下的城邦去」",
-          "category": "prelaunch",
-          "status": "已结束",
-          "start_at": "2026-11-12T00:00:00+08:00",
-          "end_at": null,
-          "days_remaining": null,
-          "note": "官方角色 PV 已发布",
-          "url": "https://www.bilibili.com/video/BV1PoW16NEZN",
+          "note": "官方公告：12 月 14 日 19:30，上海世博文化公园音乐平台，演出总时长预计 20 分钟（受天气影响可能调整）",
+          "url": "https://t.bilibili.com/1280900983778443268",
           "source": "curated"
         }
       ],
       "birthdays": [],
-      "current_version": "尚未上线",
+      "current_version": "版本资讯更新中",
       "current_content": [
-        "「侦探实战手册」 二",
-        "🎉《白银之城》公测无人机天幕秀详情公开",
-        "「拾星入夜」活动说明",
-        "版本日历"
+        "隐藏的书页丨「小聪明之谜」",
+        "隐藏的书页丨「青春期之谜」",
+        "角色PV - 馨西亚二世：到月下的城邦去",
+        "隐藏的书页丨「午间梦之谜」"
       ],
       "current_version_days": 0,
       "current_version_started_at": null,
-      "next_version": "待定档",
+      "next_version": "暂未公布",
       "next_version_at": null,
       "next_version_kind": null,
       "next_content": [],
-      "days_to_next_version": null,
+      "days_to_next_version": 21,
       "preview_status": "已发布",
       "preview_title": "《白银之城》公测前瞻特别节目回顾",
       "preview_start_at": "2026-12-05T20:30:06+08:00",
@@ -2498,55 +2498,125 @@
       "preview_images": [
         "https://i2.hdslb.com/bfs/archive/36adbb956d1ddf0d2247691b0cf36a9098d7fe09.jpg"
       ],
-      "up_banners": [],
-      "current_up_characters": [],
-      "seasonal_curios": [],
-      "sources": [
+      "up_banners": [
         {
-          "title": "「侦探实战手册」 二",
-          "url": "https://www.bilibili.com/opus/1280908714705944595",
-          "type": "official_community",
-          "claims": [],
-          "checked_at": "2026-12-13T22:49:14+08:00"
-        },
-        {
-          "title": "🎉《白银之城》公测无人机天幕秀详情公开",
-          "url": "https://www.bilibili.com/opus/1280900983778443268",
-          "type": "official_community",
-          "claims": [],
-          "checked_at": "2026-12-13T22:49:14+08:00"
-        },
-        {
-          "title": "同谋情报 |「灰姑娘」",
-          "url": "https://www.bilibili.com/opus/1280831441824907264",
-          "type": "official_community",
-          "claims": [],
-          "checked_at": "2026-12-13T22:49:14+08:00"
-        },
-        {
-          "title": "「拾星入夜」活动说明",
-          "url": "https://www.bilibili.com/opus/1280815943397670935",
-          "type": "official_community",
-          "claims": [],
-          "checked_at": "2026-12-13T22:49:14+08:00"
-        },
-        {
-          "title": "《白银之城》版本日历",
-          "url": "https://www.bilibili.com/opus/1280800481515405337",
-          "type": "official_community",
-          "claims": [],
-          "checked_at": "2026-12-13T22:49:14+08:00"
-        },
-        {
-          "title": "厄什栗·魔法一夜 实机演示",
-          "url": "https://www.bilibili.com/video/BV1vuCoz1E2n",
-          "type": "official_community",
-          "claims": [],
-          "checked_at": "2026-12-13T22:49:14+08:00"
+          "label": "蝼蚁的复仇",
+          "phase": null,
+          "pool_name": "蝼蚁的复仇",
+          "pool_type": "limited_character",
+          "pool_type_label": "限定角色",
+          "characters": [
+            "灰姑娘"
+          ],
+          "start_at": null,
+          "end_at": "2027-01-04T11:59:59+08:00",
+          "status": "进行中",
+          "days_remaining": 21,
+          "confidence": "high",
+          "sources": [
+            {
+              "id": "silverpalace-site",
+              "tier": "L0",
+              "url": "https://www.silverpalace.cn/server/index.php/home/news_detail?id=33&lang=zh-cn",
+              "fetched_at": "2026-12-14T13:30:27+08:00"
+            }
+          ],
+          "version": null,
+          "note": "限定5星角色「灰姑娘」概率提升；官方概率：基础 0.4% / 综合（含保底）1.4%；保底：至多 100 次破幕必定获得当期限定5星；破幕消耗「审视弹」；4★概率提升：边沁、尔阁、法索；保底计数跨期继承（与其他类型卡池分别计算）；起点原文「服务器开放后」无绝对锚点，start_at=null",
+          "source": "silverpalace-site"
         }
       ],
-      "facts_checked_at": "2026-12-13T22:49:14+08:00",
+      "current_up_characters": [
+        "灰姑娘"
+      ],
+      "seasonal_curios": [
+        {
+          "id": "bili-dynamics-curios:拾星入夜",
+          "pool_name": "拾星入夜",
+          "kind": "other",
+          "kind_label": "限时外观奖池",
+          "channel": "draw",
+          "channel_label": "拾星入夜",
+          "items": [
+            "马匹「夜驰」",
+            "角色外观「魔法一夜」",
+            "审视弹*10",
+            "演绎弹*5",
+            "解谜弹*5",
+            "事务所名片「少女的心愿」",
+            "荣誉头衔「新衣照旧影」",
+            "画框「难忘之夜」",
+            "《万物研究》精通篇*10",
+            "溯源的晶石书签*10"
+          ],
+          "version": "1.0",
+          "start_at": null,
+          "end_at": "2027-01-25T05:59:59+08:00",
+          "status": "进行中",
+          "days_remaining": 42,
+          "confidence": "high",
+          "sources": [
+            {
+              "id": "bili-dynamics-curios",
+              "tier": "L0",
+              "url": "https://www.bilibili.com/opus/1280815943397670935",
+              "fetched_at": "2026-12-14T13:30:27+08:00"
+            }
+          ],
+          "evidence": "1.0版本更新后 ~ 2027年1月25日5:59:59（UTC+8）；奖池包含以下奖励：马匹「夜驰」、角色外观「魔法一夜」、审视弹*10、演绎弹*5、解谜弹*5、事务所名片「少女的心愿」、荣誉头衔「新衣照旧影」、画框「难忘之夜」、《万物研究》精通篇*10、溯源的晶石书签*10",
+          "note": "动态 1280815943397670935；起点为「版本更新后」等相对表述，start_at=null；有限奖池：10 枚珍宝彩蛋，抽满 10 次获得全部奖品"
+        }
+      ],
+      "sources": [
+        {
+          "title": "互动抽奖 #白银之城##白银之城突袭上线##白银之城预抽卡送5080##馨西亚二世#",
+          "url": "https://www.bilibili.com/opus/1274151917234159616",
+          "type": "official_community",
+          "claims": [],
+          "checked_at": "2026-12-14T13:30:26+08:00"
+        },
+        {
+          "title": "角色扉页 |「汀思黎·优等生」",
+          "url": "https://www.bilibili.com/opus/1274151895813849095",
+          "type": "official_community",
+          "claims": [],
+          "checked_at": "2026-12-14T13:30:26+08:00"
+        },
+        {
+          "title": "隐藏的书页丨「小聪明之谜」",
+          "url": "https://www.bilibili.com/video/BV1ScyXztEMY",
+          "type": "official_community",
+          "claims": [],
+          "checked_at": "2026-12-14T13:30:26+08:00"
+        },
+        {
+          "title": "同谋情报 |「菲斯·招待」",
+          "url": "https://www.bilibili.com/opus/1274105492954677251",
+          "type": "official_community",
+          "claims": [],
+          "checked_at": "2026-12-14T13:30:26+08:00"
+        },
+        {
+          "title": "角色扉页 |「蓝舌·军师」",
+          "url": "https://www.bilibili.com/opus/1273409729740144645",
+          "type": "official_community",
+          "claims": [],
+          "checked_at": "2026-12-14T13:30:26+08:00"
+        },
+        {
+          "title": "隐藏的书页丨「青春期之谜」",
+          "url": "https://www.bilibili.com/video/BV1rByhzXEZm",
+          "type": "official_community",
+          "claims": [],
+          "checked_at": "2026-12-14T13:30:26+08:00"
+        }
+      ],
+      "facts_checked_at": "2026-12-14T13:30:26+08:00",
       "pact_banners": [],
+      "next_node_at": "2027-01-04T11:59:59+08:00",
+      "next_node_label": "本期卡池结束（蝼蚁的复仇）",
+      "next_node_kind": "pool_end",
+      "next_node_source": "silverpalace-site",
       "icon_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/d46b90c7d46dfe05.jpg",
       "icon_url_local": "img/d46b90c7d46dfe05.jpg",
       "preview_images_fallback": [
@@ -2581,27 +2651,27 @@
       },
       "events": [
         {
-          "id": "official:1276347459444932609",
-          "title": "◆「限界挑战」小贴士◆",
-          "category": "event",
-          "status": "进行中",
-          "start_at": "2026-12-01T00:00:00+08:00",
-          "end_at": "2026-12-31T23:59:00+08:00",
-          "days_remaining": 19,
-          "note": "官方动态自动识别",
-          "url": "https://www.bilibili.com/opus/1276347459444932609",
-          "source": "official"
-        },
-        {
           "id": "official:1276362921292595235",
           "title": "◆【世界巡游】小贴士◆",
           "category": "event",
           "status": "进行中",
           "start_at": "2026-12-01T00:00:00+08:00",
           "end_at": "2027-01-31T23:59:00+08:00",
-          "days_remaining": 50,
+          "days_remaining": 49,
           "note": "官方动态自动识别",
           "url": "https://www.bilibili.com/opus/1276362921292595235",
+          "source": "official"
+        },
+        {
+          "id": "official:1280553091448438839",
+          "title": "◆2026港区冬日快闪活动 情报速递◆",
+          "category": "event",
+          "status": "即将开始",
+          "start_at": "2026-12-18T00:00:00+08:00",
+          "end_at": "2026-12-20T23:59:00+08:00",
+          "days_remaining": null,
+          "note": "官方动态自动识别",
+          "url": "https://www.bilibili.com/opus/1280553091448438839",
           "source": "official"
         },
         {
@@ -2620,10 +2690,10 @@
       "birthdays": [],
       "current_version": "版本资讯更新中",
       "current_content": [
-        "#碧蓝航线# #空想# ◆「空想」角色获取小贴士◆",
-        "#碧蓝航线# 圣女贞德换装「演出“魔法”练习中」参上~",
-        "#碧蓝航线# 阿尔比恩换装「生涩的游戏时光」参上~",
-        "#碧蓝航线# 骑士保罗换装「吧台下，避难中——」参上~"
+        "「真理学院的转校生」活动前瞻",
+        "#碧蓝航线# #碧蓝玩家团激励计划# 第61期激励计划获奖名单揭晓~",
+        "#碧蓝航线# ◆活动时间注意◆",
+        "各位亲爱的指挥官："
       ],
       "current_version_days": 0,
       "current_version_started_at": null,
@@ -2633,68 +2703,68 @@
       "next_content": [],
       "days_to_next_version": null,
       "preview_status": "已发布",
-      "preview_title": "《碧蓝航线》「暖冬赴约 一舰倾心——冬日暖心快报」直播全程回顾",
-      "preview_start_at": "2026-12-12T12:00:14+08:00",
-      "preview_replay_url": "https://www.bilibili.com/video/BV18PCxzmE1p",
+      "preview_title": "《碧蓝航线》「真理学院的转校生」活动前瞻",
+      "preview_start_at": "2026-11-23T16:00:48+08:00",
+      "preview_replay_url": "https://www.bilibili.com/video/BV14QynzPEUj",
       "preview_images": [
-        "https://i2.hdslb.com/bfs/archive/915ada50b49547b2722c75ed76e4b3f7f3e17f76.jpg"
+        "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/8bf2aca13724b9f8.jpg"
       ],
       "up_banners": [],
       "current_up_characters": [],
       "seasonal_curios": [],
       "sources": [
         {
-          "title": "#碧蓝航线# #空想# ◆「空想」角色获取小贴士◆",
-          "url": "https://www.bilibili.com/opus/1280900983762714633",
+          "title": "《碧蓝航线》「真理学院的转校生」活动前瞻",
+          "url": "https://www.bilibili.com/video/BV14QynzPEUj",
           "type": "official_community",
           "claims": [],
-          "checked_at": "2026-12-13T22:49:14+08:00"
+          "checked_at": "2026-12-14T13:30:26+08:00"
         },
         {
-          "title": "#碧蓝航线# 圣女贞德换装「演出“魔法”练习中」参上~",
-          "url": "https://www.bilibili.com/opus/1280893252844650519",
+          "title": "#碧蓝航线# #碧蓝玩家团激励计划# 第61期激励计划获奖名单揭晓~",
+          "url": "https://www.bilibili.com/opus/1274940428149325825",
           "type": "official_community",
           "claims": [],
-          "checked_at": "2026-12-13T22:49:14+08:00"
+          "checked_at": "2026-12-14T13:30:26+08:00"
         },
         {
-          "title": "#碧蓝航线# 阿尔比恩换装「生涩的游戏时光」参上~",
-          "url": "https://www.bilibili.com/opus/1280877790968676354",
+          "title": "#碧蓝航线# ◆活动时间注意◆",
+          "url": "https://www.bilibili.com/opus/1274584804875042840",
           "type": "official_community",
           "claims": [],
-          "checked_at": "2026-12-13T22:49:14+08:00"
+          "checked_at": "2026-12-14T13:30:26+08:00"
         },
         {
-          "title": "#碧蓝航线# 骑士保罗换装「吧台下，避难中——」参上~",
-          "url": "https://www.bilibili.com/opus/1280862329050759172",
+          "title": "#碧蓝航线#互动抽奖",
+          "url": "https://www.bilibili.com/opus/1274553904733880358",
           "type": "official_community",
           "claims": [],
-          "checked_at": "2026-12-13T22:49:14+08:00"
+          "checked_at": "2026-12-14T13:30:26+08:00"
         },
         {
-          "title": "#碧蓝航线# 卡萨尔换装「今夜，大闹一场！」参上~",
-          "url": "https://www.bilibili.com/opus/1280846867163250695",
+          "title": "各位亲爱的指挥官：",
+          "url": "https://www.bilibili.com/opus/1274266627254255616",
           "type": "official_community",
           "claims": [],
-          "checked_at": "2026-12-13T22:49:14+08:00"
+          "checked_at": "2026-12-14T13:30:26+08:00"
         },
         {
-          "title": "#碧蓝航线# 乔治·莱格换装「失控边缘」参上~",
-          "url": "https://www.bilibili.com/opus/1280831405316636675",
+          "title": "#碧蓝航线# #碧蓝玩家团激励计划# ★碧蓝玩家团激励计划第62期★ 现已开启！",
+          "url": "https://www.bilibili.com/opus/1274190546193088517",
           "type": "official_community",
           "claims": [],
-          "checked_at": "2026-12-13T22:49:14+08:00"
+          "checked_at": "2026-12-14T13:30:26+08:00"
         }
       ],
-      "facts_checked_at": "2026-12-13T22:49:14+08:00",
+      "facts_checked_at": "2026-12-14T13:30:26+08:00",
       "pact_banners": [],
       "icon_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/31f9e1a61dc8469c.jpg",
       "icon_url_local": "img/31f9e1a61dc8469c.jpg",
       "preview_images_fallback": [
-        "https://i2.hdslb.com/bfs/archive/915ada50b49547b2722c75ed76e4b3f7f3e17f76.jpg"
+        "https://yangziyuezy.github.io/GameNewsPull/img/8bf2aca13724b9f8.jpg"
       ],
       "preview_images_local": [
-        "https://i2.hdslb.com/bfs/archive/915ada50b49547b2722c75ed76e4b3f7f3e17f76.jpg"
+        "img/8bf2aca13724b9f8.jpg"
       ]
     },
     {
@@ -2749,10 +2819,10 @@
       "birthdays": [],
       "current_version": "1.6版本",
       "current_content": [
-        "海特洛档案丨妮夏",
-        "1.6版本PV丨绯愿的终幕曲",
-        "轨外之境「铸心环线」特别路线即将开启",
-        "异能者群像丨造访格赫罗斯岛"
+        "曳尔沐角色PV丨我们重归于好",
+        "角色实机战斗丨Exe",
+        "特别剧情短片丨X+Y=10KB世界",
+        "曳尔沐EP丨Here we are again"
       ],
       "current_version_days": 0,
       "current_version_started_at": "2026-12-17T12:00:00+08:00",
@@ -2760,13 +2830,13 @@
       "next_version_at": null,
       "next_version_kind": "version",
       "next_content": [],
-      "days_to_next_version": 10,
+      "days_to_next_version": 9,
       "preview_status": "已发布",
-      "preview_title": "《异环》1.6版本前瞻特别节目回顾",
-      "preview_start_at": "2026-12-09T20:05:00+08:00",
-      "preview_replay_url": "https://www.bilibili.com/video/BV13DkZzkEDD",
+      "preview_title": "《异环》1.5版本前瞻特别节目回顾",
+      "preview_start_at": "2026-10-28T20:05:01+08:00",
+      "preview_replay_url": "https://www.bilibili.com/video/BV1AtxT6tETW",
       "preview_images": [
-        "https://i2.hdslb.com/bfs/archive/d1578ac0e1afa5aa83ee238140ae0afff303e5e9.jpg"
+        "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/9dcffaa31bb48599.jpg"
       ],
       "up_banners": [],
       "current_up_characters": [
@@ -2776,49 +2846,49 @@
       "seasonal_curios": [],
       "sources": [
         {
-          "title": "海特洛档案丨妮夏",
-          "url": "https://www.bilibili.com/opus/1280785019683471363",
+          "title": "《异环》曳尔沐角色PV丨我们重归于好",
+          "url": "https://www.bilibili.com/video/BV1NWxT6cEWk",
           "type": "official_community",
           "claims": [],
-          "checked_at": "2026-12-13T22:49:14+08:00"
+          "checked_at": "2026-12-14T13:30:26+08:00"
         },
         {
-          "title": "格赫罗斯印象 | 涅米",
-          "url": "https://www.bilibili.com/opus/1280053271051894785",
+          "title": "《异环》角色实机战斗丨Exe",
+          "url": "https://www.bilibili.com/video/BV1Nbsq6LE4G",
           "type": "official_community",
           "claims": [],
-          "checked_at": "2026-12-13T22:49:14+08:00"
+          "checked_at": "2026-12-14T13:30:26+08:00"
         },
         {
-          "title": "格赫罗斯印象 | 艾凛",
-          "url": "https://www.bilibili.com/opus/1280051875192766486",
+          "title": "《异环》×北通 联动第二弹 现货发售！",
+          "url": "https://www.bilibili.com/opus/1272821903318319107",
           "type": "official_community",
           "claims": [],
-          "checked_at": "2026-12-13T22:49:14+08:00"
+          "checked_at": "2026-12-14T13:30:26+08:00"
         },
         {
-          "title": "格赫罗斯印象 | 夭夭",
-          "url": "https://www.bilibili.com/opus/1280050612440924182",
+          "title": "《异环》曳尔沐角色PV丨我们重归于好",
+          "url": "https://www.bilibili.com/opus/1270966520402411541",
           "type": "official_community",
           "claims": [],
-          "checked_at": "2026-12-13T22:49:14+08:00"
+          "checked_at": "2026-12-14T13:30:26+08:00"
         },
         {
-          "title": "格赫罗斯印象 | 莉雪",
-          "url": "https://www.bilibili.com/opus/1280049366938157056",
+          "title": "《异环》曳尔沐EP丨Here we are again",
+          "url": "https://www.bilibili.com/opus/1270966511811428354",
           "type": "official_community",
           "claims": [],
-          "checked_at": "2026-12-13T22:49:14+08:00"
+          "checked_at": "2026-12-14T13:30:26+08:00"
         },
         {
-          "title": "格赫罗斯印象 | 卡门",
-          "url": "https://www.bilibili.com/opus/1280048013995147284",
+          "title": "《异环》特别剧情短片丨X+Y=10KB世界",
+          "url": "https://www.bilibili.com/opus/1270966486073081857",
           "type": "official_community",
           "claims": [],
-          "checked_at": "2026-12-13T22:49:14+08:00"
+          "checked_at": "2026-12-14T13:30:26+08:00"
         }
       ],
-      "facts_checked_at": "2026-12-13T22:49:14+08:00",
+      "facts_checked_at": "2026-12-14T13:30:26+08:00",
       "pact_banners": [
         {
           "label": "1.5 电子人之梦",
@@ -2839,13 +2909,13 @@
               "id": "bili-dynamics",
               "tier": "L0",
               "url": "https://www.bilibili.com/opus/1274492117307097144",
-              "fetched_at": "2026-12-13T22:49:14+08:00"
+              "fetched_at": "2026-12-14T13:30:27+08:00"
             },
             {
               "id": "nte-site",
               "tier": "L0",
               "url": "https://nte.perfectworld.com/cn/article/news/gamenews/20261109/264946.html",
-              "fetched_at": "2026-12-13T22:49:14+08:00"
+              "fetched_at": "2026-12-14T13:30:27+08:00"
             }
           ],
           "version": "1.5",
@@ -2871,13 +2941,13 @@
               "id": "bili-dynamics",
               "tier": "L0",
               "url": "https://www.bilibili.com/opus/1266374545351114759",
-              "fetched_at": "2026-12-13T22:49:14+08:00"
+              "fetched_at": "2026-12-14T13:30:27+08:00"
             },
             {
               "id": "nte-site",
               "tier": "L0",
               "url": "https://nte.perfectworld.com/cn/article/news/gamenews/20261109/264946.html",
-              "fetched_at": "2026-12-13T22:49:14+08:00"
+              "fetched_at": "2026-12-14T13:30:27+08:00"
             }
           ],
           "version": "1.5",
@@ -2896,20 +2966,20 @@
           "start_at": "2026-12-02T11:00:00+08:00",
           "end_at": "2026-12-23T05:59:00+08:00",
           "status": "进行中",
-          "days_remaining": 10,
+          "days_remaining": 9,
           "confidence": "high",
           "sources": [
             {
               "id": "bili-dynamics",
               "tier": "L0",
               "url": "https://www.bilibili.com/opus/1274182795947671576",
-              "fetched_at": "2026-12-13T22:49:14+08:00"
+              "fetched_at": "2026-12-14T13:30:27+08:00"
             },
             {
               "id": "nte-site",
               "tier": "L0",
               "url": "https://nte.perfectworld.com/cn/article/news/gamenews/20261201/265319.html",
-              "fetched_at": "2026-12-13T22:49:14+08:00"
+              "fetched_at": "2026-12-14T13:30:27+08:00"
             }
           ],
           "version": null,
@@ -2928,20 +2998,20 @@
           "start_at": "2026-12-02T11:00:00+08:00",
           "end_at": "2026-12-23T05:59:00+08:00",
           "status": "进行中",
-          "days_remaining": 10,
+          "days_remaining": 9,
           "confidence": "high",
           "sources": [
             {
               "id": "bili-dynamics",
               "tier": "L0",
               "url": "https://www.bilibili.com/opus/1274120948395540484",
-              "fetched_at": "2026-12-13T22:49:14+08:00"
+              "fetched_at": "2026-12-14T13:30:27+08:00"
             },
             {
               "id": "nte-site",
               "tier": "L0",
               "url": "https://nte.perfectworld.com/cn/article/news/gamenews/20261201/265319.html",
-              "fetched_at": "2026-12-13T22:49:14+08:00"
+              "fetched_at": "2026-12-14T13:30:27+08:00"
             }
           ],
           "version": null,
@@ -2956,10 +3026,10 @@
       "icon_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/633672ebf3738e81.jpg",
       "icon_url_local": "img/633672ebf3738e81.jpg",
       "preview_images_fallback": [
-        "https://i2.hdslb.com/bfs/archive/d1578ac0e1afa5aa83ee238140ae0afff303e5e9.jpg"
+        "https://yangziyuezy.github.io/GameNewsPull/img/9dcffaa31bb48599.jpg"
       ],
       "preview_images_local": [
-        "https://i2.hdslb.com/bfs/archive/d1578ac0e1afa5aa83ee238140ae0afff303e5e9.jpg"
+        "img/9dcffaa31bb48599.jpg"
       ]
     }
   ]

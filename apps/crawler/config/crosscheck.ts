@@ -115,10 +115,57 @@ export const CROSSCHECK_SOURCES: CrosscheckSource[] = [
     kind: 'rss-feed',
     api: 'https://www.yystv.cn/rss/feed',
     page: 'https://www.yystv.cn/',
-    games: ['petitplanet'],
+    games: ['petitplanet', 'silverpalace'],
     verifies: ['news'],
     fixture: 'sources/yystv-rss.xml',
     note: '全站 RSS（非按游戏），条目需按游戏名/别名过滤；只用于「是否有更晚的报道」。',
+  },
+  // —— 白银之城（乐元素）：2026-12-14 11:00 CST 全球公测 ——
+  {
+    id: 'sp-site',
+    name: '《白银之城》国服官网（SSR 标题）',
+    tier: 'L0',
+    kind: 'html-meta',
+    api: 'https://www.silverpalace.cn/zh-cn/entrance',
+    page: 'https://silverpalace.leyuansu.com/',
+    games: ['silverpalace'],
+    verifies: ['release'],
+    news_freshness: false,
+    fixture: 'sources/silverpalace-site.html',
+    strict: true,
+    note:
+      'SSR 页，<title>/og:title 直接写「《白银之城》——全球公测定档12月14日！」；' +
+      'api 用国服入口 /zh-cn/entrance，page 给 canonical silverpalace.leyuansu.com。' +
+      '海外站 silverpalace.elementagames.com 的标题是英文「Silver Palace - 12/14 GLOBAL LAUNCH」，' +
+      'extractDayClaims 只认「M 月 D 日」，故 strict 源只登记国服页；og:description 只有游戏简介（无日期）。',
+  },
+  {
+    id: 'sp-appstore',
+    name: 'App Store 国区（乐元素发行主体）',
+    tier: 'L1',
+    kind: 'itunes-lookup',
+    api: 'https://itunes.apple.com/lookup?id=6758292180&country=cn',
+    page: 'https://apps.apple.com/cn/app/id6758292180',
+    games: ['silverpalace'],
+    verifies: ['release', 'rating'],
+    fixture: 'sources/itunes-silverpalace.json',
+    note:
+      'releaseDate 2026-12-10 = 上架/预下载开放日，比公测 12-14 早 4 天（14 天容差内）；' +
+      'sellerName = Shanghai Happy Element World Technology Co., Ltd.（乐元素），可核验发行主体；' +
+      '海外 id=6758292278 未登记（只作人工参考）。',
+  },
+  {
+    id: 'sp-bwiki',
+    name: 'bwiki 白银之城 WIKI（B 站官方 WIKI 平台）',
+    tier: 'L2',
+    kind: 'mediawiki-recent',
+    api: 'https://wiki.biligame.com/byzc/api.php?action=query&list=recentchanges&rclimit=20&rcnamespace=0&format=json',
+    page: 'https://wiki.biligame.com/byzc/',
+    games: ['silverpalace'],
+    verifies: ['news'],
+    news_freshness: false,
+    fixture: 'sources/bwiki-silverpalace-recent.json',
+    note: '只有 /byzc/api.php 可用；recentchanges 是编辑时刻（词条活跃度），不计入新鲜度比较。',
   },
 ];
 

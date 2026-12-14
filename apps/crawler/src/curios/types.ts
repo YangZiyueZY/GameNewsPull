@@ -32,7 +32,19 @@ export interface CurioCandidate {
   /** 官方池名 = 当季奇物名，如「寻梦星河」 */
   pool_name: string;
   kind: CurioKind;
+  /**
+   * 中文标签覆盖（可选）：默认取 CURIO_KIND_LABEL[kind]。
+   * 用于官方有自己措辞、又不想往 CurioKind 枚举里加值的场景——枚举是公开 API 契约
+   * （docs/api/README.md 登记了 outfit / furniture / exchange_* / other），加值会立刻造成文档漂移。
+   */
+  kind_name?: string | null;
   channel: CurioChannel;
+  /**
+   * 中文标签覆盖（可选）：默认取 CURIO_CHANNEL_LABEL[channel]。
+   * 「星海唤舟 / 奇兑」是星布谷地的入口名，别的游戏（如白银之城「拾星入夜」）必须用自己的官方措辞，
+   * 否则前端会把别人的入口名张冠李戴地显示出来。
+   */
+  channel_name?: string | null;
   /** 该期可获得的外观物件名（通常与池名同名，但结构上分开） */
   items: string[];
   version: string | null;

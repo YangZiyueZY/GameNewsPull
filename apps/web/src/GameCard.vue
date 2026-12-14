@@ -58,7 +58,7 @@ const versionContent = computed(() => {
 const banners = computed(() => (props.game.up_banners || []).filter((b) => b.pool_type !== 'weapon'));
 // 协定卡池：异环「限定棋盘」走独立字段，避免与角色限定池混在一起
 const pactBanners = computed(() => (props.game.pact_banners || []).filter((b) => b.pool_type !== 'weapon'));
-// 当季奇物：星布谷地「星海唤舟 / 奇兑」抽/兑的是外观（服饰套装、主题家具、奇兑），没有角色
+// 外观奖池：星布谷地「星海唤舟 / 奇兑」、白银之城「拾星入夜」抽/兑的是外观，没有角色
 const curios = computed(() => props.game.seasonal_curios || []);
 const official = computed(() => props.game.official_account || null);
 const releaseLabel = computed(() => props.game.release?.label || '上线时间待官方公布');
@@ -312,9 +312,10 @@ function bannerSourcesTitle(b: { sources?: Array<{ id?: string; title?: string; 
         </div>
       </div>
 
-      <!-- 当季奇物（外观池）：星布谷地「星海唤舟 / 奇兑」，展示口径与角色卡池一致 -->
+      <!-- 外观奖池（非角色）：星布谷地「星海唤舟 / 奇兑」、白银之城「拾星入夜」，
+           展示口径与角色卡池一致；块标题保持中性，避免把某款游戏的官方措辞套到别的游戏上 -->
       <div v-if="!isPrelaunch && curios.length" class="block">
-        <div class="section-title">当季奇物</div>
+        <div class="section-title">外观奖池</div>
         <div class="banners">
           <div
             v-for="c in curios"

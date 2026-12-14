@@ -12,6 +12,7 @@ import { nteGuideAdapter } from './nte/guide.ts';
 import { nteSiteAdapter } from './nte/site.ts';
 import { nteHistoryAdapter } from './nte/history.ts';
 import { biliDynamicsAdapter } from './bili/pools.ts';
+import { silverpalaceSiteAdapter } from './silverpalace/site.ts';
 
 export const SOURCE_ADAPTERS: SourceAdapter[] = [
   // —— L0 官方一手 ——
@@ -21,6 +22,7 @@ export const SOURCE_ADAPTERS: SourceAdapter[] = [
   azurlaneEnAdapter,        // 碧蓝航线国际服 WP REST
   biliDynamicsAdapter,      // B 站官方正文（蓝色星原「弦定观测」/ 鸣潮「唤取」/ BA「招募」/ 星铁「跃迁」/ 异环「限定棋盘」/ 绝区零「代理人调频」）
   nteSiteAdapter,           // 异环官网公告（限定棋盘 + 维护时间锚定）
+  silverpalaceSiteAdapter,  // 白银之城官网公告（限时剧目/独白 + 官方基础/综合概率、保底次数）
   // —— L2 社区结构化 ——
   prtsSmwAdapter,           // 明日方舟常驻轮换（SMW ask + 卡池一览）
   akashaAdapter,            // 原神 / 星铁 / 绝区零 卡池日历

@@ -1,14 +1,83 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-13T22:49:14+08:00",
-  "generated_at_utc": "2026-12-13T14:49:14.000Z",
-  "count": 105,
+  "generated_at": "2026-12-14T13:30:26+08:00",
+  "generated_at_utc": "2026-12-14T05:30:26.000Z",
+  "count": 108,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "genshin:BV1JGCQzMECs",
+      "game_name": "原神",
+      "game_key": "genshin",
+      "category": "character_pv",
+      "category_label": "角色 PV",
+      "title": "《原神》角色预告-「安娜丝塔夏：破晓」",
+      "description": "黑夜啊！习惯了无边的苦寂，可还记得极星的光！\n \n演唱：polnalyubvi\n \n中文CV：\n安娜丝塔夏·费奥多罗夫娜·雪奈茨娜娅——刘校妤\n\n日文CV：\n安娜丝塔夏·费奥多罗夫娜·雪奈茨娜娅——户松遥\n\n《原神》bilibili服下载地址： https://www.biligame.com/detail/?id=103496",
+      "version": null,
+      "bvid": "BV1JGCQzMECs",
+      "published_at": "2026-12-14T12:00:25+08:00",
+      "duration": "16:34",
+      "url": "https://www.bilibili.com/video/BV1JGCQzMECs",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV1JGCQzMECs",
+      "poster_url": "https://i0.hdslb.com/bfs/archive/aa4ddb4348489af7043fc479d2dd55ac2539d062.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "401742377",
+        "dynamic_url": "https://www.bilibili.com/video/BV1JGCQzMECs"
+      },
+      "poster_url_fallback": "https://i0.hdslb.com/bfs/archive/aa4ddb4348489af7043fc479d2dd55ac2539d062.jpg",
+      "poster_url_local": "https://i0.hdslb.com/bfs/archive/aa4ddb4348489af7043fc479d2dd55ac2539d062.jpg"
+    },
+    {
+      "id": "yh:BV1VSkZzVEPt",
+      "game_name": "异环",
+      "game_key": "yh",
+      "category": "short_film",
+      "category_label": "动画短片",
+      "title": "《异环》妮夏角色短片丨朋友",
+      "description": "超自然都市开放世界RPG《异环》全新版本「绯愿的终幕曲」即将开启！立刻下载>>>https://www.biligame.com/detail/?id=111795\n\n——就算不被需要，我也想帮上忙。女孩选择握住▆▆的手。\n「那么，欢迎来到这个世界。」",
+      "version": null,
+      "bvid": "BV1VSkZzVEPt",
+      "published_at": "2026-12-14T11:00:01+08:00",
+      "duration": "14:30",
+      "url": "https://www.bilibili.com/video/BV1VSkZzVEPt",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV1VSkZzVEPt",
+      "poster_url": "https://i2.hdslb.com/bfs/archive/4324c024bcdc35599903428a07e44503a63bfca6.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "3546636978489848",
+        "dynamic_url": "https://www.bilibili.com/video/BV1VSkZzVEPt"
+      },
+      "poster_url_fallback": "https://i2.hdslb.com/bfs/archive/4324c024bcdc35599903428a07e44503a63bfca6.jpg",
+      "poster_url_local": "https://i2.hdslb.com/bfs/archive/4324c024bcdc35599903428a07e44503a63bfca6.jpg"
+    },
+    {
+      "id": "silverpalace:BV1V5CozGEua",
+      "game_name": "白银之城",
+      "game_key": "silverpalace",
+      "category": "promotional_pv",
+      "category_label": "宣传影像",
+      "title": "《白银之城》公测PV | 破幕时刻",
+      "description": "我现在所做的事，远比曾做过的更加伟大。\n我将去往的城市，远比我曾知的更加美好。\n\n繁华不落，谜题应解，线索皆已浮现。\n此刻，开始推演吧，侦探。 \n\n🎁预下载开启后追加的「开幕签到」活动现已开启，各位侦探登录游戏并解锁【城中大事】功能后即可参与活动，完成7日签到即可领取「审视弹」x 10！\n\n----------------------------------\n《白银之城》公测现已开启！\n前往下载：https://www.biligame.com/detail/?id=114678",
+      "version": null,
+      "bvid": "BV1V5CozGEua",
+      "published_at": "2026-12-14T10:00:06+08:00",
+      "duration": "01:52",
+      "url": "https://www.bilibili.com/video/BV1V5CozGEua",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV1V5CozGEua",
+      "poster_url": "https://i1.hdslb.com/bfs/archive/fb7ee7e5ee36b0d411e501c23895f35774145774.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "3546879304403742",
+        "dynamic_url": "https://www.bilibili.com/video/BV1V5CozGEua"
+      },
+      "poster_url_fallback": "https://i1.hdslb.com/bfs/archive/fb7ee7e5ee36b0d411e501c23895f35774145774.jpg",
+      "poster_url_local": "https://i1.hdslb.com/bfs/archive/fb7ee7e5ee36b0d411e501c23895f35774145774.jpg"
+    },
     {
       "id": "azurlane:BV18PCxzmE1p",
       "game_name": "碧蓝航线",

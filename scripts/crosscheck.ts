@@ -91,18 +91,26 @@ async function main(): Promise<void> {
 
   const parsed: ParsedSource[] = [];
   for (const source of sources) {
-    const gameKey = source.games.find((k) => wanted.has(k)) ?? source.games[0];
+    // 一个源可能覆盖多款游戏（全站 RSS / 垂媒列表）：只抓一次，但按游戏各解析一次，
+    // 别名过滤必须用「该游戏」的别名，否则白银之城这类新游会被星布谷地的别名过滤成 0 条。
+    const gameKeys = source.games.filter((k) => wanted.has(k));
+    const targets = gameKeys.length ? gameKeys : [source.games[0]];
     const loaded = await loadPayload(source);
     if (loaded.error) {
-      parsed.push({ source_id: source.id, ok: false, error: loaded.error, items: [], claims: [] });
+      for (const gameKey of targets) {
+        parsed.push({ source_id: source.id, game_key: gameKey, ok: false, error: loaded.error, items: [], claims: [] });
+      }
       log('  ' + source.id.padEnd(16) + source.tier + '  抓取失败: ' + loaded.error);
       continue;
     }
-    const one = parseByKind(source, loaded.payload, nowIso, aliasesOf(gameKey));
-    parsed.push(one);
-    log('  ' + source.id.padEnd(16) + source.tier + '  ok=' + (one.ok ? 'Y' : 'N') +
-      ' 条目=' + String(one.items.length).padStart(3) + ' 主张=' + one.claims.length +
-      (one.error ? '  ' + one.error : ''));
+    for (const gameKey of targets) {
+      const one = parseByKind(source, loaded.payload, nowIso, aliasesOf(gameKey));
+      parsed.push({ ...one, game_key: gameKey });
+      log('  ' + source.id.padEnd(16) + source.tier + '  ' + (targets.length > 1 ? gameKey.padEnd(11) + ' ' : '') +
+        'ok=' + (one.ok ? 'Y' : 'N') +
+        ' 条目=' + String(one.items.length).padStart(3) + ' 主张=' + one.claims.length +
+        (one.error ? '  ' + one.error : ''));
+    }
     await new Promise((r) => setTimeout(r, 400));
   }
 

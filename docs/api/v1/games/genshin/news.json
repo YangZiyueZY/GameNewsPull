@@ -1,14 +1,89 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-13T22:49:14+08:00",
-  "generated_at_utc": "2026-12-13T14:49:14.000Z",
-  "count": 42,
+  "generated_at": "2026-12-14T13:30:26+08:00",
+  "generated_at_utc": "2026-12-14T05:30:26.000Z",
+  "count": 46,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "1281545228834045970",
+      "game_key": "genshin",
+      "game_name": "原神",
+      "title": "#原神# #原神7.3版本# #她所眷爱的世界# 旅行者好呀~7.3版本「她所眷爱的世界」即将开启，一起来看看新版本中…",
+      "summary": "#原神# #原神7.3版本# #她所眷爱的世界# \n\n旅行者好呀~7.3版本「她所眷爱的世界」即将开启，一起来看看新版本中有哪些福利和活动吧！\n\n*更多详情内容可见7.3版本公告。",
+      "url": "https://www.bilibili.com/opus/1281545228834045970",
+      "published_at": "2026-12-14T12:10:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/09cb963c8d7b313513a2ba650a64d605401742377.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/09cb963c8d7b313513a2ba650a64d605401742377.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/09cb963c8d7b313513a2ba650a64d605401742377.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/0098d45366fcb888bfaf1c40b3f3a649401742377.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/0098d45366fcb888bfaf1c40b3f3a649401742377.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/0098d45366fcb888bfaf1c40b3f3a649401742377.jpg"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1281543167278055449",
+      "game_key": "genshin",
+      "game_name": "原神",
+      "title": "#原神# #她所眷爱的世界# #原神7.3版本# 亲爱的旅行者，「她所眷爱的世界」时限内完成魔神任务，可额外获得原石、…",
+      "summary": "#原神# #她所眷爱的世界# #原神7.3版本# \n\n亲爱的旅行者，「她所眷爱的世界」时限内完成魔神任务，可额外获得原石、角色突破素材等奖励。\n\n版本更新后，将永久新增魔神任务：第七章·第七幕和第八幕，达成相应的前置条件即可开启。\n在时限内完成相应魔神任务，可获得原石、角色突破素材、角色培养素材、至冬区域特产等奖励。\n‍ \n〓获取奖励时限〓\n7.3版本更新后 ~ 2027/01/26 14:59\n‍\n〓魔神任务前置条件〓\n冒险等阶≥18级\n完成魔神任务：第七章·第六幕「寄自彼岸的昨日」\n※冒险等阶≥18级且已完成魔神任务：序章·第三幕「巨龙与自由之歌」的旅行者，前往至冬区域探索可自动接取魔神任务：第七章·第一幕「无神怜爱的雪国」，并可以将魔神任务持续推进至本次版本更新的魔神任务。",
+      "url": "https://www.bilibili.com/opus/1281543167278055449",
+      "published_at": "2026-12-14T12:02:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/44cfd4f41f98180155cebb8e0bad838a401742377.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/44cfd4f41f98180155cebb8e0bad838a401742377.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/44cfd4f41f98180155cebb8e0bad838a401742377.jpg"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1281542757139087431",
+      "game_key": "genshin",
+      "game_name": "原神",
+      "title": "《原神》角色预告-「安娜丝塔夏：破晓」",
+      "summary": "黑夜啊！习惯了无边的苦寂，可还记得极星的光！\n \n演唱：polnalyubvi\n \n中文CV：\n安娜丝塔夏·费奥多罗夫娜·雪奈茨娜娅——刘校妤\n\n日文CV：\n安娜丝塔夏·费奥多罗夫娜·雪奈茨娜娅——户松遥\n\n《原神》bilibili服下载地址： https://www.biligame.com/detail/?id=103496",
+      "url": "https://www.bilibili.com/video/BV1JGCQzMECs",
+      "published_at": "2026-12-14T12:00:25+08:00",
+      "type": "video",
+      "images": [],
+      "cover": {
+        "url": "https://i0.hdslb.com/bfs/archive/aa4ddb4348489af7043fc479d2dd55ac2539d062.jpg",
+        "fallback": "https://i0.hdslb.com/bfs/archive/aa4ddb4348489af7043fc479d2dd55ac2539d062.jpg",
+        "local": "https://i0.hdslb.com/bfs/archive/aa4ddb4348489af7043fc479d2dd55ac2539d062.jpg"
+      }
+    },
+    {
+      "id": "1281529766968557585",
+      "game_key": "genshin",
+      "game_name": "原神",
+      "title": "#原神# #原神7.3版本# #她所眷爱的世界# 亲爱的旅行者：",
+      "summary": "#原神# #原神7.3版本# #她所眷爱的世界# \n\n亲爱的旅行者：\n制作组预计将于2026/12/16 06:00进行版本更新维护，维护完成后，游戏将更新为全新7.3版本——「她所眷爱的世界」。\n同时，7.3版本预下载现已开启，旅行者可以提前下载部分资源，在版本更新维护结束后更快进入游戏。\n\n应Apple App Store官方要求，7.3版本更新后iOS端支持的最低系统版本将由iOS 14调整为iOS 15。其余配置要求不变。\n\n〓更新维护信息〓\n2026/12/16 06:00开始，预计5个小时完成。\n停服更新补偿：原石*300（停服维护每小时补偿60原石）\n\n〓更新维护补偿范围〓\n停服更新补偿：2026/12/16 06:00前冒险等阶达到5级及以上的旅行者。\n领取时间截至7.3版本结束前。\n制作组将在维护完成后5小时内，以游戏内邮件的形式，向旅行者发放相应补偿。邮件有效期为30天，请及时领取附件。\n\n〓预下载说明〓\n本次更新维护，预下载所需空间预估如下：\nPC端：10GB\n移动端：4GB\n\n*客户端安装的语音包会影响预下载所需空间大小，此处列举的为选择一种语音，完整下载资源的",
+      "url": "https://www.bilibili.com/opus/1281529766968557585",
+      "published_at": "2026-12-14T11:10:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/9d26a3fbedd397397fda14796a614c3c401742377.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/9d26a3fbedd397397fda14796a614c3c401742377.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/9d26a3fbedd397397fda14796a614c3c401742377.jpg"
+        }
+      ],
+      "cover": null
+    },
     {
       "id": "1280524744623390742",
       "game_key": "genshin",
@@ -797,9 +872,9 @@
       "type": "dynamic",
       "images": [
         {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/10706ff0f09ca78582e56901fe4a2635401742377.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/10706ff0f09ca78582e56901fe4a2635401742377.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/10706ff0f09ca78582e56901fe4a2635401742377.jpg"
+          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/29f436ae64c09e34.jpg",
+          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/29f436ae64c09e34.jpg",
+          "local": "img/29f436ae64c09e34.jpg"
         }
       ],
       "cover": null
@@ -815,9 +890,9 @@
       "type": "forward",
       "images": [
         {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/4afcf04e453773bc4391710cfc230335401742377.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/4afcf04e453773bc4391710cfc230335401742377.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/4afcf04e453773bc4391710cfc230335401742377.jpg"
+          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/f7fc503b2341b797.jpg",
+          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/f7fc503b2341b797.jpg",
+          "local": "img/f7fc503b2341b797.jpg"
         }
       ],
       "cover": null
@@ -833,9 +908,9 @@
       "type": "dynamic",
       "images": [
         {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/4afcf04e453773bc4391710cfc230335401742377.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/4afcf04e453773bc4391710cfc230335401742377.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/4afcf04e453773bc4391710cfc230335401742377.jpg"
+          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/f7fc503b2341b797.jpg",
+          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/f7fc503b2341b797.jpg",
+          "local": "img/f7fc503b2341b797.jpg"
         }
       ],
       "cover": null
@@ -851,9 +926,9 @@
       "type": "dynamic",
       "images": [
         {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/887df6c1954787763bd73aff73269fe9401742377.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/887df6c1954787763bd73aff73269fe9401742377.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/887df6c1954787763bd73aff73269fe9401742377.jpg"
+          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/6d2d13929b8f361f.jpg",
+          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/6d2d13929b8f361f.jpg",
+          "local": "img/6d2d13929b8f361f.jpg"
         }
       ],
       "cover": null
@@ -869,14 +944,14 @@
       "type": "dynamic",
       "images": [
         {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/3d635f591555e0293169d7c266fe57a3401742377.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/3d635f591555e0293169d7c266fe57a3401742377.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/3d635f591555e0293169d7c266fe57a3401742377.jpg"
+          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/a8b1b1f3cb46b750.jpg",
+          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/a8b1b1f3cb46b750.jpg",
+          "local": "img/a8b1b1f3cb46b750.jpg"
         },
         {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/a51acfdf617e0be6e076c23bd8d3b1f4401742377.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/a51acfdf617e0be6e076c23bd8d3b1f4401742377.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/a51acfdf617e0be6e076c23bd8d3b1f4401742377.jpg"
+          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/f3b186332cf53263.jpg",
+          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/f3b186332cf53263.jpg",
+          "local": "img/f3b186332cf53263.jpg"
         },
         {
           "url": "https://i0.hdslb.com/bfs/new_dyn/701e4c5252e074c30ca62f573d644dac401742377.jpg",

@@ -1,8 +1,8 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-13T22:49:14+08:00",
-  "generated_at_utc": "2026-12-13T14:49:14.000Z",
+  "generated_at": "2026-12-14T13:30:26+08:00",
+  "generated_at_utc": "2026-12-14T05:30:26.000Z",
   "count": 1,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
@@ -15,75 +15,75 @@
     "publisher_key": "happyelements",
     "publisher_name": "乐元素",
     "publisher_color": "#ffb3c7",
-    "stage": "prelaunch",
+    "stage": "live",
     "official_account": {
       "mid": "3546879304403742",
       "name": "白银之城",
       "url": "https://space.bilibili.com/3546879304403742"
     },
     "download": {
-      "available": false,
-      "label": "未开放下载 · 预约中",
+      "available": true,
+      "label": "官方下载",
       "url": null
     },
     "release": {
-      "label": "全球公测定档 2026 年 12 月 14 日",
-      "date": "2026-12-14T00:00:00+08:00",
-      "days_until": 1
+      "label": "2026 年 12 月 14 日全球公测",
+      "date": "2026-12-14T11:00:00+08:00",
+      "days_until": 0
     },
     "events": [
       {
-        "id": "curated:silverpalace-hidden-pages",
-        "title": "「隐藏的书页」角色短片系列",
-        "category": "prelaunch",
+        "id": "curated:silverpalace-creator-incentive",
+        "title": "公测创作者激励计划",
+        "category": "event",
         "status": "进行中",
-        "start_at": "2026-11-08T00:00:00+08:00",
-        "end_at": null,
-        "days_remaining": null,
-        "note": "官方连载中，持续更新角色短片",
-        "url": "https://www.bilibili.com/video/BV1ScyXztEMY",
+        "start_at": "2026-12-14T10:00:00+08:00",
+        "end_at": "2027-01-25T23:59:59+08:00",
+        "days_remaining": 43,
+        "note": "官方公告：活动期 12 月 14 日 10:00 ~ 2027 年 1 月 25 日 23:59，结果公示 2027 年 2 月 26 日",
+        "url": "https://t.bilibili.com/1281527189974548514",
         "source": "curated"
       },
       {
-        "id": "curated:silverpalace-release-date",
-        "title": "全球公测定档 2026 年 12 月 14 日",
-        "category": "prelaunch",
+        "id": "curated:silverpalace-launch",
+        "title": "全球公测开服（12 月 14 日 11:00）",
+        "category": "event",
+        "status": "进行中",
+        "start_at": "2026-12-14T11:00:00+08:00",
+        "end_at": null,
+        "days_remaining": null,
+        "note": "官方公告：2026 年 12 月 14 日 11:00（UTC+8）全球同步开服，PC / iOS / 安卓预下载已于 12 月 11 日开启",
+        "url": "https://t.bilibili.com/1280406686699356184",
+        "source": "curated"
+      },
+      {
+        "id": "curated:silverpalace-drone-show",
+        "title": "开城之夜 · 无人机天幕秀（上海）",
+        "category": "event",
         "status": "即将开始",
-        "start_at": "2026-12-14T00:00:00+08:00",
-        "end_at": null,
+        "start_at": "2026-12-14T19:30:00+08:00",
+        "end_at": "2026-12-14T19:50:00+08:00",
         "days_remaining": null,
-        "note": "官方公告：全球公测正式定档 2026 年 12 月 14 日",
-        "url": "https://www.bilibili.com/video/BV1BJnR66Eij",
-        "source": "curated"
-      },
-      {
-        "id": "curated:silverpalace-character-pv",
-        "title": "角色 PV「馨西亚二世：到月下的城邦去」",
-        "category": "prelaunch",
-        "status": "已结束",
-        "start_at": "2026-11-12T00:00:00+08:00",
-        "end_at": null,
-        "days_remaining": null,
-        "note": "官方角色 PV 已发布",
-        "url": "https://www.bilibili.com/video/BV1PoW16NEZN",
+        "note": "官方公告：12 月 14 日 19:30，上海世博文化公园音乐平台，演出总时长预计 20 分钟（受天气影响可能调整）",
+        "url": "https://t.bilibili.com/1280900983778443268",
         "source": "curated"
       }
     ],
     "birthdays": [],
-    "current_version": "尚未上线",
+    "current_version": "版本资讯更新中",
     "current_content": [
-      "「侦探实战手册」 二",
-      "🎉《白银之城》公测无人机天幕秀详情公开",
-      "「拾星入夜」活动说明",
-      "版本日历"
+      "隐藏的书页丨「小聪明之谜」",
+      "隐藏的书页丨「青春期之谜」",
+      "角色PV - 馨西亚二世：到月下的城邦去",
+      "隐藏的书页丨「午间梦之谜」"
     ],
     "current_version_days": 0,
     "current_version_started_at": null,
-    "next_version": "待定档",
+    "next_version": "暂未公布",
     "next_version_at": null,
     "next_version_kind": null,
     "next_content": [],
-    "days_to_next_version": null,
+    "days_to_next_version": 21,
     "preview_status": "已发布",
     "preview_title": "《白银之城》公测前瞻特别节目回顾",
     "preview_start_at": "2026-12-05T20:30:06+08:00",
@@ -91,55 +91,125 @@
     "preview_images": [
       "https://i2.hdslb.com/bfs/archive/36adbb956d1ddf0d2247691b0cf36a9098d7fe09.jpg"
     ],
-    "up_banners": [],
-    "current_up_characters": [],
-    "seasonal_curios": [],
-    "sources": [
+    "up_banners": [
       {
-        "title": "「侦探实战手册」 二",
-        "url": "https://www.bilibili.com/opus/1280908714705944595",
-        "type": "official_community",
-        "claims": [],
-        "checked_at": "2026-12-13T22:49:14+08:00"
-      },
-      {
-        "title": "🎉《白银之城》公测无人机天幕秀详情公开",
-        "url": "https://www.bilibili.com/opus/1280900983778443268",
-        "type": "official_community",
-        "claims": [],
-        "checked_at": "2026-12-13T22:49:14+08:00"
-      },
-      {
-        "title": "同谋情报 |「灰姑娘」",
-        "url": "https://www.bilibili.com/opus/1280831441824907264",
-        "type": "official_community",
-        "claims": [],
-        "checked_at": "2026-12-13T22:49:14+08:00"
-      },
-      {
-        "title": "「拾星入夜」活动说明",
-        "url": "https://www.bilibili.com/opus/1280815943397670935",
-        "type": "official_community",
-        "claims": [],
-        "checked_at": "2026-12-13T22:49:14+08:00"
-      },
-      {
-        "title": "《白银之城》版本日历",
-        "url": "https://www.bilibili.com/opus/1280800481515405337",
-        "type": "official_community",
-        "claims": [],
-        "checked_at": "2026-12-13T22:49:14+08:00"
-      },
-      {
-        "title": "厄什栗·魔法一夜 实机演示",
-        "url": "https://www.bilibili.com/video/BV1vuCoz1E2n",
-        "type": "official_community",
-        "claims": [],
-        "checked_at": "2026-12-13T22:49:14+08:00"
+        "label": "蝼蚁的复仇",
+        "phase": null,
+        "pool_name": "蝼蚁的复仇",
+        "pool_type": "limited_character",
+        "pool_type_label": "限定角色",
+        "characters": [
+          "灰姑娘"
+        ],
+        "start_at": null,
+        "end_at": "2027-01-04T11:59:59+08:00",
+        "status": "进行中",
+        "days_remaining": 21,
+        "confidence": "high",
+        "sources": [
+          {
+            "id": "silverpalace-site",
+            "tier": "L0",
+            "url": "https://www.silverpalace.cn/server/index.php/home/news_detail?id=33&lang=zh-cn",
+            "fetched_at": "2026-12-14T13:30:27+08:00"
+          }
+        ],
+        "version": null,
+        "note": "限定5星角色「灰姑娘」概率提升；官方概率：基础 0.4% / 综合（含保底）1.4%；保底：至多 100 次破幕必定获得当期限定5星；破幕消耗「审视弹」；4★概率提升：边沁、尔阁、法索；保底计数跨期继承（与其他类型卡池分别计算）；起点原文「服务器开放后」无绝对锚点，start_at=null",
+        "source": "silverpalace-site"
       }
     ],
-    "facts_checked_at": "2026-12-13T22:49:14+08:00",
+    "current_up_characters": [
+      "灰姑娘"
+    ],
+    "seasonal_curios": [
+      {
+        "id": "bili-dynamics-curios:拾星入夜",
+        "pool_name": "拾星入夜",
+        "kind": "other",
+        "kind_label": "限时外观奖池",
+        "channel": "draw",
+        "channel_label": "拾星入夜",
+        "items": [
+          "马匹「夜驰」",
+          "角色外观「魔法一夜」",
+          "审视弹*10",
+          "演绎弹*5",
+          "解谜弹*5",
+          "事务所名片「少女的心愿」",
+          "荣誉头衔「新衣照旧影」",
+          "画框「难忘之夜」",
+          "《万物研究》精通篇*10",
+          "溯源的晶石书签*10"
+        ],
+        "version": "1.0",
+        "start_at": null,
+        "end_at": "2027-01-25T05:59:59+08:00",
+        "status": "进行中",
+        "days_remaining": 42,
+        "confidence": "high",
+        "sources": [
+          {
+            "id": "bili-dynamics-curios",
+            "tier": "L0",
+            "url": "https://www.bilibili.com/opus/1280815943397670935",
+            "fetched_at": "2026-12-14T13:30:27+08:00"
+          }
+        ],
+        "evidence": "1.0版本更新后 ~ 2027年1月25日5:59:59（UTC+8）；奖池包含以下奖励：马匹「夜驰」、角色外观「魔法一夜」、审视弹*10、演绎弹*5、解谜弹*5、事务所名片「少女的心愿」、荣誉头衔「新衣照旧影」、画框「难忘之夜」、《万物研究》精通篇*10、溯源的晶石书签*10",
+        "note": "动态 1280815943397670935；起点为「版本更新后」等相对表述，start_at=null；有限奖池：10 枚珍宝彩蛋，抽满 10 次获得全部奖品"
+      }
+    ],
+    "sources": [
+      {
+        "title": "互动抽奖 #白银之城##白银之城突袭上线##白银之城预抽卡送5080##馨西亚二世#",
+        "url": "https://www.bilibili.com/opus/1274151917234159616",
+        "type": "official_community",
+        "claims": [],
+        "checked_at": "2026-12-14T13:30:26+08:00"
+      },
+      {
+        "title": "角色扉页 |「汀思黎·优等生」",
+        "url": "https://www.bilibili.com/opus/1274151895813849095",
+        "type": "official_community",
+        "claims": [],
+        "checked_at": "2026-12-14T13:30:26+08:00"
+      },
+      {
+        "title": "隐藏的书页丨「小聪明之谜」",
+        "url": "https://www.bilibili.com/video/BV1ScyXztEMY",
+        "type": "official_community",
+        "claims": [],
+        "checked_at": "2026-12-14T13:30:26+08:00"
+      },
+      {
+        "title": "同谋情报 |「菲斯·招待」",
+        "url": "https://www.bilibili.com/opus/1274105492954677251",
+        "type": "official_community",
+        "claims": [],
+        "checked_at": "2026-12-14T13:30:26+08:00"
+      },
+      {
+        "title": "角色扉页 |「蓝舌·军师」",
+        "url": "https://www.bilibili.com/opus/1273409729740144645",
+        "type": "official_community",
+        "claims": [],
+        "checked_at": "2026-12-14T13:30:26+08:00"
+      },
+      {
+        "title": "隐藏的书页丨「青春期之谜」",
+        "url": "https://www.bilibili.com/video/BV1rByhzXEZm",
+        "type": "official_community",
+        "claims": [],
+        "checked_at": "2026-12-14T13:30:26+08:00"
+      }
+    ],
+    "facts_checked_at": "2026-12-14T13:30:26+08:00",
     "pact_banners": [],
+    "next_node_at": "2027-01-04T11:59:59+08:00",
+    "next_node_label": "本期卡池结束（蝼蚁的复仇）",
+    "next_node_kind": "pool_end",
+    "next_node_source": "silverpalace-site",
     "icon_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/d46b90c7d46dfe05.jpg",
     "icon_url_local": "img/d46b90c7d46dfe05.jpg",
     "preview_images_fallback": [

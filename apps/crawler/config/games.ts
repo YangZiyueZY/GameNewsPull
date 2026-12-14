@@ -22,6 +22,7 @@ const PRELAUNCH_DOWNLOAD = { available: false, label: '未开放下载 · 预约
 // 档期来自官方动态（2026-11-24 抓取核验）：
 //   因缘精灵「幸福测试 11 月 25 日开启 · 公测定档 2027 年春季」
 //   蓝色星原「11 月 26 日正式公测」 白银之城「全球公测正式定档 2026 年 12 月 14 日」
+// 前两款已公测转 live（2026-11-26 / 2026-12-14），只剩因缘精灵仍是 prelaunch。
 // 仍属未上线（stage=prelaunch、不开放下载），只是公布档期不再写「待官方公布」。
 const RESERVE_RELEASE = { label: '幸福测试 11 月 25 日开启 · 公测定档 2027 年春季', date: null };
 
@@ -93,11 +94,15 @@ export const GAMES: GameConfig[] = [
     release: { label: '2026 年 11 月 26 日正式公测', date: '2026-11-26T00:00:00+08:00' },
   },
   // —— 乐元素 ——
+  // 2026-12-14 11:00（UTC+8）全球公测开服：B 站官号 10:30「公测现已开启」+ 12-11 预下载 +
+  // App Store 国区 1.0.2（id 6758292180，2026-12-10 上架）。官网 silverpalace.cn
+  // （canonical silverpalace.leyuansu.com，海外 silverpalace.elementagames.com）。
+  // 抽取对象是「动机」（「限时独白」），外观奖池「拾星入夜」按当季奇物口径，不进角色卡池。
   {
     key: 'silverpalace', name: '白银之城', mid: '3546879304403742', icon: '/icons/silverpalace.svg',
-    aliases: ['白银之城', 'Silver Palace'], publisher: 'happyelements', stage: 'prelaunch',
-    official: official('白银之城', '3546879304403742'), download: PRELAUNCH_DOWNLOAD,
-    release: { label: '全球公测定档 2026 年 12 月 14 日', date: '2026-12-14T00:00:00+08:00' },
+    aliases: ['白银之城', 'Silver Palace'], publisher: 'happyelements', stage: 'live',
+    official: official('白银之城', '3546879304403742'), download: LIVE_DOWNLOAD,
+    release: { label: '2026 年 12 月 14 日全球公测', date: '2026-12-14T11:00:00+08:00' },
   },
   // —— 蛮啾网络（碧蓝航线）——
   // 决策 q8=B：纳入本站，但只用日服/国际服官方 JSON（国服 B 站官号 mid 未确认，故 bili:false）

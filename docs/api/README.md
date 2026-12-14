@@ -191,7 +191,7 @@ const images = await fetch(BASE + '/images.json').then(r => r.json());
 
 > UI 会过滤 `pool_type === 'weapon'`，武器池不展示；API 仍原样保留，调用方可自行决定。
 
-### 5.4.1 当季奇物（外观池）
+### 5.4.1 外观奖池（`seasonal_curios`）
 
 有些游戏抽/兑的不是角色，而是外观——《星布谷地》的「星海唤舟」抽服饰套装与主题家具、用「小星线 / 小积木」在「奇兑」里换外观。
 这类内容走独立字段 `seasonal_curios[]`（结构与 `up_banners[]` 同构，便于前端复用同一套渲染），**不进 `current_up_characters`**：
@@ -210,7 +210,9 @@ const images = await fetch(BASE + '/images.json').then(r => r.json());
 | `status` / `days_remaining` | string / number\|null | 与 `up_banners[]` 完全同口径 |
 | `confidence` / `sources` / `evidence` | — | 同 `up_banners[]`；`evidence` 是概率公示原文摘要 |
 
-> 数据源是官方的概率公示 JSON（`prod-gacha-public-cn-outer.hygxbgd.com/api/v1/gacha/public/activities`，L0，无签名无登录）。
+> 该字段同时承载「非角色有限外观奖池」：《白银之城》的「拾星入夜」（10 枚珍宝彩蛋，抽满 10 次获得全部奖品）由 B 站官号正文解析（`bili-dynamics-curios`，L0，读本地库存、离线可重建）；`kind` 仍为 `other`，中文标签由 `kind_label`（如「限时外观奖池」）与 `channel_label`（官方入口名，如「拾星入夜」）覆盖，因此前端板块标题保持中性「外观奖池」。
+>
+> 数据源：星布谷地是官方概率公示 JSON（`prod-gacha-public-cn-outer.hygxbgd.com/api/v1/gacha/public/activities`，L0，无签名无登录）。
 > 没有登记奇物信源的游戏该字段恒为 `[]`，前端整块隐藏；信源全挂时保留上一版数据并写 `data/health.json` 的 `curio_warnings`。
 
 ### 5.5 当前活动 / 预约里程碑
@@ -362,7 +364,7 @@ https://yangziyuezy.github.io/GameNewsPull/img/<sha1>.<ext>
 | 「官方影像」 | `games/<key>/media.json` | `items[]` |
 | 「限定卡池」（池名 / 类型 / 角色 / 剩余） | `games/<key>.json` | `up_banners[]` |
 | 「协定卡池」 | `games/<key>.json` | `pact_banners[]` |
-| 「当季奇物」（外观池） | `games/<key>.json` | `seasonal_curios[]` |
+| 「外观奖池」（非角色） | `games/<key>.json` | `seasonal_curios[]` |
 | 「当期推荐」 | `games/<key>.json` | `current_up_characters[]` |
 | 「当前活动 / 预约进度」 | `games/<key>.json` | `events[]` |
 | 「角色生日」 | `games/<key>.json` 或 `birthdays.json` | `birthdays[]` |

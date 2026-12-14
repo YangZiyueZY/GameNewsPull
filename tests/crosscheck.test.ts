@@ -195,3 +195,120 @@ test('裁决：没有登记信源的游戏不进报告（避免 13 款游戏全�
   const report = buildCrosscheckReport(feed, [], CROSSCHECK_SOURCES, NOW);
   assert.equal(report.games.length, 0);
 });
+
+// ——————————————————— 白银之城（2026-12-14 11:00 CST 全球公测） ———————————————————
+
+const SP_NOW = '2026-12-14T12:55:00+08:00';
+
+test('白银之城官网：SSR 标题给出「全球公测定档 12 月 14 日」，raw 保留定档句', () => {
+  const parsed = parseHtmlMeta(read('silverpalace-site.html'), src('sp-site'), SP_NOW);
+  assert.equal(parsed.ok, true);
+  assert.equal(parsed.items[0].title, '《白银之城》——全球公测定档12月14日！');
+  const release = parsed.claims.filter((c) => c.field === 'release');
+  assert.deepEqual(release.map((c) => c.value), ['2026-12-14']);
+  // og:description 只是游戏简介（无日期），证据原文必须来自标题那句「定档12月14日」
+  assert.match(release[0].raw, /公测定档12月14日/);
+  assert.equal(release[0].url, 'https://silverpalace.leyuansu.com/');
+  assert.equal(src('sp-site').strict, true, '官网是严格源：对不上就是 conflict');
+  assert.equal(src('sp-site').news_freshness, false, 'meta 只有抓取时刻，不算发布时间');
+});
+
+test('白银之城 App Store：上架日 12-10 在 14 天容差内，评分/发行主体可核验', () => {
+  const parsed = parseItunes(readJson('itunes-silverpalace.json'), src('sp-appstore'), SP_NOW);
+  assert.equal(parsed.ok, true);
+  const release = parsed.claims.find((c) => c.field === 'release')!;
+  assert.equal(release.value, '2026-12-10');
+  assert.equal(release.toleranceDays, 14);
+  const rating = parsed.claims.find((c) => c.field === 'rating')!;
+  assert.equal(rating.value, '4.52 / 2672 条');
+  assert.match(rating.raw, /version 1\.0\.2/);
+});
+
+test('白银之城 bwiki：recentchanges 是编辑时刻（活跃度），20 条裁剪快照保留 8 条', () => {
+  const parsed = parseMediawikiRecent(readJson('bwiki-silverpalace-recent.json'), src('sp-bwiki'));
+  assert.equal(parsed.ok, true);
+  assert.equal(parsed.items.length, 8);
+  assert.equal(parsed.items[0].at, '2026-12-14T00:39:04+08:00', 'UTC 编辑时刻按 +08:00 归一');
+  assert.ok(parsed.items.every((i) => i.url.startsWith('https://wiki.biligame.com/byzc/')));
+  assert.equal(parsed.claims.length, 0, '词条编辑不产事实主张');
+});
+
+test('白银之城游研社：当前全站 RSS 没有白银之城标题稿 → 0 条匹配，不猜', () => {
+  const parsed = parseRss(read('yystv-rss.xml'), src('yystv-rss'), ['白银之城', 'Silver Palace']);
+  assert.equal(parsed.ok, true);
+  assert.deepEqual(parsed.items, []);
+});
+
+function feedSilverpalace(over: any = {}) {
+  return {
+    data: {
+      games: [{
+        key: 'silverpalace', game_name: '白银之城',
+        release: { date: '2026-12-14T11:00:00+08:00', label: '全球公测定档 2026 年 12 月 14 日' },
+        next_version: '待定档', next_version_at: null,
+        ...over,
+      }],
+    },
+    news: [{ game_key: 'silverpalace', published_at: '2026-12-05T20:45:00+08:00', title: '亲爱的侦探，《白银之城》将与雷蛇开展联动' }],
+  };
+}
+
+function parseAllSilverpalace(nowIso = SP_NOW) {
+  return [
+    parseHtmlMeta(read('silverpalace-site.html'), src('sp-site'), nowIso),
+    parseItunes(readJson('itunes-silverpalace.json'), src('sp-appstore'), nowIso),
+    parseMediawikiRecent(readJson('bwiki-silverpalace-recent.json'), src('sp-bwiki')),
+    parseRss(read('yystv-rss.xml'), src('yystv-rss'), ['白银之城', 'Silver Palace']),
+  ];
+}
+
+test('白银之城裁决：官网 12-14 与 feed 一致 → release agree，无冲突', () => {
+  const report = buildCrosscheckReport(feedSilverpalace(), parseAllSilverpalace(), CROSSCHECK_SOURCES, SP_NOW);
+  const game = report.games[0];
+  assert.equal(game.key, 'silverpalace');
+  const release = game.checks.find((c) => c.field === 'release')!;
+  assert.equal(release.feed_value, '2026-12-14');
+  assert.equal(release.status, 'agree');
+  // 官网（严格源）与 App Store（14 天容差）各给一条主张；App Store 上架日 12-10 也算一致
+  const site = release.claims.find((c) => c.source_id === 'sp-site')!;
+  const app = release.claims.find((c) => c.source_id === 'sp-appstore')!;
+  assert.equal(site.status, 'agree');
+  assert.equal(site.tier, 'L0');
+  assert.equal(app.status, 'agree');
+  assert.equal(release.claims.length, 2, 'bwiki 不给档期主张，不参与 release');
+  assert.equal(report.conflicts, 0);
+  assert.equal(report.ok, true);
+});
+
+test('白银之城裁决：feed 上线日写错 → 严格官网源判 conflict（不被 14 天容差掩盖）', () => {
+  const report = buildCrosscheckReport(
+    feedSilverpalace({ release: { date: '2026-12-20T11:00:00+08:00' } }),
+    parseAllSilverpalace(), CROSSCHECK_SOURCES, SP_NOW,
+  );
+  const game = report.games[0];
+  const release = game.checks.find((c) => c.field === 'release')!;
+  assert.equal(release.status, 'conflict');
+  assert.match(release.note ?? '', /严格源/);
+  assert.equal(release.claims.find((c) => c.source_id === 'sp-site')!.status, 'conflict');
+  // App Store 12-10 与 12-20 差 10 天，仍在 14 天容差内 → 它自己判 agree，但严格源已经定性
+  assert.equal(release.claims.find((c) => c.source_id === 'sp-appstore')!.status, 'agree');
+  assert.equal(game.ok, false);
+  assert.equal(report.ok, false);
+});
+
+test('白银之城：下个版本无主张 → source_missing；资讯新鲜度只有 App Store 参与', () => {
+  const report = buildCrosscheckReport(feedSilverpalace(), parseAllSilverpalace(), CROSSCHECK_SOURCES, SP_NOW);
+  const game = report.games[0];
+  const next = game.checks.find((c) => c.field === 'next_version')!;
+  assert.equal(next.status, 'source_missing', '没有源给出可解析的下个版本，不许猜');
+
+  const news = game.checks.find((c) => c.field === 'news')!;
+  // feed 最新白银之城稿件 12-05；App Store 1.0.2 上架 12-10 更晚 → 提示我们落后（不是冲突）
+  assert.equal(news.status, 'feed_behind');
+  assert.deepEqual(news.claims.map((c) => c.source_id), ['sp-appstore']);
+  assert.ok(!news.claims.some((c) => c.source_id === 'sp-bwiki'), 'bwiki 是编辑时刻，不进新鲜度');
+  assert.ok(game.notes.some((n) => n.includes('bwiki') && n.includes('活跃度参考')));
+  assert.ok(game.notes.some((n) => n.includes('4.52 / 2672 条')), '评分只作补充信息');
+  assert.equal(report.conflicts, 0, 'feed_behind 不计冲突');
+});
+

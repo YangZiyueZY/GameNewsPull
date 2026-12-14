@@ -1,8 +1,8 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-13T22:49:14+08:00",
-  "generated_at_utc": "2026-12-13T14:49:14.000Z",
+  "generated_at": "2026-12-14T13:30:26+08:00",
+  "generated_at_utc": "2026-12-14T05:30:26.000Z",
   "count": 1,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
@@ -72,10 +72,10 @@
     "birthdays": [],
     "current_version": "4.0版本",
     "current_content": [
-      "#鸣潮# #鸣潮4.0版本# #鸣潮永明的烬焰# #鸣潮年度篇章# ✦走近新联邦✦",
-      "#鸣潮# #鸣潮4.0版本# #鸣潮永明的烬焰# #鸣潮年度篇章# 《寰宇人类注疏：威胁集录》——新联邦·布法罗山脉 …",
-      "#鸣潮# #鸣潮3.8版本# [声弦涤荡]声骸材料限时双倍活动",
-      "#鸣潮# #鸣潮4.0版本# #鸣潮永明的烬焰# #鸣潮年度篇章# 《鸣潮：永明的烬焰》年度篇章12月22日开启，第二…"
+      "在普罗米厄的怀抱下",
+      "#鸣潮# #鸣潮3.8版本# 你知道，梦终有一天会醒，但回忆中的事物会一直闪耀。",
+      "【IGN独家】《鸣潮：永明的烬焰》实机演示",
+      "先约电台——群星交错音乐特辑Vol.4"
     ],
     "current_version_days": 0,
     "current_version_started_at": "2026-12-22T12:00:00+08:00",
@@ -83,13 +83,13 @@
     "next_version_at": "2026-12-22T12:00:00+08:00",
     "next_version_kind": "version",
     "next_content": [],
-    "days_to_next_version": 9,
+    "days_to_next_version": 8,
     "preview_status": "已发布",
-    "preview_title": "《鸣潮》4.0版本内容前瞻",
-    "preview_start_at": "2026-12-11T20:50:01+08:00",
-    "preview_replay_url": "https://www.bilibili.com/video/BV1bXCtzXEsd",
+    "preview_title": "《鸣潮》3.8版本前瞻通讯 | 回顾影像",
+    "preview_start_at": "2026-11-06T19:40:01+08:00",
+    "preview_replay_url": "https://www.bilibili.com/video/BV1Di4q64EfC",
     "preview_images": [
-      "https://i2.hdslb.com/bfs/archive/3f352996d6a3659c2167f440d09e10d17e231a9b.jpg"
+      "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/ed0971ade0bd28e6.jpg"
     ],
     "up_banners": [
       {
@@ -111,13 +111,13 @@
             "id": "kuro-site",
             "tier": "L0",
             "url": "https://media-cdn-mingchao.kurogame.com/akiwebsite/website2.0/json/G152/zh/article/5779.json",
-            "fetched_at": "2026-12-13T22:49:14+08:00"
+            "fetched_at": "2026-12-14T13:30:27+08:00"
           },
           {
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1269283956235173890",
-            "fetched_at": "2026-12-13T22:49:14+08:00"
+            "fetched_at": "2026-12-14T13:30:27+08:00"
           }
         ],
         "version": "3.8",
@@ -136,14 +136,14 @@
         "start_at": "2026-12-03T10:00:00+08:00",
         "end_at": "2026-12-21T11:59:00+08:00",
         "status": "进行中",
-        "days_remaining": 8,
+        "days_remaining": 7,
         "confidence": "low",
         "sources": [
           {
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1277074167887298592",
-            "fetched_at": "2026-12-13T22:49:14+08:00"
+            "fetched_at": "2026-12-14T13:30:27+08:00"
           }
         ],
         "version": "3.8",
@@ -162,14 +162,14 @@
         "start_at": "2026-12-03T10:00:00+08:00",
         "end_at": "2026-12-21T11:59:00+08:00",
         "status": "进行中",
-        "days_remaining": 8,
+        "days_remaining": 7,
         "confidence": "low",
         "sources": [
           {
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1277074167887298592",
-            "fetched_at": "2026-12-13T22:49:14+08:00"
+            "fetched_at": "2026-12-14T13:30:27+08:00"
           }
         ],
         "version": "3.8",
@@ -188,14 +188,14 @@
         "start_at": "2026-12-03T10:00:00+08:00",
         "end_at": "2026-12-21T11:59:00+08:00",
         "status": "进行中",
-        "days_remaining": 8,
+        "days_remaining": 7,
         "confidence": "low",
         "sources": [
           {
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1277074167887298592",
-            "fetched_at": "2026-12-13T22:49:14+08:00"
+            "fetched_at": "2026-12-14T13:30:27+08:00"
           }
         ],
         "version": "3.8",
@@ -221,7 +221,7 @@
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1269283956235173890",
-            "fetched_at": "2026-12-13T22:49:14+08:00"
+            "fetched_at": "2026-12-14T13:30:27+08:00"
           }
         ],
         "version": "3.8",
@@ -237,49 +237,49 @@
     "seasonal_curios": [],
     "sources": [
       {
-        "title": "#鸣潮# #鸣潮4.0版本# #鸣潮永明的烬焰# #鸣潮年度篇章# ✦走近新联邦✦",
-        "url": "https://www.bilibili.com/opus/1280893252804804629",
+        "title": "在普罗米厄的怀抱下",
+        "url": "https://www.bilibili.com/video/BV16Bs26FEAM",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-13T22:49:14+08:00"
+        "checked_at": "2026-12-14T13:30:26+08:00"
       },
       {
-        "title": "#鸣潮# #鸣潮4.0版本# #鸣潮永明的烬焰# #鸣潮年度篇章# 《寰宇人类注疏：威胁集录》——新联邦·布法罗山脉 …",
-        "url": "https://www.bilibili.com/opus/1280877790945607688",
+        "title": "#鸣潮# #鸣潮3.8版本# 你知道，梦终有一天会醒，但回忆中的事物会一直闪耀。",
+        "url": "https://www.bilibili.com/opus/1273749863207534596",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-13T22:49:14+08:00"
+        "checked_at": "2026-12-14T13:30:26+08:00"
       },
       {
-        "title": "#鸣潮# #鸣潮3.8版本# [声弦涤荡]声骸材料限时双倍活动",
-        "url": "https://www.bilibili.com/opus/1280862329061244936",
+        "title": "【IGN独家】《鸣潮：永明的烬焰》实机演示",
+        "url": "https://www.bilibili.com/video/BV1jKsq6cEEP",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-13T22:49:14+08:00"
+        "checked_at": "2026-12-14T13:30:26+08:00"
       },
       {
-        "title": "#鸣潮# #鸣潮4.0版本# #鸣潮永明的烬焰# #鸣潮年度篇章# 《鸣潮：永明的烬焰》年度篇章12月22日开启，第二…",
-        "url": "https://www.bilibili.com/opus/1280831405270499333",
+        "title": "#鸣潮# #鸣潮永明的烬焰# #鸣潮露希尔#互动抽奖",
+        "url": "https://www.bilibili.com/opus/1273007699332694072",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-13T22:49:14+08:00"
+        "checked_at": "2026-12-14T13:30:26+08:00"
       },
       {
-        "title": "#鸣潮#​",
-        "url": "https://www.bilibili.com/opus/1280569841764270086",
+        "title": "#鸣潮# #鸣潮永明的烬焰# #鸣潮安娜#互动抽奖",
+        "url": "https://www.bilibili.com/opus/1272992258930507959",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-13T22:49:14+08:00"
+        "checked_at": "2026-12-14T13:30:26+08:00"
       },
       {
-        "title": "#鸣潮# #鸣潮4.0版本# #鸣潮4.0版本前瞻# #鸣潮永明的烬焰#互动抽奖",
-        "url": "https://www.bilibili.com/opus/1280568598424715333",
+        "title": "《鸣潮》先约电台——群星交错音乐特辑Vol.4",
+        "url": "https://www.bilibili.com/video/BV1oYsh67EqR",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-13T22:49:14+08:00"
+        "checked_at": "2026-12-14T13:30:26+08:00"
       }
     ],
-    "facts_checked_at": "2026-12-13T22:49:14+08:00",
+    "facts_checked_at": "2026-12-14T13:30:26+08:00",
     "pact_banners": [],
     "next_node_at": "2026-12-21T11:59:00+08:00",
     "next_node_label": "本期卡池结束（牵翎祈万声）",
@@ -288,10 +288,10 @@
     "icon_url_fallback": "https://i2.hdslb.com/bfs/face/fcd9d7e3160d552562987e8ae0094254c548d107.jpg",
     "icon_url_local": "https://i2.hdslb.com/bfs/face/fcd9d7e3160d552562987e8ae0094254c548d107.jpg",
     "preview_images_fallback": [
-      "https://i2.hdslb.com/bfs/archive/3f352996d6a3659c2167f440d09e10d17e231a9b.jpg"
+      "https://yangziyuezy.github.io/GameNewsPull/img/ed0971ade0bd28e6.jpg"
     ],
     "preview_images_local": [
-      "https://i2.hdslb.com/bfs/archive/3f352996d6a3659c2167f440d09e10d17e231a9b.jpg"
+      "img/ed0971ade0bd28e6.jpg"
     ]
   }
 }

@@ -20,6 +20,8 @@ export interface CuratedEvent {
 }
 
 const BILI = 'https://www.bilibili.com';
+// 动态（dynamic）ID 用 t.bilibili.com/<id> 可直接打开正文，比 /opus/<dynamic id> 可靠
+const T_BILI = 'https://t.bilibili.com';
 
 export const CURATED_EVENTS: CuratedEvent[] = [
   // ——————————————————————— 原神（7.2 版本进行中活动） ———————————————————————
@@ -353,29 +355,41 @@ export const CURATED_EVENTS: CuratedEvent[] = [
     source: 'curated',
   },
 
-  // ——————————————————————— 白银之城（预约） ———————————————————————
+  // ——————————————————————— 白银之城（2026-12-14 全球公测） ———————————————————————
   {
-    id: 'silverpalace-release-date',
+    id: 'silverpalace-launch',
     game: 'silverpalace',
-    title: '全球公测定档 2026 年 12 月 14 日',
-    category: 'prelaunch',
-    start_at: '2026-12-14T00:00:00+08:00',
+    title: '全球公测开服（12 月 14 日 11:00）',
+    category: 'event',
+    start_at: '2026-12-14T11:00:00+08:00',
     end_at: null,
-    status: '即将开始',
-    note: '官方公告：全球公测正式定档 2026 年 12 月 14 日',
-    url: BILI + '/video/BV1BJnR66Eij',
+    status: '进行中',
+    note: '官方公告：2026 年 12 月 14 日 11:00（UTC+8）全球同步开服，PC / iOS / 安卓预下载已于 12 月 11 日开启',
+    url: T_BILI + '/1280406686699356184',
     source: 'curated',
   },
   {
-    id: 'silverpalace-hidden-pages',
+    id: 'silverpalace-creator-incentive',
     game: 'silverpalace',
-    title: '「隐藏的书页」角色短片系列',
-    category: 'prelaunch',
-    start_at: '2026-11-08T00:00:00+08:00',
-    end_at: null,
+    title: '公测创作者激励计划',
+    category: 'event',
+    start_at: '2026-12-14T10:00:00+08:00',
+    end_at: '2027-01-25T23:59:59+08:00',
     status: '进行中',
-    note: '官方连载中，持续更新角色短片',
-    url: BILI + '/video/BV1ScyXztEMY',
+    note: '官方公告：活动期 12 月 14 日 10:00 ~ 2027 年 1 月 25 日 23:59，结果公示 2027 年 2 月 26 日',
+    url: T_BILI + '/1281527189974548514',
+    source: 'curated',
+  },
+  {
+    id: 'silverpalace-drone-show',
+    game: 'silverpalace',
+    title: '开城之夜 · 无人机天幕秀（上海）',
+    category: 'event',
+    start_at: '2026-12-14T19:30:00+08:00',
+    end_at: '2026-12-14T19:50:00+08:00',
+    status: '即将开始',
+    note: '官方公告：12 月 14 日 19:30，上海世博文化公园音乐平台，演出总时长预计 20 分钟（受天气影响可能调整）',
+    url: T_BILI + '/1280900983778443268',
     source: 'curated',
   },
   {

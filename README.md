@@ -149,7 +149,7 @@ npm test                    # 离线回归测试（当前 204 个用例）
 | 异环 | 完美世界 | 3546636978489848 | 《异环》官方账号（蓝 V） |
 | 碧蓝航线 | 蛮啾网络（manjuu） | — | 国服 B 站官号 mid 未确认，`bili: false`；只走日服 / 国际服官方 JSON |
 
-共 **13 款游戏**，其中《蓝色星原：旅谣》2026-11-26 正式公测，`stage` 已由 `prelaunch` 改为 `live` 并接入「弦定观测」卡池解析；《星布谷地》（官方英文名 *Petit Planet*，官网 `planet.mihoyo.com` / 海外 `planet.hoyoverse.com`）2026-12-04 全球公测，`stage: 'live'`、`release.date: 2026-12-04`。每次运行都会对有 mid 的账号调用 `x/web-interface/card` 复核 `official_verify.type === 1`，异常会在日志里告警；碧蓝航线无 B 站 mid，跳过该核验。
+共 **13 款游戏**，其中《蓝色星原：旅谣》2026-11-26 正式公测，`stage` 已由 `prelaunch` 改为 `live` 并接入「弦定观测」卡池解析；《星布谷地》（官方英文名 *Petit Planet*，官网 `planet.mihoyo.com` / 海外 `planet.hoyoverse.com`）2026-12-04 全球公测，`stage: 'live'`、`release.date: 2026-12-04`；《白银之城》（乐元素，官网 `silverpalace.cn` / `silverpalace.leyuansu.com`，海外 `silverpalace.elementagames.com`）2026-12-14 11:00 全球公测，`stage: 'live'`、`release.date: 2026-12-14T11:00:00+08:00`。每次运行都会对有 mid 的账号调用 `x/web-interface/card` 复核 `official_verify.type === 1`，异常会在日志里告警；碧蓝航线无 B 站 mid，跳过该核验。
 
 ### 网站图标与 Manifest
 
@@ -172,7 +172,7 @@ npm test                    # 离线回归测试（当前 204 个用例）
 - **当前活动**：来自 `apps/crawler/config/curation.ts` 的人工种子 ∪ 官方动态自动识别（活动 / 限时 / 复刻 / 预下载 / 测试 / 预约等关键词），最多 3 条，按「进行中 → 即将开始 → 时间待定 → 最近结束」排序，附官方动态链接。没有活动数据的卡片不渲染该块。
 - **角色生日**：从官方 `#角色# #生日快乐#` 动态学习 MM-DD，按「今天 / 未来 30 天 → 过去 30 天 → 其余」排序，最多 4 条；跨运行累积到 `data/birthdays.json`。绝区零等账号的生日动态多为互动抽奖、同一角色日期不一致，不做发布日推断；**没有生日数据的游戏完全隐藏该块**，不显示空占位。原神是当前唯一稳定可学习生日数据的游戏。
 
-预约阶段的游戏（崩坏：因缘精灵 / 白银之城）使用 `stage: 'prelaunch'`：卡片显示「未开放下载 · 预约中」、官方账号入口与预热里程碑，隐藏版本统计与卡池；《蓝色星原：旅谣》已于 2026-11-26 公测，`stage: 'live'`，显示正式卡片与「弦定观测」卡池。
+预约阶段的游戏（当前仅崩坏：因缘精灵）使用 `stage: 'prelaunch'`：卡片显示「未开放下载 · 预约中」、官方账号入口与预热里程碑，隐藏版本统计与卡池；《蓝色星原：旅谣》2026-11-26 公测、《白银之城》2026-12-14 11:00 公测，均已转为 `stage: 'live'`，显示正式卡片与官方下载。白银之城的抽取对象是「动机」（「限时独白」体系），外观奖池「拾星入夜」按当季奇物口径处理，不写进角色卡池。
 
 `feed.json` 已升级到 `schema_version: 4`：保留 v3 的顶层 `publishers` 与每款游戏的 `publisher_key / publisher_name / publisher_color / stage / official_account / download / release / events / birthdays` 等字段；顶层新增 `generated_at_utc`（与 `generated_at` 同为 UTC 绝对时刻，后者固定 `+08:00`），卡池 `up_banners[]` 新增 `pool_name / pool_type / pool_type_label / confidence / sources`（旧字段全部保留）。所有时间字段（`published_at` / `preview_start_at` / `facts_checked_at` / 健康 `checked_at` 等）为东八区 ISO，另并列 `checked_at_utc`；RSS `lastBuildDate` / `pubDate` 为 `+0800`，天数按东八区日历日计算。无网络时可用 `npm run feed:rebuild` 从 `data/store.json` 离线重建。
 
@@ -180,10 +180,10 @@ npm test                    # 离线回归测试（当前 204 个用例）
 
 卡池角色由多信源引擎产出，不再靠手改配置：官方公告（hypergryph CMS / 鸣潮官网 / 碧蓝日服与国际服 / B 站正文等 L0）、社区聚合（PRTS / Akasha / 蔚蓝档案 Cargo / 异环 nteguide 等 L2/L3）与人工时段骨架（L4）一起进入 `apps/crawler/src/pools/` 的裁决器，按 L0–L4 分级做字段级合并，角色名经 `data/char-names.json` 与 roster 校验，并受人数上限 / 时长（1h–90 天）/ 噪声守卫约束。旧字段 `label / characters / start_at / end_at / status / days_remaining / source` 全部保留；`up_banners[]` 新增 `pool_name / pool_type / pool_type_label / confidence / sources`，武器池单列不进 `current_up_characters`。`apps/crawler/config/banners.ts` 只维护期次时段（label/start/end，结束时间未公布时为 `null`），**不再写角色名**。解析不到时 `up_banners: []`、前端隐藏卡池块并写 health 告警，不猜角色。
 
-### 当季奇物（外观池，2026-12-04 新增）
+### 外观奖池（`seasonal_curios`，2026-12-04 新增 / 2026-12-14 扩展）
 
 《星布谷地》的「星海唤舟」是**外观池**——抽的是服饰套装 / 主题家具，另有「奇兑」用「小星线 / 小积木」兑换当季外观（货币「奇物海哨」，重复转化「奇物星布」），**没有角色**。
-这种内容不进 `up_banners`（会被「无 UP 角色」守卫丢成空壳，也会污染 `current_up_characters`），而是走独立字段 **`seasonal_curios[]`**，前端卡片渲染成与「限定卡池」同款的「当季奇物」块（期次 / 类型 / 奇物名 / 剩余天数 / 期间）。
+这种内容不进 `up_banners`（会被「无 UP 角色」守卫丢成空壳，也会污染 `current_up_characters`），而是走独立字段 **`seasonal_curios[]`**，前端卡片渲染成与「限定卡池」同款的「外观奖池」块（期次 / 类型 / 物件名 / 剩余天数 / 期间）。2026-12-14 起《白银之城》的「拾星入夜」（10 枚珍宝彩蛋、抽满拿全）也走这条管线（信源 `bili-dynamics-curios`，B 站官号正文，L0），`kind` 仍为 `other`、中文标签由 `kind_label` / `channel_label` 覆盖，块标题保持中性避免张冠李戴。
 
 - **信源**：官方概率公示 JSON（`prod-gacha-public-cn-outer.hygxbgd.com/api/v1/gacha/public/activities?region=cn&lang=sc`，tier **L0**、无签名无登录），登记在 `apps/crawler/src/curios/registry.ts`，适配器 `apps/crawler/src/sources/planet/gacha.ts`。
 - **解析口径**：`base_pool_type` 1=星海唤舟 / 3=奇兑；`probability_type` 1=服饰套装 / 2=主题家具 / 3=服饰奇兑 / 4=家具奇兑；期间取正文首行「A ~ B」，起止**必须成对**解析成功，否则整体记 null（不拿半个时间蒙）。
@@ -208,11 +208,12 @@ apps/crawler/
   src/sources/
     bilibili/                   客户端（WBI 签名 / Cookie）
     crosscheck/                 交叉验证信源的纯解析器（CMS / meta / App Store / MediaWiki / HTML 列表 / RSS）
-    planet/                     星布谷地「星海唤舟 / 奇兑」官方概率公示（当季奇物，L0）
+    planet/                     星布谷地「星海唤舟 / 奇兑」官方概率公示（外观奖池，L0）
+    silverpalace/               白银之城官网公告接口（限时剧目/独白 + 概率/保底，L0）
     hypergryph/ / prts/ / akasha/ / kuro/ / azurlane/ / bluearchive/ / nte/ / bili/
                                 官方与社区信源适配器 + registry.ts / http.ts
   src/pools/                    types / roster / resolver（卡池分级裁决）
-  src/curios/                   当季奇物（外观池）：types / apply / registry，与卡池并列但独立
+  src/curios/                   外观奖池（seasonal_curios）：types / apply / registry，与卡池并列但独立
   src/pipeline/banners.ts       信源 → feed 卡池流水线
   src/extract/
     opus.ts                     Opus 统一内容模型（文本 / 图片 / 标题）
@@ -302,7 +303,7 @@ docs/                           构建产物（Pages 托管源）
 | 步骤 | 命令 / 动作 | 说明 |
 |---|---|---|
 | 安装依赖 | `npm ci` | Node 22 + npm 缓存（`cache: npm`） |
-| 回归测试 | `npm test` | 204 个离线用例（时区 / 卡池解析 / 当季奇物 / API 契约 / 交叉验证），失败则本次不产出 |
+| 回归测试 | `npm test` | 239 个离线用例（时区 / 卡池解析 / 外观奖池 / API 契约 / 交叉验证），失败则本次不产出 |
 | 抓取与生成 | `npm run crawl:once` | 13 款游戏的 B 站官号 + 各信源 → `data/` 与 `docs/` |
 | 交叉验证 | `npx tsx scripts/crosscheck.ts` | 官网 CMS / 海外官网 / App Store / bwiki / 垂媒 与 feed 逐字段对照 → `data/crosscheck.json`（`continue-on-error`，不阻断发布） |
 | 保住构建产物 | 复制 `docs/img`、`docs/api` → `apps/web/public/` | 防止下一步 vite 清空 `docs/` 时把图片与 API 弄丢 |
@@ -352,6 +353,8 @@ docs/                           构建产物（Pages 托管源）
 | `bluearchive-cargo` | L2 | 蔚蓝档案 | 日服/国际服卡池表（仅交叉校验，不渲染国服） |
 | `nte-guide` | L2 | 异环 | 角色名单（用于角色名校验） |
 | `planet-gacha` | L0 | 星布谷地 | **当季奇物**（外观池）官方概率公示 JSON：期次 / 类型 / 起止，写 `seasonal_curios[]`（独立管线 `src/curios/`） |
+| `silverpalace-site` | L0 | 白银之城 | 官网公告接口（`silverpalace.cn/server/index.php/home/news_list?lang=zh-cn&type=events`）：限时剧目（角色池，如「蝼蚁的复仇」→ 灰姑娘）/ 限时独白（动机池，非角色，按武器池口径丢弃），附基础/综合概率与保底次数 |
+| `bili-dynamics-curios` | L0 | 白银之城 | B 站官号正文里的「拾星入夜」有限外观奖池（10 枚珍宝彩蛋、抽满拿全）→ `seasonal_curios[]`，与角色卡池并列但独立 |
 
 失败与降级：
 
@@ -406,6 +409,9 @@ npx tsx scripts/crosscheck.ts --game petitplanet
 | `bwiki-xbgd` | L2 社区结构化 | 星布谷地 | `wiki.biligame.com/xbgd/api.php?action=query&list=recentchanges…` | 词条活跃度（不计入新鲜度） | 只有 `/xbgd/api.php` 可用，其它入口 301 回全站壳 |
 | `gamersky-xbgd` | L3 二手垂媒 | 星布谷地 | `gamersky.com/z/xbgd/` 列表页 | 上线日旁证、稿件时间线 | URL 含 `YYYYMM` 可做时间锚；`/rss/` 是 403 |
 | `yystv-rss` | L3 二手垂媒 | 星布谷地 | `yystv.cn/rss/feed` | 是否有更晚的报道 | 全站 RSS，按游戏名/别名过滤 |
+| `sp-site` | L0 官方一手 | 白银之城 | `silverpalace.cn/zh-cn/entrance` 的 `<title>` / `og:title` | 公测档期 | SSR 页标题直接写「全球公测定档 12 月 14 日」，`strict: true`；canonical 为 `silverpalace.leyuansu.com` |
+| `sp-appstore` | L1 官方分发 | 白银之城 | `itunes.apple.com/lookup?id=6758292180&country=cn` | 上架日（14 天容差）、评分、版本号、发行主体 | `sellerName` = Shanghai Happy Element World（乐元素） |
+| `sp-bwiki` | L2 社区结构化 | 白银之城 | `wiki.biligame.com/byzc/api.php?action=query&list=recentchanges…` | 词条活跃度（不计入新鲜度） | 官方 WIKI 平台，开服当天就有编辑；游民星空 `/z/byzc/`、`/z/silverpalace/` 均 404 未登记 |
 
 **实测不可自动化、只作人工参考**：微博（`m.weibo.cn` 接口要登录 cookie）、好游快爆（`/search/` 403 WAF）、萌娘百科（Cloudflare 挑战）、B 站游戏中心（无公开 JSON，纯 CSR）、Google Play（包名未上架）。
 
@@ -427,6 +433,18 @@ npx tsx scripts/crosscheck.ts --game petitplanet
 - 上线日：官网 CMS `2026-12-04`（公测定档 PV）、海外站 `2026-12-04`（og:description）、App Store `2026-11-30`（预下载上架，容差内）、游民星空 `2026-12-04` → 四源一致，feed 的 `release.date` 正确。
 - 下个版本：海外站标题写明「1.0 全新版本『沐雪季：冬日得闲时』12 月 11 日正式开启」，而 B 站官号当天只发公测 PV → 报告给出 `feed_behind`，已在 `config/curation.ts` 补了这条里程碑（版本节点本身仍由动态解析决定，不手写）。
 - 资讯新鲜度：官网 CMS 最新公告 12-03 18:21、App Store 12-01、游民星空 12-01，都早于 feed 最新一条 12-04 12:00 → `agree`。
+
+## 2026-12-14 《白银之城》全球公测接入（stage → live + 三源信源）
+
+- **事实核验**：B 站官号 12-14 10:30「公测现已开启」、12-11 预下载；App Store 国区 1.0.2（id `6758292180`，12-10 上架，评分 4.52 / 2672 条）；官网 SSR 标题「全球公测定档 12 月 14 日」；11:00（UTC+8）开服。
+- **配置**：`config/games.ts` 的 `stage` 由 `prelaunch` 改为 `live`、`download` 开放官方下载、`release.date` 定为 `2026-12-14T11:00:00+08:00`；`config/curation.ts` 换成公测口径（开服 / 创作者激励 12-14~01-25 / 开城之夜无人机天幕秀）。
+- **新信源（均为 L0 一手）**：
+  1. `silverpalace-site`：官网公告接口 `silverpalace.cn/server/index.php/home/news_list?lang=zh-cn&type=events`（base 来自 Nuxt runtimeConfig `public.apiBase`，原先前端 `/home/*` 找不到就是因为漏了这段）。解析「限时剧目」（角色池，如「蝼蚁的复仇」→ 限定 5★ 灰姑娘）与「限时独白」（动机池），并把「基础 0.4% / 综合 1.4% / 至多 100 次破幕」等概率口径写进 `note` / `evidence`。
+  2. `bili-dynamics-curios`：B 站官号正文里的「拾星入夜」有限外观奖池（10 枚珍宝彩蛋、抽满 10 次拿全）→ `seasonal_curios[]`，与角色卡池并列但独立；前端块标题统一为中性「外观奖池」。
+- **交叉验证**：登记 `sp-site`（L0，`strict`）/ `sp-appstore`（L1）/ `sp-bwiki`（L2），`yystv-rss` 覆盖游戏加白银之城。首跑 release 三源一致、`conflicts=0`。同时修掉 `scripts/crosscheck.ts` 的老毛病：**多游戏共享一个源（全站 RSS / 垂媒列表）时按「源 × 游戏」各解析一次**，否则白银之城会用星布谷地的别名过滤成 0 条、并把「无该源数据」串到别的游戏上。
+- **口径**：白银之城有三套抽取——角色「限时剧目」、动机「限时独白」、外观「拾星入夜」。动机是道具不是角色，按**武器池先例**不进 `up_banners` / `current_up_characters`（health 里会留一行「丢弃无 UP 角色的卡池: 她心、炉芯」）。
+- **已知限制**：`data/char-names.json` 目前只收了「灰姑娘」1 条，字典 <8 条会强制降置信度 → 卡片上该池显示「待核实」；补到 8 条（或接一个 roster 源）即回 `high`。
+- **测试**：`npm test` 239 用例全绿；`npm run verify:facts` 0 conflict；`data/health.json` 的 `banner_sources` 里 `silverpalace-site`（2 候选）、`curio_sources` 里 `bili-dynamics-curios`（1 候选）均有数。
 
 ## 部署到其他静态托管（帽子云 / Cloudflare Pages / Vercel 等）
 
