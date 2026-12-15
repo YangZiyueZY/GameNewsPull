@@ -1,9 +1,9 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-15T00:06:29+08:00",
-  "generated_at_utc": "2026-12-14T16:06:29.000Z",
-  "count": 51,
+  "generated_at": "2026-12-16T04:44:40+08:00",
+  "generated_at_utc": "2026-12-15T20:44:40.000Z",
+  "count": 50,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
@@ -1006,22 +1006,6 @@
         }
       ],
       "cover": null
-    },
-    {
-      "id": "1272637245517463556",
-      "game_key": "endfield",
-      "game_name": "明日方舟：终末地",
-      "title": "新章揭幕，火种未熄。《明日方舟：终末地》全新版本&2.0揭幕前瞻特别节目即将于11月21日19:30播出。",
-      "summary": "新章揭幕，火种未熄。\n《明日方舟：终末地》全新版本&2.0揭幕前瞻特别节目即将于11月21日19:30播出。",
-      "url": "https://www.bilibili.com/video/BV1NgsB67EYH",
-      "published_at": "2026-11-20T12:02:29+08:00",
-      "type": "video",
-      "images": [],
-      "cover": {
-        "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/22e72faa2a522119.jpg",
-        "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/22e72faa2a522119.jpg",
-        "local": "img/22e72faa2a522119.jpg"
-      }
     }
   ]
 }

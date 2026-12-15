@@ -1,8 +1,8 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-15T00:06:29+08:00",
-  "generated_at_utc": "2026-12-14T16:06:29.000Z",
+  "generated_at": "2026-12-16T04:44:40+08:00",
+  "generated_at_utc": "2026-12-15T20:44:40.000Z",
   "count": 1,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
@@ -83,7 +83,7 @@
     "next_version_at": null,
     "next_version_kind": null,
     "next_content": [],
-    "days_to_next_version": 2,
+    "days_to_next_version": 1,
     "preview_status": "尚未发布",
     "preview_title": null,
     "preview_start_at": null,
@@ -109,7 +109,7 @@
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1274105486497546261",
-            "fetched_at": "2026-12-15T00:05:58+08:00"
+            "fetched_at": "2026-12-16T04:44:24+08:00"
           }
         ],
         "version": null,
@@ -135,7 +135,7 @@
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1274105486497546261",
-            "fetched_at": "2026-12-15T00:05:58+08:00"
+            "fetched_at": "2026-12-16T04:44:24+08:00"
           }
         ],
         "version": null,
@@ -154,14 +154,14 @@
         "start_at": "2026-12-10T14:00:00+08:00",
         "end_at": "2026-12-17T13:59:00+08:00",
         "status": "进行中",
-        "days_remaining": 2,
+        "days_remaining": 1,
         "confidence": "high",
         "sources": [
           {
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1279671764124696577",
-            "fetched_at": "2026-12-15T00:05:58+08:00"
+            "fetched_at": "2026-12-16T04:44:24+08:00"
           }
         ],
         "version": null,
@@ -180,14 +180,14 @@
         "start_at": "2026-12-10T14:00:00+08:00",
         "end_at": "2026-12-17T13:59:00+08:00",
         "status": "进行中",
-        "days_remaining": 2,
+        "days_remaining": 1,
         "confidence": "high",
         "sources": [
           {
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1279671764124696577",
-            "fetched_at": "2026-12-15T00:05:58+08:00"
+            "fetched_at": "2026-12-16T04:44:24+08:00"
           }
         ],
         "version": null,
@@ -206,45 +206,45 @@
         "url": "https://www.bilibili.com/opus/1256680050429788165",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-15T00:06:29+08:00"
+        "checked_at": "2026-12-16T04:44:40+08:00"
       },
       {
         "title": "互动抽奖 #蔚蓝档案#",
         "url": "https://www.bilibili.com/opus/1256680067577151489",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-15T00:06:29+08:00"
+        "checked_at": "2026-12-16T04:44:40+08:00"
       },
       {
         "title": "#蔚蓝档案# 老师，限时复刻活动【-ive aLIVE! 】现已开启！",
         "url": "https://www.bilibili.com/opus/1256710868980203525",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-15T00:06:29+08:00"
+        "checked_at": "2026-12-16T04:44:40+08:00"
       },
       {
         "title": "互动抽奖 #蔚蓝档案#",
         "url": "https://www.bilibili.com/opus/1257136081464197252",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-15T00:06:29+08:00"
+        "checked_at": "2026-12-16T04:44:40+08:00"
       },
       {
         "title": "互动抽奖 #蔚蓝档案#",
         "url": "https://www.bilibili.com/opus/1257143821022527587",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-15T00:06:29+08:00"
+        "checked_at": "2026-12-16T04:44:40+08:00"
       },
       {
         "title": "#蔚蓝档案# “欢迎连接【什亭之箱】，老师。”",
         "url": "https://www.bilibili.com/opus/1258299944611086340",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-15T00:06:29+08:00"
+        "checked_at": "2026-12-16T04:44:40+08:00"
       }
     ],
-    "facts_checked_at": "2026-12-15T00:06:29+08:00",
+    "facts_checked_at": "2026-12-16T04:44:40+08:00",
     "pact_banners": [],
     "next_node_at": "2026-12-17T13:59:00+08:00",
     "next_node_label": "本期卡池结束（威震七海的温柔月光）",

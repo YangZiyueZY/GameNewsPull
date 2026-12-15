@@ -1,14 +1,36 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-15T00:06:29+08:00",
-  "generated_at_utc": "2026-12-14T16:06:29.000Z",
+  "generated_at": "2026-12-16T04:44:40+08:00",
+  "generated_at_utc": "2026-12-15T20:44:40.000Z",
   "count": 50,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "sp-site:49",
+      "game_key": "silverpalace",
+      "game_name": "白银之城",
+      "title": "违规账号处罚公示",
+      "summary": "违规账号处罚公示-2026/12/14",
+      "url": "https://www.silverpalace.cn/zh-cn/newsDetail?id=49",
+      "published_at": "2026-12-15T00:35:45+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://tinystatic.happyelements.cn/official/image/20261214/fd88a929d6b54c54ab8587f842ed5e23.jpg",
+          "fallback": "https://tinystatic.happyelements.cn/official/image/20261214/fd88a929d6b54c54ab8587f842ed5e23.jpg",
+          "local": "https://tinystatic.happyelements.cn/official/image/20261214/fd88a929d6b54c54ab8587f842ed5e23.jpg"
+        }
+      ],
+      "cover": {
+        "url": "https://tinystatic.happyelements.cn/official/image/20261214/fd88a929d6b54c54ab8587f842ed5e23.jpg",
+        "fallback": "https://tinystatic.happyelements.cn/official/image/20261214/fd88a929d6b54c54ab8587f842ed5e23.jpg",
+        "local": "https://tinystatic.happyelements.cn/official/image/20261214/fd88a929d6b54c54ab8587f842ed5e23.jpg"
+      }
+    },
     {
       "id": "1281681347127017475",
       "game_key": "azurlane",
@@ -1201,29 +1223,6 @@
           "url": "https://i0.hdslb.com/bfs/new_dyn/f0dbff3aad4b5b8a2b07d8db53197ca31265652806.jpg",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/f0dbff3aad4b5b8a2b07d8db53197ca31265652806.jpg",
           "local": "https://i0.hdslb.com/bfs/new_dyn/f0dbff3aad4b5b8a2b07d8db53197ca31265652806.jpg"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1280800481515405337",
-      "game_key": "silverpalace",
-      "game_name": "白银之城",
-      "title": "《白银之城》版本日历",
-      "summary": "#白银之城##白银之城突袭上线##白银之城预抽卡送5080# \n亲爱的侦探：\n《白银之城》全球公测将于12月14日正式开启！\n以下为版本日历，请各位侦探查收。\n\n----------------------------------\n《白银之城》将于2026年12月14日全球同步开启公测，预下载现已开启！\n▍「疑案开幕」预抽卡活动开启中\n参与网页活动邀请好友预约，即可领取专属游戏道具、更有机会抽5080显卡~\n点击参与>>>https://www.bilibili.com/blackboard/era/ro7bzXmkZ2XJ8Ela.html\n▍预约里程碑奖励现已全部解锁\n公测正式开启后，侦探可通过游戏内邮件获得四星角色「考狄莱·坏学生」、【演绎弹】×20 等奖励。\n点击前往下载>>>https://www.biligame.com/detail/?id=114678",
-      "url": "https://www.bilibili.com/opus/1280800481515405337",
-      "published_at": "2026-12-12T12:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/51b9402c88a2f12748add7cffddb65863546879304403742.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/51b9402c88a2f12748add7cffddb65863546879304403742.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/51b9402c88a2f12748add7cffddb65863546879304403742.png"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/5f8f49a60f7a4e05d494e91b1418da063546879304403742.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/5f8f49a60f7a4e05d494e91b1418da063546879304403742.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/5f8f49a60f7a4e05d494e91b1418da063546879304403742.png"
         }
       ],
       "cover": null

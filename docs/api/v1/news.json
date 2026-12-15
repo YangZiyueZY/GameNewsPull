@@ -1,14 +1,36 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-15T00:06:29+08:00",
-  "generated_at_utc": "2026-12-14T16:06:29.000Z",
+  "generated_at": "2026-12-16T04:44:40+08:00",
+  "generated_at_utc": "2026-12-15T20:44:40.000Z",
   "count": 500,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "sp-site:49",
+      "game_key": "silverpalace",
+      "game_name": "白银之城",
+      "title": "违规账号处罚公示",
+      "summary": "违规账号处罚公示-2026/12/14",
+      "url": "https://www.silverpalace.cn/zh-cn/newsDetail?id=49",
+      "published_at": "2026-12-15T00:35:45+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://tinystatic.happyelements.cn/official/image/20261214/fd88a929d6b54c54ab8587f842ed5e23.jpg",
+          "fallback": "https://tinystatic.happyelements.cn/official/image/20261214/fd88a929d6b54c54ab8587f842ed5e23.jpg",
+          "local": "https://tinystatic.happyelements.cn/official/image/20261214/fd88a929d6b54c54ab8587f842ed5e23.jpg"
+        }
+      ],
+      "cover": {
+        "url": "https://tinystatic.happyelements.cn/official/image/20261214/fd88a929d6b54c54ab8587f842ed5e23.jpg",
+        "fallback": "https://tinystatic.happyelements.cn/official/image/20261214/fd88a929d6b54c54ab8587f842ed5e23.jpg",
+        "local": "https://tinystatic.happyelements.cn/official/image/20261214/fd88a929d6b54c54ab8587f842ed5e23.jpg"
+      }
+    },
     {
       "id": "1281681347127017475",
       "game_key": "azurlane",
@@ -2149,6 +2171,28 @@
       "cover": null
     },
     {
+      "id": "planet-cms:168314",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "title": "《星布谷地》同人周边运行指引（大陆地区）V1.0",
+      "summary": "",
+      "url": "https://planet.mihoyo.com/news?tab=0&detail=168314",
+      "published_at": "2026-12-11T18:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://fastcdn.mihoyo.com/content-v2/hyg/168314/bef6011a7df2d4e508ecc25faf140903_1194690348379360884.jpg",
+          "fallback": "https://fastcdn.mihoyo.com/content-v2/hyg/168314/bef6011a7df2d4e508ecc25faf140903_1194690348379360884.jpg",
+          "local": "https://fastcdn.mihoyo.com/content-v2/hyg/168314/bef6011a7df2d4e508ecc25faf140903_1194690348379360884.jpg"
+        }
+      ],
+      "cover": {
+        "url": "https://fastcdn.mihoyo.com/content-v2/hyg/168314/bef6011a7df2d4e508ecc25faf140903_1194690348379360884.jpg",
+        "fallback": "https://fastcdn.mihoyo.com/content-v2/hyg/168314/bef6011a7df2d4e508ecc25faf140903_1194690348379360884.jpg",
+        "local": "https://fastcdn.mihoyo.com/content-v2/hyg/168314/bef6011a7df2d4e508ecc25faf140903_1194690348379360884.jpg"
+      }
+    },
+    {
       "id": "1280506705790107651",
       "game_key": "arknights",
       "game_name": "明日方舟",
@@ -2868,6 +2912,28 @@
       "cover": null
     },
     {
+      "id": "planet-cms:168254",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "title": "「沐雪季」旅行季卡 上线说明",
+      "summary": "",
+      "url": "https://planet.mihoyo.com/news?tab=0&detail=168254",
+      "published_at": "2026-12-10T10:30:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://fastcdn.mihoyo.com/content-v2/hyg/168254/e1dee3c82ca4505940416d6a9bebc23a_42650406684274063.jpg",
+          "fallback": "https://fastcdn.mihoyo.com/content-v2/hyg/168254/e1dee3c82ca4505940416d6a9bebc23a_42650406684274063.jpg",
+          "local": "https://fastcdn.mihoyo.com/content-v2/hyg/168254/e1dee3c82ca4505940416d6a9bebc23a_42650406684274063.jpg"
+        }
+      ],
+      "cover": {
+        "url": "https://fastcdn.mihoyo.com/content-v2/hyg/168254/e1dee3c82ca4505940416d6a9bebc23a_42650406684274063.jpg",
+        "fallback": "https://fastcdn.mihoyo.com/content-v2/hyg/168254/e1dee3c82ca4505940416d6a9bebc23a_42650406684274063.jpg",
+        "local": "https://fastcdn.mihoyo.com/content-v2/hyg/168254/e1dee3c82ca4505940416d6a9bebc23a_42650406684274063.jpg"
+      }
+    },
+    {
       "id": "1280027389578969093",
       "game_key": "petitplanet",
       "game_name": "星布谷地",
@@ -2983,6 +3049,18 @@
         "fallback": "https://i2.hdslb.com/bfs/archive/d1578ac0e1afa5aa83ee238140ae0afff303e5e9.jpg",
         "local": "https://i2.hdslb.com/bfs/archive/d1578ac0e1afa5aa83ee238140ae0afff303e5e9.jpg"
       }
+    },
+    {
+      "id": "planet-cms:168259",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "title": "关于近期外挂违规行为的处理公示",
+      "summary": "",
+      "url": "https://planet.mihoyo.com/news?tab=0&detail=168259",
+      "published_at": "2026-12-09T19:04:11+08:00",
+      "type": "dynamic",
+      "images": [],
+      "cover": null
     },
     {
       "id": "1279780175524921347",
@@ -5398,6 +5476,106 @@
       }
     },
     {
+      "id": "planet-cms:165796",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "title": "《星布谷地》星海唤舟概率公示",
+      "summary": "",
+      "url": "https://planet.mihoyo.com/news?tab=0&detail=165796",
+      "published_at": "2026-12-04T09:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://fastcdn.mihoyo.com/content-v2/hyg/165796/eeb5d42ececc2e4072d69c9404ac98ee_1178813710923287969.png",
+          "fallback": "https://fastcdn.mihoyo.com/content-v2/hyg/165796/eeb5d42ececc2e4072d69c9404ac98ee_1178813710923287969.png",
+          "local": "https://fastcdn.mihoyo.com/content-v2/hyg/165796/eeb5d42ececc2e4072d69c9404ac98ee_1178813710923287969.png"
+        }
+      ],
+      "cover": {
+        "url": "https://fastcdn.mihoyo.com/content-v2/hyg/165796/eeb5d42ececc2e4072d69c9404ac98ee_1178813710923287969.png",
+        "fallback": "https://fastcdn.mihoyo.com/content-v2/hyg/165796/eeb5d42ececc2e4072d69c9404ac98ee_1178813710923287969.png",
+        "local": "https://fastcdn.mihoyo.com/content-v2/hyg/165796/eeb5d42ececc2e4072d69c9404ac98ee_1178813710923287969.png"
+      }
+    },
+    {
+      "id": "planet-cms:167437",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "title": "《星布谷地》发型染色概率公示",
+      "summary": "",
+      "url": "https://planet.mihoyo.com/news?tab=0&detail=167437",
+      "published_at": "2026-12-04T09:00:00+08:00",
+      "type": "dynamic",
+      "images": [],
+      "cover": null
+    },
+    {
+      "id": "planet-cms:167631",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "title": "「致种星人的一封信」活动说明",
+      "summary": "",
+      "url": "https://planet.mihoyo.com/news?tab=0&detail=167631",
+      "published_at": "2026-12-04T08:30:30+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://fastcdn.mihoyo.com/content-v2/hyg/167631/2c04307c1429088ed5d6cb6a3598d2b2_5140797807398647694.jpg",
+          "fallback": "https://fastcdn.mihoyo.com/content-v2/hyg/167631/2c04307c1429088ed5d6cb6a3598d2b2_5140797807398647694.jpg",
+          "local": "https://fastcdn.mihoyo.com/content-v2/hyg/167631/2c04307c1429088ed5d6cb6a3598d2b2_5140797807398647694.jpg"
+        }
+      ],
+      "cover": {
+        "url": "https://fastcdn.mihoyo.com/content-v2/hyg/167631/2c04307c1429088ed5d6cb6a3598d2b2_5140797807398647694.jpg",
+        "fallback": "https://fastcdn.mihoyo.com/content-v2/hyg/167631/2c04307c1429088ed5d6cb6a3598d2b2_5140797807398647694.jpg",
+        "local": "https://fastcdn.mihoyo.com/content-v2/hyg/167631/2c04307c1429088ed5d6cb6a3598d2b2_5140797807398647694.jpg"
+      }
+    },
+    {
+      "id": "planet-cms:167630",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "title": "《星布谷地》社区友好公约",
+      "summary": "",
+      "url": "https://planet.mihoyo.com/news?tab=0&detail=167630",
+      "published_at": "2026-12-04T08:30:20+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://fastcdn.mihoyo.com/content-v2/hyg/167630/b845486a175e0fca179fb512d243b46d_8455356103832224638.png",
+          "fallback": "https://fastcdn.mihoyo.com/content-v2/hyg/167630/b845486a175e0fca179fb512d243b46d_8455356103832224638.png",
+          "local": "https://fastcdn.mihoyo.com/content-v2/hyg/167630/b845486a175e0fca179fb512d243b46d_8455356103832224638.png"
+        }
+      ],
+      "cover": {
+        "url": "https://fastcdn.mihoyo.com/content-v2/hyg/167630/b845486a175e0fca179fb512d243b46d_8455356103832224638.png",
+        "fallback": "https://fastcdn.mihoyo.com/content-v2/hyg/167630/b845486a175e0fca179fb512d243b46d_8455356103832224638.png",
+        "local": "https://fastcdn.mihoyo.com/content-v2/hyg/167630/b845486a175e0fca179fb512d243b46d_8455356103832224638.png"
+      }
+    },
+    {
+      "id": "planet-cms:167629",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "title": "《星布谷地》防沉迷系统公告",
+      "summary": "",
+      "url": "https://planet.mihoyo.com/news?tab=0&detail=167629",
+      "published_at": "2026-12-04T08:30:10+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://fastcdn.mihoyo.com/content-v2/hyg/167629/03941f97b09ed000ac62db4da994e424_8267169809448078084.jpg",
+          "fallback": "https://fastcdn.mihoyo.com/content-v2/hyg/167629/03941f97b09ed000ac62db4da994e424_8267169809448078084.jpg",
+          "local": "https://fastcdn.mihoyo.com/content-v2/hyg/167629/03941f97b09ed000ac62db4da994e424_8267169809448078084.jpg"
+        }
+      ],
+      "cover": {
+        "url": "https://fastcdn.mihoyo.com/content-v2/hyg/167629/03941f97b09ed000ac62db4da994e424_8267169809448078084.jpg",
+        "fallback": "https://fastcdn.mihoyo.com/content-v2/hyg/167629/03941f97b09ed000ac62db4da994e424_8267169809448078084.jpg",
+        "local": "https://fastcdn.mihoyo.com/content-v2/hyg/167629/03941f97b09ed000ac62db4da994e424_8267169809448078084.jpg"
+      }
+    },
+    {
       "id": "1277762236680503297",
       "game_key": "petitplanet",
       "game_name": "星布谷地",
@@ -5449,6 +5627,18 @@
       "cover": null
     },
     {
+      "id": "planet-cms:167632",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "title": "《星布谷地》违规泄密问题等处理声明",
+      "summary": "",
+      "url": "https://planet.mihoyo.com/news?tab=0&detail=167632",
+      "published_at": "2026-12-03T20:00:00+08:00",
+      "type": "dynamic",
+      "images": [],
+      "cover": null
+    },
+    {
       "id": "1277575770688978944",
       "game_key": "azurlane",
       "game_name": "碧蓝航线",
@@ -5459,6 +5649,160 @@
       "type": "dynamic",
       "images": [],
       "cover": null
+    },
+    {
+      "id": "planet-cms:167610",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "title": "「星海唤舟」限时上新：「寻梦星辰」「寻梦星河」服饰套装限时上新！",
+      "summary": "",
+      "url": "https://planet.mihoyo.com/news?tab=0&detail=167610",
+      "published_at": "2026-12-03T17:10:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://fastcdn.mihoyo.com/content-v2/hyg/167610/f512c1cde85af2dcc899bd3e0a39e53c_1195367268009842813.jpg",
+          "fallback": "https://fastcdn.mihoyo.com/content-v2/hyg/167610/f512c1cde85af2dcc899bd3e0a39e53c_1195367268009842813.jpg",
+          "local": "https://fastcdn.mihoyo.com/content-v2/hyg/167610/f512c1cde85af2dcc899bd3e0a39e53c_1195367268009842813.jpg"
+        }
+      ],
+      "cover": {
+        "url": "https://fastcdn.mihoyo.com/content-v2/hyg/167610/f512c1cde85af2dcc899bd3e0a39e53c_1195367268009842813.jpg",
+        "fallback": "https://fastcdn.mihoyo.com/content-v2/hyg/167610/f512c1cde85af2dcc899bd3e0a39e53c_1195367268009842813.jpg",
+        "local": "https://fastcdn.mihoyo.com/content-v2/hyg/167610/f512c1cde85af2dcc899bd3e0a39e53c_1195367268009842813.jpg"
+      }
+    },
+    {
+      "id": "planet-cms:167609",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "title": "「星海唤舟」限时上新：「花野栖居」主题家具限时上新！",
+      "summary": "",
+      "url": "https://planet.mihoyo.com/news?tab=0&detail=167609",
+      "published_at": "2026-12-03T17:09:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://fastcdn.mihoyo.com/content-v2/hyg/167609/59015deb14f1b75eecba5989b81aa817_8560350464226020849.png",
+          "fallback": "https://fastcdn.mihoyo.com/content-v2/hyg/167609/59015deb14f1b75eecba5989b81aa817_8560350464226020849.png",
+          "local": "https://fastcdn.mihoyo.com/content-v2/hyg/167609/59015deb14f1b75eecba5989b81aa817_8560350464226020849.png"
+        }
+      ],
+      "cover": {
+        "url": "https://fastcdn.mihoyo.com/content-v2/hyg/167609/59015deb14f1b75eecba5989b81aa817_8560350464226020849.png",
+        "fallback": "https://fastcdn.mihoyo.com/content-v2/hyg/167609/59015deb14f1b75eecba5989b81aa817_8560350464226020849.png",
+        "local": "https://fastcdn.mihoyo.com/content-v2/hyg/167609/59015deb14f1b75eecba5989b81aa817_8560350464226020849.png"
+      }
+    },
+    {
+      "id": "planet-cms:167608",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "title": "「星海唤舟」限时上新：「云摇晴空」「乌有雨」服饰套装限时上新！",
+      "summary": "",
+      "url": "https://planet.mihoyo.com/news?tab=0&detail=167608",
+      "published_at": "2026-12-03T17:08:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://fastcdn.mihoyo.com/content-v2/hyg/167608/264b9a939d14804cb61084b1d5a29c22_1389797352493934289.png",
+          "fallback": "https://fastcdn.mihoyo.com/content-v2/hyg/167608/264b9a939d14804cb61084b1d5a29c22_1389797352493934289.png",
+          "local": "https://fastcdn.mihoyo.com/content-v2/hyg/167608/264b9a939d14804cb61084b1d5a29c22_1389797352493934289.png"
+        }
+      ],
+      "cover": {
+        "url": "https://fastcdn.mihoyo.com/content-v2/hyg/167608/264b9a939d14804cb61084b1d5a29c22_1389797352493934289.png",
+        "fallback": "https://fastcdn.mihoyo.com/content-v2/hyg/167608/264b9a939d14804cb61084b1d5a29c22_1389797352493934289.png",
+        "local": "https://fastcdn.mihoyo.com/content-v2/hyg/167608/264b9a939d14804cb61084b1d5a29c22_1389797352493934289.png"
+      }
+    },
+    {
+      "id": "planet-cms:167607",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "title": "「星海唤舟」限时上新：「露芽星」主题家具限时上新！",
+      "summary": "",
+      "url": "https://planet.mihoyo.com/news?tab=0&detail=167607",
+      "published_at": "2026-12-03T17:07:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://fastcdn.mihoyo.com/content-v2/hyg/167607/462dc45b7e6a8be38f48840ed1a0e086_1589642597927389804.jpg",
+          "fallback": "https://fastcdn.mihoyo.com/content-v2/hyg/167607/462dc45b7e6a8be38f48840ed1a0e086_1589642597927389804.jpg",
+          "local": "https://fastcdn.mihoyo.com/content-v2/hyg/167607/462dc45b7e6a8be38f48840ed1a0e086_1589642597927389804.jpg"
+        }
+      ],
+      "cover": {
+        "url": "https://fastcdn.mihoyo.com/content-v2/hyg/167607/462dc45b7e6a8be38f48840ed1a0e086_1589642597927389804.jpg",
+        "fallback": "https://fastcdn.mihoyo.com/content-v2/hyg/167607/462dc45b7e6a8be38f48840ed1a0e086_1589642597927389804.jpg",
+        "local": "https://fastcdn.mihoyo.com/content-v2/hyg/167607/462dc45b7e6a8be38f48840ed1a0e086_1589642597927389804.jpg"
+      }
+    },
+    {
+      "id": "planet-cms:167606",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "title": "「奇物商城」上新说明",
+      "summary": "",
+      "url": "https://planet.mihoyo.com/news?tab=0&detail=167606",
+      "published_at": "2026-12-03T17:06:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://fastcdn.mihoyo.com/content-v2/hyg/167606/6e717125414c1b19bdcb9708a37a83f3_1745625464515657726.jpg",
+          "fallback": "https://fastcdn.mihoyo.com/content-v2/hyg/167606/6e717125414c1b19bdcb9708a37a83f3_1745625464515657726.jpg",
+          "local": "https://fastcdn.mihoyo.com/content-v2/hyg/167606/6e717125414c1b19bdcb9708a37a83f3_1745625464515657726.jpg"
+        }
+      ],
+      "cover": {
+        "url": "https://fastcdn.mihoyo.com/content-v2/hyg/167606/6e717125414c1b19bdcb9708a37a83f3_1745625464515657726.jpg",
+        "fallback": "https://fastcdn.mihoyo.com/content-v2/hyg/167606/6e717125414c1b19bdcb9708a37a83f3_1745625464515657726.jpg",
+        "local": "https://fastcdn.mihoyo.com/content-v2/hyg/167606/6e717125414c1b19bdcb9708a37a83f3_1745625464515657726.jpg"
+      }
+    },
+    {
+      "id": "planet-cms:167605",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "title": "「树下七日七盏茶」活动说明",
+      "summary": "",
+      "url": "https://planet.mihoyo.com/news?tab=0&detail=167605",
+      "published_at": "2026-12-03T17:05:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://fastcdn.mihoyo.com/content-v2/hyg/167605/d919097dbc8277574f3fe9e45d1e461e_564559582272063562.png",
+          "fallback": "https://fastcdn.mihoyo.com/content-v2/hyg/167605/d919097dbc8277574f3fe9e45d1e461e_564559582272063562.png",
+          "local": "https://fastcdn.mihoyo.com/content-v2/hyg/167605/d919097dbc8277574f3fe9e45d1e461e_564559582272063562.png"
+        }
+      ],
+      "cover": {
+        "url": "https://fastcdn.mihoyo.com/content-v2/hyg/167605/d919097dbc8277574f3fe9e45d1e461e_564559582272063562.png",
+        "fallback": "https://fastcdn.mihoyo.com/content-v2/hyg/167605/d919097dbc8277574f3fe9e45d1e461e_564559582272063562.png",
+        "local": "https://fastcdn.mihoyo.com/content-v2/hyg/167605/d919097dbc8277574f3fe9e45d1e461e_564559582272063562.png"
+      }
+    },
+    {
+      "id": "planet-cms:167604",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "title": "「种星成长礼」活动说明",
+      "summary": "",
+      "url": "https://planet.mihoyo.com/news?tab=0&detail=167604",
+      "published_at": "2026-12-03T17:04:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://fastcdn.mihoyo.com/content-v2/hyg/167604/e9ef1b17ace30c358e2e3d28cf103adb_4255879503826353004.png",
+          "fallback": "https://fastcdn.mihoyo.com/content-v2/hyg/167604/e9ef1b17ace30c358e2e3d28cf103adb_4255879503826353004.png",
+          "local": "https://fastcdn.mihoyo.com/content-v2/hyg/167604/e9ef1b17ace30c358e2e3d28cf103adb_4255879503826353004.png"
+        }
+      ],
+      "cover": {
+        "url": "https://fastcdn.mihoyo.com/content-v2/hyg/167604/e9ef1b17ace30c358e2e3d28cf103adb_4255879503826353004.png",
+        "fallback": "https://fastcdn.mihoyo.com/content-v2/hyg/167604/e9ef1b17ace30c358e2e3d28cf103adb_4255879503826353004.png",
+        "local": "https://fastcdn.mihoyo.com/content-v2/hyg/167604/e9ef1b17ace30c358e2e3d28cf103adb_4255879503826353004.png"
+      }
     },
     {
       "id": "1277538030842806329",
@@ -6748,6 +7092,50 @@
       }
     },
     {
+      "id": "planet-cms:167484",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "title": "《星布谷地》内容创作指引",
+      "summary": "",
+      "url": "https://planet.mihoyo.com/news?tab=0&detail=167484",
+      "published_at": "2026-12-01T09:10:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://fastcdn.mihoyo.com/content-v2/hyg/167484/0cd2e4a9cd8bb63d526c501c46c03bb6_1302603861403393125.jpg",
+          "fallback": "https://fastcdn.mihoyo.com/content-v2/hyg/167484/0cd2e4a9cd8bb63d526c501c46c03bb6_1302603861403393125.jpg",
+          "local": "https://fastcdn.mihoyo.com/content-v2/hyg/167484/0cd2e4a9cd8bb63d526c501c46c03bb6_1302603861403393125.jpg"
+        }
+      ],
+      "cover": {
+        "url": "https://fastcdn.mihoyo.com/content-v2/hyg/167484/0cd2e4a9cd8bb63d526c501c46c03bb6_1302603861403393125.jpg",
+        "fallback": "https://fastcdn.mihoyo.com/content-v2/hyg/167484/0cd2e4a9cd8bb63d526c501c46c03bb6_1302603861403393125.jpg",
+        "local": "https://fastcdn.mihoyo.com/content-v2/hyg/167484/0cd2e4a9cd8bb63d526c501c46c03bb6_1302603861403393125.jpg"
+      }
+    },
+    {
+      "id": "planet-cms:167483",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "title": "《星布谷地》公平运营声明",
+      "summary": "",
+      "url": "https://planet.mihoyo.com/news?tab=0&detail=167483",
+      "published_at": "2026-12-01T09:10:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://fastcdn.mihoyo.com/content-v2/hyg/167483/efb6a5b6d6d77c6fb5b5b861c0016050_1389820086588521783.jpg",
+          "fallback": "https://fastcdn.mihoyo.com/content-v2/hyg/167483/efb6a5b6d6d77c6fb5b5b861c0016050_1389820086588521783.jpg",
+          "local": "https://fastcdn.mihoyo.com/content-v2/hyg/167483/efb6a5b6d6d77c6fb5b5b861c0016050_1389820086588521783.jpg"
+        }
+      ],
+      "cover": {
+        "url": "https://fastcdn.mihoyo.com/content-v2/hyg/167483/efb6a5b6d6d77c6fb5b5b861c0016050_1389820086588521783.jpg",
+        "fallback": "https://fastcdn.mihoyo.com/content-v2/hyg/167483/efb6a5b6d6d77c6fb5b5b861c0016050_1389820086588521783.jpg",
+        "local": "https://fastcdn.mihoyo.com/content-v2/hyg/167483/efb6a5b6d6d77c6fb5b5b861c0016050_1389820086588521783.jpg"
+      }
+    },
+    {
       "id": "1276672158962024457",
       "game_key": "petitplanet",
       "game_name": "星布谷地",
@@ -6794,6 +7182,50 @@
         }
       ],
       "cover": null
+    },
+    {
+      "id": "planet-cms:167457",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "title": "设备推荐清单",
+      "summary": "",
+      "url": "https://planet.mihoyo.com/news?tab=0&detail=167457",
+      "published_at": "2026-12-01T09:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://fastcdn.mihoyo.com/content-v2/hyg/167457/acb530de73ba1726de3475e53cd8aeb4_5654370302942693331.png",
+          "fallback": "https://fastcdn.mihoyo.com/content-v2/hyg/167457/acb530de73ba1726de3475e53cd8aeb4_5654370302942693331.png",
+          "local": "https://fastcdn.mihoyo.com/content-v2/hyg/167457/acb530de73ba1726de3475e53cd8aeb4_5654370302942693331.png"
+        }
+      ],
+      "cover": {
+        "url": "https://fastcdn.mihoyo.com/content-v2/hyg/167457/acb530de73ba1726de3475e53cd8aeb4_5654370302942693331.png",
+        "fallback": "https://fastcdn.mihoyo.com/content-v2/hyg/167457/acb530de73ba1726de3475e53cd8aeb4_5654370302942693331.png",
+        "local": "https://fastcdn.mihoyo.com/content-v2/hyg/167457/acb530de73ba1726de3475e53cd8aeb4_5654370302942693331.png"
+      }
+    },
+    {
+      "id": "planet-cms:167456",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "title": "《星布谷地》公测常见问题答疑",
+      "summary": "",
+      "url": "https://planet.mihoyo.com/news?tab=0&detail=167456",
+      "published_at": "2026-12-01T09:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://fastcdn.mihoyo.com/content-v2/hyg/167456/3502cdf29466808a03cf362c3b33b288_7314152720324864314.png",
+          "fallback": "https://fastcdn.mihoyo.com/content-v2/hyg/167456/3502cdf29466808a03cf362c3b33b288_7314152720324864314.png",
+          "local": "https://fastcdn.mihoyo.com/content-v2/hyg/167456/3502cdf29466808a03cf362c3b33b288_7314152720324864314.png"
+        }
+      ],
+      "cover": {
+        "url": "https://fastcdn.mihoyo.com/content-v2/hyg/167456/3502cdf29466808a03cf362c3b33b288_7314152720324864314.png",
+        "fallback": "https://fastcdn.mihoyo.com/content-v2/hyg/167456/3502cdf29466808a03cf362c3b33b288_7314152720324864314.png",
+        "local": "https://fastcdn.mihoyo.com/content-v2/hyg/167456/3502cdf29466808a03cf362c3b33b288_7314152720324864314.png"
+      }
     },
     {
       "id": "1276534290508677120",
@@ -11401,482 +11833,6 @@
         "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/b2424390991dc361.jpg",
         "local": "img/b2424390991dc361.jpg"
       }
-    },
-    {
-      "id": "1272750510209761289",
-      "game_key": "zzz",
-      "game_name": "绝区零",
-      "title": "#绝区零# #长日终尽# 《绝区零》官方调频统计工具上线！",
-      "summary": "#绝区零# #长日终尽# \n《绝区零》官方调频统计工具上线！\n \n绳匠前往官方小程序，登录后即可查看调频记录，欢迎复制评论区链接前往体验！\n  \n—— 欢迎来到罗斯凯利法！——\n▼《绝区零》3.4版本「长日终尽」将于12月2日上线！\n3.4版本「决战于黎明之前」预约活动现已开启，参与版本预约&签到活动，可领取640菲林！\n版本期间，登录即领联动限定S级代理人「知更鸟」及其养成材料，参与签到即可领取加密母带×10、菲林×1840、配饰：「帕姆」趴趴等奖励，参与活动还可免费领取邦布「帕姆」。\nbilibili安卓端下载地址：https://www.biligame.com/detail/?id=108434\nbilibiliPC端下载地址：https://www.biligame.com/detail/?id=111210",
-      "url": "https://www.bilibili.com/opus/1272750510209761289",
-      "published_at": "2026-11-20T19:22:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/6571b1a1979e2b176c1b61c717a2f86d1636034895.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/6571b1a1979e2b176c1b61c717a2f86d1636034895.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/6571b1a1979e2b176c1b61c717a2f86d1636034895.jpg"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1272730669614628993",
-      "game_key": "wutheringwaves",
-      "game_name": "鸣潮",
-      "title": "《鸣潮》先约电台——群星交错音乐特辑Vol.4",
-      "summary": "鸣潮先约电台《群星交错 音乐特辑 Vol.4》现已正式上架QQ音乐、酷狗音乐、酷我音乐、网易云音乐等平台，欢迎漂泊者前往收听！",
-      "url": "https://www.bilibili.com/video/BV1oYsh67EqR",
-      "published_at": "2026-11-20T18:05:01+08:00",
-      "type": "video",
-      "images": [],
-      "cover": {
-        "url": "https://i2.hdslb.com/bfs/archive/7d2d433bba7b5932d232d8a625424ce2582ff58b.jpg",
-        "fallback": "https://i2.hdslb.com/bfs/archive/7d2d433bba7b5932d232d8a625424ce2582ff58b.jpg",
-        "local": "https://i2.hdslb.com/bfs/archive/7d2d433bba7b5932d232d8a625424ce2582ff58b.jpg"
-      }
-    },
-    {
-      "id": "1272730330324795444",
-      "game_key": "wutheringwaves",
-      "game_name": "鸣潮",
-      "title": "#鸣潮#​",
-      "summary": "#鸣潮#​\n鸣潮先约电台《群星交错 音乐特辑 Vol.4》现已正式上架QQ音乐、酷狗音乐、酷我音乐、网易云音乐等平台，欢迎漂泊者前往收听！\n\n监制/制作统筹Music Supervisor：杨超/肖超逸Grass\n母带工程师 Mastering Engineer:阿烈@Prototype Studio\n专辑统筹 Coordinate:SmileL/小巫\n出品 Produced by:鸣潮先约电台\n——————————————————\n下载游戏：https://www.biligame.com/detail/?id=108820",
-      "url": "https://www.bilibili.com/opus/1272730330324795444",
-      "published_at": "2026-11-20T18:03:42+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/4fe2ba50d9ee90d5c4638f3903efdbeb1955897084.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/4fe2ba50d9ee90d5c4638f3903efdbeb1955897084.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/4fe2ba50d9ee90d5c4638f3903efdbeb1955897084.jpg"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1272713917107273761",
-      "game_key": "arknights",
-      "game_name": "明日方舟",
-      "title": "《乌萨斯人那些事》",
-      "summary": "《乌萨斯人那些事》",
-      "url": "https://www.bilibili.com/opus/1272713917107273761",
-      "published_at": "2026-11-20T17:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/83ca4f0963c29cf54ad2de392794a565161775300.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/83ca4f0963c29cf54ad2de392794a565161775300.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/83ca4f0963c29cf54ad2de392794a565161775300.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/0a881ef1e313dae796c3717f1dfcf238161775300.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/0a881ef1e313dae796c3717f1dfcf238161775300.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/0a881ef1e313dae796c3717f1dfcf238161775300.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/368856e077eda034a5cd2f62c938e53b161775300.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/368856e077eda034a5cd2f62c938e53b161775300.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/368856e077eda034a5cd2f62c938e53b161775300.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/219921d12c2af455ba7a1f0c26219b8b161775300.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/219921d12c2af455ba7a1f0c26219b8b161775300.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/219921d12c2af455ba7a1f0c26219b8b161775300.jpg"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1272667531480399872",
-      "game_key": "azurpromilia",
-      "game_name": "蓝色星原：旅谣",
-      "title": "✦ 奇波图鉴 | 小芽狐·河狸仔·焰哞哞 ✦",
-      "summary": "✦ 奇波图鉴 | 小芽狐·河狸仔·焰哞哞 ✦\n\n小芽狐、河狸仔，还有焰哞哞，长久以来都只是古书中的传说。可如今这三种奇波却不约而同地在普罗米利亚大陆现身了！\n\n人们对它们可爱的外表与习性赞叹不已，也不禁对是什么力量唤起了传说中的奇波议论纷纷。\n\n「真好奇，是哪位了不起的大人物能和这些奇波星结呢？」\n「我猜一定是普罗米利亚最厉害的冒险家！」 \n\n———————————————————\n✦《蓝色星原：旅谣》预约地址：https://www.biligame.com/detail/?id=111392&spm_id_from=333.1369.0.0 \n#蓝色星原旅谣# #蓝色星原1126正式公测# #奇波#",
-      "url": "https://www.bilibili.com/opus/1272667531480399872",
-      "published_at": "2026-11-20T14:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/e691389b2f3c9dc69911da1b597ee9423546569016085336.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/e691389b2f3c9dc69911da1b597ee9423546569016085336.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/e691389b2f3c9dc69911da1b597ee9423546569016085336.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/ea295a6588f574d42ec4a29e7ae692033546569016085336.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/ea295a6588f574d42ec4a29e7ae692033546569016085336.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/ea295a6588f574d42ec4a29e7ae692033546569016085336.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/af3fe3e6fcbac3ae13d3829f3853101b3546569016085336.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/af3fe3e6fcbac3ae13d3829f3853101b3546569016085336.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/af3fe3e6fcbac3ae13d3829f3853101b3546569016085336.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/bd324db38275e707799929fe6cfca7b23546569016085336.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/bd324db38275e707799929fe6cfca7b23546569016085336.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/bd324db38275e707799929fe6cfca7b23546569016085336.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/d153c52b0535cfa2397c854b028452c03546569016085336.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/d153c52b0535cfa2397c854b028452c03546569016085336.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/d153c52b0535cfa2397c854b028452c03546569016085336.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/5f717140186f90e11fc7691831b873963546569016085336.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/5f717140186f90e11fc7691831b873963546569016085336.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/5f717140186f90e11fc7691831b873963546569016085336.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/6abfb21ce295a413c9bbd0e9e8f76f4d3546569016085336.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/6abfb21ce295a413c9bbd0e9e8f76f4d3546569016085336.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/6abfb21ce295a413c9bbd0e9e8f76f4d3546569016085336.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/cf2d675b4dd820bc302d76fe296f64e03546569016085336.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/cf2d675b4dd820bc302d76fe296f64e03546569016085336.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/cf2d675b4dd820bc302d76fe296f64e03546569016085336.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/2d64c503ceb843949a5d8a7dd355493d3546569016085336.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/2d64c503ceb843949a5d8a7dd355493d3546569016085336.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/2d64c503ceb843949a5d8a7dd355493d3546569016085336.jpg"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1272652069592891394",
-      "game_key": "azurlane",
-      "game_name": "碧蓝航线",
-      "title": "#碧蓝航线# #舰船新增# 战列舰「玛丽亚皇后」参上！",
-      "summary": "#碧蓝航线# #舰船新增#\n战列舰「玛丽亚皇后」参上！\n“指挥官阁下，玛丽亚向你问好。请原谅我暂时不便向你行礼……我怀中的这个‘孩子’相当怕生，要是不小心惊扰了它，恐怕要大闹一场了呢。”\n<该角色下次维护后可通过限时活动获取>\n※实装效果以游戏内为准",
-      "url": "https://www.bilibili.com/opus/1272652069592891394",
-      "published_at": "2026-11-20T13:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/74f39f79c12ccb646fa251c1b441f6a9233114659.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/74f39f79c12ccb646fa251c1b441f6a9233114659.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/74f39f79c12ccb646fa251c1b441f6a9233114659.png"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/9af79fd8281234cfe5625e08b0fcd926233114659.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/9af79fd8281234cfe5625e08b0fcd926233114659.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/9af79fd8281234cfe5625e08b0fcd926233114659.png"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/2caf9ce92b70598f3c8b63cac20952d6233114659.gif",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/2caf9ce92b70598f3c8b63cac20952d6233114659.gif",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/2caf9ce92b70598f3c8b63cac20952d6233114659.gif"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1272644338618204194",
-      "game_key": "azurlane",
-      "game_name": "碧蓝航线",
-      "title": "#碧蓝航线# #舰船新增# 战列舰「锡诺普」参上！",
-      "summary": "#碧蓝航线# #舰船新增#\n战列舰「锡诺普」参上！\n“我是锡诺普。呼，打招呼真是费劲……随便给我安排一个角落休息就好。如果想让我认真做事，不如拿出指挥官的威严，强迫我……乖乖听话吧……？”\n<该角色下次维护后可通过限时建造获取>\n※实装效果以游戏内为准",
-      "url": "https://www.bilibili.com/opus/1272644338618204194",
-      "published_at": "2026-11-20T12:30:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/c19c8688b2633b9cab69dda18e5717f4233114659.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/c19c8688b2633b9cab69dda18e5717f4233114659.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/c19c8688b2633b9cab69dda18e5717f4233114659.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/bb0d3dd731212b275fdc4f2cb9ccf3c8233114659.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/bb0d3dd731212b275fdc4f2cb9ccf3c8233114659.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/bb0d3dd731212b275fdc4f2cb9ccf3c8233114659.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/f8b408260fff030e1fabf81e6a07c366233114659.gif",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/f8b408260fff030e1fabf81e6a07c366233114659.gif",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/f8b408260fff030e1fabf81e6a07c366233114659.gif"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1272637245517463556",
-      "game_key": "endfield",
-      "game_name": "明日方舟：终末地",
-      "title": "新章揭幕，火种未熄。《明日方舟：终末地》全新版本&2.0揭幕前瞻特别节目即将于11月21日19:30播出。",
-      "summary": "新章揭幕，火种未熄。\n《明日方舟：终末地》全新版本&2.0揭幕前瞻特别节目即将于11月21日19:30播出。",
-      "url": "https://www.bilibili.com/video/BV1NgsB67EYH",
-      "published_at": "2026-11-20T12:02:29+08:00",
-      "type": "video",
-      "images": [],
-      "cover": {
-        "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/22e72faa2a522119.jpg",
-        "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/22e72faa2a522119.jpg",
-        "local": "img/22e72faa2a522119.jpg"
-      }
-    },
-    {
-      "id": "1272636622711554145",
-      "game_key": "azurpromilia",
-      "game_name": "蓝色星原：旅谣",
-      "title": "《蓝色星原：旅谣》公测前瞻节目预告",
-      "summary": "今晚19点，《蓝色星原：旅谣》公测前瞻节目准时开播！直播中随机掉落【现金648】*20，还有超多限定周边！星临者，不要错过哦！\n《蓝色星原：旅谣》公测前瞻节目预告\n\n《蓝色星原：旅谣》公测前瞻节目将于11月20日19:00 开启！\n届时将为星临者带来公测福利、版本情报与最新资讯~\n\n本次前瞻节目将在《蓝色星原：旅谣》官方直播间播出，欢迎星临者前来收看！ \n\n———————————————————\n✦《蓝色星原：旅谣》预约地址：https://www.biligame.com/detail/?id=111392&spm_id_from=333.1369.0.0 \n#蓝色星原旅谣# #蓝色星原1126正式公测# #蓝色星原前瞻#",
-      "url": "https://www.bilibili.com/opus/1272636622711554145",
-      "published_at": "2026-11-20T12:00:04+08:00",
-      "type": "forward",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/46c7f9b8240c430f192a8c3fe0cbb2ff3546569016085336.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/46c7f9b8240c430f192a8c3fe0cbb2ff3546569016085336.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/46c7f9b8240c430f192a8c3fe0cbb2ff3546569016085336.jpg"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1272636607715868696",
-      "game_key": "genshin",
-      "game_name": "原神",
-      "title": "#原神# 「须弥」、「枫丹」、「纳塔」…",
-      "summary": "#原神# \n\n「须弥」、「枫丹」、「纳塔」…\n灭世的预言…天理那所谓的「愿景」，从未把当下的「我们」包含在内。\n而命运不该被框定，生命也不该被当做「薪柴」。",
-      "url": "https://www.bilibili.com/opus/1272636607715868696",
-      "published_at": "2026-11-20T12:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/6eb8aefc7d243c7092e5a9f13529a6b8401742377.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/6eb8aefc7d243c7092e5a9f13529a6b8401742377.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/6eb8aefc7d243c7092e5a9f13529a6b8401742377.jpg"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1272636607710625801",
-      "game_key": "genshin",
-      "game_name": "原神",
-      "title": "#原神# #刻晴# #生日快乐# 夜凉如水，这种天气最适合出来走走逛逛了。",
-      "summary": "#原神# #刻晴# #生日快乐# \n\n夜凉如水，这种天气最适合出来走走逛逛了。\n看，没想到这里除了我们，还有一位不请自来的客人呢。\n你说，蝴蝶停留在指尖，是不是意味着会有好运降临？\n让我许个愿望的话…那就希望璃月的灯火长明不熄，你我能常常像现在这样赏花、戏水…\n \n感谢画师：BiBi绘制贺图",
-      "url": "https://www.bilibili.com/opus/1272636607710625801",
-      "published_at": "2026-11-20T12:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/2b2a4811327c30e04538a0243af38e48401742377.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/2b2a4811327c30e04538a0243af38e48401742377.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/2b2a4811327c30e04538a0243af38e48401742377.jpg"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1272636607701188631",
-      "game_key": "genshin",
-      "game_name": "原神",
-      "title": "#原神# #布伦妮# #生日快乐# 呵欠…刚刚陪可莉一起画画，折腾了我好长时间。",
-      "summary": "#原神# #布伦妮# #生日快乐# \n\n呵欠…刚刚陪可莉一起画画，折腾了我好长时间。\n正好让你来评一评，是不是我画的嘟嘟可更胜一筹？\n欸，我看起来真的很困吗…那我先睡个十分钟，等会你记得叫我起来。\n等睡醒了，我一定要把这本书给读完…就差、就差一点点！",
-      "url": "https://www.bilibili.com/opus/1272636607701188631",
-      "published_at": "2026-11-20T12:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/da8b74d39a3aa8be479d2c8a9839dc83401742377.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/da8b74d39a3aa8be479d2c8a9839dc83401742377.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/da8b74d39a3aa8be479d2c8a9839dc83401742377.jpg"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1272636607669731348",
-      "game_key": "nexusanima",
-      "game_name": "崩坏：因缘精灵",
-      "title": "#崩坏因缘精灵# #幸福测试# 同行手记丨亨格丽&猪莉哼",
-      "summary": "#崩坏因缘精灵# #幸福测试#\n同行手记丨亨格丽&猪莉哼\n\n因为很喜欢，所以想要吃掉；因为很喜欢，所以也不舍得吃掉。\n\n*游戏研发中，非最终品质。\n\n-------------------\n「幸福测试」 将于11月25日正式开启！\n\n因缘的丝线已将我们连结，春天见！《崩坏：因缘精灵》公测定档2027年春季，App Store现已开放预约！",
-      "url": "https://www.bilibili.com/opus/1272636607669731348",
-      "published_at": "2026-11-20T12:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/f28fa737012790b6d8efb6086c7ec3d43546886017387331.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/f28fa737012790b6d8efb6086c7ec3d43546886017387331.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/f28fa737012790b6d8efb6086c7ec3d43546886017387331.jpg"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1272636607720062999",
-      "game_key": "azurlane",
-      "game_name": "碧蓝航线",
-      "title": "#碧蓝航线# #舰船新增# 轻巡洋舰「莫洛托夫」参上！",
-      "summary": "#碧蓝航线# #舰船新增#\n轻巡洋舰「莫洛托夫」参上！\n“指挥官同志您好，港区互助委员会负责人，莫洛托夫向您报到。如果您近期有帮助过其它人，可以在我这里登记互助分。至于互助分的用途……稍后我会说明。”\n<该角色下次维护后可通过限时建造获取>\n※实装效果以游戏内为准",
-      "url": "https://www.bilibili.com/opus/1272636607720062999",
-      "published_at": "2026-11-20T12:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/97686886852499da3a10e65e556c3ea1233114659.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/97686886852499da3a10e65e556c3ea1233114659.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/97686886852499da3a10e65e556c3ea1233114659.png"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/da0be76e421fb46a4ceb2578719fa398233114659.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/da0be76e421fb46a4ceb2578719fa398233114659.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/da0be76e421fb46a4ceb2578719fa398233114659.png"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/94f92f5d7b0ecb645b4f68328fe68a76233114659.gif",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/94f92f5d7b0ecb645b4f68328fe68a76233114659.gif",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/94f92f5d7b0ecb645b4f68328fe68a76233114659.gif"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1272628896109428737",
-      "game_key": "azurlane",
-      "game_name": "碧蓝航线",
-      "title": "#碧蓝航线# ◆服务器新增预告◆",
-      "summary": "#碧蓝航线#\n◆服务器新增预告◆ \n\n为了让更多的指挥官能更好地体验游戏，司令部将于11月24日维护后新增以下全新港区：\n\n安卓：永夜巡弋\n安卓渠道：独角鲸行动\n\n届时，还请【11月24日】维护后新注册的指挥官，尽量选择新港区进行注册。\n\n此外，2026年11月24日维护后~2027年4月14日23:59期间，司令部为于2026年11月19日~2027年4月14日23:59期间注册的【所有港区】（不局限于新增港区）的新晋指挥官准备了包括新手建造、BUFF助力等一系列新服开服庆典活动及专属礼包。\n\n当然，司令部也为2026年11月19日前注册的资深指挥官准备了对应的特别活动！\n\n欢迎各位指挥官与港区成员们一起并肩携手，快乐启航！",
-      "url": "https://www.bilibili.com/opus/1272628896109428737",
-      "published_at": "2026-11-20T11:30:05+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/bd966f63ce2e4039c73b8b509c6987ae233114659.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/bd966f63ce2e4039c73b8b509c6987ae233114659.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/bd966f63ce2e4039c73b8b509c6987ae233114659.jpg"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1272621186604335158",
-      "game_key": "wutheringwaves",
-      "game_name": "鸣潮",
-      "title": "《寰宇人类注疏：群星交错》——露希尔",
-      "summary": "“放心，接下来就交给我吧！”",
-      "url": "https://www.bilibili.com/video/BV1bHsv6GEwA",
-      "published_at": "2026-11-20T11:00:10+08:00",
-      "type": "video",
-      "images": [],
-      "cover": {
-        "url": "https://i2.hdslb.com/bfs/archive/541acfc0ce1bb67b7040d44b8e47a6a32399eef5.jpg",
-        "fallback": "https://i2.hdslb.com/bfs/archive/541acfc0ce1bb67b7040d44b8e47a6a32399eef5.jpg",
-        "local": "https://i2.hdslb.com/bfs/archive/541acfc0ce1bb67b7040d44b8e47a6a32399eef5.jpg"
-      }
-    },
-    {
-      "id": "1272621145813680134",
-      "game_key": "bluearchive",
-      "game_name": "蔚蓝档案",
-      "title": "#蔚蓝档案# //////////档案启封//////////",
-      "summary": "#蔚蓝档案#\n//////////档案启封//////////\n■ 冬\n\n从事不法走私的非官方社团“特殊交易部”的业务主任兼技术负责人。\n负责承接订单，与委托人面谈等事务，是特殊交易部的门面。总是保持自信从容的态度，但其实是遇到意外情况很容易崩溃，会展现出脆弱一面的类型。\n\n“有想要的东西吗？”",
-      "url": "https://www.bilibili.com/opus/1272621145813680134",
-      "published_at": "2026-11-20T11:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/315cd387e661a989fdf8a15200117e283493265644980448.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/315cd387e661a989fdf8a15200117e283493265644980448.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/315cd387e661a989fdf8a15200117e283493265644980448.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/7a55a2bc8879bd48d3680b40293704423493265644980448.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/7a55a2bc8879bd48d3680b40293704423493265644980448.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/7a55a2bc8879bd48d3680b40293704423493265644980448.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/407dd89ac288b7cf84e1ff78c903919c3493265644980448.gif",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/407dd89ac288b7cf84e1ff78c903919c3493265644980448.gif",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/407dd89ac288b7cf84e1ff78c903919c3493265644980448.gif"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/c9e3eadd2b823fab100566860e156c0e3493265644980448.gif",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/c9e3eadd2b823fab100566860e156c0e3493265644980448.gif",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/c9e3eadd2b823fab100566860e156c0e3493265644980448.gif"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1272406511248736259",
-      "game_key": "azurlane",
-      "game_name": "碧蓝航线",
-      "title": "司令部已于21:00进行在线更新，修复了以下问题（不需要停服维护，重新进入游戏后进行更新）：",
-      "summary": "各位亲爱的指挥官：\n       司令部已于21:00进行在线更新，修复了以下问题（不需要停服维护，重新进入游戏后进行更新）：\n\n『涉及港区』\niOS全港区、安卓全港区、HarmonyOS NEXT全港区\n\n『改建内容』\n1.修复了那不勒斯换装「误入纯白迷途」被错误标记为Live2D换装的问题，现已修正为Live2D+换装；\n※仅修复相关换装类型标记，本次换装上架期间该换装价格不会进行调整，后续重返上架时将恢复原价，非常抱歉给大家带来了不便，感谢指挥官的理解和支持；\n2.「作战委托」产出界面新增打捞UP标记显示；\n3.修复了部分情况下，作战档案部分关卡机制显示异常的问题；\n4.优化、修正了部分文字、图片等资源；\n\nFrom 司令部\n在这里联系我们↓↓↓\n在线客服：https://game.bilibili.com/sdk/cs-h5/\n电话：400-178-2233",
-      "url": "https://www.bilibili.com/opus/1272406511248736259",
-      "published_at": "2026-11-19T21:07:07+08:00",
-      "type": "dynamic",
-      "images": [],
-      "cover": null
-    },
-    {
-      "id": "1272361839343173634",
-      "game_key": "yh",
-      "game_name": "异环",
-      "title": "「你好，海特洛」系列表情包第七期现已上架",
-      "summary": "#致电空想迷数# #异环表情包# #异环#\n轻松闲适的都市日常，配上热闹鲜活的异象瞬间。\n「你好，海特洛」系列表情包第七期现已上架，欢迎鉴定师取用！ \n\n>>>微信表情包获取\n保存图片打开微信识别二维码即可添加。 \n\n>>>QQ表情包获取\n在任意聊天界面点击表情按钮，点击放大镜后进入表情商城。在搜索页面搜索「你好海特洛」即可下载使用。\n*如无搜索结果，可尝试在表情商城中搜索《异环》，通过往期表情专辑进入。 \n\n超自然都市开放世界RPG《异环》全新版本「致电，空想迷数」现已开启！立刻下载>>>https://www.biligame.com/detail/?id=111795",
-      "url": "https://www.bilibili.com/opus/1272361839343173634",
-      "published_at": "2026-11-19T18:13:46+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/47677306e52dc3a494a7868b68e170bb3546636978489848.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/47677306e52dc3a494a7868b68e170bb3546636978489848.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/47677306e52dc3a494a7868b68e170bb3546636978489848.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/92f971fec9fb327c3257aaaf995be1e23546636978489848.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/92f971fec9fb327c3257aaaf995be1e23546636978489848.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/92f971fec9fb327c3257aaaf995be1e23546636978489848.jpg"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1272358293803630610",
-      "game_key": "azurpromilia",
-      "game_name": "蓝色星原：旅谣",
-      "title": "星旅指南 | Vol.04",
-      "summary": "星旅指南 | Vol.04\n\n“奇波对决”\n\n星结奇波伙伴，构筑对决阵容，向普罗米利亚最强对决者的荣誉发起冲击！ \n\n———————————————————\n✦《蓝色星原：旅谣》预约地址：https://www.biligame.com/detail/?id=111392&spm_id_from=333.1369.0.0 \n#蓝色星原旅谣# #蓝色星原1126正式公测#",
-      "url": "https://www.bilibili.com/opus/1272358293803630610",
-      "published_at": "2026-11-19T18:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/5d841adae79d0cc1132cdf7b2e06c6673546569016085336.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/5d841adae79d0cc1132cdf7b2e06c6673546569016085336.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/5d841adae79d0cc1132cdf7b2e06c6673546569016085336.png"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/f58b48c96f4b4f405120224f4e2832693546569016085336.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/f58b48c96f4b4f405120224f4e2832693546569016085336.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/f58b48c96f4b4f405120224f4e2832693546569016085336.png"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1272342831903539202",
-      "game_key": "azurlane",
-      "game_name": "碧蓝航线",
-      "title": "#碧蓝航线# #碧蓝玩家团激励计划# ★碧蓝玩家团激励计划第62期★ 现已开启！",
-      "summary": "#碧蓝航线# #碧蓝玩家团激励计划#\n★碧蓝玩家团激励计划第62期★ 现已开启！\n期待指挥官的精彩作品哦~(`・ω・´)ゞ\n\n☆ 投稿时间：11月19日00:00~12月16日00:00\n☆ 选择 #碧蓝玩家团激励计划# 活动话题投稿视频，即可参加活动！\n※稿件数据统计截至2026年12月16日00:00\n\n碧蓝玩家团激励计划第61期PICK榜现已上线，快来为喜欢的作品投票吧↓↓↓\n以上活动详情及作品投票请戳→→https://www.bilibili.com/blackboard/era/oC083cnLknJWBW9s.html",
-      "url": "https://www.bilibili.com/opus/1272342831903539202",
-      "published_at": "2026-11-19T17:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/b9d314989c57795ee5244cf975effabc233114659.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/b9d314989c57795ee5244cf975effabc233114659.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/b9d314989c57795ee5244cf975effabc233114659.jpg"
-        }
-      ],
-      "cover": null
     }
   ]
 }

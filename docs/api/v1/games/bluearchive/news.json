@@ -1,9 +1,9 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-15T00:06:29+08:00",
-  "generated_at_utc": "2026-12-14T16:06:29.000Z",
-  "count": 24,
+  "generated_at": "2026-12-16T04:44:40+08:00",
+  "generated_at_utc": "2026-12-15T20:44:40.000Z",
+  "count": 23,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
@@ -512,39 +512,6 @@
           "url": "https://i0.hdslb.com/bfs/new_dyn/061e71f4757af852dd8441af92673cd23493265644980448.gif",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/061e71f4757af852dd8441af92673cd23493265644980448.gif",
           "local": "https://i0.hdslb.com/bfs/new_dyn/061e71f4757af852dd8441af92673cd23493265644980448.gif"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1272621145813680134",
-      "game_key": "bluearchive",
-      "game_name": "蔚蓝档案",
-      "title": "#蔚蓝档案# //////////档案启封//////////",
-      "summary": "#蔚蓝档案#\n//////////档案启封//////////\n■ 冬\n\n从事不法走私的非官方社团“特殊交易部”的业务主任兼技术负责人。\n负责承接订单，与委托人面谈等事务，是特殊交易部的门面。总是保持自信从容的态度，但其实是遇到意外情况很容易崩溃，会展现出脆弱一面的类型。\n\n“有想要的东西吗？”",
-      "url": "https://www.bilibili.com/opus/1272621145813680134",
-      "published_at": "2026-11-20T11:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/315cd387e661a989fdf8a15200117e283493265644980448.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/315cd387e661a989fdf8a15200117e283493265644980448.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/315cd387e661a989fdf8a15200117e283493265644980448.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/7a55a2bc8879bd48d3680b40293704423493265644980448.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/7a55a2bc8879bd48d3680b40293704423493265644980448.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/7a55a2bc8879bd48d3680b40293704423493265644980448.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/407dd89ac288b7cf84e1ff78c903919c3493265644980448.gif",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/407dd89ac288b7cf84e1ff78c903919c3493265644980448.gif",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/407dd89ac288b7cf84e1ff78c903919c3493265644980448.gif"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/c9e3eadd2b823fab100566860e156c0e3493265644980448.gif",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/c9e3eadd2b823fab100566860e156c0e3493265644980448.gif",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/c9e3eadd2b823fab100566860e156c0e3493265644980448.gif"
         }
       ],
       "cover": null
