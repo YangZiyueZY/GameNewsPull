@@ -1,14 +1,36 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-16T04:44:40+08:00",
-  "generated_at_utc": "2026-12-15T20:44:40.000Z",
-  "count": 41,
+  "generated_at": "2026-12-16T20:45:22+08:00",
+  "generated_at_utc": "2026-12-16T12:45:22.000Z",
+  "count": 42,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "sp-site:50",
+      "game_key": "silverpalace",
+      "game_name": "白银之城",
+      "title": "稳定剂特殊补给",
+      "summary": "一份来自斜角诊所的雀鸟邮政包裹。数支珍贵的稳定剂，正安稳地躺在层层衬垫之中。",
+      "url": "https://www.silverpalace.cn/zh-cn/newsDetail?id=50",
+      "published_at": "2026-12-16T20:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://tinystatic.happyelements.cn/official/image/20261216/d4c0669014054ca6b95b99166b555081.png",
+          "fallback": "https://tinystatic.happyelements.cn/official/image/20261216/d4c0669014054ca6b95b99166b555081.png",
+          "local": "https://tinystatic.happyelements.cn/official/image/20261216/d4c0669014054ca6b95b99166b555081.png"
+        }
+      ],
+      "cover": {
+        "url": "https://tinystatic.happyelements.cn/official/image/20261216/d4c0669014054ca6b95b99166b555081.png",
+        "fallback": "https://tinystatic.happyelements.cn/official/image/20261216/d4c0669014054ca6b95b99166b555081.png",
+        "local": "https://tinystatic.happyelements.cn/official/image/20261216/d4c0669014054ca6b95b99166b555081.png"
+      }
+    },
     {
       "id": "sp-site:49",
       "game_key": "silverpalace",

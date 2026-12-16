@@ -1,7 +1,7 @@
 {
   "status": "stale",
-  "checked_at": "2026-12-16T04:46:14+08:00",
-  "checked_at_utc": "2026-12-15T20:46:14.623Z",
+  "checked_at": "2026-12-16T20:47:06+08:00",
+  "checked_at_utc": "2026-12-16T12:47:06.150Z",
   "stale_since": "2026-12-14T22:18:50+08:00",
   "reason": "部分游戏抓取失败：原神、绝区零、崩坏：星穹铁道、星布谷地、崩坏：因缘精灵、明日方舟、明日方舟：终末地、鸣潮、蔚蓝档案、蓝色星原：旅谣、白银之城、碧蓝航线、异环",
   "games": [],
@@ -36,7 +36,7 @@
     "异环": false
   },
   "store_count": 1659,
-  "feed_generated_at": "2026-12-16T04:44:40+08:00",
+  "feed_generated_at": "2026-12-16T20:45:22+08:00",
   "banner_warnings": [
     "B 站动态抓取失败，本次用库存 + 多信源重建",
     "[endfield] 「绯红瑰宝」字典未收录（官方源，已保留）: 洛茜",
@@ -88,8 +88,7 @@
     "[wutheringwaves] 未解析到卡池，up_banners 置空",
     "[silverpalace] 丢弃无 UP 角色的卡池: 她心、炉芯",
     "[azurlane] 未解析到卡池，up_banners 置空",
-    "[节点告警] 以下游戏既无版本日期也无卡池排期，页面只能显示「暂未公布」: petitplanet、azurlane",
-    "[信源告警] kuro-site 本轮 0 条（上轮 27 条），可能失效"
+    "[节点告警] 以下游戏既无版本日期也无卡池排期，页面只能显示「暂未公布」: petitplanet、azurlane"
   ],
   "banner_sources": [
     {
@@ -157,12 +156,12 @@
   "news_sources": [
     {
       "id": "planet-cms-news",
-      "candidates": 23,
+      "candidates": 24,
       "ok": true
     },
     {
       "id": "silverpalace-site-news",
-      "candidates": 14,
+      "candidates": 15,
       "ok": true
     }
   ],
@@ -190,9 +189,9 @@
   "trigger": {
     "event": "schedule",
     "schedule": "30 1 * * *",
-    "at_utc": "2026-12-15T20:43:29Z",
-    "at_cst": "2026-12-16T04:43:29+08:00",
-    "expected_utc": "2026-12-15T01:30:00Z",
-    "offset_minutes": 1153
+    "at_utc": "2026-12-16T12:44:08Z",
+    "at_cst": "2026-12-16T20:44:08+08:00",
+    "expected_utc": "2026-12-16T01:30:00Z",
+    "offset_minutes": 674
   }
 }

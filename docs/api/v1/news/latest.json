@@ -1,14 +1,58 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-16T04:44:40+08:00",
-  "generated_at_utc": "2026-12-15T20:44:40.000Z",
+  "generated_at": "2026-12-16T20:45:22+08:00",
+  "generated_at_utc": "2026-12-16T12:45:22.000Z",
   "count": 50,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "sp-site:50",
+      "game_key": "silverpalace",
+      "game_name": "白银之城",
+      "title": "稳定剂特殊补给",
+      "summary": "一份来自斜角诊所的雀鸟邮政包裹。数支珍贵的稳定剂，正安稳地躺在层层衬垫之中。",
+      "url": "https://www.silverpalace.cn/zh-cn/newsDetail?id=50",
+      "published_at": "2026-12-16T20:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://tinystatic.happyelements.cn/official/image/20261216/d4c0669014054ca6b95b99166b555081.png",
+          "fallback": "https://tinystatic.happyelements.cn/official/image/20261216/d4c0669014054ca6b95b99166b555081.png",
+          "local": "https://tinystatic.happyelements.cn/official/image/20261216/d4c0669014054ca6b95b99166b555081.png"
+        }
+      ],
+      "cover": {
+        "url": "https://tinystatic.happyelements.cn/official/image/20261216/d4c0669014054ca6b95b99166b555081.png",
+        "fallback": "https://tinystatic.happyelements.cn/official/image/20261216/d4c0669014054ca6b95b99166b555081.png",
+        "local": "https://tinystatic.happyelements.cn/official/image/20261216/d4c0669014054ca6b95b99166b555081.png"
+      }
+    },
+    {
+      "id": "planet-cms:168409",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "title": "关于近期外挂违规行为的处理公示（12月16日更新）",
+      "summary": "",
+      "url": "https://planet.mihoyo.com/news?tab=0&detail=168409",
+      "published_at": "2026-12-16T19:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://fastcdn.mihoyo.com/content-v2/hyg/168409/8775222ff1446f506c672af29e466bd1_1817954401181029932.png",
+          "fallback": "https://fastcdn.mihoyo.com/content-v2/hyg/168409/8775222ff1446f506c672af29e466bd1_1817954401181029932.png",
+          "local": "https://fastcdn.mihoyo.com/content-v2/hyg/168409/8775222ff1446f506c672af29e466bd1_1817954401181029932.png"
+        }
+      ],
+      "cover": {
+        "url": "https://fastcdn.mihoyo.com/content-v2/hyg/168409/8775222ff1446f506c672af29e466bd1_1817954401181029932.png",
+        "fallback": "https://fastcdn.mihoyo.com/content-v2/hyg/168409/8775222ff1446f506c672af29e466bd1_1817954401181029932.png",
+        "local": "https://fastcdn.mihoyo.com/content-v2/hyg/168409/8775222ff1446f506c672af29e466bd1_1817954401181029932.png"
+      }
+    },
     {
       "id": "sp-site:49",
       "game_key": "silverpalace",
@@ -1172,60 +1216,6 @@
         "fallback": "https://i0.hdslb.com/bfs/archive/17888c4b93b89ffaa5e366acc4ce92f5d213d3d4.jpg",
         "local": "https://i0.hdslb.com/bfs/archive/17888c4b93b89ffaa5e366acc4ce92f5d213d3d4.jpg"
       }
-    },
-    {
-      "id": "1280800539508998257",
-      "game_key": "azurlane",
-      "game_name": "碧蓝航线",
-      "title": "《碧蓝航线》「暖冬赴约 一舰倾心——冬日暖心快报」直播全程回顾",
-      "summary": "《碧蓝航线》「冬日暖心快报」圆满落幕，特意为各位指挥官奉上本次直播的全程回顾视频( •̀ ω •́ )✧\n本次直播福利包含「心智魔方×6、试作型布里MKII×1、物资×5000、石油×4000、心智单元×500、舰艇攻击教材T3×2、舰艇防御教材T3×2、舰艇辅助教材T3×2、威斯克科技箱T4×5」，以上奖励将于12月16日维护后通过游戏邮件的形式进行全服发放，请指挥官注意查收~\n更多福利及活动详情：https://game.bilibili.com/blhx/2026ndfyyjqx/",
-      "url": "https://www.bilibili.com/video/BV18PCxzmE1p",
-      "published_at": "2026-12-12T12:00:14+08:00",
-      "type": "video",
-      "images": [],
-      "cover": {
-        "url": "https://i2.hdslb.com/bfs/archive/915ada50b49547b2722c75ed76e4b3f7f3e17f76.jpg",
-        "fallback": "https://i2.hdslb.com/bfs/archive/915ada50b49547b2722c75ed76e4b3f7f3e17f76.jpg",
-        "local": "https://i2.hdslb.com/bfs/archive/915ada50b49547b2722c75ed76e4b3f7f3e17f76.jpg"
-      }
-    },
-    {
-      "id": "1280800481561542696",
-      "game_key": "endfield",
-      "game_name": "明日方舟：终末地",
-      "title": "#加油吧！终末地##明日方舟：终末地# 今晚不加班《加油吧！终末地》19话",
-      "summary": "#加油吧！终末地##明日方舟：终末地#\n今晚不加班《加油吧！终末地》19话",
-      "url": "https://www.bilibili.com/opus/1280800481561542696",
-      "published_at": "2026-12-12T12:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/d6a577ecc535c2d45c18e875a2a673721265652806.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/d6a577ecc535c2d45c18e875a2a673721265652806.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/d6a577ecc535c2d45c18e875a2a673721265652806.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/6cc12724533923ed411f819e4da8cecf1265652806.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/6cc12724533923ed411f819e4da8cecf1265652806.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/6cc12724533923ed411f819e4da8cecf1265652806.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/5cb1786ee2b577b68f32c1da00037e641265652806.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/5cb1786ee2b577b68f32c1da00037e641265652806.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/5cb1786ee2b577b68f32c1da00037e641265652806.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/febf97916a01b3d251f33842b067f02a1265652806.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/febf97916a01b3d251f33842b067f02a1265652806.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/febf97916a01b3d251f33842b067f02a1265652806.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/f0dbff3aad4b5b8a2b07d8db53197ca31265652806.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/f0dbff3aad4b5b8a2b07d8db53197ca31265652806.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/f0dbff3aad4b5b8a2b07d8db53197ca31265652806.jpg"
-        }
-      ],
-      "cover": null
     }
   ]
 }

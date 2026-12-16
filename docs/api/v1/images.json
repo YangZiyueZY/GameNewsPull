@@ -1,9 +1,9 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-16T04:44:40+08:00",
-  "generated_at_utc": "2026-12-15T20:44:40.000Z",
-  "count": 1162,
+  "generated_at": "2026-12-16T20:45:22+08:00",
+  "generated_at_utc": "2026-12-16T12:45:22.000Z",
+  "count": 1164,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
@@ -260,11 +260,6 @@
         {
           "type": "media",
           "id": "azurpromilia:BV13Fsb6AEam",
-          "title": "《蓝色星原：旅谣》公测前瞻节目回顾"
-        },
-        {
-          "type": "news",
-          "id": "1272768035864707079",
           "title": "《蓝色星原：旅谣》公测前瞻节目回顾"
         }
       ]
@@ -2095,11 +2090,6 @@
         {
           "type": "media",
           "id": "zzz:BV1nuyWz8Eji",
-          "title": "《绝区零》3.4版本PV | 长日终尽"
-        },
-        {
-          "type": "news",
-          "id": "1272752616937357364",
           "title": "《绝区零》3.4版本PV | 长日终尽"
         }
       ]
@@ -9775,6 +9765,21 @@
       ]
     },
     {
+      "url": "https://fastcdn.mihoyo.com/content-v2/hyg/168409/8775222ff1446f506c672af29e466bd1_1817954401181029932.png",
+      "fallback": "https://fastcdn.mihoyo.com/content-v2/hyg/168409/8775222ff1446f506c672af29e466bd1_1817954401181029932.png",
+      "local": "https://fastcdn.mihoyo.com/content-v2/hyg/168409/8775222ff1446f506c672af29e466bd1_1817954401181029932.png",
+      "kind": "news_image",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "usages": [
+        {
+          "type": "news",
+          "id": "planet-cms:168409",
+          "title": "关于近期外挂违规行为的处理公示（12月16日更新）"
+        }
+      ]
+    },
+    {
       "url": "https://i0.hdslb.com/bfs/new_dyn/008976d2771843bf3f9b93741a72faf73546622923377024.png",
       "fallback": "https://i0.hdslb.com/bfs/new_dyn/008976d2771843bf3f9b93741a72faf73546622923377024.png",
       "local": "https://i0.hdslb.com/bfs/new_dyn/008976d2771843bf3f9b93741a72faf73546622923377024.png",
@@ -13466,6 +13471,21 @@
           "type": "news",
           "id": "sp-site:49",
           "title": "违规账号处罚公示"
+        }
+      ]
+    },
+    {
+      "url": "https://tinystatic.happyelements.cn/official/image/20261216/d4c0669014054ca6b95b99166b555081.png",
+      "fallback": "https://tinystatic.happyelements.cn/official/image/20261216/d4c0669014054ca6b95b99166b555081.png",
+      "local": "https://tinystatic.happyelements.cn/official/image/20261216/d4c0669014054ca6b95b99166b555081.png",
+      "kind": "news_image",
+      "game_key": "silverpalace",
+      "game_name": "白银之城",
+      "usages": [
+        {
+          "type": "news",
+          "id": "sp-site:50",
+          "title": "稳定剂特殊补给"
         }
       ]
     },

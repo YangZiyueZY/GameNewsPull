@@ -1,14 +1,58 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-16T04:44:40+08:00",
-  "generated_at_utc": "2026-12-15T20:44:40.000Z",
+  "generated_at": "2026-12-16T20:45:22+08:00",
+  "generated_at_utc": "2026-12-16T12:45:22.000Z",
   "count": 500,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "sp-site:50",
+      "game_key": "silverpalace",
+      "game_name": "白银之城",
+      "title": "稳定剂特殊补给",
+      "summary": "一份来自斜角诊所的雀鸟邮政包裹。数支珍贵的稳定剂，正安稳地躺在层层衬垫之中。",
+      "url": "https://www.silverpalace.cn/zh-cn/newsDetail?id=50",
+      "published_at": "2026-12-16T20:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://tinystatic.happyelements.cn/official/image/20261216/d4c0669014054ca6b95b99166b555081.png",
+          "fallback": "https://tinystatic.happyelements.cn/official/image/20261216/d4c0669014054ca6b95b99166b555081.png",
+          "local": "https://tinystatic.happyelements.cn/official/image/20261216/d4c0669014054ca6b95b99166b555081.png"
+        }
+      ],
+      "cover": {
+        "url": "https://tinystatic.happyelements.cn/official/image/20261216/d4c0669014054ca6b95b99166b555081.png",
+        "fallback": "https://tinystatic.happyelements.cn/official/image/20261216/d4c0669014054ca6b95b99166b555081.png",
+        "local": "https://tinystatic.happyelements.cn/official/image/20261216/d4c0669014054ca6b95b99166b555081.png"
+      }
+    },
+    {
+      "id": "planet-cms:168409",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "title": "关于近期外挂违规行为的处理公示（12月16日更新）",
+      "summary": "",
+      "url": "https://planet.mihoyo.com/news?tab=0&detail=168409",
+      "published_at": "2026-12-16T19:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://fastcdn.mihoyo.com/content-v2/hyg/168409/8775222ff1446f506c672af29e466bd1_1817954401181029932.png",
+          "fallback": "https://fastcdn.mihoyo.com/content-v2/hyg/168409/8775222ff1446f506c672af29e466bd1_1817954401181029932.png",
+          "local": "https://fastcdn.mihoyo.com/content-v2/hyg/168409/8775222ff1446f506c672af29e466bd1_1817954401181029932.png"
+        }
+      ],
+      "cover": {
+        "url": "https://fastcdn.mihoyo.com/content-v2/hyg/168409/8775222ff1446f506c672af29e466bd1_1817954401181029932.png",
+        "fallback": "https://fastcdn.mihoyo.com/content-v2/hyg/168409/8775222ff1446f506c672af29e466bd1_1817954401181029932.png",
+        "local": "https://fastcdn.mihoyo.com/content-v2/hyg/168409/8775222ff1446f506c672af29e466bd1_1817954401181029932.png"
+      }
+    },
     {
       "id": "sp-site:49",
       "game_key": "silverpalace",
@@ -11800,38 +11844,6 @@
         "url": "https://i2.hdslb.com/bfs/archive/08cb28370f3a3bb233173759d3d72bdf67fd2c63.jpg",
         "fallback": "https://i2.hdslb.com/bfs/archive/08cb28370f3a3bb233173759d3d72bdf67fd2c63.jpg",
         "local": "https://i2.hdslb.com/bfs/archive/08cb28370f3a3bb233173759d3d72bdf67fd2c63.jpg"
-      }
-    },
-    {
-      "id": "1272768035864707079",
-      "game_key": "azurpromilia",
-      "game_name": "蓝色星原：旅谣",
-      "title": "《蓝色星原：旅谣》公测前瞻节目回顾",
-      "summary": "星临者，欢迎来到普罗米利亚！全新的冒险即将开始，在此之前，先来认识一下这片神奇的大陆吧～\n\n《蓝色星原：旅谣》11月26日正式公测！\n✦ bilibili预约地址：https://www.biligame.com/detail/?id=111392",
-      "url": "https://www.bilibili.com/video/BV13Fsb6AEam",
-      "published_at": "2026-11-20T20:30:01+08:00",
-      "type": "video",
-      "images": [],
-      "cover": {
-        "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/881a153ec86be306.jpg",
-        "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/881a153ec86be306.jpg",
-        "local": "img/881a153ec86be306.jpg"
-      }
-    },
-    {
-      "id": "1272752616937357364",
-      "game_key": "zzz",
-      "game_name": "绝区零",
-      "title": "《绝区零》3.4版本PV | 长日终尽",
-      "summary": "你所选择的命运，远比卡洛丝曾为你编排的…更加残酷。\n你与她…逐日者们的生死相搏，本就注定会将世界再度撕裂——正如他们所期望的那样。\n曾一度坠落的太阳之子啊，现在…该到你做出选择的时候了。\n \n—— 欢迎来到罗斯凯利法！——\n▼《绝区零》3.4版本「长日终尽」将于12月2日上线！\n3.4版本「决战于黎明之前」预约活动现已开启，参与版本预约&签到活动，可领取640菲林！\n版本期间，登录即领联动限定S级代理人「知更鸟」及其养成材料，参与签到即可领取加密母带×10、菲林×1840、配饰：「帕姆」趴趴等奖励，参与活",
-      "url": "https://www.bilibili.com/video/BV1nuyWz8Eji",
-      "published_at": "2026-11-20T19:30:11+08:00",
-      "type": "video",
-      "images": [],
-      "cover": {
-        "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/b2424390991dc361.jpg",
-        "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/b2424390991dc361.jpg",
-        "local": "img/b2424390991dc361.jpg"
       }
     }
   ]

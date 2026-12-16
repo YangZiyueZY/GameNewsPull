@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-16T04:44:32+08:00",
+  "generated_at": "2026-12-16T20:45:22+08:00",
   "sources": [
     {
       "id": "planet-cms-news",
-      "candidates": 23,
+      "candidates": 24,
       "ok": true
     },
     {
       "id": "silverpalace-site-news",
-      "candidates": 14,
+      "candidates": 15,
       "ok": true
     }
   ],
@@ -25,6 +25,22 @@
       "cover": "https://fastcdn.mihoyo.com/content-v2/hyg/165796/eeb5d42ececc2e4072d69c9404ac98ee_1178813710923287969.png",
       "images": [
         "https://fastcdn.mihoyo.com/content-v2/hyg/165796/eeb5d42ececc2e4072d69c9404ac98ee_1178813710923287969.png"
+      ],
+      "source_mid": "3546622923377024",
+      "source_name": "星布谷地官网"
+    },
+    {
+      "id": "planet-cms:168409",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "type": "dynamic",
+      "title": "关于近期外挂违规行为的处理公示（12月16日更新）",
+      "summary": "",
+      "published_at": "2026-12-16T19:00:00+08:00",
+      "url": "https://planet.mihoyo.com/news?tab=0&detail=168409",
+      "cover": "https://fastcdn.mihoyo.com/content-v2/hyg/168409/8775222ff1446f506c672af29e466bd1_1817954401181029932.png",
+      "images": [
+        "https://fastcdn.mihoyo.com/content-v2/hyg/168409/8775222ff1446f506c672af29e466bd1_1817954401181029932.png"
       ],
       "source_mid": "3546622923377024",
       "source_name": "星布谷地官网"
@@ -371,6 +387,22 @@
       ],
       "source_mid": "3546622923377024",
       "source_name": "星布谷地官网"
+    },
+    {
+      "id": "sp-site:50",
+      "game_key": "silverpalace",
+      "game_name": "白银之城",
+      "type": "dynamic",
+      "title": "稳定剂特殊补给",
+      "summary": "一份来自斜角诊所的雀鸟邮政包裹。数支珍贵的稳定剂，正安稳地躺在层层衬垫之中。",
+      "published_at": "2026-12-16T20:00:00+08:00",
+      "url": "https://www.silverpalace.cn/zh-cn/newsDetail?id=50",
+      "cover": "https://tinystatic.happyelements.cn/official/image/20261216/d4c0669014054ca6b95b99166b555081.png",
+      "images": [
+        "https://tinystatic.happyelements.cn/official/image/20261216/d4c0669014054ca6b95b99166b555081.png"
+      ],
+      "source_mid": "3546879304403742",
+      "source_name": "白银之城官网"
     },
     {
       "id": "sp-site:49",
