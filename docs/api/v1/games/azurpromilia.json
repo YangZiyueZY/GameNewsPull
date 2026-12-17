@@ -1,8 +1,8 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-16T20:45:22+08:00",
-  "generated_at_utc": "2026-12-16T12:45:22.000Z",
+  "generated_at": "2026-12-17T15:37:25+08:00",
+  "generated_at_utc": "2026-12-17T07:37:25.000Z",
   "count": 1,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
@@ -70,7 +70,7 @@
       }
     ],
     "birthdays": [],
-    "current_version": "版本资讯更新中",
+    "current_version": "「星云伊欧·宵火巡游」版本",
     "current_content": [
       "予你，启程的祝福 | 法兰塔篇",
       "亲爱的星临者，感谢您的关注与支持。",
@@ -78,12 +78,12 @@
       "「旅迹测试」趣味数据"
     ],
     "current_version_days": 0,
-    "current_version_started_at": null,
-    "next_version": "「星云伊欧·宵火巡游」版本",
-    "next_version_at": "2026-12-17T12:00:00+08:00",
-    "next_version_kind": "version",
+    "current_version_started_at": "2026-12-17T12:00:00+08:00",
+    "next_version": "暂未公布",
+    "next_version_at": null,
+    "next_version_kind": null,
     "next_content": [],
-    "days_to_next_version": 1,
+    "days_to_next_version": null,
     "preview_status": "已发布",
     "preview_title": "《蓝色星原：旅谣》公测前瞻节目回顾",
     "preview_start_at": "2026-11-20T20:30:01+08:00",
@@ -103,15 +103,15 @@
         ],
         "start_at": null,
         "end_at": "2026-12-17T03:59:00+08:00",
-        "status": "进行中",
-        "days_remaining": 1,
+        "status": "已结束",
+        "days_remaining": null,
         "confidence": "low",
         "sources": [
           {
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1274151900107767840",
-            "fetched_at": "2026-12-16T20:45:10+08:00"
+            "fetched_at": "2026-12-17T15:36:50+08:00"
           }
         ],
         "version": null,
@@ -119,9 +119,7 @@
         "source": "bili-dynamics"
       }
     ],
-    "current_up_characters": [
-      "涂山小玉"
-    ],
+    "current_up_characters": [],
     "seasonal_curios": [],
     "sources": [
       {
@@ -129,50 +127,50 @@
         "url": "https://www.bilibili.com/opus/1255922312955297833",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-16T20:45:22+08:00"
+        "checked_at": "2026-12-17T15:37:25+08:00"
       },
       {
         "title": "亲爱的星临者，感谢您的关注与支持。",
         "url": "https://www.bilibili.com/opus/1256355265002864695",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-16T20:45:22+08:00"
+        "checked_at": "2026-12-17T15:37:25+08:00"
       },
       {
         "title": "《蓝色星原：旅谣》「旅迹测试」正式结束",
         "url": "https://www.bilibili.com/opus/1256370707585040425",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-16T20:45:22+08:00"
+        "checked_at": "2026-12-17T15:37:25+08:00"
       },
       {
         "title": "《蓝色星原：旅谣》「旅迹测试」趣味数据",
         "url": "https://www.bilibili.com/opus/1257089685056913447",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-16T20:45:22+08:00"
+        "checked_at": "2026-12-17T15:37:25+08:00"
       },
       {
         "title": "互动抽奖",
         "url": "https://www.bilibili.com/opus/1258241610370515024",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-16T20:45:22+08:00"
+        "checked_at": "2026-12-17T15:37:25+08:00"
       },
       {
         "title": "《蓝色星原：旅谣》「旅迹测试」项目组来信",
         "url": "https://www.bilibili.com/opus/1258999233980137478",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-16T20:45:22+08:00"
+        "checked_at": "2026-12-17T15:37:25+08:00"
       }
     ],
-    "facts_checked_at": "2026-12-16T20:45:22+08:00",
+    "facts_checked_at": "2026-12-17T15:37:25+08:00",
     "pact_banners": [],
-    "next_node_at": "2026-12-17T03:59:00+08:00",
-    "next_node_label": "本期卡池结束（桃笺为契）",
-    "next_node_kind": "pool_end",
-    "next_node_source": "bili-dynamics",
+    "next_node_at": null,
+    "next_node_label": null,
+    "next_node_kind": null,
+    "next_node_source": null,
     "icon_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/021859f48f32205c.jpg",
     "icon_url_local": "img/021859f48f32205c.jpg",
     "preview_images_fallback": [

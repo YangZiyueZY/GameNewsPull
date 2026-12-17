@@ -1,8 +1,8 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-16T20:45:22+08:00",
-  "generated_at_utc": "2026-12-16T12:45:22.000Z",
+  "generated_at": "2026-12-17T15:37:25+08:00",
+  "generated_at_utc": "2026-12-17T07:37:25.000Z",
   "count": 1,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
@@ -83,65 +83,13 @@
     "next_version_at": null,
     "next_version_kind": null,
     "next_content": [],
-    "days_to_next_version": 1,
+    "days_to_next_version": null,
     "preview_status": "尚未发布",
     "preview_title": null,
     "preview_start_at": null,
     "preview_replay_url": null,
     "preview_images": [],
     "up_banners": [
-      {
-        "label": "这里是RABBIT 4，凭指尖完成证明",
-        "phase": null,
-        "pool_name": "这里是RABBIT 4，凭指尖完成证明",
-        "pool_type": "rerun_character",
-        "pool_type_label": "复刻角色",
-        "characters": [
-          "美游"
-        ],
-        "start_at": "2026-11-26T14:00:00+08:00",
-        "end_at": "2026-12-10T13:59:00+08:00",
-        "status": "已结束",
-        "days_remaining": null,
-        "confidence": "high",
-        "sources": [
-          {
-            "id": "bili-dynamics",
-            "tier": "L0",
-            "url": "https://www.bilibili.com/opus/1274105486497546261",
-            "fetched_at": "2026-12-16T20:45:10+08:00"
-          }
-        ],
-        "version": null,
-        "note": "动态 1274105486497546261；起点按「维护结束后」当日 14:00 近似；招募时间原文 招募时间 11月26日 维护结束后 ~ 12月10日 13:59",
-        "source": "bili-dynamics"
-      },
-      {
-        "label": "银装素裹，一樽星月",
-        "phase": null,
-        "pool_name": "银装素裹，一樽星月",
-        "pool_type": "rerun_character",
-        "pool_type_label": "复刻角色",
-        "characters": [
-          "时雨"
-        ],
-        "start_at": "2026-11-26T14:00:00+08:00",
-        "end_at": "2026-12-10T13:59:00+08:00",
-        "status": "已结束",
-        "days_remaining": null,
-        "confidence": "high",
-        "sources": [
-          {
-            "id": "bili-dynamics",
-            "tier": "L0",
-            "url": "https://www.bilibili.com/opus/1274105486497546261",
-            "fetched_at": "2026-12-16T20:45:10+08:00"
-          }
-        ],
-        "version": null,
-        "note": "动态 1274105486497546261；起点按「维护结束后」当日 14:00 近似；招募时间原文 招募时间 11月26日 维护结束后 ~ 12月10日 13:59",
-        "source": "bili-dynamics"
-      },
       {
         "label": "威震七海的温柔月光",
         "phase": null,
@@ -153,15 +101,15 @@
         ],
         "start_at": "2026-12-10T14:00:00+08:00",
         "end_at": "2026-12-17T13:59:00+08:00",
-        "status": "进行中",
-        "days_remaining": 1,
+        "status": "已结束",
+        "days_remaining": null,
         "confidence": "high",
         "sources": [
           {
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1279671764124696577",
-            "fetched_at": "2026-12-16T20:45:10+08:00"
+            "fetched_at": "2026-12-17T15:36:50+08:00"
           }
         ],
         "version": null,
@@ -179,15 +127,15 @@
         ],
         "start_at": "2026-12-10T14:00:00+08:00",
         "end_at": "2026-12-17T13:59:00+08:00",
-        "status": "进行中",
-        "days_remaining": 1,
+        "status": "已结束",
+        "days_remaining": null,
         "confidence": "high",
         "sources": [
           {
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1279671764124696577",
-            "fetched_at": "2026-12-16T20:45:10+08:00"
+            "fetched_at": "2026-12-17T15:36:50+08:00"
           }
         ],
         "version": null,
@@ -195,10 +143,7 @@
         "source": "bili-dynamics"
       }
     ],
-    "current_up_characters": [
-      "日奈",
-      "伊织"
-    ],
+    "current_up_characters": [],
     "seasonal_curios": [],
     "sources": [
       {
@@ -206,50 +151,50 @@
         "url": "https://www.bilibili.com/opus/1256680050429788165",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-16T20:45:22+08:00"
+        "checked_at": "2026-12-17T15:37:25+08:00"
       },
       {
         "title": "互动抽奖 #蔚蓝档案#",
         "url": "https://www.bilibili.com/opus/1256680067577151489",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-16T20:45:22+08:00"
+        "checked_at": "2026-12-17T15:37:25+08:00"
       },
       {
         "title": "#蔚蓝档案# 老师，限时复刻活动【-ive aLIVE! 】现已开启！",
         "url": "https://www.bilibili.com/opus/1256710868980203525",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-16T20:45:22+08:00"
+        "checked_at": "2026-12-17T15:37:25+08:00"
       },
       {
         "title": "互动抽奖 #蔚蓝档案#",
         "url": "https://www.bilibili.com/opus/1257136081464197252",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-16T20:45:22+08:00"
+        "checked_at": "2026-12-17T15:37:25+08:00"
       },
       {
         "title": "互动抽奖 #蔚蓝档案#",
         "url": "https://www.bilibili.com/opus/1257143821022527587",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-16T20:45:22+08:00"
+        "checked_at": "2026-12-17T15:37:25+08:00"
       },
       {
         "title": "#蔚蓝档案# “欢迎连接【什亭之箱】，老师。”",
         "url": "https://www.bilibili.com/opus/1258299944611086340",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-16T20:45:22+08:00"
+        "checked_at": "2026-12-17T15:37:25+08:00"
       }
     ],
-    "facts_checked_at": "2026-12-16T20:45:22+08:00",
+    "facts_checked_at": "2026-12-17T15:37:25+08:00",
     "pact_banners": [],
-    "next_node_at": "2026-12-17T13:59:00+08:00",
-    "next_node_label": "本期卡池结束（威震七海的温柔月光）",
-    "next_node_kind": "pool_end",
-    "next_node_source": "bili-dynamics",
+    "next_node_at": null,
+    "next_node_label": null,
+    "next_node_kind": null,
+    "next_node_source": null,
     "icon_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/5420ec47013166fa.jpg",
     "icon_url_local": "img/5420ec47013166fa.jpg"
   }

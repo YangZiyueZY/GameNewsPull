@@ -1,14 +1,36 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-16T20:45:22+08:00",
-  "generated_at_utc": "2026-12-16T12:45:22.000Z",
+  "generated_at": "2026-12-17T15:37:25+08:00",
+  "generated_at_utc": "2026-12-17T07:37:25.000Z",
   "count": 50,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "sp-site:51",
+      "game_key": "silverpalace",
+      "game_name": "白银之城",
+      "title": "违规账号处罚公示-2026/12/16",
+      "summary": "",
+      "url": "https://www.silverpalace.cn/zh-cn/newsDetail?id=51",
+      "published_at": "2026-12-16T23:30:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://tinystatic.happyelements.cn/official/image/20261216/e046f265644749478ae01595725996ba.jpg",
+          "fallback": "https://tinystatic.happyelements.cn/official/image/20261216/e046f265644749478ae01595725996ba.jpg",
+          "local": "https://tinystatic.happyelements.cn/official/image/20261216/e046f265644749478ae01595725996ba.jpg"
+        }
+      ],
+      "cover": {
+        "url": "https://tinystatic.happyelements.cn/official/image/20261216/e046f265644749478ae01595725996ba.jpg",
+        "fallback": "https://tinystatic.happyelements.cn/official/image/20261216/e046f265644749478ae01595725996ba.jpg",
+        "local": "https://tinystatic.happyelements.cn/official/image/20261216/e046f265644749478ae01595725996ba.jpg"
+      }
+    },
     {
       "id": "sp-site:50",
       "game_key": "silverpalace",
@@ -29,28 +51,6 @@
         "url": "https://tinystatic.happyelements.cn/official/image/20261216/d4c0669014054ca6b95b99166b555081.png",
         "fallback": "https://tinystatic.happyelements.cn/official/image/20261216/d4c0669014054ca6b95b99166b555081.png",
         "local": "https://tinystatic.happyelements.cn/official/image/20261216/d4c0669014054ca6b95b99166b555081.png"
-      }
-    },
-    {
-      "id": "planet-cms:168409",
-      "game_key": "petitplanet",
-      "game_name": "星布谷地",
-      "title": "关于近期外挂违规行为的处理公示（12月16日更新）",
-      "summary": "",
-      "url": "https://planet.mihoyo.com/news?tab=0&detail=168409",
-      "published_at": "2026-12-16T19:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://fastcdn.mihoyo.com/content-v2/hyg/168409/8775222ff1446f506c672af29e466bd1_1817954401181029932.png",
-          "fallback": "https://fastcdn.mihoyo.com/content-v2/hyg/168409/8775222ff1446f506c672af29e466bd1_1817954401181029932.png",
-          "local": "https://fastcdn.mihoyo.com/content-v2/hyg/168409/8775222ff1446f506c672af29e466bd1_1817954401181029932.png"
-        }
-      ],
-      "cover": {
-        "url": "https://fastcdn.mihoyo.com/content-v2/hyg/168409/8775222ff1446f506c672af29e466bd1_1817954401181029932.png",
-        "fallback": "https://fastcdn.mihoyo.com/content-v2/hyg/168409/8775222ff1446f506c672af29e466bd1_1817954401181029932.png",
-        "local": "https://fastcdn.mihoyo.com/content-v2/hyg/168409/8775222ff1446f506c672af29e466bd1_1817954401181029932.png"
       }
     },
     {
