@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T15:39:19+08:00",
+  "generated_at": "2026-12-18T15:00:29+08:00",
   "sources_checked": 9,
   "games": [
     {
@@ -27,7 +27,7 @@
               "status": "agree",
               "raw": "启 | 《星布谷地》12月4日正式公测！ | 居谷地，见繁",
               "url": "https://planet.hoyoverse.com/zh-cn/",
-              "at": "2026-12-17T15:39:19+08:00"
+              "at": "2026-12-18T15:00:29+08:00"
             },
             {
               "source_id": "appstore-cn",
@@ -69,14 +69,14 @@
         },
         {
           "field": "news",
-          "feed_value": "2026-12-11T16:00:00+08:00",
-          "status": "feed_behind",
+          "feed_value": "2026-12-16T19:00:00+08:00",
+          "status": "agree",
           "claims": [
             {
               "source_id": "planet-cms",
               "tier": "L0",
               "value": "2026-12-16T17:30:51+08:00",
-              "status": "info",
+              "status": "agree",
               "raw": "该源最新条目时间",
               "url": "https://planet.mihoyo.com/news",
               "at": "2026-12-16T17:30:51+08:00"
@@ -100,13 +100,12 @@
               "at": "2026-12-01T00:00:00+08:00"
             }
           ],
-          "note": "这些源存在比 feed 更晚的条目（B 站官号可能未同步/我们抓取窗口未覆盖）"
+          "note": null
         }
       ],
       "notes": [
-        "HoYoverse 全球官网（服务端渲染 meta） 最近活动时间 2026-12-17 15:39（活跃度参考，不计入新鲜度）",
-        "bwiki 星布谷地 WIKI（B 站官方 WIKI 平台） 最近活动时间 2026-12-17 14:01（活跃度参考，不计入新鲜度）",
-        "App Store 国区（米哈游发行主体）：3.58 / 4475 条（version 1.0.0，bundle com.miHoYo.Planet）"
+        "HoYoverse 全球官网（服务端渲染 meta） 最近活动时间 2026-12-18 15:00（活跃度参考，不计入新鲜度）",
+        "App Store 国区（米哈游发行主体）：3.59 / 4552 条（version 1.0.0，bundle com.miHoYo.Planet）"
       ],
       "sources": [
         {
@@ -140,10 +139,10 @@
           "id": "bwiki-xbgd",
           "name": "bwiki 星布谷地 WIKI（B 站官方 WIKI 平台）",
           "tier": "L2",
-          "ok": true,
-          "items": 20,
+          "ok": false,
+          "items": 0,
           "claims": 0,
-          "error": null
+          "error": "HTTP 500 https://wiki.biligame.com/xbgd/api.php?action=query&list=recentchanges&rclimit=20&rcnamespace=0&format=json"
         },
         {
           "id": "gamersky-xbgd",
@@ -182,7 +181,7 @@
               "status": "agree",
               "raw": "城》——全球公测定档12月14日！ | 《白银之城》——全球",
               "url": "https://silverpalace.leyuansu.com/",
-              "at": "2026-12-17T15:39:19+08:00"
+              "at": "2026-12-18T15:00:29+08:00"
             },
             {
               "source_id": "sp-appstore",
@@ -222,9 +221,8 @@
         }
       ],
       "notes": [
-        "《白银之城》国服官网（SSR 标题） 最近活动时间 2026-12-17 15:39（活跃度参考，不计入新鲜度）",
-        "bwiki 白银之城 WIKI（B 站官方 WIKI 平台） 最近活动时间 2026-12-16 23:03（活跃度参考，不计入新鲜度）",
-        "App Store 国区（乐元素发行主体）：3.78 / 7153 条（version 1.0.2，bundle com.happyelements.silverpalace.apple）"
+        "《白银之城》国服官网（SSR 标题） 最近活动时间 2026-12-18 15:00（活跃度参考，不计入新鲜度）",
+        "App Store 国区（乐元素发行主体）：3.72 / 7645 条（version 1.0.2，bundle com.happyelements.silverpalace.apple）"
       ],
       "sources": [
         {
@@ -258,16 +256,16 @@
           "id": "sp-bwiki",
           "name": "bwiki 白银之城 WIKI（B 站官方 WIKI 平台）",
           "tier": "L2",
-          "ok": true,
-          "items": 20,
+          "ok": false,
+          "items": 0,
           "claims": 0,
-          "error": null
+          "error": "HTTP 500 https://wiki.biligame.com/byzc/api.php?action=query&list=recentchanges&rclimit=20&rcnamespace=0&format=json"
         }
       ],
       "ok": true
     }
   ],
   "conflicts": 0,
-  "feed_behind": 1,
+  "feed_behind": 0,
   "ok": true
 }

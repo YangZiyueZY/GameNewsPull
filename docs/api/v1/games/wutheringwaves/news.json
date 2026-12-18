@@ -1,9 +1,9 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-17T15:37:25+08:00",
-  "generated_at_utc": "2026-12-17T07:37:25.000Z",
-  "count": 42,
+  "generated_at": "2026-12-18T14:59:09+08:00",
+  "generated_at_utc": "2026-12-18T06:59:09.000Z",
+  "count": 39,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
@@ -994,56 +994,6 @@
         "url": "https://i2.hdslb.com/bfs/archive/336534bb7ad630e967560852481755847f0e908b.jpg",
         "fallback": "https://i2.hdslb.com/bfs/archive/336534bb7ad630e967560852481755847f0e908b.jpg",
         "local": "https://i2.hdslb.com/bfs/archive/336534bb7ad630e967560852481755847f0e908b.jpg"
-      }
-    },
-    {
-      "id": "1272730669614628993",
-      "game_key": "wutheringwaves",
-      "game_name": "鸣潮",
-      "title": "《鸣潮》先约电台——群星交错音乐特辑Vol.4",
-      "summary": "鸣潮先约电台《群星交错 音乐特辑 Vol.4》现已正式上架QQ音乐、酷狗音乐、酷我音乐、网易云音乐等平台，欢迎漂泊者前往收听！",
-      "url": "https://www.bilibili.com/video/BV1oYsh67EqR",
-      "published_at": "2026-11-20T18:05:01+08:00",
-      "type": "video",
-      "images": [],
-      "cover": {
-        "url": "https://i2.hdslb.com/bfs/archive/7d2d433bba7b5932d232d8a625424ce2582ff58b.jpg",
-        "fallback": "https://i2.hdslb.com/bfs/archive/7d2d433bba7b5932d232d8a625424ce2582ff58b.jpg",
-        "local": "https://i2.hdslb.com/bfs/archive/7d2d433bba7b5932d232d8a625424ce2582ff58b.jpg"
-      }
-    },
-    {
-      "id": "1272730330324795444",
-      "game_key": "wutheringwaves",
-      "game_name": "鸣潮",
-      "title": "#鸣潮#​",
-      "summary": "#鸣潮#​\n鸣潮先约电台《群星交错 音乐特辑 Vol.4》现已正式上架QQ音乐、酷狗音乐、酷我音乐、网易云音乐等平台，欢迎漂泊者前往收听！\n\n监制/制作统筹Music Supervisor：杨超/肖超逸Grass\n母带工程师 Mastering Engineer:阿烈@Prototype Studio\n专辑统筹 Coordinate:SmileL/小巫\n出品 Produced by:鸣潮先约电台\n——————————————————\n下载游戏：https://www.biligame.com/detail/?id=108820",
-      "url": "https://www.bilibili.com/opus/1272730330324795444",
-      "published_at": "2026-11-20T18:03:42+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/4fe2ba50d9ee90d5c4638f3903efdbeb1955897084.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/4fe2ba50d9ee90d5c4638f3903efdbeb1955897084.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/4fe2ba50d9ee90d5c4638f3903efdbeb1955897084.jpg"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1272621186604335158",
-      "game_key": "wutheringwaves",
-      "game_name": "鸣潮",
-      "title": "《寰宇人类注疏：群星交错》——露希尔",
-      "summary": "“放心，接下来就交给我吧！”",
-      "url": "https://www.bilibili.com/video/BV1bHsv6GEwA",
-      "published_at": "2026-11-20T11:00:10+08:00",
-      "type": "video",
-      "images": [],
-      "cover": {
-        "url": "https://i2.hdslb.com/bfs/archive/541acfc0ce1bb67b7040d44b8e47a6a32399eef5.jpg",
-        "fallback": "https://i2.hdslb.com/bfs/archive/541acfc0ce1bb67b7040d44b8e47a6a32399eef5.jpg",
-        "local": "https://i2.hdslb.com/bfs/archive/541acfc0ce1bb67b7040d44b8e47a6a32399eef5.jpg"
       }
     }
   ]

@@ -1,8 +1,8 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-17T15:37:25+08:00",
-  "generated_at_utc": "2026-12-17T07:37:25.000Z",
+  "generated_at": "2026-12-18T14:59:09+08:00",
+  "generated_at_utc": "2026-12-18T06:59:09.000Z",
   "count": 50,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
@@ -51,6 +51,28 @@
         "url": "https://tinystatic.happyelements.cn/official/image/20261216/d4c0669014054ca6b95b99166b555081.png",
         "fallback": "https://tinystatic.happyelements.cn/official/image/20261216/d4c0669014054ca6b95b99166b555081.png",
         "local": "https://tinystatic.happyelements.cn/official/image/20261216/d4c0669014054ca6b95b99166b555081.png"
+      }
+    },
+    {
+      "id": "planet-cms:168409",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "title": "关于近期外挂违规行为的处理公示（12月16日更新）",
+      "summary": "",
+      "url": "https://planet.mihoyo.com/news?tab=0&detail=168409",
+      "published_at": "2026-12-16T19:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://fastcdn.mihoyo.com/content-v2/hyg/168409/8775222ff1446f506c672af29e466bd1_1817954401181029932.png",
+          "fallback": "https://fastcdn.mihoyo.com/content-v2/hyg/168409/8775222ff1446f506c672af29e466bd1_1817954401181029932.png",
+          "local": "https://fastcdn.mihoyo.com/content-v2/hyg/168409/8775222ff1446f506c672af29e466bd1_1817954401181029932.png"
+        }
+      ],
+      "cover": {
+        "url": "https://fastcdn.mihoyo.com/content-v2/hyg/168409/8775222ff1446f506c672af29e466bd1_1817954401181029932.png",
+        "fallback": "https://fastcdn.mihoyo.com/content-v2/hyg/168409/8775222ff1446f506c672af29e466bd1_1817954401181029932.png",
+        "local": "https://fastcdn.mihoyo.com/content-v2/hyg/168409/8775222ff1446f506c672af29e466bd1_1817954401181029932.png"
       }
     },
     {
@@ -1200,22 +1222,6 @@
         }
       ],
       "cover": null
-    },
-    {
-      "id": "1280800548106272803",
-      "game_key": "hsr",
-      "game_name": "崩坏：星穹铁道",
-      "title": "《崩坏：星穹铁道》无名太空狂想：「流萤•末光」",
-      "summary": "「久别啦。接过无名域的格拉默遗产，我终于能在阳光下，普普通通地和你相见、相识。这一次，不以星核猎手或格拉默女皇的身份，我想自己书写『流萤』的故事。」\n \n飞萤易逝，沉重的宿命依旧如影随形。\n帝国的迷梦付之一炬，万千骑士化为双翼，她向明日支取火焰——\n破茧燃尽之处，即是黎明。\n\n中文CV：宋媛媛\n日文CV：楠木灯\n韩文CV：유혜지",
-      "url": "https://www.bilibili.com/video/BV1DACxzEEy1",
-      "published_at": "2026-12-12T12:00:16+08:00",
-      "type": "video",
-      "images": [],
-      "cover": {
-        "url": "https://i0.hdslb.com/bfs/archive/17888c4b93b89ffaa5e366acc4ce92f5d213d3d4.jpg",
-        "fallback": "https://i0.hdslb.com/bfs/archive/17888c4b93b89ffaa5e366acc4ce92f5d213d3d4.jpg",
-        "local": "https://i0.hdslb.com/bfs/archive/17888c4b93b89ffaa5e366acc4ce92f5d213d3d4.jpg"
-      }
     }
   ]
 }
