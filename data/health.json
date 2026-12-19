@@ -1,7 +1,7 @@
 {
   "status": "stale",
-  "checked_at": "2026-12-18T15:00:29+08:00",
-  "checked_at_utc": "2026-12-18T07:00:29.420Z",
+  "checked_at": "2026-12-19T14:47:14+08:00",
+  "checked_at_utc": "2026-12-19T06:47:14.199Z",
   "stale_since": "2026-12-14T22:18:50+08:00",
   "reason": "部分游戏抓取失败：原神、绝区零、崩坏：星穹铁道、星布谷地、崩坏：因缘精灵、明日方舟、明日方舟：终末地、鸣潮、蔚蓝档案、蓝色星原：旅谣、白银之城、碧蓝航线、异环",
   "games": [],
@@ -36,7 +36,7 @@
     "异环": false
   },
   "store_count": 1659,
-  "feed_generated_at": "2026-12-18T14:59:09+08:00",
+  "feed_generated_at": "2026-12-19T14:45:59+08:00",
   "banner_warnings": [
     "B 站动态抓取失败，本次用库存 + 多信源重建",
     "[endfield] 「绯红瑰宝」字典未收录（官方源，已保留）: 洛茜",
@@ -173,7 +173,7 @@
     },
     {
       "id": "silverpalace-site-news",
-      "candidates": 16,
+      "candidates": 18,
       "ok": true
     }
   ],
@@ -203,9 +203,9 @@
   "trigger": {
     "event": "schedule",
     "schedule": "30 1 * * *",
-    "at_utc": "2026-12-18T06:57:51Z",
-    "at_cst": "2026-12-18T14:57:51+08:00",
-    "expected_utc": "2026-12-18T01:30:00Z",
-    "offset_minutes": 328
+    "at_utc": "2026-12-19T06:44:36Z",
+    "at_cst": "2026-12-19T14:44:36+08:00",
+    "expected_utc": "2026-12-19T01:30:00Z",
+    "offset_minutes": 315
   }
 }

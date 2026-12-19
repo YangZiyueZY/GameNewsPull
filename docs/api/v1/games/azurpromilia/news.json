@@ -1,9 +1,9 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-18T14:59:09+08:00",
-  "generated_at_utc": "2026-12-18T06:59:09.000Z",
-  "count": 38,
+  "generated_at": "2026-12-19T14:45:59+08:00",
+  "generated_at_utc": "2026-12-19T06:45:59.000Z",
+  "count": 37,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
@@ -829,24 +829,6 @@
         "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/97c17a9165715e5c.jpg",
         "local": "img/97c17a9165715e5c.jpg"
       }
-    },
-    {
-      "id": "1272984500020707332",
-      "game_key": "azurpromilia",
-      "game_name": "蓝色星原：旅谣",
-      "title": "《蓝色星原：旅谣》公测倒计时5天！",
-      "summary": "《蓝色星原：旅谣》公测倒计时5天！\n\n每一颗闪烁的星，都在指引一场新的邂逅。 \n\n———————————————————\n《蓝色星原：旅谣》11/26正式公测！\n顶级美术！海量福利！各种美少女角色、全新载具、灵子、星彩奇波等奖励等你拿！ \n✦《蓝色星原：旅谣》预约地址：https://www.biligame.com/detail/?id=111392&spm_id_from=333.1369.0.0\n#蓝色星原旅谣# #蓝色星原1126正式公测#",
-      "url": "https://www.bilibili.com/opus/1272984500020707332",
-      "published_at": "2026-11-21T10:30:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/1f70879b375f57d37a3d72445158b80d3546569016085336.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/1f70879b375f57d37a3d72445158b80d3546569016085336.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/1f70879b375f57d37a3d72445158b80d3546569016085336.png"
-        }
-      ],
-      "cover": null
     }
   ]
 }

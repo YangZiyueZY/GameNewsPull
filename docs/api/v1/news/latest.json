@@ -1,14 +1,58 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-18T14:59:09+08:00",
-  "generated_at_utc": "2026-12-18T06:59:09.000Z",
+  "generated_at": "2026-12-19T14:45:59+08:00",
+  "generated_at_utc": "2026-12-19T06:45:59.000Z",
   "count": 50,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "sp-site:53",
+      "game_key": "silverpalace",
+      "game_name": "白银之城",
+      "title": "《白银之城》工作室信笺",
+      "summary": "随这封信一同寄出的，是我们为各位侦探准备的一份心意。希望这份心意能为您带来更多突破迷雾的契机，结识心仪的搭档，共同探寻这座城市的真相。",
+      "url": "https://www.silverpalace.cn/zh-cn/newsDetail?id=53",
+      "published_at": "2026-12-19T14:26:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://tinystatic.happyelements.cn/official/image/20261219/aa63b3d2a3ca4938889320a521647f3a.png",
+          "fallback": "https://tinystatic.happyelements.cn/official/image/20261219/aa63b3d2a3ca4938889320a521647f3a.png",
+          "local": "https://tinystatic.happyelements.cn/official/image/20261219/aa63b3d2a3ca4938889320a521647f3a.png"
+        }
+      ],
+      "cover": {
+        "url": "https://tinystatic.happyelements.cn/official/image/20261219/aa63b3d2a3ca4938889320a521647f3a.png",
+        "fallback": "https://tinystatic.happyelements.cn/official/image/20261219/aa63b3d2a3ca4938889320a521647f3a.png",
+        "local": "https://tinystatic.happyelements.cn/official/image/20261219/aa63b3d2a3ca4938889320a521647f3a.png"
+      }
+    },
+    {
+      "id": "sp-site:52",
+      "game_key": "silverpalace",
+      "game_name": "白银之城",
+      "title": "违规账号处罚公示-2026/12/18",
+      "summary": "",
+      "url": "https://www.silverpalace.cn/zh-cn/newsDetail?id=52",
+      "published_at": "2026-12-19T00:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://tinystatic.happyelements.cn/official/image/20261218/b8a45c94e7db411b9d45d874322cf650.jpg",
+          "fallback": "https://tinystatic.happyelements.cn/official/image/20261218/b8a45c94e7db411b9d45d874322cf650.jpg",
+          "local": "https://tinystatic.happyelements.cn/official/image/20261218/b8a45c94e7db411b9d45d874322cf650.jpg"
+        }
+      ],
+      "cover": {
+        "url": "https://tinystatic.happyelements.cn/official/image/20261218/b8a45c94e7db411b9d45d874322cf650.jpg",
+        "fallback": "https://tinystatic.happyelements.cn/official/image/20261218/b8a45c94e7db411b9d45d874322cf650.jpg",
+        "local": "https://tinystatic.happyelements.cn/official/image/20261218/b8a45c94e7db411b9d45d874322cf650.jpg"
+      }
+    },
     {
       "id": "sp-site:51",
       "game_key": "silverpalace",
@@ -1163,62 +1207,6 @@
           "url": "https://i0.hdslb.com/bfs/new_dyn/b3acacf1fb88a2164a39f0efcbaf1100233114659.gif",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/b3acacf1fb88a2164a39f0efcbaf1100233114659.gif",
           "local": "https://i0.hdslb.com/bfs/new_dyn/b3acacf1fb88a2164a39f0efcbaf1100233114659.gif"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1280808212502675496",
-      "game_key": "azurlane",
-      "game_name": "碧蓝航线",
-      "title": "#碧蓝航线# 空想-双形态换装「怦然心动！」参上~",
-      "summary": "#碧蓝航线#\n空想-双形态换装「怦然心动！」参上~\n将于下次维护后限时贩售登场！\n“今天的空想，正在体验另一种人生~白天总是灰扑扑的女仆，会在夜晚遇见命中注定的……我的主角，你怎么提前登场了？这超出预期的浪漫邂逅——”\n※该换装包含2张动态形象；\n※实装效果以游戏内为准。",
-      "url": "https://www.bilibili.com/opus/1280808212502675496",
-      "published_at": "2026-12-12T12:30:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/aef9420ca1914e5af911d3d809a9028a233114659.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/aef9420ca1914e5af911d3d809a9028a233114659.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/aef9420ca1914e5af911d3d809a9028a233114659.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/ead1d6b9c16c04c08339553469849fd9233114659.gif",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/ead1d6b9c16c04c08339553469849fd9233114659.gif",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/ead1d6b9c16c04c08339553469849fd9233114659.gif"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1280801770044391448",
-      "game_key": "azurlane",
-      "game_name": "碧蓝航线",
-      "title": "#碧蓝航线# #碧蓝航线漫展# #港区冬日快闪# ◆2026港区冬日快闪活动 心跳启航◆",
-      "summary": "#碧蓝航线# #碧蓝航线漫展# #港区冬日快闪#\n◆2026港区冬日快闪活动 心跳启航◆\n杯碟轻碰，空气里弥漫着深烘咖啡特有的焦香；\n雪花落在窗沿，好像有人已经悄悄布置好了这个角落。\n指挥官，这次的冬日惊喜，可别错过哟ヾ(◍°∇°◍)ﾉﾞ\n\n📍上海站—【商场快闪】\n▌活动时间：2026年12月18日-12月20日（每日11:00-20:00）\n▌活动地点：上海·五角场万达广场C馆1层&B1层\n▌参与方式：自由参观\n\n📍广州站—【商场快闪】\n▌活动时间：2026年12月25日-12月27日（每日11:00-20:00）\n▌活动地点：广州·地王广场（较场西路店）B3层中庭\n▌参与方式：自由参观\n\n※更多情报，请关注后续官方信息！",
-      "url": "https://www.bilibili.com/opus/1280801770044391448",
-      "published_at": "2026-12-12T12:05:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/d6a430f5653b6f15aa4e37eb399f8b20233114659.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/d6a430f5653b6f15aa4e37eb399f8b20233114659.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/d6a430f5653b6f15aa4e37eb399f8b20233114659.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/f9810c9c67f460c4b1d2882a833e5e40233114659.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/f9810c9c67f460c4b1d2882a833e5e40233114659.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/f9810c9c67f460c4b1d2882a833e5e40233114659.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/a9d1a5ecded408d8766e6b9fc24ea640233114659.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/a9d1a5ecded408d8766e6b9fc24ea640233114659.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/a9d1a5ecded408d8766e6b9fc24ea640233114659.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/68b7a9ae1f1826d916fd5b2b9017d9cf233114659.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/68b7a9ae1f1826d916fd5b2b9017d9cf233114659.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/68b7a9ae1f1826d916fd5b2b9017d9cf233114659.jpg"
         }
       ],
       "cover": null

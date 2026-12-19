@@ -1,14 +1,58 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-18T14:59:09+08:00",
-  "generated_at_utc": "2026-12-18T06:59:09.000Z",
-  "count": 43,
+  "generated_at": "2026-12-19T14:45:59+08:00",
+  "generated_at_utc": "2026-12-19T06:45:59.000Z",
+  "count": 45,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "sp-site:53",
+      "game_key": "silverpalace",
+      "game_name": "白银之城",
+      "title": "《白银之城》工作室信笺",
+      "summary": "随这封信一同寄出的，是我们为各位侦探准备的一份心意。希望这份心意能为您带来更多突破迷雾的契机，结识心仪的搭档，共同探寻这座城市的真相。",
+      "url": "https://www.silverpalace.cn/zh-cn/newsDetail?id=53",
+      "published_at": "2026-12-19T14:26:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://tinystatic.happyelements.cn/official/image/20261219/aa63b3d2a3ca4938889320a521647f3a.png",
+          "fallback": "https://tinystatic.happyelements.cn/official/image/20261219/aa63b3d2a3ca4938889320a521647f3a.png",
+          "local": "https://tinystatic.happyelements.cn/official/image/20261219/aa63b3d2a3ca4938889320a521647f3a.png"
+        }
+      ],
+      "cover": {
+        "url": "https://tinystatic.happyelements.cn/official/image/20261219/aa63b3d2a3ca4938889320a521647f3a.png",
+        "fallback": "https://tinystatic.happyelements.cn/official/image/20261219/aa63b3d2a3ca4938889320a521647f3a.png",
+        "local": "https://tinystatic.happyelements.cn/official/image/20261219/aa63b3d2a3ca4938889320a521647f3a.png"
+      }
+    },
+    {
+      "id": "sp-site:52",
+      "game_key": "silverpalace",
+      "game_name": "白银之城",
+      "title": "违规账号处罚公示-2026/12/18",
+      "summary": "",
+      "url": "https://www.silverpalace.cn/zh-cn/newsDetail?id=52",
+      "published_at": "2026-12-19T00:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://tinystatic.happyelements.cn/official/image/20261218/b8a45c94e7db411b9d45d874322cf650.jpg",
+          "fallback": "https://tinystatic.happyelements.cn/official/image/20261218/b8a45c94e7db411b9d45d874322cf650.jpg",
+          "local": "https://tinystatic.happyelements.cn/official/image/20261218/b8a45c94e7db411b9d45d874322cf650.jpg"
+        }
+      ],
+      "cover": {
+        "url": "https://tinystatic.happyelements.cn/official/image/20261218/b8a45c94e7db411b9d45d874322cf650.jpg",
+        "fallback": "https://tinystatic.happyelements.cn/official/image/20261218/b8a45c94e7db411b9d45d874322cf650.jpg",
+        "local": "https://tinystatic.happyelements.cn/official/image/20261218/b8a45c94e7db411b9d45d874322cf650.jpg"
+      }
+    },
     {
       "id": "sp-site:51",
       "game_key": "silverpalace",

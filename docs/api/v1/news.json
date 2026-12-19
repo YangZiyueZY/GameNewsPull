@@ -1,14 +1,58 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-18T14:59:09+08:00",
-  "generated_at_utc": "2026-12-18T06:59:09.000Z",
+  "generated_at": "2026-12-19T14:45:59+08:00",
+  "generated_at_utc": "2026-12-19T06:45:59.000Z",
   "count": 500,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "sp-site:53",
+      "game_key": "silverpalace",
+      "game_name": "白银之城",
+      "title": "《白银之城》工作室信笺",
+      "summary": "随这封信一同寄出的，是我们为各位侦探准备的一份心意。希望这份心意能为您带来更多突破迷雾的契机，结识心仪的搭档，共同探寻这座城市的真相。",
+      "url": "https://www.silverpalace.cn/zh-cn/newsDetail?id=53",
+      "published_at": "2026-12-19T14:26:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://tinystatic.happyelements.cn/official/image/20261219/aa63b3d2a3ca4938889320a521647f3a.png",
+          "fallback": "https://tinystatic.happyelements.cn/official/image/20261219/aa63b3d2a3ca4938889320a521647f3a.png",
+          "local": "https://tinystatic.happyelements.cn/official/image/20261219/aa63b3d2a3ca4938889320a521647f3a.png"
+        }
+      ],
+      "cover": {
+        "url": "https://tinystatic.happyelements.cn/official/image/20261219/aa63b3d2a3ca4938889320a521647f3a.png",
+        "fallback": "https://tinystatic.happyelements.cn/official/image/20261219/aa63b3d2a3ca4938889320a521647f3a.png",
+        "local": "https://tinystatic.happyelements.cn/official/image/20261219/aa63b3d2a3ca4938889320a521647f3a.png"
+      }
+    },
+    {
+      "id": "sp-site:52",
+      "game_key": "silverpalace",
+      "game_name": "白银之城",
+      "title": "违规账号处罚公示-2026/12/18",
+      "summary": "",
+      "url": "https://www.silverpalace.cn/zh-cn/newsDetail?id=52",
+      "published_at": "2026-12-19T00:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://tinystatic.happyelements.cn/official/image/20261218/b8a45c94e7db411b9d45d874322cf650.jpg",
+          "fallback": "https://tinystatic.happyelements.cn/official/image/20261218/b8a45c94e7db411b9d45d874322cf650.jpg",
+          "local": "https://tinystatic.happyelements.cn/official/image/20261218/b8a45c94e7db411b9d45d874322cf650.jpg"
+        }
+      ],
+      "cover": {
+        "url": "https://tinystatic.happyelements.cn/official/image/20261218/b8a45c94e7db411b9d45d874322cf650.jpg",
+        "fallback": "https://tinystatic.happyelements.cn/official/image/20261218/b8a45c94e7db411b9d45d874322cf650.jpg",
+        "local": "https://tinystatic.happyelements.cn/official/image/20261218/b8a45c94e7db411b9d45d874322cf650.jpg"
+      }
+    },
     {
       "id": "sp-site:51",
       "game_key": "silverpalace",
@@ -11797,57 +11841,6 @@
           "url": "https://i0.hdslb.com/bfs/new_dyn/078f94e6268ded58f2829ff1afe171af161775300.jpg",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/078f94e6268ded58f2829ff1afe171af161775300.jpg",
           "local": "https://i0.hdslb.com/bfs/new_dyn/078f94e6268ded58f2829ff1afe171af161775300.jpg"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1272992231018463249",
-      "game_key": "bluearchive",
-      "game_name": "蔚蓝档案",
-      "title": "#蔚蓝档案# //////////档案启封//////////",
-      "summary": "#蔚蓝档案#\n//////////档案启封//////////\n■ 美代\n\n狂猎艺术学院的学员，是从事不法走私的非官方社团“特殊交易部”的部长。\n她的愿望是解散特殊交易部，但由于自己性格过于谨慎，加上部员们总是擅自行动，实现愿望的机会似乎十分渺茫。\n\n“我也可以……成为恋爱小说家吗？”",
-      "url": "https://www.bilibili.com/opus/1272992231018463249",
-      "published_at": "2026-11-21T11:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/9c4eb9cbf7214116fd6e122115ae7fb43493265644980448.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/9c4eb9cbf7214116fd6e122115ae7fb43493265644980448.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/9c4eb9cbf7214116fd6e122115ae7fb43493265644980448.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/a51f263b9e37a2a9f9a053fa94e0609c3493265644980448.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/a51f263b9e37a2a9f9a053fa94e0609c3493265644980448.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/a51f263b9e37a2a9f9a053fa94e0609c3493265644980448.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/eb88bc84c0bc7ebeb0c3dc363ab6f28c3493265644980448.gif",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/eb88bc84c0bc7ebeb0c3dc363ab6f28c3493265644980448.gif",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/eb88bc84c0bc7ebeb0c3dc363ab6f28c3493265644980448.gif"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/061e71f4757af852dd8441af92673cd23493265644980448.gif",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/061e71f4757af852dd8441af92673cd23493265644980448.gif",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/061e71f4757af852dd8441af92673cd23493265644980448.gif"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1272984500020707332",
-      "game_key": "azurpromilia",
-      "game_name": "蓝色星原：旅谣",
-      "title": "《蓝色星原：旅谣》公测倒计时5天！",
-      "summary": "《蓝色星原：旅谣》公测倒计时5天！\n\n每一颗闪烁的星，都在指引一场新的邂逅。 \n\n———————————————————\n《蓝色星原：旅谣》11/26正式公测！\n顶级美术！海量福利！各种美少女角色、全新载具、灵子、星彩奇波等奖励等你拿！ \n✦《蓝色星原：旅谣》预约地址：https://www.biligame.com/detail/?id=111392&spm_id_from=333.1369.0.0\n#蓝色星原旅谣# #蓝色星原1126正式公测#",
-      "url": "https://www.bilibili.com/opus/1272984500020707332",
-      "published_at": "2026-11-21T10:30:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/1f70879b375f57d37a3d72445158b80d3546569016085336.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/1f70879b375f57d37a3d72445158b80d3546569016085336.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/1f70879b375f57d37a3d72445158b80d3546569016085336.png"
         }
       ],
       "cover": null
