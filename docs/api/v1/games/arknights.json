@@ -1,8 +1,8 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-20T14:53:46+08:00",
-  "generated_at_utc": "2026-12-20T06:53:46.000Z",
+  "generated_at": "2026-12-21T15:40:44+08:00",
+  "generated_at_utc": "2026-12-21T07:40:44.000Z",
   "count": 1,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
@@ -77,13 +77,13 @@
       "《港都那些事》",
       "◤视相博物馆：演化◢"
     ],
-    "current_version_days": 28,
+    "current_version_days": 29,
     "current_version_started_at": "2026-11-22T12:00:00+08:00",
     "next_version": "暂未公布",
     "next_version_at": null,
     "next_version_kind": null,
     "next_content": [],
-    "days_to_next_version": 11,
+    "days_to_next_version": 10,
     "preview_status": "已发布",
     "preview_title": "《明日方舟》2026「感谢庆典」前瞻特别直播节目（附字幕）",
     "preview_start_at": "2026-10-27T19:30:04+08:00",
@@ -112,7 +112,7 @@
             "id": "prts-smw",
             "tier": "L2",
             "url": "https://prts.wiki/w/%E5%8D%A1%E6%B1%A0%E4%B8%80%E8%A7%88%2F%E5%B8%B8%E9%A9%BB%E6%A0%87%E5%87%86%E5%AF%BB%E8%AE%BF%2F2026",
-            "fetched_at": "2026-12-20T14:53:28+08:00"
+            "fetched_at": "2026-12-21T15:40:22+08:00"
           }
         ],
         "version": null,
@@ -139,7 +139,7 @@
             "id": "prts-smw",
             "tier": "L2",
             "url": "https://prts.wiki/w/%E5%8D%A1%E6%B1%A0%E4%B8%80%E8%A7%88%2F%E5%B8%B8%E9%A9%BB%E6%A0%87%E5%87%86%E5%AF%BB%E8%AE%BF%2F2026",
-            "fetched_at": "2026-12-20T14:53:28+08:00"
+            "fetched_at": "2026-12-21T15:40:22+08:00"
           }
         ],
         "version": null,
@@ -159,14 +159,14 @@
         "start_at": "2026-12-17T04:00:00+08:00",
         "end_at": "2026-12-31T03:59:00+08:00",
         "status": "进行中",
-        "days_remaining": 11,
+        "days_remaining": 10,
         "confidence": "low",
         "sources": [
           {
             "id": "prts-smw",
             "tier": "L2",
             "url": "https://prts.wiki/w/%E5%8D%A1%E6%B1%A0%E4%B8%80%E8%A7%88%2F%E5%B8%B8%E9%A9%BB%E6%A0%87%E5%87%86%E5%AF%BB%E8%AE%BF%2F2026",
-            "fetched_at": "2026-12-20T14:53:28+08:00"
+            "fetched_at": "2026-12-21T15:40:22+08:00"
           }
         ],
         "version": null,
@@ -185,45 +185,45 @@
         "url": "https://www.bilibili.com/opus/1261194881386151943",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-20T14:53:46+08:00"
+        "checked_at": "2026-12-21T15:40:44+08:00"
       },
       {
         "title": "【常驻标准寻访】",
         "url": "https://www.bilibili.com/opus/1261565899999019014",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-20T14:53:46+08:00"
+        "checked_at": "2026-12-21T15:40:44+08:00"
       },
       {
         "title": "《港都那些事》",
         "url": "https://www.bilibili.com/opus/1261612285632184336",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-20T14:53:46+08:00"
+        "checked_at": "2026-12-21T15:40:44+08:00"
       },
       {
         "title": "◤视相博物馆：演化◢",
         "url": "https://www.bilibili.com/opus/1261936985144033287",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-20T14:53:46+08:00"
+        "checked_at": "2026-12-21T15:40:44+08:00"
       },
       {
         "title": "【新增主题场景】",
         "url": "https://www.bilibili.com/opus/1262292608479133696",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-20T14:53:46+08:00"
+        "checked_at": "2026-12-21T15:40:44+08:00"
       },
       {
         "title": "//【明日方舟×国家图书馆】，新装限时上架",
         "url": "https://www.bilibili.com/opus/1262308070372933640",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-20T14:53:46+08:00"
+        "checked_at": "2026-12-21T15:40:44+08:00"
       }
     ],
-    "facts_checked_at": "2026-12-20T14:53:46+08:00",
+    "facts_checked_at": "2026-12-21T15:40:44+08:00",
     "pact_banners": [],
     "next_node_at": "2026-12-31T03:59:00+08:00",
     "next_node_label": "本期卡池结束（常驻标准寻访）",
