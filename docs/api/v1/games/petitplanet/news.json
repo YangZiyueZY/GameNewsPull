@@ -1,9 +1,9 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-23T23:33:43+08:00",
-  "generated_at_utc": "2026-12-23T15:33:43.000Z",
-  "count": 52,
+  "generated_at": "2026-12-23T23:40:19+08:00",
+  "generated_at_utc": "2026-12-23T15:40:19.000Z",
+  "count": 68,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
@@ -249,6 +249,28 @@
       "cover": null
     },
     {
+      "id": "planet-cms:168409",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "title": "关于近期外挂违规行为的处理公示（12月16日更新）",
+      "summary": "",
+      "url": "https://planet.mihoyo.com/news?tab=0&detail=168409",
+      "published_at": "2026-12-16T19:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://fastcdn.mihoyo.com/content-v2/hyg/168409/8775222ff1446f506c672af29e466bd1_1817954401181029932.png",
+          "fallback": "https://fastcdn.mihoyo.com/content-v2/hyg/168409/8775222ff1446f506c672af29e466bd1_1817954401181029932.png",
+          "local": "https://fastcdn.mihoyo.com/content-v2/hyg/168409/8775222ff1446f506c672af29e466bd1_1817954401181029932.png"
+        }
+      ],
+      "cover": {
+        "url": "https://fastcdn.mihoyo.com/content-v2/hyg/168409/8775222ff1446f506c672af29e466bd1_1817954401181029932.png",
+        "fallback": "https://fastcdn.mihoyo.com/content-v2/hyg/168409/8775222ff1446f506c672af29e466bd1_1817954401181029932.png",
+        "local": "https://fastcdn.mihoyo.com/content-v2/hyg/168409/8775222ff1446f506c672af29e466bd1_1817954401181029932.png"
+      }
+    },
+    {
       "id": "1282021970260525076",
       "game_key": "petitplanet",
       "game_name": "星布谷地",
@@ -401,6 +423,28 @@
       }
     },
     {
+      "id": "planet-cms:168314",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "title": "《星布谷地》同人周边运行指引（大陆地区）V1.0",
+      "summary": "",
+      "url": "https://planet.mihoyo.com/news?tab=0&detail=168314",
+      "published_at": "2026-12-11T18:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://fastcdn.mihoyo.com/content-v2/hyg/168314/bef6011a7df2d4e508ecc25faf140903_1194690348379360884.jpg",
+          "fallback": "https://fastcdn.mihoyo.com/content-v2/hyg/168314/bef6011a7df2d4e508ecc25faf140903_1194690348379360884.jpg",
+          "local": "https://fastcdn.mihoyo.com/content-v2/hyg/168314/bef6011a7df2d4e508ecc25faf140903_1194690348379360884.jpg"
+        }
+      ],
+      "cover": {
+        "url": "https://fastcdn.mihoyo.com/content-v2/hyg/168314/bef6011a7df2d4e508ecc25faf140903_1194690348379360884.jpg",
+        "fallback": "https://fastcdn.mihoyo.com/content-v2/hyg/168314/bef6011a7df2d4e508ecc25faf140903_1194690348379360884.jpg",
+        "local": "https://fastcdn.mihoyo.com/content-v2/hyg/168314/bef6011a7df2d4e508ecc25faf140903_1194690348379360884.jpg"
+      }
+    },
+    {
       "id": "1280491243875336193",
       "game_key": "petitplanet",
       "game_name": "星布谷地",
@@ -543,6 +587,28 @@
       "cover": null
     },
     {
+      "id": "planet-cms:168254",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "title": "「沐雪季」旅行季卡 上线说明",
+      "summary": "",
+      "url": "https://planet.mihoyo.com/news?tab=0&detail=168254",
+      "published_at": "2026-12-10T10:30:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://fastcdn.mihoyo.com/content-v2/hyg/168254/e1dee3c82ca4505940416d6a9bebc23a_42650406684274063.jpg",
+          "fallback": "https://fastcdn.mihoyo.com/content-v2/hyg/168254/e1dee3c82ca4505940416d6a9bebc23a_42650406684274063.jpg",
+          "local": "https://fastcdn.mihoyo.com/content-v2/hyg/168254/e1dee3c82ca4505940416d6a9bebc23a_42650406684274063.jpg"
+        }
+      ],
+      "cover": {
+        "url": "https://fastcdn.mihoyo.com/content-v2/hyg/168254/e1dee3c82ca4505940416d6a9bebc23a_42650406684274063.jpg",
+        "fallback": "https://fastcdn.mihoyo.com/content-v2/hyg/168254/e1dee3c82ca4505940416d6a9bebc23a_42650406684274063.jpg",
+        "local": "https://fastcdn.mihoyo.com/content-v2/hyg/168254/e1dee3c82ca4505940416d6a9bebc23a_42650406684274063.jpg"
+      }
+    },
+    {
       "id": "1280027389578969093",
       "game_key": "petitplanet",
       "game_name": "星布谷地",
@@ -557,6 +623,18 @@
         "fallback": "https://i1.hdslb.com/bfs/archive/088d64c9f01341d4e54486196d27ac5f44e6b088.jpg",
         "local": "https://i1.hdslb.com/bfs/archive/088d64c9f01341d4e54486196d27ac5f44e6b088.jpg"
       }
+    },
+    {
+      "id": "planet-cms:168259",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "title": "关于近期外挂违规行为的处理公示",
+      "summary": "",
+      "url": "https://planet.mihoyo.com/news?tab=0&detail=168259",
+      "published_at": "2026-12-09T19:04:11+08:00",
+      "type": "dynamic",
+      "images": [],
+      "cover": null
     },
     {
       "id": "1279780175524921347",
@@ -1433,6 +1511,106 @@
       }
     },
     {
+      "id": "planet-cms:165796",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "title": "《星布谷地》星海唤舟概率公示",
+      "summary": "",
+      "url": "https://planet.mihoyo.com/news?tab=0&detail=165796",
+      "published_at": "2026-12-04T09:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://fastcdn.mihoyo.com/content-v2/hyg/165796/eeb5d42ececc2e4072d69c9404ac98ee_1178813710923287969.png",
+          "fallback": "https://fastcdn.mihoyo.com/content-v2/hyg/165796/eeb5d42ececc2e4072d69c9404ac98ee_1178813710923287969.png",
+          "local": "https://fastcdn.mihoyo.com/content-v2/hyg/165796/eeb5d42ececc2e4072d69c9404ac98ee_1178813710923287969.png"
+        }
+      ],
+      "cover": {
+        "url": "https://fastcdn.mihoyo.com/content-v2/hyg/165796/eeb5d42ececc2e4072d69c9404ac98ee_1178813710923287969.png",
+        "fallback": "https://fastcdn.mihoyo.com/content-v2/hyg/165796/eeb5d42ececc2e4072d69c9404ac98ee_1178813710923287969.png",
+        "local": "https://fastcdn.mihoyo.com/content-v2/hyg/165796/eeb5d42ececc2e4072d69c9404ac98ee_1178813710923287969.png"
+      }
+    },
+    {
+      "id": "planet-cms:167437",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "title": "《星布谷地》发型染色概率公示",
+      "summary": "",
+      "url": "https://planet.mihoyo.com/news?tab=0&detail=167437",
+      "published_at": "2026-12-04T09:00:00+08:00",
+      "type": "dynamic",
+      "images": [],
+      "cover": null
+    },
+    {
+      "id": "planet-cms:167631",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "title": "「致种星人的一封信」活动说明",
+      "summary": "",
+      "url": "https://planet.mihoyo.com/news?tab=0&detail=167631",
+      "published_at": "2026-12-04T08:30:30+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://fastcdn.mihoyo.com/content-v2/hyg/167631/2c04307c1429088ed5d6cb6a3598d2b2_5140797807398647694.jpg",
+          "fallback": "https://fastcdn.mihoyo.com/content-v2/hyg/167631/2c04307c1429088ed5d6cb6a3598d2b2_5140797807398647694.jpg",
+          "local": "https://fastcdn.mihoyo.com/content-v2/hyg/167631/2c04307c1429088ed5d6cb6a3598d2b2_5140797807398647694.jpg"
+        }
+      ],
+      "cover": {
+        "url": "https://fastcdn.mihoyo.com/content-v2/hyg/167631/2c04307c1429088ed5d6cb6a3598d2b2_5140797807398647694.jpg",
+        "fallback": "https://fastcdn.mihoyo.com/content-v2/hyg/167631/2c04307c1429088ed5d6cb6a3598d2b2_5140797807398647694.jpg",
+        "local": "https://fastcdn.mihoyo.com/content-v2/hyg/167631/2c04307c1429088ed5d6cb6a3598d2b2_5140797807398647694.jpg"
+      }
+    },
+    {
+      "id": "planet-cms:167630",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "title": "《星布谷地》社区友好公约",
+      "summary": "",
+      "url": "https://planet.mihoyo.com/news?tab=0&detail=167630",
+      "published_at": "2026-12-04T08:30:20+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://fastcdn.mihoyo.com/content-v2/hyg/167630/b845486a175e0fca179fb512d243b46d_8455356103832224638.png",
+          "fallback": "https://fastcdn.mihoyo.com/content-v2/hyg/167630/b845486a175e0fca179fb512d243b46d_8455356103832224638.png",
+          "local": "https://fastcdn.mihoyo.com/content-v2/hyg/167630/b845486a175e0fca179fb512d243b46d_8455356103832224638.png"
+        }
+      ],
+      "cover": {
+        "url": "https://fastcdn.mihoyo.com/content-v2/hyg/167630/b845486a175e0fca179fb512d243b46d_8455356103832224638.png",
+        "fallback": "https://fastcdn.mihoyo.com/content-v2/hyg/167630/b845486a175e0fca179fb512d243b46d_8455356103832224638.png",
+        "local": "https://fastcdn.mihoyo.com/content-v2/hyg/167630/b845486a175e0fca179fb512d243b46d_8455356103832224638.png"
+      }
+    },
+    {
+      "id": "planet-cms:167629",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "title": "《星布谷地》防沉迷系统公告",
+      "summary": "",
+      "url": "https://planet.mihoyo.com/news?tab=0&detail=167629",
+      "published_at": "2026-12-04T08:30:10+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://fastcdn.mihoyo.com/content-v2/hyg/167629/03941f97b09ed000ac62db4da994e424_8267169809448078084.jpg",
+          "fallback": "https://fastcdn.mihoyo.com/content-v2/hyg/167629/03941f97b09ed000ac62db4da994e424_8267169809448078084.jpg",
+          "local": "https://fastcdn.mihoyo.com/content-v2/hyg/167629/03941f97b09ed000ac62db4da994e424_8267169809448078084.jpg"
+        }
+      ],
+      "cover": {
+        "url": "https://fastcdn.mihoyo.com/content-v2/hyg/167629/03941f97b09ed000ac62db4da994e424_8267169809448078084.jpg",
+        "fallback": "https://fastcdn.mihoyo.com/content-v2/hyg/167629/03941f97b09ed000ac62db4da994e424_8267169809448078084.jpg",
+        "local": "https://fastcdn.mihoyo.com/content-v2/hyg/167629/03941f97b09ed000ac62db4da994e424_8267169809448078084.jpg"
+      }
+    },
+    {
       "id": "1277762236680503297",
       "game_key": "petitplanet",
       "game_name": "星布谷地",
@@ -1482,6 +1660,172 @@
         }
       ],
       "cover": null
+    },
+    {
+      "id": "planet-cms:167632",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "title": "《星布谷地》违规泄密问题等处理声明",
+      "summary": "",
+      "url": "https://planet.mihoyo.com/news?tab=0&detail=167632",
+      "published_at": "2026-12-03T20:00:00+08:00",
+      "type": "dynamic",
+      "images": [],
+      "cover": null
+    },
+    {
+      "id": "planet-cms:167610",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "title": "「星海唤舟」限时上新：「寻梦星辰」「寻梦星河」服饰套装限时上新！",
+      "summary": "",
+      "url": "https://planet.mihoyo.com/news?tab=0&detail=167610",
+      "published_at": "2026-12-03T17:10:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://fastcdn.mihoyo.com/content-v2/hyg/167610/f512c1cde85af2dcc899bd3e0a39e53c_1195367268009842813.jpg",
+          "fallback": "https://fastcdn.mihoyo.com/content-v2/hyg/167610/f512c1cde85af2dcc899bd3e0a39e53c_1195367268009842813.jpg",
+          "local": "https://fastcdn.mihoyo.com/content-v2/hyg/167610/f512c1cde85af2dcc899bd3e0a39e53c_1195367268009842813.jpg"
+        }
+      ],
+      "cover": {
+        "url": "https://fastcdn.mihoyo.com/content-v2/hyg/167610/f512c1cde85af2dcc899bd3e0a39e53c_1195367268009842813.jpg",
+        "fallback": "https://fastcdn.mihoyo.com/content-v2/hyg/167610/f512c1cde85af2dcc899bd3e0a39e53c_1195367268009842813.jpg",
+        "local": "https://fastcdn.mihoyo.com/content-v2/hyg/167610/f512c1cde85af2dcc899bd3e0a39e53c_1195367268009842813.jpg"
+      }
+    },
+    {
+      "id": "planet-cms:167609",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "title": "「星海唤舟」限时上新：「花野栖居」主题家具限时上新！",
+      "summary": "",
+      "url": "https://planet.mihoyo.com/news?tab=0&detail=167609",
+      "published_at": "2026-12-03T17:09:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://fastcdn.mihoyo.com/content-v2/hyg/167609/59015deb14f1b75eecba5989b81aa817_8560350464226020849.png",
+          "fallback": "https://fastcdn.mihoyo.com/content-v2/hyg/167609/59015deb14f1b75eecba5989b81aa817_8560350464226020849.png",
+          "local": "https://fastcdn.mihoyo.com/content-v2/hyg/167609/59015deb14f1b75eecba5989b81aa817_8560350464226020849.png"
+        }
+      ],
+      "cover": {
+        "url": "https://fastcdn.mihoyo.com/content-v2/hyg/167609/59015deb14f1b75eecba5989b81aa817_8560350464226020849.png",
+        "fallback": "https://fastcdn.mihoyo.com/content-v2/hyg/167609/59015deb14f1b75eecba5989b81aa817_8560350464226020849.png",
+        "local": "https://fastcdn.mihoyo.com/content-v2/hyg/167609/59015deb14f1b75eecba5989b81aa817_8560350464226020849.png"
+      }
+    },
+    {
+      "id": "planet-cms:167608",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "title": "「星海唤舟」限时上新：「云摇晴空」「乌有雨」服饰套装限时上新！",
+      "summary": "",
+      "url": "https://planet.mihoyo.com/news?tab=0&detail=167608",
+      "published_at": "2026-12-03T17:08:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://fastcdn.mihoyo.com/content-v2/hyg/167608/264b9a939d14804cb61084b1d5a29c22_1389797352493934289.png",
+          "fallback": "https://fastcdn.mihoyo.com/content-v2/hyg/167608/264b9a939d14804cb61084b1d5a29c22_1389797352493934289.png",
+          "local": "https://fastcdn.mihoyo.com/content-v2/hyg/167608/264b9a939d14804cb61084b1d5a29c22_1389797352493934289.png"
+        }
+      ],
+      "cover": {
+        "url": "https://fastcdn.mihoyo.com/content-v2/hyg/167608/264b9a939d14804cb61084b1d5a29c22_1389797352493934289.png",
+        "fallback": "https://fastcdn.mihoyo.com/content-v2/hyg/167608/264b9a939d14804cb61084b1d5a29c22_1389797352493934289.png",
+        "local": "https://fastcdn.mihoyo.com/content-v2/hyg/167608/264b9a939d14804cb61084b1d5a29c22_1389797352493934289.png"
+      }
+    },
+    {
+      "id": "planet-cms:167607",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "title": "「星海唤舟」限时上新：「露芽星」主题家具限时上新！",
+      "summary": "",
+      "url": "https://planet.mihoyo.com/news?tab=0&detail=167607",
+      "published_at": "2026-12-03T17:07:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://fastcdn.mihoyo.com/content-v2/hyg/167607/462dc45b7e6a8be38f48840ed1a0e086_1589642597927389804.jpg",
+          "fallback": "https://fastcdn.mihoyo.com/content-v2/hyg/167607/462dc45b7e6a8be38f48840ed1a0e086_1589642597927389804.jpg",
+          "local": "https://fastcdn.mihoyo.com/content-v2/hyg/167607/462dc45b7e6a8be38f48840ed1a0e086_1589642597927389804.jpg"
+        }
+      ],
+      "cover": {
+        "url": "https://fastcdn.mihoyo.com/content-v2/hyg/167607/462dc45b7e6a8be38f48840ed1a0e086_1589642597927389804.jpg",
+        "fallback": "https://fastcdn.mihoyo.com/content-v2/hyg/167607/462dc45b7e6a8be38f48840ed1a0e086_1589642597927389804.jpg",
+        "local": "https://fastcdn.mihoyo.com/content-v2/hyg/167607/462dc45b7e6a8be38f48840ed1a0e086_1589642597927389804.jpg"
+      }
+    },
+    {
+      "id": "planet-cms:167606",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "title": "「奇物商城」上新说明",
+      "summary": "",
+      "url": "https://planet.mihoyo.com/news?tab=0&detail=167606",
+      "published_at": "2026-12-03T17:06:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://fastcdn.mihoyo.com/content-v2/hyg/167606/6e717125414c1b19bdcb9708a37a83f3_1745625464515657726.jpg",
+          "fallback": "https://fastcdn.mihoyo.com/content-v2/hyg/167606/6e717125414c1b19bdcb9708a37a83f3_1745625464515657726.jpg",
+          "local": "https://fastcdn.mihoyo.com/content-v2/hyg/167606/6e717125414c1b19bdcb9708a37a83f3_1745625464515657726.jpg"
+        }
+      ],
+      "cover": {
+        "url": "https://fastcdn.mihoyo.com/content-v2/hyg/167606/6e717125414c1b19bdcb9708a37a83f3_1745625464515657726.jpg",
+        "fallback": "https://fastcdn.mihoyo.com/content-v2/hyg/167606/6e717125414c1b19bdcb9708a37a83f3_1745625464515657726.jpg",
+        "local": "https://fastcdn.mihoyo.com/content-v2/hyg/167606/6e717125414c1b19bdcb9708a37a83f3_1745625464515657726.jpg"
+      }
+    },
+    {
+      "id": "planet-cms:167605",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "title": "「树下七日七盏茶」活动说明",
+      "summary": "",
+      "url": "https://planet.mihoyo.com/news?tab=0&detail=167605",
+      "published_at": "2026-12-03T17:05:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://fastcdn.mihoyo.com/content-v2/hyg/167605/d919097dbc8277574f3fe9e45d1e461e_564559582272063562.png",
+          "fallback": "https://fastcdn.mihoyo.com/content-v2/hyg/167605/d919097dbc8277574f3fe9e45d1e461e_564559582272063562.png",
+          "local": "https://fastcdn.mihoyo.com/content-v2/hyg/167605/d919097dbc8277574f3fe9e45d1e461e_564559582272063562.png"
+        }
+      ],
+      "cover": {
+        "url": "https://fastcdn.mihoyo.com/content-v2/hyg/167605/d919097dbc8277574f3fe9e45d1e461e_564559582272063562.png",
+        "fallback": "https://fastcdn.mihoyo.com/content-v2/hyg/167605/d919097dbc8277574f3fe9e45d1e461e_564559582272063562.png",
+        "local": "https://fastcdn.mihoyo.com/content-v2/hyg/167605/d919097dbc8277574f3fe9e45d1e461e_564559582272063562.png"
+      }
+    },
+    {
+      "id": "planet-cms:167604",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "title": "「种星成长礼」活动说明",
+      "summary": "",
+      "url": "https://planet.mihoyo.com/news?tab=0&detail=167604",
+      "published_at": "2026-12-03T17:04:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://fastcdn.mihoyo.com/content-v2/hyg/167604/e9ef1b17ace30c358e2e3d28cf103adb_4255879503826353004.png",
+          "fallback": "https://fastcdn.mihoyo.com/content-v2/hyg/167604/e9ef1b17ace30c358e2e3d28cf103adb_4255879503826353004.png",
+          "local": "https://fastcdn.mihoyo.com/content-v2/hyg/167604/e9ef1b17ace30c358e2e3d28cf103adb_4255879503826353004.png"
+        }
+      ],
+      "cover": {
+        "url": "https://fastcdn.mihoyo.com/content-v2/hyg/167604/e9ef1b17ace30c358e2e3d28cf103adb_4255879503826353004.png",
+        "fallback": "https://fastcdn.mihoyo.com/content-v2/hyg/167604/e9ef1b17ace30c358e2e3d28cf103adb_4255879503826353004.png",
+        "local": "https://fastcdn.mihoyo.com/content-v2/hyg/167604/e9ef1b17ace30c358e2e3d28cf103adb_4255879503826353004.png"
+      }
     },
     {
       "id": "1277538024399306752",
@@ -1711,22 +2055,6 @@
         "url": "https://i0.hdslb.com/bfs/archive/4a9b62f45db59bb2bfc57b327a668f90ff321c5c.jpg",
         "fallback": "https://i0.hdslb.com/bfs/archive/4a9b62f45db59bb2bfc57b327a668f90ff321c5c.jpg",
         "local": "https://i0.hdslb.com/bfs/archive/4a9b62f45db59bb2bfc57b327a668f90ff321c5c.jpg"
-      }
-    },
-    {
-      "id": "1276726273422393361",
-      "game_key": "petitplanet",
-      "game_name": "星布谷地",
-      "title": "预下载开启，10000份杏鲍菇大放送！",
-      "summary": "杏鲍菇的花语是宇宙——就让今天的星空为菇闪烁，纯享一分钟杏鲍菇时间 -⩊-\n你也很为菇着迷吧？《星布谷地》预下载现已开启，送10000份真实杏鲍菇！来菇的 game，有菇的 day~\n前往官网首页，点击【杏鲍菇转转乐】按钮，即可进入活动界面，杏鲍菇等你带回家！\n\n✨活动时间：即日起-2026年12月25日上午10:00\n✨10000份真实杏鲍菇大放送！种星人前往官网活动页参与「杏鲍菇转转乐」活动，有机会获得真实杏鲍菇礼包！详情请见活动说明。\n\n活动赠送实物奖品【巨大杏鲍菇】采购自《星布谷地》携手新华网开展",
-      "url": "https://www.bilibili.com/video/BV1Gu1dzCER3",
-      "published_at": "2026-12-01T12:30:00+08:00",
-      "type": "video",
-      "images": [],
-      "cover": {
-        "url": "https://i0.hdslb.com/bfs/archive/8ec0f131efaef10218da6d5477980dc079f52123.jpg",
-        "fallback": "https://i0.hdslb.com/bfs/archive/8ec0f131efaef10218da6d5477980dc079f52123.jpg",
-        "local": "https://i0.hdslb.com/bfs/archive/8ec0f131efaef10218da6d5477980dc079f52123.jpg"
       }
     }
   ]

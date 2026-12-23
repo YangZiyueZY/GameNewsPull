@@ -1,9 +1,9 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-23T23:33:43+08:00",
-  "generated_at_utc": "2026-12-23T15:33:43.000Z",
-  "count": 22,
+  "generated_at": "2026-12-23T23:40:19+08:00",
+  "generated_at_utc": "2026-12-23T15:40:19.000Z",
+  "count": 21,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
@@ -458,24 +458,6 @@
         "fallback": "https://i2.hdslb.com/bfs/archive/09a89ff348086b5999c7df4c37a18177889cadd1.jpg",
         "local": "https://i2.hdslb.com/bfs/archive/09a89ff348086b5999c7df4c37a18177889cadd1.jpg"
       }
-    },
-    {
-      "id": "1276718544598335489",
-      "game_key": "endfield",
-      "game_name": "明日方舟：终末地",
-      "title": "#明日方舟终末地##穿越甚大蘑境与你相逢# 「影拓丰碑 - 暴君武装」系列更新说明",
-      "summary": "#明日方舟终末地##穿越甚大蘑境与你相逢#\n「影拓丰碑 - 暴君武装」系列更新说明\n\n本次「影拓丰碑」挑战玩法更新全新系列「暴君武装」，包含「凶行揭明·三位一体」「凶行揭明·聂菲斯」2个关卡，每个关卡分为多种挑战难度。「凶行揭明」为「影拓丰碑」的特殊系列，挑战中将直面更强大的领袖敌人，随着难度的提升，关卡也会拥有不一样的机制特性。\n\n▼//开放时间\n· 「凶行揭明·三位一体」：2026/12/02 12:00（服务器时间）\n· 「凶行揭明·聂菲斯」：2026/12/09 04:00（服务器时间）\n※ 系列关卡开启后常驻开放\n\n▼//玩法奖励\n「影拓丰碑 - 暴君武装」开放期间，完成全部关卡所有难度的挑战，累计可获得【存续的痕迹】【高阶培养自选箱Ⅱ】等奖励。\n\n▼//开放条件\n· 完成主线任务「第一章 - 进程Ⅱ - 开拓前路」\n· 权限等阶≥30级\n\n▼//玩法说明\n· 本次「影拓丰碑」挑战玩法更新全新系列「暴君武装」，包含「凶行揭明·三位一体」「凶行揭明·聂菲斯」2个关卡，将依次开放。\n· 每个关卡挑战分为多种难度，通关对应关卡的特定难度，可解锁后续难度挑战，随着难度的提升，关卡也会",
-      "url": "https://www.bilibili.com/opus/1276718544598335489",
-      "published_at": "2026-12-01T12:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/4898cf75e2b1e3012cfb518ad835464f1265652806.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/4898cf75e2b1e3012cfb518ad835464f1265652806.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/4898cf75e2b1e3012cfb518ad835464f1265652806.png"
-        }
-      ],
-      "cover": null
     }
   ]
 }

@@ -1,9 +1,9 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-23T23:33:43+08:00",
-  "generated_at_utc": "2026-12-23T15:33:43.000Z",
-  "count": 31,
+  "generated_at": "2026-12-23T23:40:19+08:00",
+  "generated_at_utc": "2026-12-23T15:40:19.000Z",
+  "count": 30,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
@@ -644,24 +644,6 @@
           "url": "https://i0.hdslb.com/bfs/new_dyn/f1ecec9ab1803838cd61d76615127e613546636978489848.png",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/f1ecec9ab1803838cd61d76615127e613546636978489848.png",
           "local": "https://i0.hdslb.com/bfs/new_dyn/f1ecec9ab1803838cd61d76615127e613546636978489848.png"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1277067989620883458",
-      "game_key": "yh",
-      "game_name": "异环",
-      "title": "《异环》同人创作指引1.0",
-      "summary": "生效日：2026年12月2日\n各位亲爱的鉴定师：\n欢迎来到海特洛！我们注意到，大量创作者正以自己的方式记录这座城市。\n为丰富《异环》（以下简称“本游戏”）玩家社区生态，鼓励优质原创同人内容产出，让更多玩家了解、喜爱本游戏，《异环》运营方（以下称 “我们”或 “官方”）制定《<异环>同人创作指引 1.0》（“本指引”）。\n本指引是我们面向个人创作者和非法人团体公开的许可说明：在规则允许范围内，您可基于官方素材和游戏内容做二次创作，我们不就该范围内的使用向您主张知识产权侵权。该许可为非独占、附条件许可，不构成著作权转让。\n...",
-      "url": "https://www.bilibili.com/opus/1277067989620883458",
-      "published_at": "2026-12-02T10:36:02+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/bcc4f6c43b8e07c03c9b29eef3b027273546636978489848.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/bcc4f6c43b8e07c03c9b29eef3b027273546636978489848.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/bcc4f6c43b8e07c03c9b29eef3b027273546636978489848.jpg"
         }
       ],
       "cover": null
