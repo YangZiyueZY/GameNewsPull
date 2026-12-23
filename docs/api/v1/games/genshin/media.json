@@ -1,14 +1,37 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-21T15:40:44+08:00",
-  "generated_at_utc": "2026-12-21T07:40:44.000Z",
-  "count": 18,
+  "generated_at": "2026-12-23T23:15:42+08:00",
+  "generated_at_utc": "2026-12-23T15:15:42.000Z",
+  "count": 19,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "genshin:BV1WBUAz9ERF",
+      "game_name": "原神",
+      "game_key": "genshin",
+      "category": "character_pv",
+      "category_label": "角色 PV",
+      "title": "《原神》角色预告-「达妮卡：锚刃旋游」",
+      "description": "阻碍可能来自各个方面：敌人，环境，甚至…盟友。\n举起锋刃，一并扫除吧。\n \n中文CV：\n薇斯纳——龟娘\n达妮卡——朱婧\n\n日文CV：\n薇斯纳——平野绫\n达妮卡——原由实\n\n《原神》bilibili服下载地址： https://www.biligame.com/detail/?id=103496",
+      "version": null,
+      "bvid": "BV1WBUAz9ERF",
+      "published_at": "2026-12-15T12:00:25+08:00",
+      "duration": "10:46",
+      "url": "https://www.bilibili.com/video/BV1WBUAz9ERF",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV1WBUAz9ERF",
+      "poster_url": "https://i2.hdslb.com/bfs/archive/0985a742f5f46bf61a8ae92713df44b3e0ae862c.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "401742377",
+        "dynamic_url": "https://www.bilibili.com/video/BV1WBUAz9ERF"
+      },
+      "poster_url_fallback": "https://i2.hdslb.com/bfs/archive/0985a742f5f46bf61a8ae92713df44b3e0ae862c.jpg",
+      "poster_url_local": "https://i2.hdslb.com/bfs/archive/0985a742f5f46bf61a8ae92713df44b3e0ae862c.jpg"
+    },
     {
       "id": "genshin:BV1JGCQzMECs",
       "game_name": "原神",

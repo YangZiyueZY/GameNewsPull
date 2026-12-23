@@ -1,14 +1,37 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-21T15:40:44+08:00",
-  "generated_at_utc": "2026-12-21T07:40:44.000Z",
-  "count": 7,
+  "generated_at": "2026-12-23T23:15:42+08:00",
+  "generated_at_utc": "2026-12-23T15:15:42.000Z",
+  "count": 8,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "petitplanet:BV1vpC9zuEmK",
+      "game_name": "星布谷地",
+      "game_key": "petitplanet",
+      "category": "promotional_pv",
+      "category_label": "宣传影像",
+      "title": "《星布谷地》玩法PV | 叮铃！星礼节来临！",
+      "description": "缥缈的铃铛声，是星礼从天而降之声。\n雪花带着祝福洒向星海，\n愿每一份小小的心愿，都能在冬日里悄悄实现。\n\n星礼节限时活动将于12月16日 6:00（UTC+8）开启，\n今夜，星星和礼物都与我们同在！\n\n⚝──✧─冬日得闲时─✧──⚝\n➤「沐雪季」现已开启，bilibili搜索《星布谷地》>>立即下载，共度暖冬~",
+      "version": null,
+      "bvid": "BV1vpC9zuEmK",
+      "published_at": "2026-12-15T10:00:01+08:00",
+      "duration": "01:34",
+      "url": "https://www.bilibili.com/video/BV1vpC9zuEmK",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV1vpC9zuEmK",
+      "poster_url": "https://i0.hdslb.com/bfs/archive/9f9656bec7a49e78d89d7451c13407ec581180d3.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "3546622923377024",
+        "dynamic_url": "https://www.bilibili.com/video/BV1vpC9zuEmK"
+      },
+      "poster_url_fallback": "https://i0.hdslb.com/bfs/archive/9f9656bec7a49e78d89d7451c13407ec581180d3.jpg",
+      "poster_url_local": "https://i0.hdslb.com/bfs/archive/9f9656bec7a49e78d89d7451c13407ec581180d3.jpg"
+    },
     {
       "id": "petitplanet:BV1E2CizfEsy",
       "game_name": "星布谷地",

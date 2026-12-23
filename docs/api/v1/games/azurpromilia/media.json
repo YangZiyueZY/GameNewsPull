@@ -1,14 +1,60 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-21T15:40:44+08:00",
-  "generated_at_utc": "2026-12-21T07:40:44.000Z",
-  "count": 5,
+  "generated_at": "2026-12-23T23:15:42+08:00",
+  "generated_at_utc": "2026-12-23T15:15:42.000Z",
+  "count": 7,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "azurpromilia:BV1sBUNzaEJY",
+      "game_name": "蓝色星原：旅谣",
+      "game_key": "azurpromilia",
+      "category": "promotional_pv",
+      "category_label": "宣传影像",
+      "title": "《蓝色星原：旅谣》源千代PV | 此身此刃",
+      "description": "刀皆有其锋芒，人亦如此。\n世界广阔，好在，我会与你同行。\n\n✦《蓝色星原：旅谣》下载地址：https://www.biligame.com/detail/?id=111392&spm_id_from=333.1369.0.0",
+      "version": null,
+      "bvid": "BV1sBUNzaEJY",
+      "published_at": "2026-12-16T11:00:01+08:00",
+      "duration": "05:00",
+      "url": "https://www.bilibili.com/video/BV1sBUNzaEJY",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV1sBUNzaEJY",
+      "poster_url": "https://i2.hdslb.com/bfs/archive/69df368afe0137931d66f598a644869e17467093.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "3546569016085336",
+        "dynamic_url": "https://www.bilibili.com/video/BV1sBUNzaEJY"
+      },
+      "poster_url_fallback": "https://i2.hdslb.com/bfs/archive/69df368afe0137931d66f598a644869e17467093.jpg",
+      "poster_url_local": "https://i2.hdslb.com/bfs/archive/69df368afe0137931d66f598a644869e17467093.jpg"
+    },
+    {
+      "id": "azurpromilia:BV1MXUPzPEgf",
+      "game_name": "蓝色星原：旅谣",
+      "game_key": "azurpromilia",
+      "category": "short_film",
+      "category_label": "动画短片",
+      "title": "《蓝色星原：旅谣》剧情动画 | 约定的夙愿之星",
+      "description": "就算是最渺小的生命也能找到超越时间的方法。\n\n怀揣觉悟与新生，就如同百约之前，你们踏上旅途时那般——带领你的族群开辟新的故事吧！\n\n✦《蓝色星原：旅谣》下载地址：https://www.biligame.com/detail/?id=111392&spm_id_from=333.1369.0.0",
+      "version": null,
+      "bvid": "BV1MXUPzPEgf",
+      "published_at": "2026-12-15T19:30:01+08:00",
+      "duration": "45:40",
+      "url": "https://www.bilibili.com/video/BV1MXUPzPEgf",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV1MXUPzPEgf",
+      "poster_url": "https://i0.hdslb.com/bfs/archive/f8d8f6d14128094b0dc4a5b414b440e820db1d54.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "3546569016085336",
+        "dynamic_url": "https://www.bilibili.com/video/BV1MXUPzPEgf"
+      },
+      "poster_url_fallback": "https://i0.hdslb.com/bfs/archive/f8d8f6d14128094b0dc4a5b414b440e820db1d54.jpg",
+      "poster_url_local": "https://i0.hdslb.com/bfs/archive/f8d8f6d14128094b0dc4a5b414b440e820db1d54.jpg"
+    },
     {
       "id": "azurpromilia:BV1UByzzRE4K",
       "game_name": "蓝色星原：旅谣",

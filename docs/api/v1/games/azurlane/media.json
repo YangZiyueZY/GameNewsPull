@@ -1,14 +1,37 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-21T15:40:44+08:00",
-  "generated_at_utc": "2026-12-21T07:40:44.000Z",
-  "count": 4,
+  "generated_at": "2026-12-23T23:15:42+08:00",
+  "generated_at_utc": "2026-12-23T15:15:42.000Z",
+  "count": 5,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "azurlane:BV1gpUWzxEDo",
+      "game_name": "碧蓝航线",
+      "game_key": "azurlane",
+      "category": "preview_program",
+      "category_label": "版本前瞻",
+      "title": "碧蓝航线 2026港区冬日快闪·上海站 精彩回顾",
+      "description": "◆2026港区冬日快闪·上海站Day3◆\n忙碌的咖啡机终于歇下来，\n吧台上还留着一小片没擦干的水痕。\n指挥官，上海站打烊啦，我们广州站见！\n\n▌活动时间：2026年12月18日-12月20日（每日11:00-20:00）\n▌活动地点：上海·五角场万达广场C馆1层&B1层\n▌参与方式：自由参观\n\n※详情请戳：https://game.bilibili.com/blhx/2026ndfyyjqx\n更多情报，请关注后续官方信息！",
+      "version": null,
+      "bvid": "BV1gpUWzxEDo",
+      "published_at": "2026-12-20T19:00:12+08:00",
+      "duration": "01:07",
+      "url": "https://www.bilibili.com/video/BV1gpUWzxEDo",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV1gpUWzxEDo",
+      "poster_url": "https://i2.hdslb.com/bfs/archive/c557eeeeb0f363154b769bf704eda09ac76628fb.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "233114659",
+        "dynamic_url": "https://www.bilibili.com/video/BV1gpUWzxEDo"
+      },
+      "poster_url_fallback": "https://i2.hdslb.com/bfs/archive/c557eeeeb0f363154b769bf704eda09ac76628fb.jpg",
+      "poster_url_local": "https://i2.hdslb.com/bfs/archive/c557eeeeb0f363154b769bf704eda09ac76628fb.jpg"
+    },
     {
       "id": "azurlane:BV1XMCXzfERu",
       "game_name": "碧蓝航线",

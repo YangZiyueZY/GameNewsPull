@@ -1,8 +1,8 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-21T15:40:44+08:00",
-  "generated_at_utc": "2026-12-21T07:40:44.000Z",
+  "generated_at": "2026-12-23T23:15:42+08:00",
+  "generated_at_utc": "2026-12-23T15:15:42.000Z",
   "count": 1,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
@@ -77,13 +77,13 @@
       "「旅迹测试」正式结束",
       "「旅迹测试」趣味数据"
     ],
-    "current_version_days": 4,
+    "current_version_days": 6,
     "current_version_started_at": "2026-12-17T12:00:00+08:00",
     "next_version": "暂未公布",
     "next_version_at": null,
     "next_version_kind": null,
     "next_content": [],
-    "days_to_next_version": null,
+    "days_to_next_version": 13,
     "preview_status": "已发布",
     "preview_title": "《蓝色星原：旅谣》公测前瞻节目回顾",
     "preview_start_at": "2026-11-20T20:30:01+08:00",
@@ -92,6 +92,32 @@
       "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/881a153ec86be306.jpg"
     ],
     "up_banners": [
+      {
+        "label": "胧月绮影",
+        "phase": null,
+        "pool_name": "胧月绮影",
+        "pool_type": "limited_character",
+        "pool_type_label": "限定角色",
+        "characters": [
+          "源千代"
+        ],
+        "start_at": null,
+        "end_at": "2027-01-05T03:59:00+08:00",
+        "status": "进行中",
+        "days_remaining": 13,
+        "confidence": "low",
+        "sources": [
+          {
+            "id": "bili-dynamics",
+            "tier": "L0",
+            "url": "https://www.bilibili.com/opus/1282655926748184724",
+            "fetched_at": "2026-12-23T23:15:43+08:00"
+          }
+        ],
+        "version": null,
+        "note": "观测时间原文 2026年12月17日更新后 - 2027年1月5日 03:59（UTC+8）",
+        "source": "bili-dynamics"
+      },
       {
         "label": "桃笺为契",
         "phase": null,
@@ -111,7 +137,7 @@
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1274151900107767840",
-            "fetched_at": "2026-12-21T15:40:22+08:00"
+            "fetched_at": "2026-12-23T23:15:43+08:00"
           }
         ],
         "version": null,
@@ -119,7 +145,9 @@
         "source": "bili-dynamics"
       }
     ],
-    "current_up_characters": [],
+    "current_up_characters": [
+      "源千代"
+    ],
     "seasonal_curios": [],
     "sources": [
       {
@@ -127,50 +155,50 @@
         "url": "https://www.bilibili.com/opus/1255922312955297833",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-21T15:40:44+08:00"
+        "checked_at": "2026-12-23T23:15:42+08:00"
       },
       {
         "title": "亲爱的星临者，感谢您的关注与支持。",
         "url": "https://www.bilibili.com/opus/1256355265002864695",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-21T15:40:44+08:00"
+        "checked_at": "2026-12-23T23:15:42+08:00"
       },
       {
         "title": "《蓝色星原：旅谣》「旅迹测试」正式结束",
         "url": "https://www.bilibili.com/opus/1256370707585040425",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-21T15:40:44+08:00"
+        "checked_at": "2026-12-23T23:15:42+08:00"
       },
       {
         "title": "《蓝色星原：旅谣》「旅迹测试」趣味数据",
         "url": "https://www.bilibili.com/opus/1257089685056913447",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-21T15:40:44+08:00"
+        "checked_at": "2026-12-23T23:15:42+08:00"
       },
       {
         "title": "互动抽奖",
         "url": "https://www.bilibili.com/opus/1258241610370515024",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-21T15:40:44+08:00"
+        "checked_at": "2026-12-23T23:15:42+08:00"
       },
       {
         "title": "《蓝色星原：旅谣》「旅迹测试」项目组来信",
         "url": "https://www.bilibili.com/opus/1258999233980137478",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-21T15:40:44+08:00"
+        "checked_at": "2026-12-23T23:15:42+08:00"
       }
     ],
-    "facts_checked_at": "2026-12-21T15:40:44+08:00",
+    "facts_checked_at": "2026-12-23T23:15:42+08:00",
     "pact_banners": [],
-    "next_node_at": null,
-    "next_node_label": null,
-    "next_node_kind": null,
-    "next_node_source": null,
+    "next_node_at": "2027-01-05T03:59:00+08:00",
+    "next_node_label": "本期卡池结束（胧月绮影）",
+    "next_node_kind": "pool_end",
+    "next_node_source": "bili-dynamics",
     "icon_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/021859f48f32205c.jpg",
     "icon_url_local": "img/021859f48f32205c.jpg",
     "preview_images_fallback": [

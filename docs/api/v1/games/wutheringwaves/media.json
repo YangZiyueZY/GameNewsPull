@@ -1,14 +1,60 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-21T15:40:44+08:00",
-  "generated_at_utc": "2026-12-21T07:40:44.000Z",
-  "count": 13,
+  "generated_at": "2026-12-23T23:15:42+08:00",
+  "generated_at_utc": "2026-12-23T15:15:42.000Z",
+  "count": 15,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "wutheringwaves:BV1ErSNzWEi3",
+      "game_name": "鸣潮",
+      "game_key": "wutheringwaves",
+      "category": "short_film",
+      "category_label": "动画短片",
+      "title": "《鸣潮》4.0版本开场动画 | 锈骨的挽歌",
+      "description": "全新的冒险，于风沙的尽头启程。\n《鸣潮：永明的烬焰》全新年度篇章现已正式开启！",
+      "version": null,
+      "bvid": "BV1ErSNzWEi3",
+      "published_at": "2026-12-22T12:00:28+08:00",
+      "duration": "33:38",
+      "url": "https://www.bilibili.com/video/BV1ErSNzWEi3",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV1ErSNzWEi3",
+      "poster_url": "https://i1.hdslb.com/bfs/archive/3523a8639793b5477fa43e62b01076da2367d61e.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "1955897084",
+        "dynamic_url": "https://www.bilibili.com/video/BV1ErSNzWEi3"
+      },
+      "poster_url_fallback": "https://i1.hdslb.com/bfs/archive/3523a8639793b5477fa43e62b01076da2367d61e.jpg",
+      "poster_url_local": "https://i1.hdslb.com/bfs/archive/3523a8639793b5477fa43e62b01076da2367d61e.jpg"
+    },
+    {
+      "id": "wutheringwaves:BV1JpUpziE3v",
+      "game_name": "鸣潮",
+      "game_key": "wutheringwaves",
+      "category": "promotional_pv",
+      "category_label": "宣传影像",
+      "title": "《鸣潮》共鸣者「安娜」PV | 筹码",
+      "description": "“贪婪是最好的开胃酒。诸位，多谢款待。”\n\n中文CV\n安娜：徐晨\n\n日文CV\n安娜：远藤绫\n\n英文CV\n安娜：Jess Nesling\n\n韩文CV\n安娜：이슬",
+      "version": null,
+      "bvid": "BV1JpUpziE3v",
+      "published_at": "2026-12-20T11:00:12+08:00",
+      "duration": "19:14",
+      "url": "https://www.bilibili.com/video/BV1JpUpziE3v",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV1JpUpziE3v",
+      "poster_url": "https://i1.hdslb.com/bfs/archive/3fc706738a4f93ca277615c6119ad15b6c8da22b.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "1955897084",
+        "dynamic_url": "https://www.bilibili.com/video/BV1JpUpziE3v"
+      },
+      "poster_url_fallback": "https://i1.hdslb.com/bfs/archive/3fc706738a4f93ca277615c6119ad15b6c8da22b.jpg",
+      "poster_url_local": "https://i1.hdslb.com/bfs/archive/3fc706738a4f93ca277615c6119ad15b6c8da22b.jpg"
+    },
     {
       "id": "wutheringwaves:BV13PCxzUEV9",
       "game_name": "鸣潮",

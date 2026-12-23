@@ -1,14 +1,37 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-21T15:40:44+08:00",
-  "generated_at_utc": "2026-12-21T07:40:44.000Z",
-  "count": 10,
+  "generated_at": "2026-12-23T23:15:42+08:00",
+  "generated_at_utc": "2026-12-23T15:15:42.000Z",
+  "count": 11,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "yh:BV1g9kZz6Ejm",
+      "game_name": "异环",
+      "game_key": "yh",
+      "category": "character_pv",
+      "category_label": "角色 PV",
+      "title": "《异环》妮夏角色PV丨努力",
+      "description": "超自然都市开放世界RPG《异环》全新版本「绯愿的终幕曲」即将开启！立刻下载>>>https://www.biligame.com/detail/?id=111795\n\n完成抓捕任务，做好工作总结和述职报告，努力给E.T.D六队的前辈们帮上忙！\n即便现在还不够成熟，自己也已经准备好了迎接未来的一切挑战……\n至少此刻，妮夏还这么认为。",
+      "version": null,
+      "bvid": "BV1g9kZz6Ejm",
+      "published_at": "2026-12-16T11:00:01+08:00",
+      "duration": "13:14",
+      "url": "https://www.bilibili.com/video/BV1g9kZz6Ejm",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV1g9kZz6Ejm",
+      "poster_url": "https://i1.hdslb.com/bfs/archive/d8c9cce978e0bcb93c925b423079d7594baf7a40.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "3546636978489848",
+        "dynamic_url": "https://www.bilibili.com/video/BV1g9kZz6Ejm"
+      },
+      "poster_url_fallback": "https://i1.hdslb.com/bfs/archive/d8c9cce978e0bcb93c925b423079d7594baf7a40.jpg",
+      "poster_url_local": "https://i1.hdslb.com/bfs/archive/d8c9cce978e0bcb93c925b423079d7594baf7a40.jpg"
+    },
     {
       "id": "yh:BV1VSkZzVEPt",
       "game_name": "异环",

@@ -1,35 +1,189 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-21T15:40:44+08:00",
-  "generated_at_utc": "2026-12-21T07:40:44.000Z",
-  "count": 45,
+  "generated_at": "2026-12-23T23:15:42+08:00",
+  "generated_at_utc": "2026-12-23T15:15:42.000Z",
+  "count": 46,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
     {
-      "id": "sp-site:53",
+      "id": "1284543990048227346",
       "game_key": "silverpalace",
       "game_name": "白银之城",
-      "title": "《白银之城》工作室信笺",
-      "summary": "随这封信一同寄出的，是我们为各位侦探准备的一份心意。希望这份心意能为您带来更多突破迷雾的契机，结识心仪的搭档，共同探寻这座城市的真相。",
-      "url": "https://www.silverpalace.cn/zh-cn/newsDetail?id=53",
-      "published_at": "2026-12-19T14:26:00+08:00",
+      "title": "二次曲百货特别店员隆重登场",
+      "summary": "#白银之城官方周边# 新店员现已就位，更多惊喜正在蓄势待发！\n本店的两位特别店员，今日隆重登场！ 由馨西亚小姐倾心设计、麦宝来玩具公司特别定制，这对从同一个面团中诞生的好搭档——绒绒爪侦探和糖糖须侦探，正式和大家见面啦！\n新店员现已就位，更多惊喜正在蓄势待发…… 欢迎随时来店挑选心仪好物，也别忘了和两位新店员打个招呼哦！\n\n🎁转发+关注@白银之城二次曲百货 ，我们将抽取3位侦探分别送出【500元JD购物卡】×1～\n#白银之城# #白银之城官方周边#",
+      "url": "https://www.bilibili.com/opus/1284543990048227346",
+      "published_at": "2026-12-22T14:06:44+08:00",
+      "type": "forward",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/afb9251ffe7ac0af90424769fea2f2563747579831519812.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/afb9251ffe7ac0af90424769fea2f2563747579831519812.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/afb9251ffe7ac0af90424769fea2f2563747579831519812.jpg"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1284240821244133399",
+      "game_key": "silverpalace",
+      "game_name": "白银之城",
+      "title": "《白银之城》公测线下活动回顾",
+      "summary": "白银城见，侦探\n地铁一瞥、大屏驻足、快闪相聚，直至无人机点亮夜空\n——每一幕，都是侦探们远道而来的身影\n\n----------------------------------\n《白银之城》公测现已开启！\n前往下载：https://www.biligame.com/detail/?id=114678",
+      "url": "https://www.bilibili.com/video/BV1wPSFz5Ewu",
+      "published_at": "2026-12-21T18:30:17+08:00",
+      "type": "forward",
+      "images": [],
+      "cover": {
+        "url": "https://i0.hdslb.com/bfs/archive/897e597455a104bfb7fe1ae4bd58c8209e14d87b.jpg",
+        "fallback": "https://i0.hdslb.com/bfs/archive/897e597455a104bfb7fe1ae4bd58c8209e14d87b.jpg",
+        "local": "https://i0.hdslb.com/bfs/archive/897e597455a104bfb7fe1ae4bd58c8209e14d87b.jpg"
+      }
+    },
+    {
+      "id": "1284173020854747137",
+      "game_key": "silverpalace",
+      "game_name": "白银之城",
+      "title": "二次曲百货全新主题季即将开幕",
+      "summary": "#白银之城官方周边# 线索已藏于海报之中，等待您的推演，揭开两位特别店员的真实身份。\n作为白银城最繁荣、承载着最多愿望与笑容的商场，本店为迎接即将到来的庆典，将推出全新主题商品，并由两位「特别店员」为活动拉开帷幕。\n他们聪明可靠，又总是形影不离，为追寻真相、守护市民们的幸福而奔走。\n线索已藏于海报之中，等待您的推演，揭开两位特别店员的真实身份。我们与他们一同，期待与您见面。\n\n🎁转发+关注@白银之城二次曲百货 ，我们将抽取1位侦探送出【500元JD购物卡】×1～\n#白银之城# #白银之城官方周边#",
+      "url": "https://www.bilibili.com/opus/1284173020854747137",
+      "published_at": "2026-12-21T14:07:11+08:00",
+      "type": "forward",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/ce43a2cc2051907a42feafee5c7af2333747579831519812.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/ce43a2cc2051907a42feafee5c7af2333747579831519812.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/ce43a2cc2051907a42feafee5c7af2333747579831519812.png"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1283490849029619714",
+      "game_key": "silverpalace",
+      "game_name": "白银之城",
+      "title": "#白银之城全球公测##白银之城上海交通卡联动# 白银之城×上海交通卡 联动信息正式公开，5款联动交通卡将在12月20日…",
+      "summary": "#白银之城全球公测##白银之城上海交通卡联动#\n白银之城×上海交通卡 联动信息正式公开，5款联动交通卡将在12月20日开启预售。此外，上海公交主题涂装痛车、地铁站内主题电子屏、公交站主题大屏也已上线，欢迎各位侦探前往有序打卡。\n更多活动与联动产品信息详见下图。您的下一站探索之旅，即将启程，侦探。\n\n----------------------------------\n《白银之城》公测现已开启！\n前往下载：https://www.biligame.com/detail/?id=114678",
+      "url": "https://www.bilibili.com/opus/1283490849029619714",
+      "published_at": "2026-12-19T18:00:00+08:00",
       "type": "dynamic",
       "images": [
         {
-          "url": "https://tinystatic.happyelements.cn/official/image/20261219/aa63b3d2a3ca4938889320a521647f3a.png",
-          "fallback": "https://tinystatic.happyelements.cn/official/image/20261219/aa63b3d2a3ca4938889320a521647f3a.png",
-          "local": "https://tinystatic.happyelements.cn/official/image/20261219/aa63b3d2a3ca4938889320a521647f3a.png"
+          "url": "https://i0.hdslb.com/bfs/new_dyn/f63a78b334c5a6b0e4ccdf28c1ac57c93546879304403742.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/f63a78b334c5a6b0e4ccdf28c1ac57c93546879304403742.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/f63a78b334c5a6b0e4ccdf28c1ac57c93546879304403742.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/26c36a1949a3a0b9b97f1353cf4603243546879304403742.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/26c36a1949a3a0b9b97f1353cf4603243546879304403742.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/26c36a1949a3a0b9b97f1353cf4603243546879304403742.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/eba15c2d6cfab03e8db13c3b2a8478583546879304403742.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/eba15c2d6cfab03e8db13c3b2a8478583546879304403742.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/eba15c2d6cfab03e8db13c3b2a8478583546879304403742.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/2626ba597b39dea4319ad7ceb21478943546879304403742.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/2626ba597b39dea4319ad7ceb21478943546879304403742.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/2626ba597b39dea4319ad7ceb21478943546879304403742.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/a70e4c93d7d2eab76279ae2b54a86f033546879304403742.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/a70e4c93d7d2eab76279ae2b54a86f033546879304403742.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/a70e4c93d7d2eab76279ae2b54a86f033546879304403742.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/4e3ce370b8580caecd2ecc4797ae507e3546879304403742.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/4e3ce370b8580caecd2ecc4797ae507e3546879304403742.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/4e3ce370b8580caecd2ecc4797ae507e3546879304403742.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/1553f453ae1d60548df27ab698f887e63546879304403742.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/1553f453ae1d60548df27ab698f887e63546879304403742.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/1553f453ae1d60548df27ab698f887e63546879304403742.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/fe289223b733cd89f68c42f32e7d13553546879304403742.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/fe289223b733cd89f68c42f32e7d13553546879304403742.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/fe289223b733cd89f68c42f32e7d13553546879304403742.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/2ad2e4482c954a42e79808c7551dc6283546879304403742.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/2ad2e4482c954a42e79808c7551dc6283546879304403742.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/2ad2e4482c954a42e79808c7551dc6283546879304403742.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/857a1964ba011dfa2e6e2733fc2e8af43546879304403742.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/857a1964ba011dfa2e6e2733fc2e8af43546879304403742.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/857a1964ba011dfa2e6e2733fc2e8af43546879304403742.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/56989eee24655a4f975d0273f5439d363546879304403742.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/56989eee24655a4f975d0273f5439d363546879304403742.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/56989eee24655a4f975d0273f5439d363546879304403742.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/094507c9439038cf8bd8a3d29ca0178f3546879304403742.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/094507c9439038cf8bd8a3d29ca0178f3546879304403742.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/094507c9439038cf8bd8a3d29ca0178f3546879304403742.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/e8ada5dc35c7ae17fce4f9f91aed169c3546879304403742.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/e8ada5dc35c7ae17fce4f9f91aed169c3546879304403742.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/e8ada5dc35c7ae17fce4f9f91aed169c3546879304403742.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/3a090c87c2f6f2da0907df5a251ab2953546879304403742.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/3a090c87c2f6f2da0907df5a251ab2953546879304403742.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/3a090c87c2f6f2da0907df5a251ab2953546879304403742.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/403f04f8683e8792df50481e01198fbd3546879304403742.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/403f04f8683e8792df50481e01198fbd3546879304403742.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/403f04f8683e8792df50481e01198fbd3546879304403742.jpg"
         }
       ],
-      "cover": {
-        "url": "https://tinystatic.happyelements.cn/official/image/20261219/aa63b3d2a3ca4938889320a521647f3a.png",
-        "fallback": "https://tinystatic.happyelements.cn/official/image/20261219/aa63b3d2a3ca4938889320a521647f3a.png",
-        "local": "https://tinystatic.happyelements.cn/official/image/20261219/aa63b3d2a3ca4938889320a521647f3a.png"
-      }
+      "cover": null
+    },
+    {
+      "id": "1283435708120301577",
+      "game_key": "silverpalace",
+      "game_name": "白银之城",
+      "title": "《白银之城》工作室信笺",
+      "summary": "大家好：\n自《白银之城》上线以来，我们迎来了世界各地的侦探。在大家的支持下，《白银之城》在多平台顺利推出。各位侦探的这份关注，让整个开发团队感到荣幸。\n过去几年里，我们尝试将侦探题材与开放世界结合，希望创作出与众不同的冒险故事。如今，看到兴趣各异的侦探讨论同一桩案件，分享探索城市时的意外发现，交流对角色与故事的喜爱，我们由衷地感到高兴，也更加感谢大家的认可。\n我们深知，《白银之城》仍有许多不足和未能达到大家期待的地方。对于未能为各位侦探带来更加稳定、舒适的游戏体验，以及由此给大家造成的诸多不便，我们深表歉意。\n...",
+      "url": "https://www.bilibili.com/opus/1283435708120301577",
+      "published_at": "2026-12-19T14:26:02+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/755c55e61203c097860b0abd0d8d25043546879304403742.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/755c55e61203c097860b0abd0d8d25043546879304403742.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/755c55e61203c097860b0abd0d8d25043546879304403742.png"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1283398077767483415",
+      "game_key": "silverpalace",
+      "game_name": "白银之城",
+      "title": "『白银纪事』表情包第三弹现已上架！",
+      "summary": "《白银之城》官方表情包——『白银纪事』第三弹 现已正式上架！\n侦探可前往微信表情平台搜索“白银纪事Vol3”下载使用！\n\n----------------------------------\n《白银之城》公测现已开启！\n前往下载：https://www.biligame.com/detail/?id=114678",
+      "url": "https://www.bilibili.com/opus/1283398077767483415",
+      "published_at": "2026-12-19T12:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/aecd018808e88b9a5b2ad593affa17993546879304403742.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/aecd018808e88b9a5b2ad593affa17993546879304403742.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/aecd018808e88b9a5b2ad593affa17993546879304403742.jpg"
+        }
+      ],
+      "cover": null
     },
     {
       "id": "sp-site:52",
@@ -52,6 +206,24 @@
         "fallback": "https://tinystatic.happyelements.cn/official/image/20261218/b8a45c94e7db411b9d45d874322cf650.jpg",
         "local": "https://tinystatic.happyelements.cn/official/image/20261218/b8a45c94e7db411b9d45d874322cf650.jpg"
       }
+    },
+    {
+      "id": "1282748678709182473",
+      "game_key": "silverpalace",
+      "game_name": "白银之城",
+      "title": "#白银之城QQ音乐联动##白银之城全球公测##白银之城公测主题曲##歌曲破晓# 亲爱的侦探，白银之城与QQ音乐的联动活…",
+      "summary": "#白银之城QQ音乐联动##白银之城全球公测##白银之城公测主题曲##歌曲破晓# \n亲爱的侦探，白银之城与QQ音乐的联动活动即将在12月19日12:00正式开启。\n\n12月19日12:00起，登录QQ音乐搜索「白银之城」即可点击进入活动专题页面，参与主题曲活动将有机会获得游戏道具和周边奖励。\n\n点开下图，即可查看灰姑娘&阿芙联动虚拟装扮、联动限定周边、联动限定礼包、三城大屏打卡等更多详细活动信息。\n\n此外，白银之城公测主题曲《破晓》也会在12月19日0点正式上线QQ音乐、酷狗音乐、酷我音乐平台，欢迎各位侦探前往收听。\n\n----------------------------------\n《白银之城》公测现已开启！\n前往下载：https://www.biligame.com/detail/?id=114678",
+      "url": "https://www.bilibili.com/opus/1282748678709182473",
+      "published_at": "2026-12-17T18:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/56a19acd6bfd14343cc8752f8aa80d0d3546879304403742.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/56a19acd6bfd14343cc8752f8aa80d0d3546879304403742.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/56a19acd6bfd14343cc8752f8aa80d0d3546879304403742.png"
+        }
+      ],
+      "cover": null
     },
     {
       "id": "sp-site:51",
@@ -95,6 +267,103 @@
         "url": "https://tinystatic.happyelements.cn/official/image/20261216/d4c0669014054ca6b95b99166b555081.png",
         "fallback": "https://tinystatic.happyelements.cn/official/image/20261216/d4c0669014054ca6b95b99166b555081.png",
         "local": "https://tinystatic.happyelements.cn/official/image/20261216/d4c0669014054ca6b95b99166b555081.png"
+      }
+    },
+    {
+      "id": "1282022363251081218",
+      "game_key": "silverpalace",
+      "game_name": "白银之城",
+      "title": "「乌鸦的归来」公测主题快闪丨活动现场回顾",
+      "summary": "欢迎回来，侦探。\n#白银之城#\n「乌鸦的归来」公测主题快闪丨活动现场回顾\n\n感谢每一位侦探赴约而来，欢迎归来。\n下一程，期待继续与你同行。\n\n----------------------------------\n《白银之城》公测现已开启！\n前往下载：https://www.biligame.com/detail/?id=114678",
+      "url": "https://www.bilibili.com/opus/1282022363251081218",
+      "published_at": "2026-12-15T19:01:32+08:00",
+      "type": "forward",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/fa3f4a8c3a9637e72334c992b1cca5223747562477587720.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/fa3f4a8c3a9637e72334c992b1cca5223747562477587720.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/fa3f4a8c3a9637e72334c992b1cca5223747562477587720.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/2ff8bf0cc0b941971d5407ff52984b4a3747562477587720.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/2ff8bf0cc0b941971d5407ff52984b4a3747562477587720.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/2ff8bf0cc0b941971d5407ff52984b4a3747562477587720.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/c608a027f231f74cdf2eaf2c7bf66a473747562477587720.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/c608a027f231f74cdf2eaf2c7bf66a473747562477587720.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/c608a027f231f74cdf2eaf2c7bf66a473747562477587720.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/a7e5b2a9f37fe1dc66dd18dbba5bd8173747562477587720.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/a7e5b2a9f37fe1dc66dd18dbba5bd8173747562477587720.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/a7e5b2a9f37fe1dc66dd18dbba5bd8173747562477587720.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/b3db053e9aaba83abe5d6be6acbcdb4d3747562477587720.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/b3db053e9aaba83abe5d6be6acbcdb4d3747562477587720.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/b3db053e9aaba83abe5d6be6acbcdb4d3747562477587720.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/81755086b83f856efc7ff1d9147ee7883747562477587720.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/81755086b83f856efc7ff1d9147ee7883747562477587720.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/81755086b83f856efc7ff1d9147ee7883747562477587720.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/289a48bc24a42fbbaac638d54dac81e43747562477587720.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/289a48bc24a42fbbaac638d54dac81e43747562477587720.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/289a48bc24a42fbbaac638d54dac81e43747562477587720.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/ffc8052564006faeb0432e70a1ecb2b83747562477587720.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/ffc8052564006faeb0432e70a1ecb2b83747562477587720.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/ffc8052564006faeb0432e70a1ecb2b83747562477587720.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/2a2e28a7346a670a1725270fbf45a8273747562477587720.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/2a2e28a7346a670a1725270fbf45a8273747562477587720.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/2a2e28a7346a670a1725270fbf45a8273747562477587720.jpg"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1282006508338413570",
+      "game_key": "silverpalace",
+      "game_name": "白银之城",
+      "title": "百屏共贺｜万达广场共庆白银之城全球公测",
+      "summary": "#白银之城##逛万达# \n🎉《白银之城》×万达广场打卡活动情报公开🎉\n\n12月18日—12月27日，《白银之城》携手万达广场，以100+主题大屏与8家主题广场打卡场景，共庆侦探入城。\n\n「八大主题广场，迎侦探入城」\n重庆、杭州、武汉、长沙、深圳、郑州、西安、沈阳，8家主题广场已就位，静候侦探到场打卡。\n\n「百屏同亮，贺公测启程」\n诚邀各位侦探前往万达广场，抬头遇见白银之城，用镜头定格大屏画面，留下属于你的公测纪念。\n\n「打卡有礼，赴入城之约」\n完成现场打卡任务，即可领取周边伴手礼（每日限量，发完即止）。具体打卡指南详见长图\n\n----------------------------------\n《白银之城》公测现已开启！\n前往下载：https://www.biligame.com/detail/?id=114678",
+      "url": "https://www.bilibili.com/opus/1282006508338413570",
+      "published_at": "2026-12-15T18:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/74e137f691009e22aec810e08b3106643546879304403742.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/74e137f691009e22aec810e08b3106643546879304403742.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/74e137f691009e22aec810e08b3106643546879304403742.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/a1d990c3fbb659dc5233c4b9cd197b563546879304403742.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/a1d990c3fbb659dc5233c4b9cd197b563546879304403742.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/a1d990c3fbb659dc5233c4b9cd197b563546879304403742.jpg"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1281898324586135618",
+      "game_key": "silverpalace",
+      "game_name": "白银之城",
+      "title": "《白银之城》公测主题曲MV——「破晓」",
+      "summary": "真相会站在童话的最后。\n公测主题曲MV《破晓》正式上线！\n歌曲将于12月19日0点正式上线QQ音乐、酷狗音乐、酷我音乐。欢迎各位侦探届时前往收听！\n————————————————————————————————————\n\n《破晓》\n主唱 LeadVocal：真栗 LiZhen\n作词 Lyricist：七闷儿 Yoshi\n作曲 Composer：陈致逸 Yu-PengChen\n音乐制作人 Music Producer：陈致逸 Yu-Peng Chen\n出品 Presented by：白银之城 Silver",
+      "url": "https://www.bilibili.com/video/BV1dMUcziEfB",
+      "published_at": "2026-12-15T11:00:12+08:00",
+      "type": "video",
+      "images": [],
+      "cover": {
+        "url": "https://i0.hdslb.com/bfs/archive/8a503ec7a41900a8b781f9d1fa391837810710c8.jpg",
+        "fallback": "https://i0.hdslb.com/bfs/archive/8a503ec7a41900a8b781f9d1fa391837810710c8.jpg",
+        "local": "https://i0.hdslb.com/bfs/archive/8a503ec7a41900a8b781f9d1fa391837810710c8.jpg"
       }
     },
     {
@@ -529,28 +798,6 @@
       "cover": null
     },
     {
-      "id": "sp-site:28",
-      "game_key": "silverpalace",
-      "game_name": "白银之城",
-      "title": "《白银之城》公测常见问题",
-      "summary": "《白银之城》现已开启PC、iOS、安卓预下载，并将于2026年12月14日11:00正式开服。",
-      "url": "https://www.silverpalace.cn/zh-cn/newsDetail?id=28",
-      "published_at": "2026-12-11T10:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://tinystatic.happyelements.cn/official/image/20261207/bc72103b870943dfb732fd6c993313fe.jpg",
-          "fallback": "https://tinystatic.happyelements.cn/official/image/20261207/bc72103b870943dfb732fd6c993313fe.jpg",
-          "local": "https://tinystatic.happyelements.cn/official/image/20261207/bc72103b870943dfb732fd6c993313fe.jpg"
-        }
-      ],
-      "cover": {
-        "url": "https://tinystatic.happyelements.cn/official/image/20261207/bc72103b870943dfb732fd6c993313fe.jpg",
-        "fallback": "https://tinystatic.happyelements.cn/official/image/20261207/bc72103b870943dfb732fd6c993313fe.jpg",
-        "local": "https://tinystatic.happyelements.cn/official/image/20261207/bc72103b870943dfb732fd6c993313fe.jpg"
-      }
-    },
-    {
       "id": "sp-site:25",
       "game_key": "silverpalace",
       "game_name": "白银之城",
@@ -570,6 +817,28 @@
         "url": "https://tinystatic.happyelements.cn/official/image/20261204/12107c68c72e02bd691ad493c8a0a1b2.png",
         "fallback": "https://tinystatic.happyelements.cn/official/image/20261204/12107c68c72e02bd691ad493c8a0a1b2.png",
         "local": "https://tinystatic.happyelements.cn/official/image/20261204/12107c68c72e02bd691ad493c8a0a1b2.png"
+      }
+    },
+    {
+      "id": "sp-site:28",
+      "game_key": "silverpalace",
+      "game_name": "白银之城",
+      "title": "《白银之城》公测常见问题",
+      "summary": "《白银之城》现已开启PC、iOS、安卓预下载，并将于2026年12月14日11:00正式开服。",
+      "url": "https://www.silverpalace.cn/zh-cn/newsDetail?id=28",
+      "published_at": "2026-12-11T10:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://tinystatic.happyelements.cn/official/image/20261207/bc72103b870943dfb732fd6c993313fe.jpg",
+          "fallback": "https://tinystatic.happyelements.cn/official/image/20261207/bc72103b870943dfb732fd6c993313fe.jpg",
+          "local": "https://tinystatic.happyelements.cn/official/image/20261207/bc72103b870943dfb732fd6c993313fe.jpg"
+        }
+      ],
+      "cover": {
+        "url": "https://tinystatic.happyelements.cn/official/image/20261207/bc72103b870943dfb732fd6c993313fe.jpg",
+        "fallback": "https://tinystatic.happyelements.cn/official/image/20261207/bc72103b870943dfb732fd6c993313fe.jpg",
+        "local": "https://tinystatic.happyelements.cn/official/image/20261207/bc72103b870943dfb732fd6c993313fe.jpg"
       }
     },
     {
@@ -794,136 +1063,6 @@
         "url": "https://i2.hdslb.com/bfs/archive/64e1b9c9b485991e87e5fe9c7f97eeffff685bac.jpg",
         "fallback": "https://i2.hdslb.com/bfs/archive/64e1b9c9b485991e87e5fe9c7f97eeffff685bac.jpg",
         "local": "https://i2.hdslb.com/bfs/archive/64e1b9c9b485991e87e5fe9c7f97eeffff685bac.jpg"
-      }
-    },
-    {
-      "id": "1276710832979312774",
-      "game_key": "silverpalace",
-      "game_name": "白银之城",
-      "title": "隐藏的书页丨「爱与死之谜」",
-      "summary": "隐藏的书页 Hidden Pages\n\n—— 爱与死之谜 ——\n\n那乌鸦说，一如既往，你须独自面对死亡。\n那坟墓唱，永不复还，请把一切献予现在。\n\n无名的墓碑坟冢空空，等候迟归之人——这是哪里？\n林中的女巫立下预言，白昼杀死黑夜——那是何时？\n而爱是种自私的三重伟大，以理智以心神——谁能区分？\n\n----------------------------------\n《白银之城》全球公测正式定档2026年12月14日！\n▍「疑案开幕」预抽卡活动开启中\n参与网页活动邀请好友预约，即可领取专属游戏道具、更有机会",
-      "url": "https://www.bilibili.com/video/BV1hh1RzzE8x",
-      "published_at": "2026-12-01T11:30:05+08:00",
-      "type": "video",
-      "images": [],
-      "cover": {
-        "url": "https://i1.hdslb.com/bfs/archive/49a31d2f9cf986e1706e9170382e78996c06e291.jpg",
-        "fallback": "https://i1.hdslb.com/bfs/archive/49a31d2f9cf986e1706e9170382e78996c06e291.jpg",
-        "local": "https://i1.hdslb.com/bfs/archive/49a31d2f9cf986e1706e9170382e78996c06e291.jpg"
-      }
-    },
-    {
-      "id": "1276339752140800022",
-      "game_key": "silverpalace",
-      "game_name": "白银之城",
-      "title": "隐藏的书页丨「隐秘齿轮之谜」",
-      "summary": "隐藏的书页 Hidden Pages\n\n—— 隐秘齿轮之谜 ——\n\n图纸愈发精密，要求愈发严格。每一次转动都分毫不差，每一次咬合都严丝合缝。必须成为天才，为那远大前程。\n\n一阵风吹乱树梢，推开了窗，越过围墙，奔向广阔的无序。\n她的心怦然跳动：“如果齿轮偏离，最终会去向何处？”\n\n----------------------------------\n《白银之城》全球公测正式定档2026年12月14日！\n▍预约里程碑活动开启中\n解锁至对应阶段且官方社区与渠道关注数达标后，即可获得四星角色「考狄莱·坏学生」、【",
-      "url": "https://www.bilibili.com/video/BV1eN1yz2EnH",
-      "published_at": "2026-11-30T11:30:06+08:00",
-      "type": "video",
-      "images": [],
-      "cover": {
-        "url": "https://i1.hdslb.com/bfs/archive/5c4970899e8aac8453bc471e2053a1c92767a20a.jpg",
-        "fallback": "https://i1.hdslb.com/bfs/archive/5c4970899e8aac8453bc471e2053a1c92767a20a.jpg",
-        "local": "https://i1.hdslb.com/bfs/archive/5c4970899e8aac8453bc471e2053a1c92767a20a.jpg"
-      }
-    },
-    {
-      "id": "1275970552442388504",
-      "game_key": "silverpalace",
-      "game_name": "白银之城",
-      "title": "隐藏的书页丨「异鳞漂泊之谜」",
-      "summary": "隐藏的书页 Hidden Pages\n\n—— 异鳞漂泊之谜 ——\n\n长久的奔逃流亡之后，昔日的贵胄早已折陨。只剩一个披着新鳞的怪物，自死亡阴翳下狼狈脱身。\n耻辱也好，荣光也罢，便让它如海市蜃楼般遗留在沙尘深处。\n\n命运的小球将他推到这里，他便在此重获一身体面衣装，谋算着下一次出击。\n\n----------------------------------\n《白银之城》全球公测正式定档2026年12月14日！\n▍「疑案开幕」预抽卡活动开启中\n参与网页活动邀请好友预约，即可领取专属游戏道具、更有机会抽5080显",
-      "url": "https://www.bilibili.com/video/BV18D1MzgEu4",
-      "published_at": "2026-11-29T11:37:25+08:00",
-      "type": "video",
-      "images": [],
-      "cover": {
-        "url": "https://i1.hdslb.com/bfs/archive/878e360fc763ac25c43fec955fe8945807d71e19.jpg",
-        "fallback": "https://i1.hdslb.com/bfs/archive/878e360fc763ac25c43fec955fe8945807d71e19.jpg",
-        "local": "https://i1.hdslb.com/bfs/archive/878e360fc763ac25c43fec955fe8945807d71e19.jpg"
-      }
-    },
-    {
-      "id": "1275589868036030472",
-      "game_key": "silverpalace",
-      "game_name": "白银之城",
-      "title": "《白银之城》公测前瞻特别节目 直播预告",
-      "summary": "#白银之城##白银之城突袭上线##白银之城预抽卡送5080##白银之城公测前瞻特别节目# \n亲爱的侦探，\n《白银之城》公测前瞻特别节目，将于2026年12月5日19:00播出。\n届时，特邀嘉宾 @Rita小雨酱 将与项目组成员一同走进白银城，为各位侦探揭晓公测版本情报。\n请前往官方直播间预约：https://live.bilibili.com/1722167546\n\n----------------------------------\n《白银之城》全球公测正式定档2026年12月14日！\n▍「疑案开幕」预抽卡活动开启中\n参与网页活动邀请好友预约，即可领取专属游戏道具、更有机会抽5080显卡~\n点击参与>>>https://www.bilibili.com/blackboard/era/ro7bzXmkZ2XJ8Ela.html\n▍预约里程碑活动开启中\n解锁至对应阶段且官方社区与渠道关注数达标后，即可获得四星角色「考狄莱·坏学生」、【演绎弹】×20 等奖励。\n点击前往预约>>>https://www.biligame.com/detail/?id=114678",
-      "url": "https://www.bilibili.com/opus/1275589868036030472",
-      "published_at": "2026-11-28T11:00:10+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/195ff51e0943703a820f83884d9bf9ed3546879304403742.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/195ff51e0943703a820f83884d9bf9ed3546879304403742.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/195ff51e0943703a820f83884d9bf9ed3546879304403742.jpg"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1275218765645086816",
-      "game_key": "silverpalace",
-      "game_name": "白银之城",
-      "title": "《白银之城》世界观PV | 童话的起笔",
-      "summary": "铅字如藤蔓，爬满枯卷。\n黑鸟落在窗棂，诉说结局，从不改变。\n直至你的歌中亦有了这字眼。\n\n幽深夜里，唯有银与血在呢喃：\n“寓言，终会应验。”\n\n----------------------------------\n《白银之城》全球公测正式定档2026年12月14日！\n▍「疑案开幕」预抽卡活动开启中\n参与网页活动邀请好友预约，即可领取专属游戏道具、更有机会抽5080显卡~\n点击参与>>>https://www.bilibili.com/blackboard/era/ro7bzXmkZ2XJ8Ela.html",
-      "url": "https://www.bilibili.com/video/BV1uT17zhEJX",
-      "published_at": "2026-11-27T11:00:06+08:00",
-      "type": "video",
-      "images": [],
-      "cover": {
-        "url": "https://i0.hdslb.com/bfs/archive/6fcf6af54e42b7f361718eb08c849ef9555f78ad.jpg",
-        "fallback": "https://i0.hdslb.com/bfs/archive/6fcf6af54e42b7f361718eb08c849ef9555f78ad.jpg",
-        "local": "https://i0.hdslb.com/bfs/archive/6fcf6af54e42b7f361718eb08c849ef9555f78ad.jpg"
-      }
-    },
-    {
-      "id": "1274855407155675264",
-      "game_key": "silverpalace",
-      "game_name": "白银之城",
-      "title": "隐藏的书页丨「无声雨之谜」",
-      "summary": "隐藏的书页 Hidden Pages\n\n—— 无声雨之谜 ——\n\n雨滴，微风，还有巴士到站时的提示铃……白银城总是充斥着各种各样的声音，永不休止，永不减轻，只有她习惯了维持缄默。\n\n一次递送的间隙，梭闪被骤然的雨困在街角。雨声连绵不断，让人不自觉联想起船桨划过水道时扬起的浪花……\n不，不要再想，不能再想了。她垂下眼眸，以无声对抗一切。\n\n----------------------------------\n《白银之城》全球公测正式定档2026年12月14日！\n▍「疑案开幕」预抽卡活动开启中\n参与网页活动邀",
-      "url": "https://www.bilibili.com/video/BV1HZyrzDE8f",
-      "published_at": "2026-11-26T11:30:05+08:00",
-      "type": "video",
-      "images": [],
-      "cover": {
-        "url": "https://i2.hdslb.com/bfs/archive/9474c91e2b27b98247b9b178120d7f0dcafeba6f.jpg",
-        "fallback": "https://i2.hdslb.com/bfs/archive/9474c91e2b27b98247b9b178120d7f0dcafeba6f.jpg",
-        "local": "https://i2.hdslb.com/bfs/archive/9474c91e2b27b98247b9b178120d7f0dcafeba6f.jpg"
-      }
-    },
-    {
-      "id": "1274113236794343443",
-      "game_key": "silverpalace",
-      "game_name": "白银之城",
-      "title": "隐藏的书页丨「小聪明之谜」",
-      "summary": "隐藏的书页 Hidden Pages\n\n—— 小聪明之谜 ——\n\n室内清洁？芬芳扑鼻！——带有香氛的纸花比真花更便于打理。\n文件资料？井井有条！——限这周用得着的，其它的先藏进柜子里。\n餐后茶歇？日日翻新！——和甜品店主打好关系，获得免费的一手试菜。\n\n优秀的女仆能用更短的时间达到更好的效果，如果这都还不足够，那就用菲斯的笑容来点缀吧。\n\n----------------------------------\n《白银之城》全球公测正式定档2026年12月14日！\n▍「疑案开幕」预抽卡活动开启中\n参与网页活动",
-      "url": "https://www.bilibili.com/video/BV1ScyXztEMY",
-      "published_at": "2026-11-24T11:30:05+08:00",
-      "type": "video",
-      "images": [],
-      "cover": {
-        "url": "https://i2.hdslb.com/bfs/archive/33a39e14242a63f07cc870cb59b9c84f19ecf1d4.jpg",
-        "fallback": "https://i2.hdslb.com/bfs/archive/33a39e14242a63f07cc870cb59b9c84f19ecf1d4.jpg",
-        "local": "https://i2.hdslb.com/bfs/archive/33a39e14242a63f07cc870cb59b9c84f19ecf1d4.jpg"
-      }
-    },
-    {
-      "id": "1273371070743707656",
-      "game_key": "silverpalace",
-      "game_name": "白银之城",
-      "title": "隐藏的书页丨「青春期之谜」",
-      "summary": "隐藏的书页 Hidden Pages\n\n—— 青春期之谜 ——\n\n花哨的洋裙，缤纷的指甲。青春期的少女，在白天恣意展示自己的锐利，用睥睨的眼神看向校园中的一切。\n夜幕降临，无法无天的坏孩子，于空荡的房间里抱紧一只不会说话的玩偶。爸爸妈妈不在家，那又怎么样？小兔子、小熊、玫瑰花都在寂静中簇拥着她。\n\n她才不会害怕，才不会孤单，等到明天醒来，她仍会抬起下巴，继续挑衅地向世界宣战。\n\n----------------------------------\n《白银之城》全球公测正式定档2026年12月14日！\n▍「",
-      "url": "https://www.bilibili.com/video/BV1rByhzXEZm",
-      "published_at": "2026-11-22T11:30:06+08:00",
-      "type": "video",
-      "images": [],
-      "cover": {
-        "url": "https://i1.hdslb.com/bfs/archive/9e9b64cd06246189e9a962e722dd1dfd041bf927.jpg",
-        "fallback": "https://i1.hdslb.com/bfs/archive/9e9b64cd06246189e9a962e722dd1dfd041bf927.jpg",
-        "local": "https://i1.hdslb.com/bfs/archive/9e9b64cd06246189e9a962e722dd1dfd041bf927.jpg"
       }
     }
   ]

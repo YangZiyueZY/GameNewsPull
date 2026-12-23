@@ -134,10 +134,21 @@ for (const g of feed.data.games) {
 // —— 全局 ——
 const feedIds = new Set(feed.news.map((n) => n.game_key + '|' + n.id));
 const extItems = external.items || [];
+// feed.news 有 500 条总量上限（每游戏保底最近 5 条 + 其余按时间）：比 feed 里最旧一条还旧的条目被截掉属正常
+const newsCapReached = feed.news.length >= 500;
+const oldestFeedMs = feed.news.reduce((min, n) => Math.min(min, new Date(n.published_at).getTime() || Infinity), Infinity);
 for (const it of extItems) {
   if (!feedIds.has(it.game_key + '|' + it.id)) {
     const droppedSelf = (external.dropped || []).find((d) => d.id === it.id && d.game_key === it.game_key);
-    if (!droppedSelf) add('high', it.game_key, 'external-missing', '官网条目既不在 feed 里也没被记为去重: ' + it.title.slice(0, 40), it.id);
+    if (droppedSelf) continue;
+    const atMs = new Date(it.published_at).getTime();
+    // 该游戏在 feed 里已有 ≥5 条比它更新的资讯 → 它落在「每游戏保底最近 5 条」之外，被 500 总量上限截断属正常
+    const newerSameGame = feed.news.filter((n) => n.game_key === it.game_key && new Date(n.published_at).getTime() >= atMs).length;
+    if (newsCapReached && (atMs <= oldestFeedMs || newerSameGame >= 5)) {
+      add('low', it.game_key, 'external-truncated', '官网条目因 feed.news 500 条上限被截断（正常）: ' + it.title.slice(0, 36), it.id);
+    } else {
+      add('high', it.game_key, 'external-missing', '官网条目既不在 feed 里也没被记为去重: ' + it.title.slice(0, 40), it.id);
+    }
   }
 }
 const dupIds = {};

@@ -73,7 +73,7 @@ npm run fixtures        # 重新抓取 5 款游戏首屏，生成/覆盖 data/fi
 npm test                # 离线运行 tests/*.test.ts（node:test + node:assert，通过 tsx）
 ```
 
-`npm test`（当前 264 个用例）断言：原神 12 条 opus-only 动态 normalize 后文本与图片均非空；祈愿公告解析出 `['兹白', '莉奈娅']`、开池时间 `2026-11-24T18:00:00+08:00`；视频与转发条目不回归；5 个游戏 fixture 全部可解析；HSR 深度快照解析出 4.7 期（`2026-11-11T00:00:00+08:00` ~ `2026-12-22T15:00:00+08:00`，含星神★阿哈/银狼LV.999/火花/爻光）且已结束期次不显示；`compactRaw` 压缩后解析结果等价且幂等；原神下个节点语义（`next_version_kind='phase'`、label 含「第 2 期」）；另覆盖多信源裁决（`tests/pools.test.ts` / `sources-*.test.ts`）、三地址图片（`media.test.ts`）、静态 API（`api.test.ts`）与跨时区时间（`time.test.ts`）、多信源交叉验证的解析与裁决（`crosscheck.test.ts`）、官网资讯源与去重（`sources-news.test.ts`）、B 站 Cookie 失效判定（`bili-client.test.ts`）。测试无需联网与 Cookie。
+`npm test`（当前 267 个用例）断言：原神 12 条 opus-only 动态 normalize 后文本与图片均非空；祈愿公告解析出 `['兹白', '莉奈娅']`、开池时间 `2026-11-24T18:00:00+08:00`；视频与转发条目不回归；5 个游戏 fixture 全部可解析；HSR 深度快照解析出 4.7 期（`2026-11-11T00:00:00+08:00` ~ `2026-12-22T15:00:00+08:00`，含星神★阿哈/银狼LV.999/火花/爻光）且已结束期次不显示；`compactRaw` 压缩后解析结果等价且幂等；原神下个节点语义（`next_version_kind='phase'`、label 含「第 2 期」）；另覆盖多信源裁决（`tests/pools.test.ts` / `sources-*.test.ts`）、三地址图片（`media.test.ts`）、静态 API（`api.test.ts`）与跨时区时间（`time.test.ts`）、多信源交叉验证的解析与裁决（`crosscheck.test.ts`）、官网资讯源与去重（`sources-news.test.ts`）、B 站 Cookie 失效判定（`bili-client.test.ts`）、feed.news 保底选取（`feed-news.test.ts`）。测试无需联网与 Cookie。
 
 > **回归测试禁止依赖真实时钟**：对时间敏感的断言（`buildBanners` / `buildFeed` / `extractVersion` / `eventStatus` 等）必须传固定 `now`。2026-12-22 就是因为 `tests/regression.test.ts` 的 HSR 卡池用例没传 `now`，4.7 期在 12-22 15:00 到期后用例断言失败，导致 Actions 连续两天在「离线回归测试」步骤红灯、整条管线不产出数据。
 
@@ -145,7 +145,7 @@ npm run web:dev             # http://localhost:5173 （dev 有图片代理）
 npm run web:build           # 构建到 docs/（纯静态，无代理）
 npm run verify:facts        # 多信源交叉验证（官网 CMS / App Store / bwiki / 垂媒 对照 feed）
 npm run fixtures            # 更新首屏 fixture 快照
-npm test                    # 离线回归测试（当前 264 个用例）
+npm test                    # 离线回归测试（当前 267 个用例）
 ```
 
 本地 dev 模式保留 Vite 图片代理便于调试；构建后的 `docs/` 是纯静态：配额内图片走本地文件并由 jsDelivr `docs/img/` 提供主地址，配额外图片保留官方 B 站原链并标 `external`。前端所有日期用 `Intl.DateTimeFormat('zh-CN', { timeZone: 'Asia/Shanghai', ... })` 固定北京时间，不跟随浏览器时区。
@@ -177,6 +177,7 @@ npm test                    # 离线回归测试（当前 264 个用例）
 ## 刷新频率与体积控制
 
 - Actions 每天北京时间 09:30（UTC 01:30）跑一次，也可手动触发
+- `feed.news` 总计 500 条（按发布时间倒序）；**每款游戏保底最近 5 条**再按时间补齐（`extract/feed.ts` 的 `selectFeedNews`），否则大补抓后安静期游戏（如因缘精灵）会被整块挤掉；
 - `data/store.json` 每游戏保留最近 400 条 / 150 天内的动态；raw 字段压缩存储（约 10x），控制仓库体积
 - 图片按 URL 的 SHA1 命名并缓存，重复图片不重复下载；新闻图只下沉**最新 150 条 × 每条 ≤2 张**，全局 ≤**200MB**（`apps/crawler/config/site.ts` 的 `IMAGE_QUOTA`，可用 `IMAGE_NEWS_MAX_ITEMS` / `IMAGE_PER_ITEM` / `IMAGE_MAX_BYTES` 覆盖），超配额长尾保留 B 站原链并标 `external`
 - jsDelivr 对 `@main` 资源有约 **12 小时缓存**：需要立即可见时把 `CDN_REF` 切到具体 commit sha；主字段为 `https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/xxx.jpg`，回退 GitHub Pages，站内相对路径兜底
@@ -325,7 +326,7 @@ docs/                           构建产物（Pages 托管源）
 | 步骤 | 命令 / 动作 | 说明 |
 |---|---|---|
 | 安装依赖 | `npm ci` | Node 22 + npm 缓存（`cache: npm`） |
-| 回归测试 | `npm test` | 264 个离线用例（时区 / 卡池解析 / 外观奖池 / 官网资讯 / B 站登录态 / API 契约 / 交叉验证），失败则本次不产出 |
+| 回归测试 | `npm test` | 267 个离线用例（时区 / 卡池解析 / 外观奖池 / 官网资讯 / B 站登录态 / news 选取 / API 契约 / 交叉验证），失败则本次不产出 |
 | 抓取与生成 | `npm run crawl:once` | 13 款游戏的 B 站官号 + 各信源 → `data/` 与 `docs/` |
 | 交叉验证 | `npx tsx scripts/crosscheck.ts` | 官网 CMS / 海外官网 / App Store / bwiki / 垂媒 与 feed 逐字段对照 → `data/crosscheck.json`（`continue-on-error`，不阻断发布） |
 | 资讯体检（本地/可选） | `npm run audit:news` | 逐游戏扫描 500 条资讯与卡池/活动字段（重复、错挂、坏链接、跨游戏提及、状态与时间不符…）→ `data/audit-news.json`；`--strict` 时 med 也判失败 |
@@ -514,6 +515,8 @@ npx tsx scripts/crosscheck.ts --game petitplanet
 5. **自助诊断**：新增 `npm run doctor:bili`（`scripts/doctor-bili.ts`）：打印 Cookie 是否设置、`isLogin`/账号名、动态接口抽样条数，并在失效时给出更新步骤；新增 4 条离线回归用例 `tests/bili-client.test.ts`（用桩 fetch 覆盖 -101 / 空列表 / 正常 / 无 wbi_img）。
 
 **恢复数据需要的人工步骤**：重新登录 B 站 → 更新 GitHub Secret `BILIBILI_COOKIE` 与本地 `.env` → `npm run doctor:bili` 确认 `isLogin=true` → Actions 手动 Run workflow。
+
+**2026-12-23 23:10 已用新 Cookie 本地恢复**：`doctor:bili` 显示 `isLogin=true`（账号 山窗稳当）；`crawl:once` 抓取 13 款 532 条动态、入库 319 条（store 1659 → 1978，`bili_login: true`、`status: ok`），各游戏资讯回到 12-23、卡池/活动状态刷新；`verify:facts` 0 冲突 0 落后。恢复时顺带修了 `feed.news` 的全局 500 条截断：一次性补 319 条把只有旧资讯的因缘精灵挤出 feed（卡片无消息），现改为「每游戏保底最近 5 条 + 其余按时间倒序补齐」，`audit:news` 也同步识别「500 条上限截断」不再误报；新增 `tests/feed-news.test.ts`（总用例 267）。
 
 ## 部署到其他静态托管（帽子云 / Cloudflare Pages / Vercel 等）
 

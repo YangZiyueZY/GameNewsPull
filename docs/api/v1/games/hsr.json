@@ -1,8 +1,8 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-21T15:40:44+08:00",
-  "generated_at_utc": "2026-12-21T07:40:44.000Z",
+  "generated_at": "2026-12-23T23:15:42+08:00",
+  "generated_at_utc": "2026-12-23T15:15:42.000Z",
   "count": 1,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
@@ -70,20 +70,20 @@
       }
     ],
     "birthdays": [],
-    "current_version": "4.7版本「此刻，将群星付之一笑」",
+    "current_version": "4.8版本「来自胶卷的旅客」",
     "current_content": [
       "「乐子神智取米哈游」第四话 | 参会",
       "#崩坏星穹铁道# #月升之前与兽共舞# 战斗上演！一镜到底！",
       "#崩坏星穹铁道# #月升之前与兽共舞# 4.6版本活动跃迁（其二）",
       "「乐子神智取米哈游」第五话 | 改命"
     ],
-    "current_version_days": 40,
-    "current_version_started_at": "2026-11-11T12:00:00+08:00",
-    "next_version": "4.8版本「来自胶卷的旅客」",
-    "next_version_at": "2026-12-23T12:00:00+08:00",
+    "current_version_days": 0,
+    "current_version_started_at": "2026-12-23T12:00:00+08:00",
+    "next_version": "5.0版本",
+    "next_version_at": null,
     "next_version_kind": "version",
     "next_content": [],
-    "days_to_next_version": 2,
+    "days_to_next_version": 21,
     "preview_status": "已发布",
     "preview_title": "《崩坏：星穹铁道》4.7版本「此刻，将群星付之一笑」前瞻特别节目",
     "preview_start_at": "2026-10-30T20:30:05+08:00",
@@ -93,33 +93,7 @@
     ],
     "up_banners": [
       {
-        "label": "其二",
-        "phase": null,
-        "pool_name": "黄泉",
-        "pool_type": "limited_character",
-        "pool_type_label": "限定角色",
-        "characters": [
-          "黄泉"
-        ],
-        "start_at": "2026-12-02T12:00:00+08:00",
-        "end_at": "2026-12-22T15:00:00+08:00",
-        "status": "进行中",
-        "days_remaining": 1,
-        "confidence": "high",
-        "sources": [
-          {
-            "id": "bili-dynamics",
-            "tier": "L0",
-            "url": "https://www.bilibili.com/opus/1276718544632938496",
-            "fetched_at": "2026-12-21T15:40:22+08:00"
-          }
-        ],
-        "version": "4.7",
-        "note": "动态 1276718544632938496；版本 4.7",
-        "source": "bili-dynamics"
-      },
-      {
-        "label": "其二",
+        "label": "其一",
         "phase": null,
         "pool_name": "星神★阿哈",
         "pool_type": "limited_character",
@@ -127,34 +101,8 @@
         "characters": [
           "星神★阿哈"
         ],
-        "start_at": null,
-        "end_at": "2026-12-02T12:00:00+08:00",
-        "status": "已结束",
-        "days_remaining": null,
-        "confidence": "high",
-        "sources": [
-          {
-            "id": "bili-dynamics",
-            "tier": "L0",
-            "url": "https://www.bilibili.com/opus/1276718544632938496",
-            "fetched_at": "2026-12-21T15:40:22+08:00"
-          }
-        ],
-        "version": "4.7",
-        "note": "动态 1276718544632938496；版本 4.7；起点为「版本更新后」等相对表述，start_at=null",
-        "source": "bili-dynamics"
-      },
-      {
-        "label": "其一",
-        "phase": null,
-        "pool_name": "银狼LV.999",
-        "pool_type": "limited_character",
-        "pool_type_label": "限定角色",
-        "characters": [
-          "银狼LV.999"
-        ],
-        "start_at": null,
-        "end_at": "2026-12-02T11:59:00+08:00",
+        "start_at": "2026-11-11T11:00:00+08:00",
+        "end_at": "2026-12-22T15:00:00+08:00",
         "status": "已结束",
         "days_remaining": null,
         "confidence": "high",
@@ -163,16 +111,116 @@
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1268910294088810533",
-            "fetched_at": "2026-12-21T15:40:22+08:00"
+            "fetched_at": "2026-12-23T23:15:43+08:00"
+          },
+          {
+            "id": "akasha",
+            "tier": "L2",
+            "url": "https://www.miyoushe.com/sr/article/79466344",
+            "fetched_at": "2026-12-23T23:15:43+08:00"
           }
         ],
         "version": "4.7",
         "note": "动态 1268910294088810533；版本 4.7；起点为「版本更新后」等相对表述，start_at=null",
         "source": "bili-dynamics"
+      },
+      {
+        "label": "其二",
+        "phase": null,
+        "pool_name": "黄泉",
+        "pool_type": "limited_character",
+        "pool_type_label": "限定角色",
+        "characters": [
+          "黄泉",
+          "丹恒•饮月",
+          "景元"
+        ],
+        "start_at": "2026-12-02T12:00:00+08:00",
+        "end_at": "2026-12-22T15:00:00+08:00",
+        "status": "已结束",
+        "days_remaining": null,
+        "confidence": "low",
+        "sources": [
+          {
+            "id": "bili-dynamics",
+            "tier": "L0",
+            "url": "https://www.bilibili.com/opus/1276718544632938496",
+            "fetched_at": "2026-12-23T23:15:43+08:00"
+          },
+          {
+            "id": "akasha",
+            "tier": "L2",
+            "url": "https://www.miyoushe.com/sr/article/79878794",
+            "fetched_at": "2026-12-23T23:15:43+08:00"
+          }
+        ],
+        "version": "4.7",
+        "note": "动态 1276718544632938496；版本 4.7",
+        "source": "bili-dynamics"
+      },
+      {
+        "label": "其一",
+        "phase": null,
+        "pool_name": "知更鸟•晴歌",
+        "pool_type": "limited_character",
+        "pool_type_label": "限定角色",
+        "characters": [
+          "知更鸟•晴歌",
+          "你将起身歌唱"
+        ],
+        "start_at": "2026-12-23T11:00:00+08:00",
+        "end_at": "2027-01-13T11:59:00+08:00",
+        "status": "进行中",
+        "days_remaining": 21,
+        "confidence": "low",
+        "sources": [
+          {
+            "id": "bili-dynamics",
+            "tier": "L0",
+            "url": "https://www.bilibili.com/opus/1284542257026826258",
+            "fetched_at": "2026-12-23T23:15:43+08:00"
+          },
+          {
+            "id": "akasha",
+            "tier": "L2",
+            "url": "https://www.miyoushe.com/sr/article/80452264",
+            "fetched_at": "2026-12-23T23:15:43+08:00"
+          }
+        ],
+        "version": "4.8",
+        "note": "动态 1284542257026826258；版本 4.8；起点为「版本更新后」等相对表述，start_at=null",
+        "source": "bili-dynamics"
+      },
+      {
+        "label": "其一",
+        "phase": null,
+        "pool_name": "艾莲",
+        "pool_type": "limited_character",
+        "pool_type_label": "限定角色",
+        "characters": [
+          "艾莲"
+        ],
+        "start_at": null,
+        "end_at": "2027-01-13T11:59:00+08:00",
+        "status": "进行中",
+        "days_remaining": 21,
+        "confidence": "high",
+        "sources": [
+          {
+            "id": "bili-dynamics",
+            "tier": "L0",
+            "url": "https://www.bilibili.com/opus/1284542257026826258",
+            "fetched_at": "2026-12-23T23:15:43+08:00"
+          }
+        ],
+        "version": "4.8",
+        "note": "动态 1284542257026826258；版本 4.8；起点为「版本更新后」等相对表述，start_at=null",
+        "source": "bili-dynamics"
       }
     ],
     "current_up_characters": [
-      "黄泉"
+      "知更鸟•晴歌",
+      "你将起身歌唱"
     ],
     "seasonal_curios": [],
     "sources": [
@@ -181,48 +229,48 @@
         "url": "https://www.bilibili.com/opus/1258954660790665223",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-21T15:40:44+08:00"
+        "checked_at": "2026-12-23T23:15:42+08:00"
       },
       {
         "title": "「乐子神智取米哈游」第四话 | 参会",
         "url": "https://www.bilibili.com/video/BV1bMJX6jE5c",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-21T15:40:44+08:00"
+        "checked_at": "2026-12-23T23:15:42+08:00"
       },
       {
         "title": "互动抽奖 #崩坏星穹铁道# #乐子神智取米哈游# #星穹铁道星神阿哈#",
         "url": "https://www.bilibili.com/opus/1260019786958504018",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-21T15:40:44+08:00"
+        "checked_at": "2026-12-23T23:15:42+08:00"
       },
       {
         "title": "互动抽奖 #崩坏星穹铁道# #乐子神智取米哈游# #星穹铁道星神阿哈#",
         "url": "https://www.bilibili.com/opus/1260810082418950162",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-21T15:40:44+08:00"
+        "checked_at": "2026-12-23T23:15:42+08:00"
       },
       {
         "title": "#崩坏星穹铁道# #月升之前与兽共舞# 战斗上演！一镜到底！",
         "url": "https://www.bilibili.com/opus/1261117505429045250",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-21T15:40:44+08:00"
+        "checked_at": "2026-12-23T23:15:42+08:00"
       },
       {
         "title": "#崩坏星穹铁道# #月升之前与兽共舞# 4.6版本活动跃迁（其二）",
         "url": "https://www.bilibili.com/opus/1261163891038093314",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-21T15:40:44+08:00"
+        "checked_at": "2026-12-23T23:15:42+08:00"
       }
     ],
-    "facts_checked_at": "2026-12-21T15:40:44+08:00",
+    "facts_checked_at": "2026-12-23T23:15:42+08:00",
     "pact_banners": [],
-    "next_node_at": "2026-12-22T15:00:00+08:00",
-    "next_node_label": "本期卡池结束（黄泉）",
+    "next_node_at": "2027-01-13T11:59:00+08:00",
+    "next_node_label": "本期卡池结束（知更鸟•晴歌）",
     "next_node_kind": "pool_end",
     "next_node_source": "bili-dynamics",
     "icon_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/0f01306058505549.jpg",

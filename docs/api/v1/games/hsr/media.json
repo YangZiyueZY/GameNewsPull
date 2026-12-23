@@ -1,14 +1,37 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-21T15:40:44+08:00",
-  "generated_at_utc": "2026-12-21T07:40:44.000Z",
-  "count": 10,
+  "generated_at": "2026-12-23T23:15:42+08:00",
+  "generated_at_utc": "2026-12-23T15:15:42.000Z",
+  "count": 11,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "hsr:BV1WGUpzVEkW",
+      "game_name": "崩坏：星穹铁道",
+      "game_key": "hsr",
+      "category": "promotional_pv",
+      "category_label": "宣传影像",
+      "title": "《崩坏：星穹铁道》×《绝区零》联动PV——「戏剧之王」",
+      "description": "「一部经典大片，要有别具一格的面孔、别开生面的开场、别出心裁的想象、别有深意的镜头，再加上——」\n「别，别再加了……」\n \n中文CV：\n艾莲——萧清源\n耀嘉音——小N / 歌：于梓贝\n星神★阿哈——子音\n爻光——秦紫翼\n帕姆——蒋丽\n ‌\n日文CV：\n艾莲——若山诗音\n耀嘉音——远藤绫/ 歌：于梓贝\n星神★阿哈——户松遥\n爻光——花泽香菜\n帕姆——长泽美树\n ‌\n英文CV：\n艾莲——Giselle Fernandez\n耀嘉音——Molly Zhang / Song vocals: 于梓贝\n星神★阿哈——A",
+      "version": null,
+      "bvid": "BV1WGUpzVEkW",
+      "published_at": "2026-12-20T12:00:29+08:00",
+      "duration": "09:51",
+      "url": "https://www.bilibili.com/video/BV1WGUpzVEkW",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV1WGUpzVEkW",
+      "poster_url": "https://i2.hdslb.com/bfs/archive/1733fd40442cb06f96328b5ee34c0c3a3931a77c.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "1340190821",
+        "dynamic_url": "https://www.bilibili.com/video/BV1WGUpzVEkW"
+      },
+      "poster_url_fallback": "https://i2.hdslb.com/bfs/archive/1733fd40442cb06f96328b5ee34c0c3a3931a77c.jpg",
+      "poster_url_local": "https://i2.hdslb.com/bfs/archive/1733fd40442cb06f96328b5ee34c0c3a3931a77c.jpg"
+    },
     {
       "id": "hsr:BV1YzCxz9EE4",
       "game_name": "崩坏：星穹铁道",

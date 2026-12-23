@@ -347,6 +347,44 @@ function buildFallbackGame(game: GameConfig, icons: Record<string, string>, gene
 
 const BIRTHDAY_POST_RE = /生日快乐|生日贺图/;
 
+const NEWS_CAP = 500;
+/** 每款游戏至少在 feed.news 里保留的最近条数（保证安静期/预约期游戏不会因为全局 500 上限被整块挤掉） */
+export const NEWS_PER_GAME_FLOOR = 5;
+
+/**
+ * 选取 feed.news 的 500 条：先按发布时间倒序，再「每款游戏保底最近 N 条 + 其余按时间填满」。
+ * 背景：2026-12-23 恢复抓取时一次性补进 319 条动态，全局「按时间取前 500」把最新资讯停在 11-30 的
+ * 因缘精灵整块挤出了 feed（卡片变成没有任何消息）。只按时间排无法兼顾「低频游戏」与「总量控制」。
+ */
+export function selectFeedNews(
+  allItems: NewsItem[],
+  gameKeys: string[] = GAMES.map(g => g.key),
+  cap: number = NEWS_CAP,
+  perGameFloor: number = NEWS_PER_GAME_FLOOR,
+): NewsItem[] {
+  const eligible = allItems
+    .filter(i => !NOISE_RE.test(i.title) && !NOISE_RE.test(i.summary))
+    .slice()
+    .sort((a, b) => new Date(b.published_at).getTime() - new Date(a.published_at).getTime() || String(a.id).localeCompare(String(b.id)));
+  if (eligible.length <= cap) return eligible;
+  const chosen = new Set<NewsItem>();
+  // ① 每款游戏保底：各自最近的 perGameFloor 条
+  for (const key of gameKeys) {
+    let n = 0;
+    for (const it of eligible) {
+      if (it.game_key !== key) continue;
+      chosen.add(it);
+      if (++n >= perGameFloor) break;
+    }
+  }
+  // ② 剩余名额按全局时间倒序补齐
+  for (const it of eligible) {
+    if (chosen.size >= cap) break;
+    chosen.add(it);
+  }
+  return eligible.filter(it => chosen.has(it));
+}
+
 export function buildFeed(
   allItems: NewsItem[],
   gameConfigs: GameConfig[] = GAMES,
@@ -491,12 +529,8 @@ export function buildFeed(
     },
     data: { games },
     media: { categories: Object.entries(MEDIA_CATS).map(([id, label]) => ({ id, label })), items: mediaItems },
-    // 必须按发布时间倒序后再截断：否则新游戏（刚补抓的碧蓝航线）会因为排在 store 尾部而被截掉，
-    // 表现为「卡片没有任何消息」。
-    news: allItems
-      .filter(i => !NOISE_RE.test(i.title) && !NOISE_RE.test(i.summary))
-      .slice()
-      .sort((a, b) => new Date(b.published_at).getTime() - new Date(a.published_at).getTime())
-      .slice(0, 500),
+    // 必须按发布时间倒序后再截断：否则新游戏（刚补抓的碧蓝航线）会因为排在 store 尾部而被截掉；
+    // 同时每款游戏保底最近 5 条，避免大补抓后安静游戏的资讯被全局 500 上限整块挤掉（见 selectFeedNews）。
+    news: selectFeedNews(allItems, GAMES.map(g => g.key)),
   };
 }

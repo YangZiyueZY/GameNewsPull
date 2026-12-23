@@ -1,25 +1,20 @@
 {
- "generated_at": "2026-12-14T22:16:11+08:00",
- "now": "2026-12-14T14:20:48.166Z",
+ "generated_at": "2026-12-23T23:15:42+08:00",
+ "now": "2026-12-23T15:16:38.652Z",
  "games": [
   {
    "key": "genshin",
    "name": "原神",
    "stage": "live",
-   "news": 41,
+   "news": 52,
    "official_news": 0,
-   "latest": "2026-12-14T12:10:00+08:00",
-   "oldest": "2026-11-21T12:00:00+08:00",
+   "latest": "2026-12-23T12:00:00+08:00",
+   "oldest": "2026-12-02T12:00:00+08:00",
    "up": [
-    "活动祈愿[丝柯克、爱可菲]high",
-    "莓色香颂[爱可菲]high",
     "7.2 活动祈愿[兹白、莉奈娅]high",
     "7.2 版本[莉奈娅]high"
    ],
-   "chars": [
-    "兹白",
-    "莉奈娅"
-   ],
+   "chars": [],
    "curios": [],
    "events": [
     "「全域镇卫·逆捍谬罚」活动(进行中)",
@@ -27,16 +22,16 @@
     "「晶石如林生长之地」区域探索限时奖励(进行中)"
    ],
    "current_version": "7.3版本",
-   "next_version": "7.3版本「她所眷爱的世界」"
+   "next_version": "「暖冬欢趣乐园游」版本"
   },
   {
    "key": "zzz",
    "name": "绝区零",
    "stage": "live",
-   "news": 46,
+   "news": 18,
    "official_news": 0,
-   "latest": "2026-12-14T12:00:00+08:00",
-   "oldest": "2026-11-20T19:22:00+08:00",
+   "latest": "2026-12-22T11:10:14+08:00",
+   "oldest": "2026-12-02T11:00:00+08:00",
    "up": [
     "3.3 版本[赛维里安、诺姆]high",
     "3.4 版本[挽昼、知更鸟]high"
@@ -58,20 +53,19 @@
    "key": "hsr",
    "name": "崩坏：星穹铁道",
    "stage": "live",
-   "news": 18,
+   "news": 30,
    "official_news": 0,
-   "latest": "2026-12-14T12:00:00+08:00",
-   "oldest": "2026-11-22T12:00:00+08:00",
+   "latest": "2026-12-23T19:00:00+08:00",
+   "oldest": "2026-12-07T18:00:04+08:00",
    "up": [
     "其一[星神★阿哈]high",
-    "其一[银狼LV.999、火花、爻光]high",
     "其二[黄泉、丹恒•饮月、景元]low",
-    "其二[星神★阿哈]high"
+    "其一[知更鸟•晴歌、你将起身歌唱]low",
+    "其一[艾莲]high"
    ],
    "chars": [
-    "黄泉",
-    "丹恒•饮月",
-    "景元"
+    "知更鸟•晴歌",
+    "你将起身歌唱"
    ],
    "curios": [],
    "events": [
@@ -79,17 +73,17 @@
     "星神★阿哈特别展览活动(进行中)",
     "「位面分裂」双倍奖励活动(已结束)"
    ],
-   "current_version": "4.7版本「此刻，将群星付之一笑」",
-   "next_version": "4.8版本「来自胶卷的旅客」"
+   "current_version": "4.8版本「来自胶卷的旅客」",
+   "next_version": "5.0版本"
   },
   {
    "key": "petitplanet",
    "name": "星布谷地",
    "stage": "live",
-   "news": 72,
-   "official_news": 20,
-   "latest": "2026-12-11T18:00:00+08:00",
-   "oldest": "2026-11-21T10:00:08+08:00",
+   "news": 68,
+   "official_news": 17,
+   "latest": "2026-12-23T18:00:09+08:00",
+   "oldest": "2026-12-02T12:00:09+08:00",
    "up": [],
    "chars": [],
    "curios": [
@@ -112,10 +106,10 @@
    "key": "nexusanima",
    "name": "崩坏：因缘精灵",
    "stage": "prelaunch",
-   "news": 3,
+   "news": 5,
    "official_news": 0,
    "latest": "2026-11-27T18:00:00+08:00",
-   "oldest": "2026-11-23T10:00:00+08:00",
+   "oldest": "2026-11-18T12:00:00+08:00",
    "up": [],
    "chars": [],
    "curios": [],
@@ -130,18 +124,18 @@
    "key": "arknights",
    "name": "明日方舟",
    "stage": "live",
-   "news": 39,
+   "news": 34,
    "official_news": 0,
-   "latest": "2026-12-14T17:00:00+08:00",
-   "oldest": "2026-11-21T11:00:00+08:00",
+   "latest": "2026-12-23T20:33:00+08:00",
+   "oldest": "2026-12-02T11:00:05+08:00",
    "up": [
-    "常驻标准寻访 197 期[薇薇安娜、隐德来希]low",
     "常驻标准寻访 198 期[娜仁图亚、霍尔海雅]low",
-    "常驻标准寻访 199 期[仇白、司霆惊蛰]low"
+    "常驻标准寻访 199 期[仇白、司霆惊蛰]low",
+    "常驻标准寻访 200 期[维多利亚、阿斯卡纶]low"
    ],
    "chars": [
-    "仇白",
-    "司霆惊蛰"
+    "维多利亚",
+    "阿斯卡纶"
    ],
    "curios": [],
    "events": [
@@ -149,26 +143,24 @@
     "「秋意茶话会」× 名创优品 合作活动(进行中)",
     "SideStory「雪山降临1101」限时复刻(进行中)"
    ],
-   "current_version": "「雪山降临1101」版本",
+   "current_version": "「玲珑心愿」版本",
    "next_version": "暂未公布"
   },
   {
    "key": "endfield",
    "name": "明日方舟：终末地",
    "stage": "live",
-   "news": 50,
+   "news": 21,
    "official_news": 0,
-   "latest": "2026-12-14T19:00:10+08:00",
-   "oldest": "2026-11-21T16:00:38+08:00",
+   "latest": "2026-12-22T12:00:00+08:00",
+   "oldest": "2026-12-02T12:00:22+08:00",
    "up": [
-    "特许寻访[祀]high",
-    "特许寻访[明河]high",
     "特许寻访[小刻]high",
-    "重构寻访1[洁尔佩塔]high"
+    "重构寻访1[洁尔佩塔]high",
+    "重构寻访1[洛茜]high"
    ],
    "chars": [
-    "小刻",
-    "洁尔佩塔"
+    "洛茜"
    ],
    "curios": [],
    "events": [
@@ -176,56 +168,49 @@
     "「蕈属集群」限时签到活动(进行中)",
     "「理智补给」限时活动(已结束)"
    ],
-   "current_version": "「2027终末回响-镌宇留声」版本",
-   "next_version": "「2027明日方舟：终末地终末回响专场演出-镌宇留声」版本"
+   "current_version": "「2027明日方舟：终末地终末回响专场演出-镌宇留声」版本",
+   "next_version": "暂未公布"
   },
   {
    "key": "wutheringwaves",
    "name": "鸣潮",
    "stage": "live",
-   "news": 39,
+   "news": 83,
    "official_news": 0,
-   "latest": "2026-12-14T18:00:00+08:00",
-   "oldest": "2026-11-21T12:30:33+08:00",
+   "latest": "2026-12-23T18:00:00+08:00",
+   "oldest": "2026-12-02T11:00:00+08:00",
    "up": [
-    "第一期[莉莉]high",
-    "第二期[玄翎]low",
-    "第二期[穗穗]low",
-    "第二期[绯雪]low",
-    "第一期[西格莉卡]low"
+    "3.7 但愿长圆如此夜[心]high",
+    "3.8 盛放于昨日梦土的花朵[莉莉]high",
+    "4.0 沉溺猩红夜色[安娜]high",
+    "4.0 沙与泪的晨曲[露希尔]high"
    ],
    "chars": [
-    "玄翎",
-    "穗穗",
-    "绯雪"
+    "安娜",
+    "露希尔"
    ],
    "curios": [],
    "events": [
     "3.8 版本「旧梦凋零的百合」(进行中)",
-    "年度篇章《鸣潮：永明的烬焰》(即将开始)",
+    "年度篇章《鸣潮：永明的烬焰》(进行中)",
     "「拉海洛方块・逆转」休闲活动(已结束)"
    ],
    "current_version": "4.0版本",
-   "next_version": "4.0版本「归于暮乡的旧痂」"
+   "next_version": "「雨霁花时」版本"
   },
   {
    "key": "bluearchive",
    "name": "蔚蓝档案",
    "stage": "live",
-   "news": 23,
+   "news": 22,
    "official_news": 0,
-   "latest": "2026-12-14T11:00:00+08:00",
-   "oldest": "2026-11-21T11:00:00+08:00",
+   "latest": "2026-12-23T11:00:00+08:00",
+   "oldest": "2026-12-02T11:00:00+08:00",
    "up": [
-    "这里是RABBIT 4，凭指尖完成证明[美游]high",
-    "银装素裹，一樽星月[时雨]high",
     "威震七海的温柔月光[日奈]high",
     "扰乱夏日的无情艳阳[伊织]high"
    ],
-   "chars": [
-    "日奈",
-    "伊织"
-   ],
+   "chars": [],
    "curios": [],
    "events": [
     "限时活动「我等乃神秘学研究会！~学院之谜与古老咒文~」(进行中)",
@@ -239,15 +224,16 @@
    "key": "azurpromilia",
    "name": "蓝色星原：旅谣",
    "stage": "live",
-   "news": 39,
+   "news": 29,
    "official_news": 0,
-   "latest": "2026-12-12T14:00:00+08:00",
-   "oldest": "2026-11-20T20:30:01+08:00",
+   "latest": "2026-12-22T14:00:00+08:00",
+   "oldest": "2026-12-02T18:00:00+08:00",
    "up": [
+    "胧月绮影[源千代]low",
     "桃笺为契[涂山小玉]low"
    ],
    "chars": [
-    "涂山小玉"
+    "源千代"
    ],
    "curios": [],
    "events": [
@@ -255,17 +241,17 @@
     "「旅迹测试」已结束(已结束)",
     "公测前瞻节目(已结束)"
    ],
-   "current_version": "版本资讯更新中",
-   "next_version": "「星云伊欧·宵火巡游」版本"
+   "current_version": "「星云伊欧·宵火巡游」版本",
+   "next_version": "暂未公布"
   },
   {
    "key": "silverpalace",
    "name": "白银之城",
    "stage": "live",
-   "news": 40,
-   "official_news": 4,
-   "latest": "2026-12-14T11:33:13+08:00",
-   "oldest": "2026-11-22T11:30:06+08:00",
+   "news": 46,
+   "official_news": 8,
+   "latest": "2026-12-22T14:06:44+08:00",
+   "oldest": "2026-12-04T11:30:06+08:00",
    "up": [
     "蝼蚁的复仇[灰姑娘]high"
    ],
@@ -287,17 +273,17 @@
    "key": "azurlane",
    "name": "碧蓝航线",
    "stage": "live",
-   "news": 60,
+   "news": 62,
    "official_news": 0,
-   "latest": "2026-12-14T20:58:13+08:00",
-   "oldest": "2026-11-21T12:00:00+08:00",
+   "latest": "2026-12-23T15:00:00+08:00",
+   "oldest": "2026-12-02T16:00:00+08:00",
    "up": [],
    "chars": [],
    "curios": [],
    "events": [
     "◆【世界巡游】小贴士◆(进行中)",
-    "◆2026港区冬日快闪活动 情报速递◆(即将开始)",
-    "◆2026港区冬日快闪活动 心跳启航◆(即将开始)"
+    "◆2026港区冬日快闪活动 情报速递◆(已结束)",
+    "◆2026港区冬日快闪活动 心跳启航◆(已结束)"
    ],
    "current_version": "版本资讯更新中",
    "next_version": "暂未公布"
@@ -308,12 +294,12 @@
    "stage": "live",
    "news": 30,
    "official_news": 0,
-   "latest": "2026-12-14T15:00:00+08:00",
-   "oldest": "2026-11-21T11:00:00+08:00",
+   "latest": "2026-12-23T11:00:00+08:00",
+   "oldest": "2026-12-03T17:00:02+08:00",
    "up": [],
    "chars": [
-    "卡厄斯",
-    "Exe"
+    "妮夏",
+    "伊洛伊"
    ],
    "curios": [],
    "events": [
@@ -334,6 +320,34 @@
   },
   {
    "sev": "med",
+   "game": "arknights",
+   "code": "dup-same-day",
+   "msg": "同一天出现两条同标题（可能与 1285013844479967273）",
+   "sample": "【新增服饰】"
+  },
+  {
+   "sev": "med",
+   "game": "endfield",
+   "code": "dup-same-day",
+   "msg": "同一天出现两条同标题（可能与 1282029737653305366）",
+   "sample": "#明日方舟终末地##终末回响# 「2027明日方舟：终末地终末回响专场演出-镌宇留声」将"
+  },
+  {
+   "sev": "med",
+   "game": "endfield",
+   "code": "dup-same-day",
+   "msg": "同一天出现两条同标题（可能与 1282029737653305366）",
+   "sample": "#明日方舟终末地##终末回响# 「2027明日方舟：终末地终末回响专场演出-镌宇留声」将"
+  },
+  {
+   "sev": "med",
+   "game": "bluearchive",
+   "code": "dup-same-day",
+   "msg": "同一天出现两条同标题（可能与 1282763507073286147）",
+   "sample": "#蔚蓝档案# “欢迎连接【什亭之箱】，老师。”"
+  },
+  {
+   "sev": "med",
    "game": "bluearchive",
    "code": "dup-same-day",
    "msg": "同一天出现两条同标题（可能与 1280831405318733830）",
@@ -350,8 +364,22 @@
    "sev": "low",
    "game": "genshin",
    "code": "dup-cross-day",
-   "msg": "跨天出现同标题（可能与 127421411270 同系列/重复）",
-   "sample": "#原神# #原神7.2版本# 旅行者好呀~"
+   "msg": "跨天出现同标题（可能与 128224995786 同系列/重复）",
+   "sample": "#原神# #安娜丝塔夏# #达妮卡# 旅行者好呀~"
+  },
+  {
+   "sev": "low",
+   "game": "hsr",
+   "code": "dup-cross-day",
+   "msg": "跨天出现同标题（可能与 128486052486 同系列/重复）",
+   "sample": "#崩坏星穹铁道# #来自胶卷的旅客# 「列车贪吃派对（测试版）」全新AI玩法试验来袭！"
+  },
+  {
+   "sev": "low",
+   "game": "hsr",
+   "code": "dup-cross-day",
+   "msg": "跨天出现同标题（可能与 128299619979 同系列/重复）",
+   "sample": "#星穹铁道绝区零联动# #萌物大乱斗# 「萌物大乱斗」线下展览活动情报"
   },
   {
    "sev": "low",
@@ -369,73 +397,59 @@
   },
   {
    "sev": "low",
-   "game": "petitplanet",
-   "code": "dup-cross-day",
-   "msg": "跨天出现同标题（可能与 128049124387 同系列/重复）",
-   "sample": "​星布谷地×新华网|首期助农直播即将开启"
-  },
-  {
-   "sev": "low",
-   "game": "arknights",
-   "code": "dup-cross-day",
-   "msg": "跨天出现同标题（可能与 128078501962 同系列/重复）",
-   "sample": "#123罗德岛！？##明日方舟# 明日方舟官方四格漫画《123罗德岛！？》"
-  },
-  {
-   "sev": "low",
-   "game": "arknights",
-   "code": "dup-cross-day",
-   "msg": "跨天出现同标题（可能与 128078501962 同系列/重复）",
-   "sample": "#123罗德岛！？##明日方舟# 明日方舟官方四格漫画《123罗德岛！？》"
-  },
-  {
-   "sev": "low",
-   "game": "arknights",
-   "code": "dup-cross-day",
-   "msg": "跨天出现同标题（可能与 128078501962 同系列/重复）",
-   "sample": "#123罗德岛！？##明日方舟# 明日方舟官方四格漫画《123罗德岛！？》"
-  },
-  {
-   "sev": "low",
-   "game": "arknights",
-   "code": "dup-cross-day",
-   "msg": "跨天出现同标题（可能与 128084686719 同系列/重复）",
-   "sample": "【新增服饰】"
-  },
-  {
-   "sev": "low",
-   "game": "arknights",
-   "code": "dup-cross-day",
-   "msg": "跨天出现同标题（可能与 128084686719 同系列/重复）",
-   "sample": "【新增服饰】"
-  },
-  {
-   "sev": "low",
-   "game": "arknights",
-   "code": "dup-cross-day",
-   "msg": "跨天出现同标题（可能与 128078501962 同系列/重复）",
-   "sample": "#123罗德岛！？##明日方舟# 明日方舟官方四格漫画《123罗德岛！？》"
-  },
-  {
-   "sev": "low",
-   "game": "arknights",
-   "code": "dup-cross-day",
-   "msg": "跨天出现同标题（可能与 127982790981 同系列/重复）",
-   "sample": "【中坚寻访】"
-  },
-  {
-   "sev": "low",
-   "game": "arknights",
-   "code": "dup-cross-day",
-   "msg": "跨天出现同标题（可能与 128078501962 同系列/重复）",
-   "sample": "#123罗德岛！？##明日方舟# 明日方舟官方四格漫画《123罗德岛！？》"
-  },
-  {
-   "sev": "low",
-   "game": "arknights",
+   "game": "hsr",
    "code": "low-confidence",
-   "msg": "卡池置信度 low（单源/待核实）: 常驻标准寻访 197 期",
-   "sample": "薇薇安娜、隐德来希"
+   "msg": "卡池置信度 low（单源/待核实）: 其一",
+   "sample": "知更鸟•晴歌、你将起身歌唱"
+  },
+  {
+   "sev": "low",
+   "game": "arknights",
+   "code": "dup-cross-day",
+   "msg": "跨天出现同标题（可能与 128501384447 同系列/重复）",
+   "sample": "【新增服饰】"
+  },
+  {
+   "sev": "low",
+   "game": "arknights",
+   "code": "dup-cross-day",
+   "msg": "跨天出现同标题（可能与 128501384447 同系列/重复）",
+   "sample": "【新增服饰】"
+  },
+  {
+   "sev": "low",
+   "game": "arknights",
+   "code": "dup-cross-day",
+   "msg": "跨天出现同标题（可能与 128338261586 同系列/重复）",
+   "sample": "#123罗德岛！？##明日方舟# 明日方舟官方四格漫画《123罗德岛！？》"
+  },
+  {
+   "sev": "low",
+   "game": "arknights",
+   "code": "dup-cross-day",
+   "msg": "跨天出现同标题（可能与 128338261586 同系列/重复）",
+   "sample": "#123罗德岛！？##明日方舟# 明日方舟官方四格漫画《123罗德岛！？》"
+  },
+  {
+   "sev": "low",
+   "game": "arknights",
+   "code": "dup-cross-day",
+   "msg": "跨天出现同标题（可能与 128338261586 同系列/重复）",
+   "sample": "#123罗德岛！？##明日方舟# 明日方舟官方四格漫画《123罗德岛！？》"
+  },
+  {
+   "sev": "low",
+   "game": "arknights",
+   "code": "dup-cross-day",
+   "msg": "跨天出现同标题（可能与 128338261586 同系列/重复）",
+   "sample": "#123罗德岛！？##明日方舟# 明日方舟官方四格漫画《123罗德岛！？》"
+  },
+  {
+   "sev": "low",
+   "game": "arknights",
+   "code": "dup-cross-day",
+   "msg": "跨天出现同标题（可能与 128234666979 同系列/重复）",
+   "sample": "【常驻标准寻访】"
   },
   {
    "sev": "low",
@@ -453,10 +467,38 @@
   },
   {
    "sev": "low",
+   "game": "arknights",
+   "code": "low-confidence",
+   "msg": "卡池置信度 low（单源/待核实）: 常驻标准寻访 200 期",
+   "sample": "维多利亚、阿斯卡纶"
+  },
+  {
+   "sev": "low",
    "game": "endfield",
    "code": "dup-cross-day",
-   "msg": "跨天出现同标题（可能与 127412094836 同系列/重复）",
-   "sample": "#明日方舟终末地##穿越甚大蘑境与你相逢# 亲爱的管理员："
+   "msg": "跨天出现同标题（可能与 128202973765 同系列/重复）",
+   "sample": "#明日方舟终末地##终末回响# 「2027明日方舟：终末地终末回响专场演出-镌宇留声」将"
+  },
+  {
+   "sev": "low",
+   "game": "endfield",
+   "code": "dup-cross-day",
+   "msg": "跨天出现同标题（可能与 128202973765 同系列/重复）",
+   "sample": "#明日方舟终末地##终末回响# 「2027明日方舟：终末地终末回响专场演出-镌宇留声」将"
+  },
+  {
+   "sev": "low",
+   "game": "endfield",
+   "code": "dup-cross-day",
+   "msg": "跨天出现同标题（可能与 128202973765 同系列/重复）",
+   "sample": "#明日方舟终末地##终末回响# 「2027明日方舟：终末地终末回响专场演出-镌宇留声」将"
+  },
+  {
+   "sev": "low",
+   "game": "wutheringwaves",
+   "code": "dup-cross-day",
+   "msg": "跨天出现同标题（可能与 128454999873 同系列/重复）",
+   "sample": "#鸣潮# #鸣潮4.0版本# #鸣潮永明的烬焰# #鸣潮年度篇章# 【去见证吧，新联邦的"
   },
   {
    "sev": "low",
@@ -467,31 +509,17 @@
   },
   {
    "sev": "low",
-   "game": "wutheringwaves",
-   "code": "low-confidence",
-   "msg": "卡池置信度 low（单源/待核实）: 第二期",
-   "sample": "玄翎"
+   "game": "bluearchive",
+   "code": "dup-cross-day",
+   "msg": "跨天出现同标题（可能与 128313360440 同系列/重复）",
+   "sample": "#蔚蓝档案# “欢迎连接【什亭之箱】，老师。”"
   },
   {
    "sev": "low",
-   "game": "wutheringwaves",
-   "code": "low-confidence",
-   "msg": "卡池置信度 low（单源/待核实）: 第二期",
-   "sample": "穗穗"
-  },
-  {
-   "sev": "low",
-   "game": "wutheringwaves",
-   "code": "low-confidence",
-   "msg": "卡池置信度 low（单源/待核实）: 第二期",
-   "sample": "绯雪"
-  },
-  {
-   "sev": "low",
-   "game": "wutheringwaves",
-   "code": "low-confidence",
-   "msg": "卡池置信度 low（单源/待核实）: 第一期",
-   "sample": "西格莉卡"
+   "game": "bluearchive",
+   "code": "dup-cross-day",
+   "msg": "跨天出现同标题（可能与 128313360440 同系列/重复）",
+   "sample": "#蔚蓝档案# “欢迎连接【什亭之箱】，老师。”"
   },
   {
    "sev": "low",
@@ -511,21 +539,7 @@
    "sev": "low",
    "game": "bluearchive",
    "code": "dup-cross-day",
-   "msg": "跨天出现同标题（可能与 128152718996 同系列/重复）",
-   "sample": "#蔚蓝档案# //////////档案启封//////////"
-  },
-  {
-   "sev": "low",
-   "game": "bluearchive",
-   "code": "dup-cross-day",
-   "msg": "跨天出现同标题（可能与 127967176412 同系列/重复）",
-   "sample": "#蔚蓝档案# 限时复刻招募活动即将开启，请老师不要错过哦！"
-  },
-  {
-   "sev": "low",
-   "game": "bluearchive",
-   "code": "dup-cross-day",
-   "msg": "跨天出现同标题（可能与 127930067892 同系列/重复）",
+   "msg": "跨天出现同标题（可能与 128189827519 同系列/重复）",
    "sample": "#蔚蓝档案# 全新成员&家具互动动作即将更新！在咖啡厅配置“可互动的家具”后，当特定成员"
   },
   {
@@ -539,15 +553,36 @@
    "sev": "low",
    "game": "azurpromilia",
    "code": "low-confidence",
+   "msg": "卡池置信度 low（单源/待核实）: 胧月绮影",
+   "sample": "源千代"
+  },
+  {
+   "sev": "low",
+   "game": "azurpromilia",
+   "code": "low-confidence",
    "msg": "卡池置信度 low（单源/待核实）: 桃笺为契",
    "sample": "涂山小玉"
   },
   {
    "sev": "low",
-   "game": "silverpalace",
+   "game": "azurlane",
    "code": "dup-cross-day",
-   "msg": "跨天出现同标题（可能与 127829565446 同系列/重复）",
-   "sample": "《白银之城》公测前瞻特别节目 直播预告"
+   "msg": "跨天出现同标题（可能与 128492880411 同系列/重复）",
+   "sample": "#碧蓝航线# ◆活动时间注意◆"
+  },
+  {
+   "sev": "low",
+   "game": "azurlane",
+   "code": "dup-cross-day",
+   "msg": "跨天出现同标题（可能与 128234680934 同系列/重复）",
+   "sample": "「致我的主角」即将开启！12月16日10:00港区改建"
+  },
+  {
+   "sev": "low",
+   "game": "azurlane",
+   "code": "dup-cross-day",
+   "msg": "跨天出现同标题（可能与 128492880411 同系列/重复）",
+   "sample": "#碧蓝航线# ◆活动时间注意◆"
   },
   {
    "sev": "low",
@@ -567,29 +602,8 @@
    "sev": "low",
    "game": "azurlane",
    "code": "dup-cross-day",
-   "msg": "跨天出现同标题（可能与 127974954811 同系列/重复）",
+   "msg": "跨天出现同标题（可能与 128492880411 同系列/重复）",
    "sample": "#碧蓝航线# ◆活动时间注意◆"
-  },
-  {
-   "sev": "low",
-   "game": "azurlane",
-   "code": "dup-cross-day",
-   "msg": "跨天出现同标题（可能与 127974954811 同系列/重复）",
-   "sample": "#碧蓝航线# ◆活动时间注意◆"
-  },
-  {
-   "sev": "low",
-   "game": "azurlane",
-   "code": "dup-cross-day",
-   "msg": "跨天出现同标题（可能与 127974954811 同系列/重复）",
-   "sample": "#碧蓝航线# ◆活动时间注意◆"
-  },
-  {
-   "sev": "low",
-   "game": "azurlane",
-   "code": "dup-cross-day",
-   "msg": "跨天出现同标题（可能与 127417977015 同系列/重复）",
-   "sample": "「真理学院的转校生」即将开启！11月24日10:00港区改建"
   },
   {
    "sev": "low",
@@ -597,27 +611,56 @@
    "code": "dup-cross-day",
    "msg": "跨天出现同标题（可能与 127981246728 同系列/重复）",
    "sample": "《异环》1.6版本前瞻特别节目回顾"
+  },
+  {
+   "sev": "low",
+   "game": "petitplanet",
+   "code": "external-truncated",
+   "msg": "官网条目因 feed.news 500 条上限被截断（正常）: 《星布谷地》内容创作指引",
+   "sample": "planet-cms:167484"
+  },
+  {
+   "sev": "low",
+   "game": "petitplanet",
+   "code": "external-truncated",
+   "msg": "官网条目因 feed.news 500 条上限被截断（正常）: 《星布谷地》公平运营声明",
+   "sample": "planet-cms:167483"
+  },
+  {
+   "sev": "low",
+   "game": "petitplanet",
+   "code": "external-truncated",
+   "msg": "官网条目因 feed.news 500 条上限被截断（正常）: 设备推荐清单",
+   "sample": "planet-cms:167457"
+  },
+  {
+   "sev": "low",
+   "game": "petitplanet",
+   "code": "external-truncated",
+   "msg": "官网条目因 feed.news 500 条上限被截断（正常）: 《星布谷地》公测常见问题答疑",
+   "sample": "planet-cms:167456"
   }
  ],
  "summary": {
   "games": 13,
   "news": 500,
-  "external_items": 36,
-  "external_dropped": 24,
+  "external_items": 42,
+  "external_dropped": 30,
   "external_sources": [
-   "planet-cms-news=23",
-   "silverpalace-site-news=13"
+   "planet-cms-news=24",
+   "silverpalace-site-news=18"
   ],
-  "findings": 39,
+  "findings": 47,
   "by_sev": {
-   "low": 36,
-   "med": 3
+   "low": 40,
+   "med": 7
   },
   "by_code": {
-   "dup-cross-day": 27,
-   "low-confidence": 9,
+   "dup-cross-day": 29,
+   "low-confidence": 7,
    "stale-game": 1,
-   "dup-same-day": 2
+   "dup-same-day": 6,
+   "external-truncated": 4
   },
   "dup_ids": 0,
   "health": {
@@ -625,21 +668,24 @@
    "failed_games": [],
    "next_node_missing": [
     "petitplanet",
+    "endfield",
+    "bluearchive",
+    "azurpromilia",
     "azurlane"
    ],
    "news_sources": [
     {
      "id": "planet-cms-news",
-     "candidates": 23,
+     "candidates": 24,
      "ok": true
     },
     {
      "id": "silverpalace-site-news",
-     "candidates": 13,
+     "candidates": 18,
      "ok": true
     }
    ],
-   "news_dropped": 24
+   "news_dropped": 30
   },
   "crosscheck": {
    "ok": true,

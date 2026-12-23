@@ -1,8 +1,8 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-21T15:40:44+08:00",
-  "generated_at_utc": "2026-12-21T07:40:44.000Z",
+  "generated_at": "2026-12-23T23:15:42+08:00",
+  "generated_at_utc": "2026-12-23T15:15:42.000Z",
   "count": 1,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
@@ -65,13 +65,13 @@
       "海特洛特别资讯 | 曳尔沐",
       "海特洛特别资讯 | Exe"
     ],
-    "current_version_days": 4,
+    "current_version_days": 6,
     "current_version_started_at": "2026-12-17T12:00:00+08:00",
     "next_version": "2.0版本",
     "next_version_at": null,
     "next_version_kind": "version",
     "next_content": [],
-    "days_to_next_version": 2,
+    "days_to_next_version": 21,
     "preview_status": "已发布",
     "preview_title": "《异环》1.5版本前瞻特别节目回顾",
     "preview_start_at": "2026-10-28T20:05:01+08:00",
@@ -81,8 +81,8 @@
     ],
     "up_banners": [],
     "current_up_characters": [
-      "卡厄斯",
-      "Exe"
+      "妮夏",
+      "伊洛伊"
     ],
     "seasonal_curios": [],
     "sources": [
@@ -91,110 +91,46 @@
         "url": "https://www.bilibili.com/opus/1254546205417930791",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-21T15:40:44+08:00"
+        "checked_at": "2026-12-23T23:15:42+08:00"
       },
       {
         "title": "海特洛散记丨卖与买",
         "url": "https://www.bilibili.com/video/BV1YRH86YEU9",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-21T15:40:44+08:00"
+        "checked_at": "2026-12-23T23:15:42+08:00"
       },
       {
         "title": "海特洛特别资讯 | 曳尔沐",
         "url": "https://www.bilibili.com/opus/1255180142604451845",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-21T15:40:44+08:00"
+        "checked_at": "2026-12-23T23:15:42+08:00"
       },
       {
         "title": "海特洛特别资讯 | Exe",
         "url": "https://www.bilibili.com/opus/1255551227812380675",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-21T15:40:44+08:00"
+        "checked_at": "2026-12-23T23:15:42+08:00"
       },
       {
         "title": "#祷歌为谁而诵# #异环黑羽# #异环# 《异环》黑羽EP丨Timetrial现已上架音乐平台！",
         "url": "https://www.bilibili.com/opus/1256664483321872407",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-21T15:40:44+08:00"
+        "checked_at": "2026-12-23T23:15:42+08:00"
       },
       {
         "title": "海特洛档案丨明音凛",
         "url": "https://www.bilibili.com/opus/1257406653637066756",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-21T15:40:44+08:00"
+        "checked_at": "2026-12-23T23:15:42+08:00"
       }
     ],
-    "facts_checked_at": "2026-12-21T15:40:44+08:00",
+    "facts_checked_at": "2026-12-23T23:15:42+08:00",
     "pact_banners": [
-      {
-        "label": "1.5 电子人之梦",
-        "phase": null,
-        "pool_name": "电子人之梦",
-        "pool_type": "pact",
-        "pool_type_label": "协定",
-        "characters": [
-          "曳尔沐"
-        ],
-        "start_at": "2026-11-11T11:00:00+08:00",
-        "end_at": "2026-12-02T05:59:00+08:00",
-        "status": "已结束",
-        "days_remaining": null,
-        "confidence": "high",
-        "sources": [
-          {
-            "id": "bili-dynamics",
-            "tier": "L0",
-            "url": "https://www.bilibili.com/opus/1274492117307097144",
-            "fetched_at": "2026-12-21T15:40:22+08:00"
-          },
-          {
-            "id": "nte-site",
-            "tier": "L0",
-            "url": "https://nte.perfectworld.com/cn/article/news/gamenews/20261109/264946.html",
-            "fetched_at": "2026-12-21T15:40:22+08:00"
-          }
-        ],
-        "version": "1.5",
-        "note": "异环限定棋盘（官方措辞）",
-        "source": "bili-dynamics"
-      },
-      {
-        "label": "1.5 破晓前",
-        "phase": null,
-        "pool_name": "破晓前",
-        "pool_type": "pact",
-        "pool_type_label": "协定",
-        "characters": [
-          "真红"
-        ],
-        "start_at": "2026-11-11T11:00:00+08:00",
-        "end_at": "2026-12-02T05:59:00+08:00",
-        "status": "已结束",
-        "days_remaining": null,
-        "confidence": "high",
-        "sources": [
-          {
-            "id": "bili-dynamics",
-            "tier": "L0",
-            "url": "https://www.bilibili.com/opus/1266374545351114759",
-            "fetched_at": "2026-12-21T15:40:22+08:00"
-          },
-          {
-            "id": "nte-site",
-            "tier": "L0",
-            "url": "https://nte.perfectworld.com/cn/article/news/gamenews/20261109/264946.html",
-            "fetched_at": "2026-12-21T15:40:22+08:00"
-          }
-        ],
-        "version": "1.5",
-        "note": "异环限定棋盘（官方措辞）；返场/复刻；起点按版更日 05:00 近似（原文：版本更新后）",
-        "source": "bili-dynamics"
-      },
       {
         "label": "无归路",
         "phase": null,
@@ -206,21 +142,21 @@
         ],
         "start_at": "2026-12-02T11:00:00+08:00",
         "end_at": "2026-12-23T05:59:00+08:00",
-        "status": "进行中",
-        "days_remaining": 2,
+        "status": "已结束",
+        "days_remaining": null,
         "confidence": "high",
         "sources": [
           {
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1274182795947671576",
-            "fetched_at": "2026-12-21T15:40:22+08:00"
+            "fetched_at": "2026-12-23T23:15:43+08:00"
           },
           {
             "id": "nte-site",
             "tier": "L0",
             "url": "https://nte.perfectworld.com/cn/article/news/gamenews/20261201/265319.html",
-            "fetched_at": "2026-12-21T15:40:22+08:00"
+            "fetched_at": "2026-12-23T23:15:43+08:00"
           }
         ],
         "version": null,
@@ -238,30 +174,94 @@
         ],
         "start_at": "2026-12-02T11:00:00+08:00",
         "end_at": "2026-12-23T05:59:00+08:00",
-        "status": "进行中",
-        "days_remaining": 2,
+        "status": "已结束",
+        "days_remaining": null,
         "confidence": "high",
         "sources": [
           {
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1274120948395540484",
-            "fetched_at": "2026-12-21T15:40:22+08:00"
+            "fetched_at": "2026-12-23T23:15:43+08:00"
           },
           {
             "id": "nte-site",
             "tier": "L0",
             "url": "https://nte.perfectworld.com/cn/article/news/gamenews/20261201/265319.html",
-            "fetched_at": "2026-12-21T15:40:22+08:00"
+            "fetched_at": "2026-12-23T23:15:43+08:00"
           }
         ],
         "version": null,
         "note": "异环限定棋盘（官方措辞）；起点按版更日 05:00 近似（原文：版本更新后）",
         "source": "bili-dynamics"
+      },
+      {
+        "label": "1.6 流形理论",
+        "phase": null,
+        "pool_name": "流形理论",
+        "pool_type": "pact",
+        "pool_type_label": "协定",
+        "characters": [
+          "妮夏"
+        ],
+        "start_at": "2026-12-23T11:00:00+08:00",
+        "end_at": "2027-01-13T05:59:00+08:00",
+        "status": "进行中",
+        "days_remaining": 21,
+        "confidence": "high",
+        "sources": [
+          {
+            "id": "bili-dynamics",
+            "tier": "L0",
+            "url": "https://www.bilibili.com/opus/1281913737065791523",
+            "fetched_at": "2026-12-23T23:15:43+08:00"
+          },
+          {
+            "id": "nte-site",
+            "tier": "L0",
+            "url": "https://nte.perfectworld.com/cn/article/news/gamenews/20261221/265732.html",
+            "fetched_at": "2026-12-23T23:15:43+08:00"
+          }
+        ],
+        "version": "1.6",
+        "note": "异环限定棋盘（官方措辞）；起点按版更日 05:00 近似（原文：版本更新后）",
+        "source": "bili-dynamics"
+      },
+      {
+        "label": "1.6 生命线",
+        "phase": null,
+        "pool_name": "生命线",
+        "pool_type": "pact",
+        "pool_type_label": "协定",
+        "characters": [
+          "伊洛伊"
+        ],
+        "start_at": "2026-12-23T11:00:00+08:00",
+        "end_at": "2027-01-13T05:59:00+08:00",
+        "status": "进行中",
+        "days_remaining": 21,
+        "confidence": "high",
+        "sources": [
+          {
+            "id": "bili-dynamics",
+            "tier": "L0",
+            "url": "https://www.bilibili.com/opus/1281975584555008008",
+            "fetched_at": "2026-12-23T23:15:43+08:00"
+          },
+          {
+            "id": "nte-site",
+            "tier": "L0",
+            "url": "https://nte.perfectworld.com/cn/article/news/gamenews/20261221/265732.html",
+            "fetched_at": "2026-12-23T23:15:43+08:00"
+          }
+        ],
+        "version": "1.6",
+        "note": "异环限定棋盘（官方措辞）；返场/复刻；起点按版更日 05:00 近似（原文：版本更新后）",
+        "source": "bili-dynamics"
       }
     ],
-    "next_node_at": "2026-12-23T05:59:00+08:00",
-    "next_node_label": "本期卡池结束（无归路）",
+    "next_node_at": "2027-01-13T05:59:00+08:00",
+    "next_node_label": "本期卡池结束（流形理论）",
     "next_node_kind": "pool_end",
     "next_node_source": "bili-dynamics",
     "icon_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/633672ebf3738e81.jpg",

@@ -1,9 +1,9 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-21T15:40:44+08:00",
-  "generated_at_utc": "2026-12-21T07:40:44.000Z",
-  "count": 3,
+  "generated_at": "2026-12-23T23:15:42+08:00",
+  "generated_at_utc": "2026-12-23T15:15:42.000Z",
+  "count": 5,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
@@ -38,9 +38,9 @@
       "type": "dynamic",
       "images": [
         {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/b764e6a20517f1b3a31279c721f6d2ed3546886017387331.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/b764e6a20517f1b3a31279c721f6d2ed3546886017387331.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/b764e6a20517f1b3a31279c721f6d2ed3546886017387331.png"
+          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/089e6b67ab25d716.png",
+          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/089e6b67ab25d716.png",
+          "local": "img/089e6b67ab25d716.png"
         }
       ],
       "cover": null
@@ -56,9 +56,70 @@
       "type": "dynamic",
       "images": [
         {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/19d19d1a7728aef7c020cb3d5651b9053546886017387331.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/19d19d1a7728aef7c020cb3d5651b9053546886017387331.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/19d19d1a7728aef7c020cb3d5651b9053546886017387331.jpg"
+          "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/f55892c108c9931f.jpg",
+          "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/f55892c108c9931f.jpg",
+          "local": "img/f55892c108c9931f.jpg"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1272636607669731348",
+      "game_key": "nexusanima",
+      "game_name": "崩坏：因缘精灵",
+      "title": "#崩坏因缘精灵# #幸福测试# 同行手记丨亨格丽&猪莉哼",
+      "summary": "#崩坏因缘精灵# #幸福测试#\n同行手记丨亨格丽&猪莉哼\n\n因为很喜欢，所以想要吃掉；因为很喜欢，所以也不舍得吃掉。\n\n*游戏研发中，非最终品质。\n\n-------------------\n「幸福测试」 将于11月25日正式开启！\n\n因缘的丝线已将我们连结，春天见！《崩坏：因缘精灵》公测定档2027年春季，App Store现已开放预约！",
+      "url": "https://www.bilibili.com/opus/1272636607669731348",
+      "published_at": "2026-11-20T12:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/f28fa737012790b6d8efb6086c7ec3d43546886017387331.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/f28fa737012790b6d8efb6086c7ec3d43546886017387331.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/f28fa737012790b6d8efb6086c7ec3d43546886017387331.jpg"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1271894437323079704",
+      "game_key": "nexusanima",
+      "game_name": "崩坏：因缘精灵",
+      "title": "\"#崩坏因缘精灵# #幸福测试#",
+      "summary": "\"#崩坏因缘精灵# #幸福测试#\n伊亚环游指南丨属于你的幸福房车\t\n\n—🌳🏠 温馨·幸福 🏠🌳—\t\t\n🏢 匠心设计 幸福伊亚一体式旅居车 🏢\t\t\n✦ 折叠空间 · 精致美丽的舒适居所\t\t\n✦ 公寓规格 · 简约温馨的生活方式\t\t\n✦ 精灵友好 · 与精灵伙伴一同生活\t\t\n—幸福伊亚委员会诚意出品 · 品质保证—\t\t\n如有入住意愿，请联系幸福伊亚委员会！\t\t\n\n*游戏研发中，非最终品质。\n\n-------------------\n「幸福测试」 将于11月25日开启，快来填写问卷参与招募吧！\n关注《崩坏：因缘精灵》官方账号与社区动态，测试资格持续掉落中~\n \n因缘的丝线已将我们连结，春天见！《崩坏：因缘精灵》公测定档2027年春季，App Store现已开放预约！\"",
+      "url": "https://www.bilibili.com/opus/1271894437323079704",
+      "published_at": "2026-11-18T12:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/c5d147cbd3913c1dfe04eac47f1c866b3546886017387331.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/c5d147cbd3913c1dfe04eac47f1c866b3546886017387331.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/c5d147cbd3913c1dfe04eac47f1c866b3546886017387331.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/cb0ef31d713b7cb608ffb8ca04e984ea3546886017387331.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/cb0ef31d713b7cb608ffb8ca04e984ea3546886017387331.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/cb0ef31d713b7cb608ffb8ca04e984ea3546886017387331.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/2fdcf8c6015c667c0e0507d4ae750c4c3546886017387331.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/2fdcf8c6015c667c0e0507d4ae750c4c3546886017387331.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/2fdcf8c6015c667c0e0507d4ae750c4c3546886017387331.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/15b04c8744ac9db53a78e65589fbf8c93546886017387331.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/15b04c8744ac9db53a78e65589fbf8c93546886017387331.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/15b04c8744ac9db53a78e65589fbf8c93546886017387331.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/b288b3baba7a1ad28d1f033ccbd9f5e43546886017387331.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/b288b3baba7a1ad28d1f033ccbd9f5e43546886017387331.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/b288b3baba7a1ad28d1f033ccbd9f5e43546886017387331.png"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/9b66746b35240b538872f80a5d81c2cf3546886017387331.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/9b66746b35240b538872f80a5d81c2cf3546886017387331.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/9b66746b35240b538872f80a5d81c2cf3546886017387331.png"
         }
       ],
       "cover": null
