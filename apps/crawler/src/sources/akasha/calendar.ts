@@ -129,7 +129,16 @@ export function classifyAkashaPool(gameKey: string, title: string): ParsedPool |
   if (gameKey === 'hsr') {
     // 星铁：「活动跃迁：角色…、池名…」。不以「活动跃迁：」开头的卡池按池名直出，角色留空（不猜）
     if (raw.startsWith('活动跃迁：')) {
-      const { characters, poolNames } = splitBannerTitle(raw);
+      let { characters, poolNames } = splitBannerTitle(raw);
+      // 4.8 起标题里的光锥名（「你将起身歌唱」「雨天请勿排班」「闪亮如她」）不带「的/当/欢迎」等可识别前缀，
+      // 前缀截断会把它们也当角色（4 人超上限 3 被丢 / 2 人里混进光锥当角色）。
+      // 星铁角色池固定「N 个 UP 角色 + N 张 UP 光锥」，当全部段都像角色名且段数为偶数时，前后各半切开。
+      // 只对 hsr 生效（zzz「代理人调频：赛维里安、诺姆」是 2 个角色，不能切半）。
+      if (poolNames.length === 0 && characters.length >= 2 && characters.length % 2 === 0) {
+        const half = characters.length / 2;
+        poolNames = characters.slice(half);
+        characters = characters.slice(0, half);
+      }
       return {
         pool_name: poolNames.length ? poolNames.join('、') : raw.replace(/^活动跃迁：/, '').trim() || raw,
         pool_type: 'limited_character',

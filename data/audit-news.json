@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-23T23:15:42+08:00",
- "now": "2026-12-23T15:16:38.652Z",
+ "generated_at": "2026-12-24T00:04:33+08:00",
+ "now": "2026-12-23T16:06:37.993Z",
  "games": [
   {
    "key": "genshin",
@@ -12,9 +12,13 @@
    "oldest": "2026-12-02T12:00:00+08:00",
    "up": [
     "7.2 活动祈愿[兹白、莉奈娅]high",
-    "7.2 版本[莉奈娅]high"
+    "7.2 版本[莉奈娅]high",
+    "7.3 活动祈愿[安娜丝塔夏、达妮卡]high"
    ],
-   "chars": [],
+   "chars": [
+    "安娜丝塔夏",
+    "达妮卡"
+   ],
    "curios": [],
    "events": [
     "「全域镇卫·逆捍谬罚」活动(进行中)",
@@ -58,14 +62,15 @@
    "latest": "2026-12-23T19:00:00+08:00",
    "oldest": "2026-12-07T18:00:04+08:00",
    "up": [
-    "其一[星神★阿哈]high",
+    "其二[星神★阿哈]high",
     "其二[黄泉、丹恒•饮月、景元]low",
-    "其一[知更鸟•晴歌、你将起身歌唱]low",
-    "其一[艾莲]high"
+    "其一[艾莲、耀嘉音]high",
+    "其一[知更鸟•晴歌]high"
    ],
    "chars": [
-    "知更鸟•晴歌",
-    "你将起身歌唱"
+    "艾莲",
+    "耀嘉音",
+    "知更鸟•晴歌"
    ],
    "curios": [],
    "events": [
@@ -183,7 +188,9 @@
     "3.7 但愿长圆如此夜[心]high",
     "3.8 盛放于昨日梦土的花朵[莉莉]high",
     "4.0 沉溺猩红夜色[安娜]high",
-    "4.0 沙与泪的晨曲[露希尔]high"
+    "4.0 沙与泪的晨曲[露希尔]high",
+    "4.0 怒 烬中重燃[丽贝卡]high",
+    "4.0 梦 行于月畔[露西]high"
    ],
    "chars": [
     "安娜",
@@ -208,9 +215,18 @@
    "oldest": "2026-12-02T11:00:00+08:00",
    "up": [
     "威震七海的温柔月光[日奈]high",
-    "扰乱夏日的无情艳阳[伊织]high"
+    "扰乱夏日的无情艳阳[伊织]high",
+    "京极皋月绝不放弃[皋月]high",
+    "元宫千明决不错过[千明]high",
+    "正义的伙伴啊，我追随着你[玲纱]high",
+    "活力的天使啊，你激励了我[铃美]high"
    ],
-   "chars": [],
+   "chars": [
+    "皋月",
+    "千明",
+    "玲纱",
+    "铃美"
+   ],
    "curios": [],
    "events": [
     "限时活动「我等乃神秘学研究会！~学院之谜与古老咒文~」(进行中)",
@@ -277,8 +293,14 @@
    "official_news": 0,
    "latest": "2026-12-23T15:00:00+08:00",
    "oldest": "2026-12-02T16:00:00+08:00",
-   "up": [],
-   "chars": [],
+   "up": [
+    "Event Construction Pool[Normandie、GeorgesLeygues、Cassard]high"
+   ],
+   "chars": [
+    "Normandie",
+    "GeorgesLeygues",
+    "Cassard"
+   ],
    "curios": [],
    "events": [
     "◆【世界巡游】小贴士◆(进行中)",
@@ -394,13 +416,6 @@
    "code": "low-confidence",
    "msg": "卡池置信度 low（单源/待核实）: 其二",
    "sample": "黄泉、丹恒•饮月、景元"
-  },
-  {
-   "sev": "low",
-   "game": "hsr",
-   "code": "low-confidence",
-   "msg": "卡池置信度 low（单源/待核实）: 其一",
-   "sample": "知更鸟•晴歌、你将起身歌唱"
   },
   {
    "sev": "low",
@@ -650,14 +665,14 @@
    "planet-cms-news=24",
    "silverpalace-site-news=18"
   ],
-  "findings": 47,
+  "findings": 46,
   "by_sev": {
-   "low": 40,
+   "low": 39,
    "med": 7
   },
   "by_code": {
    "dup-cross-day": 29,
-   "low-confidence": 7,
+   "low-confidence": 6,
    "stale-game": 1,
    "dup-same-day": 6,
    "external-truncated": 4
@@ -668,10 +683,7 @@
    "failed_games": [],
    "next_node_missing": [
     "petitplanet",
-    "endfield",
-    "bluearchive",
-    "azurpromilia",
-    "azurlane"
+    "endfield"
    ],
    "news_sources": [
     {

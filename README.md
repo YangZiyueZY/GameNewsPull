@@ -73,7 +73,7 @@ npm run fixtures        # 重新抓取 5 款游戏首屏，生成/覆盖 data/fi
 npm test                # 离线运行 tests/*.test.ts（node:test + node:assert，通过 tsx）
 ```
 
-`npm test`（当前 267 个用例）断言：原神 12 条 opus-only 动态 normalize 后文本与图片均非空；祈愿公告解析出 `['兹白', '莉奈娅']`、开池时间 `2026-11-24T18:00:00+08:00`；视频与转发条目不回归；5 个游戏 fixture 全部可解析；HSR 深度快照解析出 4.7 期（`2026-11-11T00:00:00+08:00` ~ `2026-12-22T15:00:00+08:00`，含星神★阿哈/银狼LV.999/火花/爻光）且已结束期次不显示；`compactRaw` 压缩后解析结果等价且幂等；原神下个节点语义（`next_version_kind='phase'`、label 含「第 2 期」）；另覆盖多信源裁决（`tests/pools.test.ts` / `sources-*.test.ts`）、三地址图片（`media.test.ts`）、静态 API（`api.test.ts`）与跨时区时间（`time.test.ts`）、多信源交叉验证的解析与裁决（`crosscheck.test.ts`）、官网资讯源与去重（`sources-news.test.ts`）、B 站 Cookie 失效判定（`bili-client.test.ts`）、feed.news 保底选取（`feed-news.test.ts`）。测试无需联网与 Cookie。
+`npm test`（当前 273 个用例）断言：原神 12 条 opus-only 动态 normalize 后文本与图片均非空；祈愿公告解析出 `['兹白', '莉奈娅']`、开池时间 `2026-11-24T18:00:00+08:00`；视频与转发条目不回归；5 个游戏 fixture 全部可解析；HSR 深度快照解析出 4.7 期（`2026-11-11T00:00:00+08:00` ~ `2026-12-22T15:00:00+08:00`，含星神★阿哈/银狼LV.999/火花/爻光）且已结束期次不显示；`compactRaw` 压缩后解析结果等价且幂等；原神下个节点语义（`next_version_kind='phase'`、label 含「第 2 期」）；另覆盖多信源裁决（`tests/pools.test.ts` / `sources-*.test.ts`）、三地址图片（`media.test.ts`）、静态 API（`api.test.ts`）与跨时区时间（`time.test.ts`）、多信源交叉验证的解析与裁决（`crosscheck.test.ts`）、官网资讯源与去重（`sources-news.test.ts`）、B 站 Cookie 失效判定（`bili-client.test.ts`）、feed.news 保底选取（`feed-news.test.ts`）。测试无需联网与 Cookie。
 
 > **回归测试禁止依赖真实时钟**：对时间敏感的断言（`buildBanners` / `buildFeed` / `extractVersion` / `eventStatus` 等）必须传固定 `now`。2026-12-22 就是因为 `tests/regression.test.ts` 的 HSR 卡池用例没传 `now`，4.7 期在 12-22 15:00 到期后用例断言失败，导致 Actions 连续两天在「离线回归测试」步骤红灯、整条管线不产出数据。
 
@@ -145,7 +145,7 @@ npm run web:dev             # http://localhost:5173 （dev 有图片代理）
 npm run web:build           # 构建到 docs/（纯静态，无代理）
 npm run verify:facts        # 多信源交叉验证（官网 CMS / App Store / bwiki / 垂媒 对照 feed）
 npm run fixtures            # 更新首屏 fixture 快照
-npm test                    # 离线回归测试（当前 267 个用例）
+npm test                    # 离线回归测试（当前 273 个用例）
 ```
 
 本地 dev 模式保留 Vite 图片代理便于调试；构建后的 `docs/` 是纯静态：配额内图片走本地文件并由 jsDelivr `docs/img/` 提供主地址，配额外图片保留官方 B 站原链并标 `external`。前端所有日期用 `Intl.DateTimeFormat('zh-CN', { timeZone: 'Asia/Shanghai', ... })` 固定北京时间，不跟随浏览器时区。
@@ -326,7 +326,7 @@ docs/                           构建产物（Pages 托管源）
 | 步骤 | 命令 / 动作 | 说明 |
 |---|---|---|
 | 安装依赖 | `npm ci` | Node 22 + npm 缓存（`cache: npm`） |
-| 回归测试 | `npm test` | 267 个离线用例（时区 / 卡池解析 / 外观奖池 / 官网资讯 / B 站登录态 / news 选取 / API 契约 / 交叉验证），失败则本次不产出 |
+| 回归测试 | `npm test` | 273 个离线用例（时区 / 卡池解析 / 外观奖池 / 官网资讯 / B 站登录态 / news 选取 / API 契约 / 交叉验证），失败则本次不产出 |
 | 抓取与生成 | `npm run crawl:once` | 13 款游戏的 B 站官号 + 各信源 → `data/` 与 `docs/` |
 | 交叉验证 | `npx tsx scripts/crosscheck.ts` | 官网 CMS / 海外官网 / App Store / bwiki / 垂媒 与 feed 逐字段对照 → `data/crosscheck.json`（`continue-on-error`，不阻断发布） |
 | 资讯体检（本地/可选） | `npm run audit:news` | 逐游戏扫描 500 条资讯与卡池/活动字段（重复、错挂、坏链接、跨游戏提及、状态与时间不符…）→ `data/audit-news.json`；`--strict` 时 med 也判失败 |
@@ -519,6 +519,23 @@ npx tsx scripts/crosscheck.ts --game petitplanet
 **2026-12-23 23:35 云端恢复后的加固**：Actions 手动触发首跑全绿（health `ok` / `bili_login: true` / 0 失败 / 新 commit `d2b5d01`），但日志里 `planet-cms-news` 出现一次 `fetch failed` 就被归零（旧实现：单页失败整份丢弃、无缓存时返回 `[]` 且 `news_sources.ok` 仍为 true）。已加：每页 3 次重试（1s/2s 退避）、后续页/部分分区失败保留已取到的条目、抓取失败且无缓存时显式抛错让 `news_sources.ok=false`；测试同步更新。
 
 **2026-12-23 23:10 已用新 Cookie 本地恢复**：`doctor:bili` 显示 `isLogin=true`（账号 山窗稳当）；`crawl:once` 抓取 13 款 532 条动态、入库 319 条（store 1659 → 1978，`bili_login: true`、`status: ok`），各游戏资讯回到 12-23、卡池/活动状态刷新；`verify:facts` 0 冲突 0 落后。恢复时顺带修了 `feed.news` 的全局 500 条截断：一次性补 319 条把只有旧资讯的因缘精灵挤出 feed（卡片无消息），现改为「每游戏保底最近 5 条 + 其余按时间倒序补齐」，`audit:news` 也同步识别「500 条上限截断」不再误报；新增 `tests/feed-news.test.ts`（总用例 267）。
+
+## 2026-12-23 深夜：限定卡池角色纠错（原神 / 星铁 / 鸣潮 / 蔚蓝档案 / 碧蓝航线）
+
+**症状**：站点上部分游戏当期「限定卡池」角色不对或整块缺失（用户先发现原神 `current_up_characters: []`、只挂 7.2 旧池）。逐游戏对照官方公告后定位到 5 组解析问题：
+
+| 游戏 | 问题 | 根因 | 修复 |
+|---|---|---|---|
+| 原神 | 7.3 活动祈愿整池缺失（`丢弃无起止时间的卡池: 7.3 活动祈愿`） | 7.3 公告把时间写成 `2026/12/16 7.3版本更新后 ~ 2027/01/05 17:59`（起点无 HH:MM），旧 `GENSHIN_TIME_RANGE_RE` 匹配不上 → start/end 全空被 visiblePools 丢弃 | 新增 `GENSHIN_TIME_RANGE_UPDATE_RE`：起点只给日期 → `start_at=null`（不编造钟点），`end_at` 照常解析；结果 `7.3 活动祈愿 → 安娜丝塔夏、达妮卡` high |
+| 星穹铁道 | 4.8 其一：联动池缺 `耀嘉音`、`艾莲`池结束时间错成 `01-13`；返场池 `知更鸟•晴歌` 混入了光锥名 `你将起身歌唱` | ① 版式 A 取 160 字窗口吞进下一段「跃迁时间为」→ 取错 end；② 一个「限定5星角色」后连跟多个「」只抓第一个；③ akasha 标题把光锥名当角色合并进 L0；④ hsr 切片上限写死 2 | 窗口止于下一锚点；多角色捕获（上限按 hsr=3）；akasha 仅 hsr「全员像角色且偶数段」前后各半切开；结果 `艾莲、耀嘉音`(→02-01 03:59) 与 `知更鸟•晴歌`(→01-13 11:59) 两池 high |
+| 鸣潮 | 4.0 联动池 `梦 行于月畔`(露西)、`怒 烬中重燃`(丽贝卡) 解析不到 | `scanKuroTokens` 只认 `角色活动唤取 / 武器活动唤取 / 忆旅唤取`，4.0 新增 `角色联动唤取 / 武器联动唤取` 后缀 | 后缀与单池/列表正则补联动唤取；两池进入进行中（→2027-02-01 11:59） |
+| 蔚蓝档案 | 12-17 的 4 个限时招募全部缺失、`current_up_characters: []` | B 站 12-11 只有一条「名单长文」（无招募时间/成员），旧 `parseBlueArchiveText` 要求「招募时间 … ~ …」→ 0 候选；官网每篇【预告】才有完整句式 | 新增官方站 L0 适配器 `bluearchive-site`（`bluearchive-cn.com/api/news/list?pageIndex=1&pageNum=30&type=1`，3 次重试 + 缓存），复用 `parseBlueArchiveText`：正义的伙伴啊→玲纱、活力的天使啊→铃美（限定）、京极皋月绝不放弃→皋月、元宫千明决不错过→千明（复刻），均 12-17 14:00 ~ 12-31 13:59 high |
+| 碧蓝航线 | 活动建造池整池被丢（`UP 角色 3 人超过上限 2`） | EN 12-16 活动建造池 3 艘概率提升（Normandie / GeorgesLeygues / Cassard），`UP_LIMITS.azurlane=2` 过低 | `UP_LIMITS.azurlane` 2 → 4；三艘进进行中池 |
+
+- **角色字典**同时补齐：原神 安娜丝塔夏/达妮卡，星铁 知更鸟•晴歌/艾莲/耀嘉音，鸣潮 安娜/露希尔/露西/丽贝卡，蔚蓝档案 玲纱/铃美/皋月/千明，终末地 洛茜，蓝色星原 源千代，碧蓝航线 Normandie/GeorgesLeygues/Cassard。
+- **核对无问题**：绝区零 3.4 `挽昼、知更鸟`（→2027-01-12）；明日方舟当前 常驻标准寻访 200 期 `维多利亚、阿斯卡纶`（→12-31）；终末地 `重构寻访1 洛茜`；异环 1.6 限定棋盘 `流形理论 妮夏` / `生命线 伊洛伊`；蓝色星原 `胧月绮影 源千代`（→01-05）；白银之城 `蝼蚁的复仇 灰姑娘`（→01-04）。
+- **仍未覆盖（如实留白，不猜）**：① 明日方舟 PRTS「限时寻访/中坚」未接入（当前没有进行中的限定寻访，12-24 04:00 的【跨年欢庆·中坚】与 01-01 的【跨年欢庆·同心】上线后需要另接）；② 鸣潮 4.0 还有两个复刻角色池 `飞星自春天启航`、`纵使星光于无穷远`，只有总览贴列了池名、B 站/官网均无对应 5★ 角色说明，按「无 UP 角色」守卫丢弃；③ 蔚蓝档案官网预告「维护结束后」起点按当日 14:00 近似（沿用既有口径，实际开服 18:00 左右）；④ 蓝色星原字典仅 4 条（<8）→ 池置信度仍为 `low`（角色正确）。
+- **回归测试**：`tests/banner-fixes.test.ts`（6 例，嵌入真实公告正文 + 官网 fixture `data/fixtures/sources/bluearchive-site-news.json`）；`npm test` 共 273 例全绿。
 
 ## 部署到其他静态托管（帽子云 / Cloudflare Pages / Vercel 等）
 

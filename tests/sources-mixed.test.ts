@@ -370,7 +370,9 @@ test('bili/pools：星穹铁道活动跃迁（分窗口版 + 「活动跃迁：A
   assert.equal(first.start_at, null, '「版本更新后」→ null');
   assert.equal(first.end_at, '2026-12-22T15:00:00+08:00');
   const second = pools[1];
-  assert.deepEqual(second.characters, ['银狼LV.999']);
+  // 4.7 写法「限定5星角色「银狼LV.999」「火花」「爻光」」：同一关键词后连跟多个「」→ 三个都是 UP 角色
+  // （旧解析器只抓第一个，靠 akasha 合并才补齐 3 人；2026-12-23 修正多角色捕获，切片上限按 hsr=3）
+  assert.deepEqual(second.characters, ['银狼LV.999', '火花', '爻光']);
   assert.equal(second.end_at, '2026-12-02T11:59:00+08:00');
 
   const listText = dynamicTextFromRaw(fixture('hsr-list-variant').raw);

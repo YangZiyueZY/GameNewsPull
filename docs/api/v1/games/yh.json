@@ -1,8 +1,8 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-23T23:40:19+08:00",
-  "generated_at_utc": "2026-12-23T15:40:19.000Z",
+  "generated_at": "2026-12-24T00:04:33+08:00",
+  "generated_at_utc": "2026-12-23T16:04:33.000Z",
   "count": 1,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
@@ -65,13 +65,13 @@
       "海特洛特别资讯 | 曳尔沐",
       "海特洛特别资讯 | Exe"
     ],
-    "current_version_days": 6,
+    "current_version_days": 7,
     "current_version_started_at": "2026-12-17T12:00:00+08:00",
     "next_version": "2.0版本",
     "next_version_at": null,
     "next_version_kind": "version",
     "next_content": [],
-    "days_to_next_version": 21,
+    "days_to_next_version": 20,
     "preview_status": "已发布",
     "preview_title": "《异环》1.5版本前瞻特别节目回顾",
     "preview_start_at": "2026-10-28T20:05:01+08:00",
@@ -91,45 +91,45 @@
         "url": "https://www.bilibili.com/opus/1254546205417930791",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-23T23:40:19+08:00"
+        "checked_at": "2026-12-24T00:04:33+08:00"
       },
       {
         "title": "海特洛散记丨卖与买",
         "url": "https://www.bilibili.com/video/BV1YRH86YEU9",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-23T23:40:19+08:00"
+        "checked_at": "2026-12-24T00:04:33+08:00"
       },
       {
         "title": "海特洛特别资讯 | 曳尔沐",
         "url": "https://www.bilibili.com/opus/1255180142604451845",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-23T23:40:19+08:00"
+        "checked_at": "2026-12-24T00:04:33+08:00"
       },
       {
         "title": "海特洛特别资讯 | Exe",
         "url": "https://www.bilibili.com/opus/1255551227812380675",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-23T23:40:19+08:00"
+        "checked_at": "2026-12-24T00:04:33+08:00"
       },
       {
         "title": "#祷歌为谁而诵# #异环黑羽# #异环# 《异环》黑羽EP丨Timetrial现已上架音乐平台！",
         "url": "https://www.bilibili.com/opus/1256664483321872407",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-23T23:40:19+08:00"
+        "checked_at": "2026-12-24T00:04:33+08:00"
       },
       {
         "title": "海特洛档案丨明音凛",
         "url": "https://www.bilibili.com/opus/1257406653637066756",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-23T23:40:19+08:00"
+        "checked_at": "2026-12-24T00:04:33+08:00"
       }
     ],
-    "facts_checked_at": "2026-12-23T23:40:19+08:00",
+    "facts_checked_at": "2026-12-24T00:04:33+08:00",
     "pact_banners": [
       {
         "label": "无归路",
@@ -150,13 +150,13 @@
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1274182795947671576",
-            "fetched_at": "2026-12-23T23:39:38+08:00"
+            "fetched_at": "2026-12-24T00:04:30+08:00"
           },
           {
             "id": "nte-site",
             "tier": "L0",
             "url": "https://nte.perfectworld.com/cn/article/news/gamenews/20261201/265319.html",
-            "fetched_at": "2026-12-23T23:39:38+08:00"
+            "fetched_at": "2026-12-24T00:04:30+08:00"
           }
         ],
         "version": null,
@@ -182,13 +182,13 @@
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1274120948395540484",
-            "fetched_at": "2026-12-23T23:39:38+08:00"
+            "fetched_at": "2026-12-24T00:04:30+08:00"
           },
           {
             "id": "nte-site",
             "tier": "L0",
             "url": "https://nte.perfectworld.com/cn/article/news/gamenews/20261201/265319.html",
-            "fetched_at": "2026-12-23T23:39:38+08:00"
+            "fetched_at": "2026-12-24T00:04:30+08:00"
           }
         ],
         "version": null,
@@ -207,20 +207,20 @@
         "start_at": "2026-12-23T11:00:00+08:00",
         "end_at": "2027-01-13T05:59:00+08:00",
         "status": "进行中",
-        "days_remaining": 21,
+        "days_remaining": 20,
         "confidence": "high",
         "sources": [
           {
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1281913737065791523",
-            "fetched_at": "2026-12-23T23:39:38+08:00"
+            "fetched_at": "2026-12-24T00:04:30+08:00"
           },
           {
             "id": "nte-site",
             "tier": "L0",
             "url": "https://nte.perfectworld.com/cn/article/news/gamenews/20261221/265732.html",
-            "fetched_at": "2026-12-23T23:39:38+08:00"
+            "fetched_at": "2026-12-24T00:04:30+08:00"
           }
         ],
         "version": "1.6",
@@ -239,20 +239,20 @@
         "start_at": "2026-12-23T11:00:00+08:00",
         "end_at": "2027-01-13T05:59:00+08:00",
         "status": "进行中",
-        "days_remaining": 21,
+        "days_remaining": 20,
         "confidence": "high",
         "sources": [
           {
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1281975584555008008",
-            "fetched_at": "2026-12-23T23:39:38+08:00"
+            "fetched_at": "2026-12-24T00:04:30+08:00"
           },
           {
             "id": "nte-site",
             "tier": "L0",
             "url": "https://nte.perfectworld.com/cn/article/news/gamenews/20261221/265732.html",
-            "fetched_at": "2026-12-23T23:39:38+08:00"
+            "fetched_at": "2026-12-24T00:04:30+08:00"
           }
         ],
         "version": "1.6",

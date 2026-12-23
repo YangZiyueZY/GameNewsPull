@@ -68,7 +68,7 @@ function isNameLike(name: string): boolean {
   return true;
 }
 
-interface ParseMeta {
+export interface ParseMeta {
   id: string;
   gameKey: string;
   publishedAt: string;
@@ -168,7 +168,7 @@ interface PoolToken {
 export function scanKuroTokens(line: string): PoolToken[] {
   const tokens: PoolToken[] = [];
   const taken: Array<[number, number]> = [];
-  const listRe = /((?:[\[<][^\[\]<>]{1,40}[\]>]\s*(?:、|,|，|和|与)?\s*)+)(角色活动唤取|武器活动唤取|忆旅唤取)/g;
+  const listRe = /((?:[\[<][^\[\]<>]{1,40}[\]>]\s*(?:、|,|，|和|与)?\s*)+)(角色活动唤取|武器活动唤取|忆旅唤取|角色联动唤取|武器联动唤取)/g;
   for (const m of line.matchAll(listRe)) {
     const idx = m.index ?? 0;
     for (const n of m[1].matchAll(/[\[<]([^\[\]<>]{1,40})[\]>]/g)) {
@@ -177,7 +177,7 @@ export function scanKuroTokens(line: string): PoolToken[] {
     }
     taken.push([idx, idx + m[0].length]);
   }
-  const quotedListRe = /((?:「[^「」]{1,40}」\s*(?:、|,|，|和|与)?\s*)+)(角色活动唤取|武器活动唤取|忆旅唤取)/g;
+  const quotedListRe = /((?:「[^「」]{1,40}」\s*(?:、|,|，|和|与)?\s*)+)(角色活动唤取|武器活动唤取|忆旅唤取|角色联动唤取|武器联动唤取)/g;
   for (const m of line.matchAll(quotedListRe)) {
     const idx = m.index ?? 0;
     for (const n of m[1].matchAll(/「([^「」]{1,40})」/g)) {
@@ -186,7 +186,9 @@ export function scanKuroTokens(line: string): PoolToken[] {
     }
     taken.push([idx, idx + m[0].length]);
   }
-  const singleRe = /(?:[\[<]([^\[\]<>]{1,40})[\]>]|「([^「」]{1,40})」)\s*(角色活动唤取|武器活动唤取|忆旅唤取)/g;
+  // 2026-12 4.0 边缘行者联动新增「[梦 行于月畔]角色联动唤取 / 武器联动唤取」句式：漏了这个后缀，
+  // 露西 / 丽贝卡 两个联动角色池（以及联动武器池）直接解析不到，卡片上只剩安娜 / 露希尔。
+  const singleRe = /(?:[\[<]([^\[\]<>]{1,40})[\]>]|「([^「」]{1,40})」)\s*(角色活动唤取|武器活动唤取|忆旅唤取|角色联动唤取|武器联动唤取)/g;
   for (const m of line.matchAll(singleRe)) {
     const idx = m.index ?? 0;
     if (taken.some((r) => idx >= r[0] && idx < r[1])) continue;
@@ -358,18 +360,26 @@ export function parseHsrText(text: string, meta: ParseMeta): PoolCandidate[] {
   for (const m of flat.matchAll(/跃迁时间为/g)) anchors.push({ index: m.index ?? 0, text: m[0] });
   if (anchors.length > 0) {
     let prevAnchor = 0;
-    for (const anchor of anchors) {
-      const windowText = flat.slice(anchor.index, anchor.index + 160);
+    for (let ai = 0; ai < anchors.length; ai++) {
+      const anchor = anchors[ai];
+      // 窗口必须止于下一个「跃迁时间为」锚点：固定 +160 字会吞进下一段的时间，
+      // 把 4.8 联动池（止于 02-01 03:59）的 end_at 错写成返场池的 01-13 11:59。
+      const nextAnchor = anchors[ai + 1]?.index ?? flat.length;
+      const windowText = flat.slice(anchor.index, Math.min(anchor.index + 160, nextAnchor));
       const dates = [...windowText.matchAll(HSR_TIME_RE)];
       if (dates.length === 0) continue;
       const endD = dates[dates.length - 1];
       const endAbs = cstFromParts(+endD[1], +endD[2], +endD[3], +endD[4], +endD[5]);
-      // 角色只取「上一个跃迁时间锚点 → 本锚点」之间出现的限定5星角色
+      // 角色只取「上一个跃迁时间锚点 → 本锚点」之间出现的限定5星角色；
+      // 4.8 写法「限定5星角色「艾莲（…）」「耀嘉音（…）」」一个关键词后跟多个「」，
+      // 旧正则只抓第一个，漏掉耀嘉音；同时必须排除「限定5星光锥「…」」（光锥≠角色）。
       const beforeWindow = flat.slice(prevAnchor, anchor.index);
       const chars: string[] = [];
-      for (const m of beforeWindow.matchAll(/限定5星角色「([^」]{1,30})」/g)) {
-        const name = cleanCharacterName(m[1]);
-        if (isNameLike(name) && chars.indexOf(name) < 0) chars.push(name);
+      for (const m of beforeWindow.matchAll(/限定5星角色((?:\s*「[^」]{1,30}」)+)/g)) {
+        for (const n of m[1].matchAll(/「([^」]{1,30})」/g)) {
+          const name = cleanCharacterName(n[1]);
+          if (isNameLike(name) && chars.indexOf(name) < 0) chars.push(name);
+        }
       }
       prevAnchor = anchor.index + 5;
       const startSide = windowText.slice(0, windowText.indexOf('-') > 0 ? windowText.indexOf('-') : windowText.length);
@@ -384,7 +394,7 @@ export function parseHsrText(text: string, meta: ParseMeta): PoolCandidate[] {
         game_key: 'hsr',
         pool_name: chars.join('、'),
         pool_type: 'limited_character',
-        characters: chars.slice(0, 2),
+        characters: chars.slice(0, 3),
         start_at: startAbs,
         end_at: endAbs,
         version: version,
@@ -435,7 +445,7 @@ export function parseHsrText(text: string, meta: ParseMeta): PoolCandidate[] {
     game_key: 'hsr',
     pool_name: poolNameFromList,
     pool_type: 'limited_character',
-    characters: names.slice(0, 2),
+    characters: names.slice(0, 3),
     start_at: startAbs,
     end_at: endAbs,
     version: version,
@@ -450,6 +460,10 @@ export function parseHsrText(text: string, meta: ParseMeta): PoolCandidate[] {
 
 const GENSHIN_TIME_RANGE_RE = /(\d{4})[\/年](\d{1,2})[\/月](\d{1,2})日?\s*(\d{1,2})[:：](\d{2})\s*[~～]\s*(\d{4})[\/年](\d{1,2})[\/月](\d{1,2})日?\s*(\d{1,2})[:：](\d{2})/;
 const GENSHIN_TIME_OPEN_RE = /将于\s*(\d{4})[\/年](\d{1,2})[\/月](\d{1,2})日?\s*(\d{1,2})[:：](\d{2})\s*开启/;
+// 2026-12-15 的 7.3 公告改用新写法：「本期活动祈愿时间为2026/12/16 7.3版本更新后 ~ 2027/01/05 17:59」——
+// 起点只有日期 +「X.Y版本更新后」没有钟点，旧 RANGE_RE 要求 HH:MM 匹配不上 → 整池无时间被 visiblePools 丢弃。
+// 口径：起点钟点官方没给 → start_at=null（不拿维护时间猜）；结束时间是绝对时刻照常保留。
+const GENSHIN_TIME_RANGE_UPDATE_RE = /(\d{4})[\/年](\d{1,2})[\/月](\d{1,2})日?\s*(?:(\d+\.\d+)\s*)?版本更新后\s*[~～]\s*(\d{4})[\/年](\d{1,2})[\/月](\d{1,2})日?\s*(\d{1,2})[:：](\d{2})/;
 /** 原神 UP 人数上限（契约 §3） */
 const GENSHIN_MAX_UP = 2;
 
@@ -486,6 +500,7 @@ export function parseGenshinText(text: string, meta: ParseMeta): PoolCandidate[]
   let startAbs: string | null = null;
   let endAbs: string | null = null;
   let timeRaw = '';
+  let startNote = '';
   const range = flat.match(GENSHIN_TIME_RANGE_RE);
   if (range) {
     startAbs = cstFromParts(+range[1], +range[2], +range[3], +range[4], +range[5]);
@@ -496,6 +511,14 @@ export function parseGenshinText(text: string, meta: ParseMeta): PoolCandidate[]
     if (open) {
       startAbs = cstFromParts(+open[1], +open[2], +open[3], +open[4], +open[5]);
       timeRaw = open[0];
+    } else {
+      const upd = flat.match(GENSHIN_TIME_RANGE_UPDATE_RE);
+      if (upd) {
+        // 起点「2026/12/16 7.3版本更新后」：只给日期和版本更新口径，不给钟点 → start_at=null；end_at 照常解析
+        endAbs = cstFromParts(+upd[5], +upd[6], +upd[7], +upd[8], +upd[9]);
+        timeRaw = upd[0];
+        startNote = '起点原文「' + upd[1] + '/' + upd[2] + '/' + upd[3] + ' 版本更新后」未给具体时刻，start_at=null';
+      }
     }
   }
 
@@ -515,6 +538,7 @@ export function parseGenshinText(text: string, meta: ParseMeta): PoolCandidate[]
   if (version) noteParts.push('版本 ' + version);
   if (timeRaw) noteParts.push('祈愿时间原文 ' + timeRaw);
   else noteParts.push('未找到祈愿时间，起止均为 null');
+  if (startNote) noteParts.push(startNote);
 
   const makePool = (poolName: string, isWeapon: boolean, chars: string[], section: string): PoolCandidate => {
     const notes = noteParts.slice();

@@ -39,7 +39,7 @@ export const UP_LIMITS: Record<string, number> = {
   arknights: 2,
   bluearchive: 1,
   azurpromilia: 2,
-  azurlane: 2,
+  azurlane: 4,   // 碧蓝航线活动建造池常见 3 艘概率提升（如 2026-12 活动：Normandie / Georges Leygues / Cassard）
   wutheringwaves: 2,
 };
 

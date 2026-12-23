@@ -1,8 +1,8 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-23T23:40:19+08:00",
-  "generated_at_utc": "2026-12-23T15:40:19.000Z",
+  "generated_at": "2026-12-24T00:04:33+08:00",
+  "generated_at_utc": "2026-12-23T16:04:33.000Z",
   "count": 1,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
@@ -83,7 +83,7 @@
     "next_version_at": null,
     "next_version_kind": null,
     "next_content": [],
-    "days_to_next_version": null,
+    "days_to_next_version": 7,
     "preview_status": "尚未发布",
     "preview_title": null,
     "preview_start_at": null,
@@ -109,7 +109,13 @@
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1279671764124696577",
-            "fetched_at": "2026-12-23T23:39:38+08:00"
+            "fetched_at": "2026-12-24T00:04:30+08:00"
+          },
+          {
+            "id": "bluearchive-site",
+            "tier": "L0",
+            "url": "https://bluearchive-cn.com/news/2032",
+            "fetched_at": null
           }
         ],
         "version": null,
@@ -135,15 +141,130 @@
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1279671764124696577",
-            "fetched_at": "2026-12-23T23:39:38+08:00"
+            "fetched_at": "2026-12-24T00:04:30+08:00"
+          },
+          {
+            "id": "bluearchive-site",
+            "tier": "L0",
+            "url": "https://bluearchive-cn.com/news/2031",
+            "fetched_at": null
           }
         ],
         "version": null,
         "note": "动态 1279671764124696577；招募时间原文 招募时间 12月10日 14:00 ~ 12月17日 13:59",
         "source": "bili-dynamics"
+      },
+      {
+        "label": "京极皋月绝不放弃",
+        "phase": null,
+        "pool_name": "京极皋月绝不放弃",
+        "pool_type": "rerun_character",
+        "pool_type_label": "复刻角色",
+        "characters": [
+          "皋月"
+        ],
+        "start_at": "2026-12-17T14:00:00+08:00",
+        "end_at": "2026-12-31T13:59:00+08:00",
+        "status": "进行中",
+        "days_remaining": 7,
+        "confidence": "high",
+        "sources": [
+          {
+            "id": "bluearchive-site",
+            "tier": "L0",
+            "url": "https://bluearchive-cn.com/news/2044",
+            "fetched_at": null
+          }
+        ],
+        "version": null,
+        "note": "动态 ba-site:2044；起点按「维护结束后」当日 14:00 近似；招募时间原文 招募时间 12月17日 维护结束后 ~ 12月31日 13:59",
+        "source": "bluearchive-site"
+      },
+      {
+        "label": "元宫千明决不错过",
+        "phase": null,
+        "pool_name": "元宫千明决不错过",
+        "pool_type": "rerun_character",
+        "pool_type_label": "复刻角色",
+        "characters": [
+          "千明"
+        ],
+        "start_at": "2026-12-17T14:00:00+08:00",
+        "end_at": "2026-12-31T13:59:00+08:00",
+        "status": "进行中",
+        "days_remaining": 7,
+        "confidence": "high",
+        "sources": [
+          {
+            "id": "bluearchive-site",
+            "tier": "L0",
+            "url": "https://bluearchive-cn.com/news/2043",
+            "fetched_at": null
+          }
+        ],
+        "version": null,
+        "note": "动态 ba-site:2043；起点按「维护结束后」当日 14:00 近似；招募时间原文 招募时间 12月17日 维护结束后 ~ 12月31日 13:59",
+        "source": "bluearchive-site"
+      },
+      {
+        "label": "正义的伙伴啊，我追随着你",
+        "phase": null,
+        "pool_name": "正义的伙伴啊，我追随着你",
+        "pool_type": "limited_character",
+        "pool_type_label": "限定角色",
+        "characters": [
+          "玲纱"
+        ],
+        "start_at": "2026-12-17T14:00:00+08:00",
+        "end_at": "2026-12-31T13:59:00+08:00",
+        "status": "进行中",
+        "days_remaining": 7,
+        "confidence": "high",
+        "sources": [
+          {
+            "id": "bluearchive-site",
+            "tier": "L0",
+            "url": "https://bluearchive-cn.com/news/2046",
+            "fetched_at": null
+          }
+        ],
+        "version": null,
+        "note": "动态 ba-site:2046；起点按「维护结束后」当日 14:00 近似；招募时间原文 招募时间 12月17日 维护结束后 ~ 12月31日 13:59",
+        "source": "bluearchive-site"
+      },
+      {
+        "label": "活力的天使啊，你激励了我",
+        "phase": null,
+        "pool_name": "活力的天使啊，你激励了我",
+        "pool_type": "limited_character",
+        "pool_type_label": "限定角色",
+        "characters": [
+          "铃美"
+        ],
+        "start_at": "2026-12-17T14:00:00+08:00",
+        "end_at": "2026-12-31T13:59:00+08:00",
+        "status": "进行中",
+        "days_remaining": 7,
+        "confidence": "high",
+        "sources": [
+          {
+            "id": "bluearchive-site",
+            "tier": "L0",
+            "url": "https://bluearchive-cn.com/news/2045",
+            "fetched_at": null
+          }
+        ],
+        "version": null,
+        "note": "动态 ba-site:2045；起点按「维护结束后」当日 14:00 近似；招募时间原文 招募时间 12月17日 维护结束后 ~ 12月31日 13:59",
+        "source": "bluearchive-site"
       }
     ],
-    "current_up_characters": [],
+    "current_up_characters": [
+      "皋月",
+      "千明",
+      "玲纱",
+      "铃美"
+    ],
     "seasonal_curios": [],
     "sources": [
       {
@@ -151,50 +272,50 @@
         "url": "https://www.bilibili.com/opus/1256680050429788165",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-23T23:40:19+08:00"
+        "checked_at": "2026-12-24T00:04:33+08:00"
       },
       {
         "title": "互动抽奖 #蔚蓝档案#",
         "url": "https://www.bilibili.com/opus/1256680067577151489",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-23T23:40:19+08:00"
+        "checked_at": "2026-12-24T00:04:33+08:00"
       },
       {
         "title": "#蔚蓝档案# 老师，限时复刻活动【-ive aLIVE! 】现已开启！",
         "url": "https://www.bilibili.com/opus/1256710868980203525",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-23T23:40:19+08:00"
+        "checked_at": "2026-12-24T00:04:33+08:00"
       },
       {
         "title": "互动抽奖 #蔚蓝档案#",
         "url": "https://www.bilibili.com/opus/1257136081464197252",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-23T23:40:19+08:00"
+        "checked_at": "2026-12-24T00:04:33+08:00"
       },
       {
         "title": "互动抽奖 #蔚蓝档案#",
         "url": "https://www.bilibili.com/opus/1257143821022527587",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-23T23:40:19+08:00"
+        "checked_at": "2026-12-24T00:04:33+08:00"
       },
       {
         "title": "#蔚蓝档案# “欢迎连接【什亭之箱】，老师。”",
         "url": "https://www.bilibili.com/opus/1258299944611086340",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-23T23:40:19+08:00"
+        "checked_at": "2026-12-24T00:04:33+08:00"
       }
     ],
-    "facts_checked_at": "2026-12-23T23:40:19+08:00",
+    "facts_checked_at": "2026-12-24T00:04:33+08:00",
     "pact_banners": [],
-    "next_node_at": null,
-    "next_node_label": null,
-    "next_node_kind": null,
-    "next_node_source": null,
+    "next_node_at": "2026-12-31T13:59:00+08:00",
+    "next_node_label": "本期卡池结束（京极皋月绝不放弃）",
+    "next_node_kind": "pool_end",
+    "next_node_source": "bluearchive-site",
     "icon_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/5420ec47013166fa.jpg",
     "icon_url_local": "img/5420ec47013166fa.jpg"
   }

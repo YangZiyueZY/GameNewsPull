@@ -1,8 +1,8 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-23T23:40:19+08:00",
-  "generated_at_utc": "2026-12-23T15:40:19.000Z",
+  "generated_at": "2026-12-24T00:04:33+08:00",
+  "generated_at_utc": "2026-12-23T16:04:33.000Z",
   "count": 1,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
@@ -17,10 +17,10 @@
         {
           "character": "叶洛亚",
           "month_day": "12-23",
-          "next_at": "2026-12-23T00:00:00+08:00",
-          "days_until": 0,
-          "days_since": 0,
-          "state": "today",
+          "next_at": "2027-12-23T00:00:00+08:00",
+          "days_until": 364,
+          "days_since": 1,
+          "state": "recent",
           "url": "https://www.bilibili.com/opus/1284882418495389703",
           "source": "official"
         },
@@ -28,8 +28,8 @@
           "character": "嘉明",
           "month_day": "12-22",
           "next_at": "2027-12-22T00:00:00+08:00",
-          "days_until": 364,
-          "days_since": 1,
+          "days_until": 363,
+          "days_since": 2,
           "state": "recent",
           "url": "https://www.bilibili.com/opus/1284511333278023686",
           "source": "official"
@@ -38,8 +38,8 @@
           "character": "安娜丝塔夏",
           "month_day": "12-22",
           "next_at": "2027-12-22T00:00:00+08:00",
-          "days_until": 364,
-          "days_since": 1,
+          "days_until": 363,
+          "days_since": 2,
           "state": "recent",
           "url": "https://www.bilibili.com/opus/1284511333251809286",
           "source": "official"
@@ -48,8 +48,8 @@
           "character": "多莉",
           "month_day": "12-21",
           "next_at": "2027-12-21T00:00:00+08:00",
-          "days_until": 363,
-          "days_since": 2,
+          "days_until": 362,
+          "days_since": 3,
           "state": "recent",
           "url": "https://www.bilibili.com/opus/1284140248072192006",
           "source": "official"
