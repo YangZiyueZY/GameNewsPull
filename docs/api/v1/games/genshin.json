@@ -1,8 +1,8 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-23T23:15:42+08:00",
-  "generated_at_utc": "2026-12-23T15:15:42.000Z",
+  "generated_at": "2026-12-23T23:33:43+08:00",
+  "generated_at_utc": "2026-12-23T15:33:43.000Z",
   "count": 1,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
@@ -134,6 +134,33 @@
     ],
     "up_banners": [
       {
+        "label": "活动祈愿",
+        "phase": null,
+        "pool_name": "活动祈愿",
+        "pool_type": "limited_character",
+        "pool_type_label": "限定角色",
+        "characters": [
+          "丝柯克",
+          "爱可菲"
+        ],
+        "start_at": "2026-10-13T18:00:00+08:00",
+        "end_at": "2026-11-03T14:59:00+08:00",
+        "status": "已结束",
+        "days_remaining": null,
+        "confidence": "high",
+        "sources": [
+          {
+            "id": "bili-dynamics",
+            "tier": "L0",
+            "url": "https://www.bilibili.com/opus/1258536659570393096",
+            "fetched_at": "2026-12-23T23:33:10+08:00"
+          }
+        ],
+        "version": null,
+        "note": "动态 1258536659570393096；祈愿时间原文 2026/10/13 18:00 ~ 2026/11/03 14:59",
+        "source": "bili-dynamics"
+      },
+      {
         "label": "7.2 活动祈愿",
         "phase": null,
         "pool_name": "活动祈愿",
@@ -153,7 +180,7 @@
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1273842634488545282",
-            "fetched_at": "2026-12-23T23:15:43+08:00"
+            "fetched_at": "2026-12-23T23:33:10+08:00"
           }
         ],
         "version": "7.2",
@@ -161,7 +188,7 @@
         "source": "bili-dynamics"
       },
       {
-        "label": "7.2 版本",
+        "label": "呀吼吼博物志",
         "phase": null,
         "pool_name": "呀吼吼博物志",
         "pool_type": "limited_character",
@@ -170,8 +197,8 @@
           "莉奈娅"
         ],
         "start_at": "2026-11-24T18:00:00+08:00",
-        "end_at": "2026-12-15T14:59:00+08:00",
-        "status": "已结束",
+        "end_at": null,
+        "status": "进行中",
         "days_remaining": null,
         "confidence": "high",
         "sources": [
@@ -179,21 +206,17 @@
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1273378778045743106",
-            "fetched_at": "2026-12-23T23:15:43+08:00"
-          },
-          {
-            "id": "akasha",
-            "tier": "L2",
-            "url": "https://www.miyoushe.com/ys/article/79660850",
-            "fetched_at": "2026-12-23T23:15:43+08:00"
+            "fetched_at": "2026-12-23T23:33:10+08:00"
           }
         ],
-        "version": "7.2",
+        "version": null,
         "note": "动态 1273378778045743106；祈愿时间原文 将于2026年11月24日18:00开启",
         "source": "bili-dynamics"
       }
     ],
-    "current_up_characters": [],
+    "current_up_characters": [
+      "莉奈娅"
+    ],
     "seasonal_curios": [],
     "sources": [
       {
@@ -201,45 +224,45 @@
         "url": "https://www.bilibili.com/opus/1257422373227855878",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-23T23:15:42+08:00"
+        "checked_at": "2026-12-23T23:33:43+08:00"
       },
       {
         "title": "#原神# #丝柯克# 旅行者好呀！",
         "url": "https://www.bilibili.com/opus/1257423404049367043",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-23T23:15:42+08:00"
+        "checked_at": "2026-12-23T23:33:43+08:00"
       },
       {
         "title": "#原神# #原神表情包# ‌",
         "url": "https://www.bilibili.com/opus/1257793200720969750",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-23T23:15:42+08:00"
+        "checked_at": "2026-12-23T23:33:43+08:00"
       },
       {
         "title": "#原神# #爱可菲# 旅行者好呀！",
         "url": "https://www.bilibili.com/opus/1257794489195429889",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-23T23:15:42+08:00"
+        "checked_at": "2026-12-23T23:33:43+08:00"
       },
       {
         "title": "互动抽奖 #原神# #死之执政#",
         "url": "https://www.bilibili.com/opus/1257824135229210673",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-23T23:15:42+08:00"
+        "checked_at": "2026-12-23T23:33:43+08:00"
       },
       {
         "title": "#原神# #判测胜券本征# 旅行者好呀~听说在纳塔正在举办用「预测沙盘」模拟战局的活动，这里有一份赛事传单，一起看看吧。",
         "url": "https://www.bilibili.com/opus/1258164285882761255",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-23T23:15:42+08:00"
+        "checked_at": "2026-12-23T23:33:43+08:00"
       }
     ],
-    "facts_checked_at": "2026-12-23T23:15:42+08:00",
+    "facts_checked_at": "2026-12-23T23:33:43+08:00",
     "pact_banners": [],
     "next_node_at": null,
     "next_node_label": null,
