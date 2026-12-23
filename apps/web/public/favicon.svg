@@ -1,32 +1,27 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="二游资讯">
   <defs>
     <linearGradient id="bg" x1="8" y1="4" x2="56" y2="60" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#233a86"/>
-      <stop offset="0.52" stop-color="#131c44"/>
-      <stop offset="1" stop-color="#3d2168"/>
+      <stop offset="0" stop-color="#2a2721"/>
+      <stop offset="0.55" stop-color="#1b1916"/>
+      <stop offset="1" stop-color="#12110f"/>
     </linearGradient>
     <linearGradient id="star" x1="32" y1="10" x2="32" y2="48" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#fff8e6"/>
-      <stop offset="0.48" stop-color="#ffd48a"/>
-      <stop offset="1" stop-color="#ff9fc6"/>
+      <stop offset="0" stop-color="#fdf8ec"/>
+      <stop offset="0.55" stop-color="#f1e6cf"/>
+      <stop offset="1" stop-color="#dfcfb1"/>
     </linearGradient>
     <linearGradient id="ring" x1="10" y1="10" x2="54" y2="54" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#a9c1ff"/>
-      <stop offset="1" stop-color="#5ee6d0"/>
+      <stop offset="0" stop-color="#d65b3d"/>
+      <stop offset="1" stop-color="#a63822"/>
     </linearGradient>
-    <radialGradient id="glow" cx="32" cy="29" r="24" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#7f9cff" stop-opacity="0.55"/>
-      <stop offset="1" stop-color="#7f9cff" stop-opacity="0"/>
-    </radialGradient>
   </defs>
-  <rect x="2" y="2" width="60" height="60" rx="17" fill="url(#bg)"/>
-  <rect x="2.75" y="2.75" width="58.5" height="58.5" rx="16.3" fill="none" stroke="#a9c1ff" stroke-opacity="0.3" stroke-width="1.5"/>
-  <circle cx="32" cy="30" r="23" fill="url(#glow)"/>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#bg)"/>
+  <rect x="2.75" y="2.75" width="58.5" height="58.5" rx="15.3" fill="none" stroke="#f4ecd9" stroke-opacity="0.22" stroke-width="1.5"/>
   <g transform="rotate(-24 32 30)">
-    <ellipse cx="32" cy="30" rx="23" ry="8.2" fill="none" stroke="url(#ring)" stroke-width="1.7" stroke-opacity="0.92"/>
-    <circle cx="52.3" cy="28.2" r="2.1" fill="#ffd48a"/>
+    <ellipse cx="32" cy="30" rx="22.5" ry="8" fill="none" stroke="url(#ring)" stroke-width="1.9" stroke-opacity="0.95"/>
+    <circle cx="52.1" cy="28.4" r="2.2" fill="#e27a5c"/>
   </g>
   <path d="M32 10.5 36.1 24.9 50.5 29 36.1 33.1 32 47.5 27.9 33.1 13.5 29 27.9 24.9Z" fill="url(#star)"/>
-  <circle cx="32" cy="29" r="2.3" fill="#0c1330" fill-opacity="0.82"/>
-  <circle cx="32" cy="29" r="1.05" fill="#ffffff"/>
+  <circle cx="32" cy="29" r="2.4" fill="#1b1916" fill-opacity="0.9"/>
+  <circle cx="32" cy="29" r="1.1" fill="#fdf8ec"/>
 </svg>

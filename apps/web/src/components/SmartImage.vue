@@ -1,5 +1,7 @@
 <script setup lang="ts">
-// 图片三级降级：CDN（jsDelivr）→ GitHub Pages / raw → 站内相对路径。
+// 图片三级降级：站内相对路径 → CDN（jsDelivr）→ GitHub Pages / raw。
+// 站内图与页面同源、随构建一起发布，优先用它：本地/内网预览秒开，线上也少一次跨域请求；
+// 只有站内缺图（未本地化的外链图）才回退到 CDN / GitHub Pages。
 // 为什么不用 <picture>：三个地址是「同一张图的不同托管点」，不是格式/尺寸变体，
 // 只有真正加载失败（@error）才换下一个，所以用一个自维护的下标序列即可。
 import { computed, ref, watch } from 'vue';
@@ -21,7 +23,7 @@ const failedIndex = ref(-1);
 // 去掉空值并去重：外链场景下三者可能是同一个地址，避免对同一 URL 反复失败
 const sources = computed(() => {
   const out: string[] = [];
-  for (const raw of [props.cdn, props.fallback, props.local]) {
+  for (const raw of [props.local, props.cdn, props.fallback]) {
     const href = assetHref(raw || '');
     if (href && !out.includes(href)) out.push(href);
   }

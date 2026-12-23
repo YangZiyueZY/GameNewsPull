@@ -172,7 +172,7 @@ npm test                    # 离线回归测试（当前 273 个用例）
 
 ### 网站图标与 Manifest
 
-`apps/web/public/` 下的 `favicon.svg`、`favicon-32.png`、`apple-touch-icon.png`、`icon-192.png` 与 `icon-512.png` 是站点图标资源（2026-12-24 更换）；`site.webmanifest` 提供 PWA 元数据，`theme_color` / `background_color` 均为 `#060913`，并声明 192×192 与 512×512 两个 PNG 图标。新图标为「夜航星图」：深靛蓝圆角方块、青紫轨道环 + 琥珀渐变四芒星（中心带白点），PNG 由 `favicon.svg` 经 Chromium 渲染生成（32 / 180 / 192 / 512）。
+`apps/web/public/` 下的 `favicon.svg`、`favicon-32.png`、`apple-touch-icon.png`、`icon-192.png` 与 `icon-512.png` 是站点图标资源（2026-12-24 更换）；`site.webmanifest` 提供 PWA 元数据，`theme_color` / `background_color` 均为 `#f1ece2`（暖纸底），并声明 192×192 与 512×512 两个 PNG 图标。图标为墨色圆角方块（`#1b1916`）+ 纸白四芒星 + 朱砂轨道环：与「纸 · 墨 · 朱」主题同一套颜色，PNG 由 `favicon.svg` 经 Chromium 渲染生成（32 / 180 / 192 / 512）。
 
 ## 刷新频率与体积控制
 
@@ -520,22 +520,27 @@ npx tsx scripts/crosscheck.ts --game petitplanet
 
 **2026-12-23 23:10 已用新 Cookie 本地恢复**：`doctor:bili` 显示 `isLogin=true`（账号 山窗稳当）；`crawl:once` 抓取 13 款 532 条动态、入库 319 条（store 1659 → 1978，`bili_login: true`、`status: ok`），各游戏资讯回到 12-23、卡池/活动状态刷新；`verify:facts` 0 冲突 0 落后。恢复时顺带修了 `feed.news` 的全局 500 条截断：一次性补 319 条把只有旧资讯的因缘精灵挤出 feed（卡片无消息），现改为「每游戏保底最近 5 条 + 其余按时间倒序补齐」，`audit:news` 也同步识别「500 条上限截断」不再误报；新增 `tests/feed-news.test.ts`（总用例 267）。
 
-## 2026-12-24 前端重构：夜航星图（Nocturne Atlas）主题
+## 2026-12-24 前端重构：纸 · 墨 · 朱（Paper / Ink / Vermilion）主题
 
-**视觉主题**：深空靛蓝底（`#060913`）+ 极光渐变（靛紫 `#7f9cff` / 青绿 `#5ee6d0` / 琥珀 `#ffc46b` / 玫瑰 `#ff7fa8`）+ 玻璃拟态卡片；标题用大字号渐变字 + 宽字距英文 eyebrow，卡片以厂商色作顶部光条与悬停辉光。全部设计令牌在 `apps/web/src/style.css` 的 `:root`（并保留旧变量名 `--bg / --fg / --primary / --border …` 兼容 `ApiDocs.vue` 等旧组件）。
+**视觉主题（第一版「夜航星图」被否后，当天改为「纸 · 墨 · 朱」）**：暖纸底 `#f1ece2` + 纸面白卡片 `#fbf8f1` + 墨色文字 `#1c1b18`，只留一个朱砂主强调 `#b7412a`，状态色用松绿 `#2f6a56` / 赭石 `#9a6a1c`。
+- 去掉全部紫蓝霓虹渐变、极光光斑、玻璃拟态模糊、渐变文字与彩色辉光；卡片改纸面细边 + 极轻投影，顶部只留 54px 朱砂短线 + 1px 纸边，悬停上浮 2px。
+- 标题与游戏名改用宋体/Noto Serif CJK（`--font-display`），统计数字用旧式衬线数字（`--font-num`），正文仍是系统无衬线；Hero 右侧统计从玻璃盒改为四条细线分隔的「索引」排版；厂商标签从发光胶囊改为纸边分段控件（选中=墨底纸字）；搜索框、状态标签、角色 chip 一律改 3–8px 小圆角 + 细边框。
+- 全部设计令牌在 `apps/web/src/style.css` 的 `:root`，并保留旧变量名 `--bg / --fg / --primary / --border …`（映射到新纸墨色），`ApiDocs.vue` 等旧组件不用改结构就能跟随；`ApiDocs.vue` 只把 4 处硬编码色（页面顶光、顶栏底、表格悬停、警告色）换成纸墨值。
+- 图标同步重绘为墨色圆角方块 + 纸白四芒星 + 朱砂轨道环；`index.html` 的 `color-scheme` 改 `light`、`theme-color` 改 `#f1ece2`；`site.webmanifest` 同理。
+
 
 **界面结构**（`apps/web/src/App.vue`）：
 - 顶栏：品牌标（新图标）+ 「二游资讯 / Anime Game Atlas」+ API 文档 / RSS 入口；
 - Hero：大标题 + 一句话简介 + 数据时间标签 + 四格统计（收录游戏 / 覆盖厂商 / 官方影像 / 资讯条目）；
 - 控制栏：厂商标签（新增「全部」标签）+ 搜索框（按 `/` 聚焦，跨游戏匹配游戏名 / UP 角色 / 卡池名 / 活动 / 资讯标题，`Esc` 清空；搜索结果面板头显示「搜索「关键词」」）；
 - 卡片网格：`auto-fill minmax(590px, 1fr)`（单游戏厂商限宽 900px 居中），移动端单列；每张卡片含 版本身份 / 三项统计 / 前瞻 / 官方影像（主图 + 缩略图切换）/ 版本内容 / 限定卡池 / 协定卡池 / 外观奖池 / 当前活动 / 角色生日 / 最新动态 / 页脚信源入口；
-- 弹层：视频播放（16:9 玻璃弹层）、信源列表、API 文档（`ApiDocs.vue` 仅把硬编码的旧琥珀色换成新主题色，结构与逻辑未动）；加载 / 错误 / 空状态、`prefers-reduced-motion` 均已覆盖。
+- 弹层：视频播放（16:9 墨色播放器弹层）、信源列表、API 文档；加载 / 错误 / 空状态、`prefers-reduced-motion` 均已覆盖。
 
-**改动文件**：`apps/web/src/style.css`（整份重写）、`App.vue`（重构模板 + 全部/搜索逻辑）、`GameCard.vue`（新卡片模板，逻辑不变）、`index.html`（标题 / 描述 / theme-color / 图标引用）、`public/site.webmanifest`、`public/favicon.svg` 重绘 + 4 个 PNG 重生成、`ApiDocs.vue` / `SmartImage.vue` 小改配色。
+**改动文件**：`apps/web/src/style.css`（整份重写）、`App.vue`（重构模板 + 全部/搜索逻辑）、`GameCard.vue`（新卡片模板，逻辑不变）、`index.html`（标题 / 描述 / theme-color / 图标引用）、`public/site.webmanifest`、`public/favicon.svg` 重绘 + 4 个 PNG 重生成、`ApiDocs.vue` 适配纸墨色；`SmartImage.vue` 改为**站内相对路径优先**（同源秒开，缺图再回退 jsDelivr / GitHub Pages，2026-12-24 顺手修，局域网预览与线上都受益）。
 
 **顺带修的一个构建隐患**：Actions 的提交步骤原来只 `git add data/ docs/ README.md`，不提交 `apps/web/public/feed.json|rss`（crawl 会写它），导致仓库里 `apps/web/public/feed.*` 长期比 `docs/feed.json` 旧；本地再 `npm run build` 时 Vite 会用旧 public feed 覆盖 docs → 线上 feed 版本回退。现已把 public feed 一起提交并在本地把两者对齐到同一版本；`scripts/sync-public.mjs` 语义不变。
 
-**验证**：Playwright（Chromium）在 1440×1000 与 390×844 下截图检查，无横向溢出；搜索「灰姑娘」→ 1 张卡（白银之城）、「全部」→ 13 张卡、API 文档 / 信源弹层 / `Esc` 关闭、按 `/` 聚焦均正常；`npm test` 全绿（273）。`docs/` 已构建，局域网预览由静态服务托管在 `http://192.168.0.24:4317/`（临时预览，不作为长期部署地址）。
+**验证**：Playwright（Chromium）在 1440×1000 与 390×844 下截图检查（纸墨版同样截图复核），无横向溢出；搜索「灰姑娘」→ 1 张卡（白银之城）、「全部」→ 13 张卡、API 文档 / 信源弹层 / `Esc` 关闭、按 `/` 聚焦均正常；`npm test` 全绿（273）。`docs/` 已构建，局域网预览由静态服务托管在 `http://192.168.0.24:4317/`（临时预览，不作为长期部署地址）。
 
 ## 2026-12-23 深夜：限定卡池角色纠错（原神 / 星铁 / 鸣潮 / 蔚蓝档案 / 碧蓝航线）
 

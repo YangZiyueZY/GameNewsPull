@@ -70,7 +70,7 @@ const visiblePublishers = computed(() => publishers.value.filter((p) => (counts.
 const tabItems = computed<PublisherView[]>(() => {
   if (!visiblePublishers.value.length) return [];
   return [
-    { key: ALL_KEY, name: '全部', color: 'linear-gradient(135deg, #7f9cff, #5ee6d0)', order: 0 },
+    { key: ALL_KEY, name: '全部', color: '#b7412a', order: 0 },
     ...visiblePublishers.value,
   ];
 });
@@ -133,7 +133,7 @@ const panelTitle = computed(() => {
 });
 const panelDot = computed(() => {
   if (searching.value) return 'var(--accent-2)';
-  if (activeTab.value === ALL_KEY) return 'linear-gradient(135deg, #7f9cff, #5ee6d0)';
+  if (activeTab.value === ALL_KEY) return 'var(--accent)';
   return activePublisher.value?.color || 'var(--accent)';
 });
 
@@ -237,7 +237,7 @@ const heroStats = computed(() => [
 
       <section class="hero">
         <div class="hero-copy">
-          <p class="hero-eyebrow">Nocturne Atlas · 二次元手游情报站</p>
+          <p class="hero-eyebrow">Anime Game Atlas · 二次元手游情报志</p>
           <h1><span class="grad">二游资讯</span><span class="dot">.</span></h1>
           <p class="hero-lede">
             一站聚合 {{ games.length || '多' }} 款二次元手游的版本节点、限定卡池、当前活动、角色生日与官方影像；
