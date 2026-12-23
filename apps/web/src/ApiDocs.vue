@@ -647,7 +647,7 @@ for (const n of items) console.log(n.published_at, n.game_name, n.title);</pre>
   flex-direction: column;
   background: var(--bg);
   background-image:
-    radial-gradient(60rem 28rem at 50% -16rem, rgba(255, 180, 84, .08), transparent 70%);
+    radial-gradient(60rem 28rem at 50% -16rem, rgba(127, 156, 255, .12), transparent 70%);
   background-repeat: no-repeat;
 }
 .api-head {
@@ -658,7 +658,7 @@ for (const n of items) console.log(n.published_at, n.game_name, n.title);</pre>
   gap: 1rem;
   padding: 1rem 1.4rem .9rem;
   border-bottom: 1px solid var(--border);
-  background: rgba(24, 21, 24, .92);
+  background: rgba(8, 13, 28, .86);
   backdrop-filter: blur(8px);
 }
 .api-head-main { min-width: 0; }
@@ -849,7 +849,7 @@ for (const n of items) console.log(n.published_at, n.game_name, n.title);</pre>
   background: var(--bg-deep);
   white-space: nowrap;
 }
-.doc-table tbody tr:hover { background: rgba(255, 180, 84, .035); }
+.doc-table tbody tr:hover { background: rgba(127, 156, 255, .06); }
 .doc-table td.is-num { font-variant-numeric: tabular-nums; white-space: nowrap; }
 .doc-table td.is-url code { display: inline-block; max-width: 24rem; overflow: hidden; text-overflow: ellipsis; vertical-align: middle; }
 .doc-table td.is-url button { margin-left: .4rem; }
@@ -863,7 +863,7 @@ for (const n of items) console.log(n.published_at, n.game_name, n.title);</pre>
 .doc-fields { min-width: 30rem; }
 .api-hint, .api-warn { font-size: .8rem; margin: .2rem 0 1rem; }
 .api-hint { color: var(--muted); }
-.api-warn { color: #ffb454; }
+.api-warn { color: #ffc46b; }
 .doc-foot { font-size: .72rem; color: var(--muted-2); margin-top: 1rem; line-height: 1.6; }
 
 @media (max-width: 860px) {

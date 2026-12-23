@@ -1,13 +1,13 @@
 {
-  "name": "二游资讯 · 官方动态聚合",
+  "name": "二游资讯 · 二次元手游情报星图",
   "short_name": "二游资讯",
-  "description": "由 B 站官方蓝 V 账号驱动的二次元游戏资讯聚合站",
+  "description": "聚合 13 款二次元手游的版本节点、限定卡池、当前活动、角色生日与官方影像",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "any",
-  "theme_color": "#181518",
-  "background_color": "#181518",
+  "theme_color": "#060913",
+  "background_color": "#060913",
   "icons": [
     {
       "src": "./icon-192.png",

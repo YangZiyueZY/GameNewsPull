@@ -124,7 +124,8 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           # data/ 全量提交：store(库存) / health(健康) / birthdays / char-names(角色字典) /
           # image-manifest+image-cache(图片缓存) / source-cache(信源快照，供离线重建)
-          git add data/ docs/ README.md 2>/dev/null || true
+          # apps/web/public/feed.* 也被 crawl 写入：不一起提交会让 dev 预览与 docs 的 feed 版本分叉（docs 新、public 旧）
+          git add data/ docs/ README.md apps/web/public/feed.json apps/web/public/feed.rss 2>/dev/null || true
           if git diff --cached --quiet; then
             echo '无变更，跳过提交'
           else

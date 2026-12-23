@@ -76,7 +76,7 @@ function onError() {
   height: 100%;
   min-height: 1em;
   color: var(--muted, #8b8b8b);
-  background: var(--surface-2, rgba(255, 255, 255, 0.06));
+  background: var(--tile, rgba(255, 255, 255, 0.05));
   font-size: 0.95em;
   line-height: 1;
   user-select: none;

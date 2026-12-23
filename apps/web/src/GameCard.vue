@@ -76,7 +76,6 @@ const nextNodeText = computed(() => {
 const nextNodeDate = computed(() => {
   const version = (props.game.next_version || '').trim();
   const usable = version && version !== '暂未公布' && version !== '待定档' && version !== '—';
-  // 已公布下个版本时优先用它自己的时间；未公布时退回卡池排期推导的节点
   const at = usable
     ? (props.game.next_version_at || props.game.next_node_at)
     : props.game.next_node_at;
@@ -108,11 +107,16 @@ function bannerSourcesTitle(b: { sources?: Array<{ id?: string; title?: string; 
 </script>
 
 <template>
-  <article class="card" :class="isPrelaunch ? 'card-prelaunch' : 'card-live'" :data-game="game.key">
+  <article
+    class="card"
+    :class="isPrelaunch ? 'card-prelaunch' : 'card-live'"
+    :data-game="game.key"
+    :style="{ '--pub': pub.color }"
+  >
     <header class="card-header">
       <div class="game-title">
         <div class="game-icon">
-          <span>{{ initials(game.game_name) }}</span>
+          <span aria-hidden="true">{{ initials(game.game_name) }}</span>
           <SmartImage
             v-if="game.icon_url || game.icon_url_fallback || game.icon_url_local"
             :cdn="game.icon_url || ''"
@@ -122,12 +126,12 @@ function bannerSourcesTitle(b: { sources?: Array<{ id?: string; title?: string; 
           />
         </div>
         <div class="title-main">
-          <h3 class="game-name">{{ game.game_name }}</h3>
           <div class="game-sub">
             <span class="pub-dot" :style="{ background: pub.color }" aria-hidden="true"></span>
             <span class="pub-name">{{ pub.name }}</span>
             <span class="stage-badge" :class="isPrelaunch ? 'is-pre' : 'is-live'">{{ stageLabel }}</span>
           </div>
+          <h3 class="game-name">{{ game.game_name }}</h3>
         </div>
       </div>
 
@@ -164,13 +168,7 @@ function bannerSourcesTitle(b: { sources?: Array<{ id?: string; title?: string; 
           <span class="launch-release-label">{{ releaseLabel }}</span>
           <span v-if="releaseDays != null" class="launch-release-days">约 {{ releaseDays }} 天后</span>
         </div>
-        <a
-          v-if="official?.url"
-          class="official-btn"
-          :href="official.url"
-          target="_blank"
-          rel="noopener"
-        >
+        <a v-if="official?.url" class="official-btn" :href="official.url" target="_blank" rel="noopener">
           官方账号
           <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
             <path d="M7 17 17 7" /><path d="M9 7h8v8" />
@@ -205,7 +203,7 @@ function bannerSourcesTitle(b: { sources?: Array<{ id?: string; title?: string; 
           <span class="section-count">{{ mediaList.length }}</span>
         </div>
         <div class="media-featured">
-          <button class="thumb" type="button" @click="emit('play-media', featured)">
+          <button class="thumb" type="button" @click="emit('play-media', featured)" :aria-label="'播放 ' + featured.title">
             <SmartImage
               v-if="featured.poster_url || featured.poster_url_fallback || featured.poster_url_local"
               :cdn="featured.poster_url || ''"
@@ -233,6 +231,7 @@ function bannerSourcesTitle(b: { sources?: Array<{ id?: string; title?: string; 
                 :class="{ 'is-active': i === featuredIndex }"
                 :style="m.poster_url ? { backgroundImage: `url(${img(m.poster_url)})` } : undefined"
                 :title="m.title"
+                :aria-label="'查看影像 ' + m.title"
                 @click="activeThumb = i"
               ></button>
             </div>
@@ -312,8 +311,7 @@ function bannerSourcesTitle(b: { sources?: Array<{ id?: string; title?: string; 
         </div>
       </div>
 
-      <!-- 外观奖池（非角色）：星布谷地「星海唤舟 / 奇兑」、白银之城「拾星入夜」，
-           展示口径与角色卡池一致；块标题保持中性，避免把某款游戏的官方措辞套到别的游戏上 -->
+      <!-- 外观奖池（非角色）：星布谷地「星海唤舟 / 奇兑」、白银之城「拾星入夜」 -->
       <div v-if="!isPrelaunch && curios.length" class="block">
         <div class="section-title">外观奖池</div>
         <div class="banners">
@@ -375,24 +373,3 @@ function bannerSourcesTitle(b: { sources?: Array<{ id?: string; title?: string; 
     </footer>
   </article>
 </template>
-
-<style scoped>
-.banner-type,
-.banner-pending {
-  flex-shrink: 0;
-  font-size: .66rem;
-  line-height: 1.5;
-  color: var(--muted);
-}
-.banner-type {
-  padding: 0 .35rem;
-  border-radius: 1rem;
-  background: var(--bg-raise);
-}
-.banner-pending {
-  padding: 0 .35rem;
-  border: 1px solid var(--primary-line);
-  border-radius: 1rem;
-  color: var(--primary);
-}
-</style>
