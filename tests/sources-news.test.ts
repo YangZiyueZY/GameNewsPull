@@ -294,14 +294,17 @@ test('多游戏共享一个官网源也能各取所需：collectExternalNews 离
   }
 });
 
-test('collectExternalNews：离线缺缓存的源返回 0 条且不编造，不影响其它源', async () => {
+test('collectExternalNews：缺缓存的源显式报 ok=false（不再伪装成 0 条成功），不影响其它源', async () => {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'news-cache-'));
   fs.writeFileSync(path.join(dir, 'planet-cms-news.json'), JSON.stringify({ cached_at: '2026-12-14T21:00:00+08:00', data: readFixture('planet-cms-news-list.json') }));
   try {
     const res = await collectExternalNews(offlineCtx({ cacheDir: dir }));
     const sp = res.stats.find((s) => s.id === 'silverpalace-site-news');
-    assert.equal(sp?.ok, true);
-    assert.equal(sp?.candidates, 0, '离线缺缓存 → 0 条，不编造');
+    // 2026-12-23 云端日志教训：抓取失败且无缓存时旧实现返回 []，health.news_sources 却显示 ok=true / 0 条，
+    // 官网资讯被静默丢掉看不出来。现在必须 ok=false 并带 error。
+    assert.equal(sp?.ok, false);
+    assert.equal(sp?.candidates, 0, '缺缓存 → 0 条，不编造');
+    assert.match(String(sp?.error || ''), /缓存/);
     assert.equal(res.items.filter((i) => i.game_key === 'petitplanet').length, 10);
   } finally {
     fs.rmSync(dir, { recursive: true, force: true });

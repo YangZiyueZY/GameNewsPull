@@ -91,15 +91,40 @@ export function parseSilverpalaceNews(rows: SpNewsRow[]): NewsItem[] {
   return out;
 }
 
+const FETCH_ATTEMPTS = 3;
+
+/** 单页抓取（3 次重试）：云端 runner 偶发 fetch failed，不应让单个分区/单页拖垮整份官网资讯 */
+async function fetchPage(type: string, page: number): Promise<SpNewsRow[]> {
+  const url = SP_NEWS_API + '?lang=zh-cn&type=' + type + '&page=' + page + '&size=' + PAGE_SIZE;
+  let lastErr: unknown = null;
+  for (let attempt = 1; attempt <= FETCH_ATTEMPTS; attempt++) {
+    try {
+      const res = await fetchJson<any>(url, { headers: { 'User-Agent': 'Mozilla/5.0' }, timeoutMs: 20_000 });
+      if (Number(res?.code ?? 0) !== 0) throw new Error('接口返回 code=' + String(res?.code));
+      return Array.isArray(res?.data?.list) ? res.data.list : [];
+    } catch (e) {
+      lastErr = e;
+      if (attempt < FETCH_ATTEMPTS) await new Promise(r => setTimeout(r, 1000 * attempt));
+    }
+  }
+  throw lastErr instanceof Error ? lastErr : new Error(String(lastErr));
+}
+
 async function fetchAllRows(): Promise<SpNewsRow[]> {
   const rows: SpNewsRow[] = [];
   const seen = new Set<string>();
+  let okTypes = 0;
   for (const type of SP_NEWS_TYPES) {
+    let typeOk = true;
     for (let page = 1; page <= MAX_PAGES; page++) {
-      const url = SP_NEWS_API + '?lang=zh-cn&type=' + type + '&page=' + page + '&size=' + PAGE_SIZE;
-      const res = await fetchJson<any>(url, { headers: { 'User-Agent': 'Mozilla/5.0' }, timeoutMs: 20_000 });
-      if (Number(res?.code ?? 0) !== 0) break;
-      const list: SpNewsRow[] = Array.isArray(res?.data?.list) ? res.data.list : [];
+      let list: SpNewsRow[];
+      try {
+        list = await fetchPage(type, page);
+      } catch (e: any) {
+        if (page === 1) typeOk = false;
+        console.warn('[news] silverpalace-site-news ' + type + ' 第 ' + page + ' 页抓取失败（' + (page === 1 ? '跳过该分区' : '保留已取到的页') + '）:', e?.message ?? e);
+        break;
+      }
       for (const row of list) {
         const key = String(row?.id ?? '');
         if (key && seen.has(key)) continue;
@@ -108,7 +133,10 @@ async function fetchAllRows(): Promise<SpNewsRow[]> {
       }
       if (list.length < PAGE_SIZE) break;
     }
+    if (typeOk) okTypes++;
   }
+  // 三个分区全挂 = 整体失败（交给 withSourceCache 走缓存/记失败）；部分分区成功则保留已取到的条目
+  if (okTypes === 0) throw new Error('白银之城官网资讯三个分区全部抓取失败');
   return rows;
 }
 
@@ -118,6 +146,7 @@ export const silverpalaceSiteNewsSource: ExternalNewsSource = {
   label: '白银之城官网',
   async collect(ctx: SourceContext): Promise<NewsItem[]> {
     const rows = await withSourceCache(ctx, SP_NEWS_CACHE_ID, fetchAllRows);
-    return rows ? parseSilverpalaceNews(rows) : [];
+    if (!rows) throw new Error('白银之城官网资讯抓取失败且无离线缓存');
+    return parseSilverpalaceNews(rows);
   },
 };

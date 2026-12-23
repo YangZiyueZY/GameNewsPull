@@ -516,6 +516,8 @@ npx tsx scripts/crosscheck.ts --game petitplanet
 
 **恢复数据需要的人工步骤**：重新登录 B 站 → 更新 GitHub Secret `BILIBILI_COOKIE` 与本地 `.env` → `npm run doctor:bili` 确认 `isLogin=true` → Actions 手动 Run workflow。
 
+**2026-12-23 23:35 云端恢复后的加固**：Actions 手动触发首跑全绿（health `ok` / `bili_login: true` / 0 失败 / 新 commit `d2b5d01`），但日志里 `planet-cms-news` 出现一次 `fetch failed` 就被归零（旧实现：单页失败整份丢弃、无缓存时返回 `[]` 且 `news_sources.ok` 仍为 true）。已加：每页 3 次重试（1s/2s 退避）、后续页/部分分区失败保留已取到的条目、抓取失败且无缓存时显式抛错让 `news_sources.ok=false`；测试同步更新。
+
 **2026-12-23 23:10 已用新 Cookie 本地恢复**：`doctor:bili` 显示 `isLogin=true`（账号 山窗稳当）；`crawl:once` 抓取 13 款 532 条动态、入库 319 条（store 1659 → 1978，`bili_login: true`、`status: ok`），各游戏资讯回到 12-23、卡池/活动状态刷新；`verify:facts` 0 冲突 0 落后。恢复时顺带修了 `feed.news` 的全局 500 条截断：一次性补 319 条把只有旧资讯的因缘精灵挤出 feed（卡片无消息），现改为「每游戏保底最近 5 条 + 其余按时间倒序补齐」，`audit:news` 也同步识别「500 条上限截断」不再误报；新增 `tests/feed-news.test.ts`（总用例 267）。
 
 ## 部署到其他静态托管（帽子云 / Cloudflare Pages / Vercel 等）

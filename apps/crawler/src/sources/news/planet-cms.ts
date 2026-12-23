@@ -96,13 +96,37 @@ export function parsePlanetNews(rows: PlanetCmsRow[], nowMs: number = Date.now()
   return out;
 }
 
+const FETCH_ATTEMPTS = 3;
+
+/** 单页抓取（3 次重试）：GitHub Actions runner 到米哈游静态 CMS 偶发 fetch failed，单次失败不应让整份官网资讯归零 */
+async function fetchPage(page: number): Promise<PlanetCmsRow[]> {
+  const url = PLANET_CMS_API + '?' + LIST_QUERY + '&iPage=' + page;
+  let lastErr: unknown = null;
+  for (let attempt = 1; attempt <= FETCH_ATTEMPTS; attempt++) {
+    try {
+      const res = await fetchJson<any>(url, { headers: { Referer: PLANET_SITE + '/' }, timeoutMs: 20_000 });
+      return Array.isArray(res?.data?.list) ? res.data.list : [];
+    } catch (e) {
+      lastErr = e;
+      if (attempt < FETCH_ATTEMPTS) await new Promise(r => setTimeout(r, 1000 * attempt));
+    }
+  }
+  throw lastErr instanceof Error ? lastErr : new Error(String(lastErr));
+}
+
 async function fetchAllRows(): Promise<PlanetCmsRow[]> {
   const rows: PlanetCmsRow[] = [];
   const seen = new Set<string>();
   for (let page = 1; page <= MAX_PAGES; page++) {
-    const url = PLANET_CMS_API + '?' + LIST_QUERY + '&iPage=' + page;
-    const res = await fetchJson<any>(url, { headers: { Referer: PLANET_SITE + '/' }, timeoutMs: 20_000 });
-    const list: PlanetCmsRow[] = Array.isArray(res?.data?.list) ? res.data.list : [];
+    let list: PlanetCmsRow[];
+    try {
+      list = await fetchPage(page);
+    } catch (e: any) {
+      // 首页失败 = 整体失败（交给 withSourceCache 走缓存/记失败）；后续页失败保留已取到的页，不把整份丢光
+      if (page === 1) throw e;
+      console.warn('[news] planet-cms-news 第 ' + page + ' 页抓取失败，保留前 ' + (page - 1) + ' 页:', e?.message ?? e);
+      break;
+    }
     for (const row of list) {
       const key = String(row?.iInfoId ?? '');
       if (key && seen.has(key)) continue;
@@ -120,6 +144,9 @@ export const planetCmsNewsSource: ExternalNewsSource = {
   label: '星布谷地官网',
   async collect(ctx: SourceContext): Promise<NewsItem[]> {
     const rows = await withSourceCache(ctx, PLANET_NEWS_CACHE_ID, fetchAllRows);
-    return rows ? parsePlanetNews(rows) : [];
+    // 抓取失败且无缓存时 withSourceCache 返回 null：必须显式报错（不再伪装成「0 条」的 ok），
+    // 否则 health.news_sources 会显示 ok=true / candidates=0，云端静默丢官网资讯却看不出来。
+    if (!rows) throw new Error('星布谷地官网资讯抓取失败（3 次重试后）且无离线缓存');
+    return parsePlanetNews(rows);
   },
 };
