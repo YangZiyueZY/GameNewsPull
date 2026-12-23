@@ -14,7 +14,8 @@
     "sync:public": "node scripts/sync-public.mjs",
     "//build": "clean-clone 安全：先同步 docs/img 与 docs/api 到 public/，再 vite build",
     "build": "npm run sync:public && npm run web:build",
-    "audit:news": "node scripts/audit-news.mjs"
+    "audit:news": "node scripts/audit-news.mjs",
+    "doctor:bili": "tsx scripts/doctor-bili.ts"
   },
   "dependencies": {
     "dotenv": "^16.4.7",

@@ -46,8 +46,11 @@ test('HSR parseBannerAnnouncements 得到 4.7 期（起止时间与 4 名角色�
   }
 });
 
+// 固定时钟：4.7 期 2026-12-22 15:00 结束，用真实时钟过了这天 4.7 会被判「已结束」→ 断言误报（2026-12-22 起 CI 连续红灯的根因）。
+// 与文件下方 FIXTURE_NOW 同一口径：时间敏感的断言必须注入 now，禁止依赖 Date.now()。
+const HSR_BANNER_NOW = Date.parse('2026-12-01T00:00:00+08:00');
 test('HSR buildBanners 只返回未结束期次，且角色完整', () => {
-  const banners = buildBanners('hsr', normalized('hsr-banners.json', 'hsr'));
+  const banners = buildBanners('hsr', normalized('hsr-banners.json', 'hsr'), HSR_BANNER_NOW);
   assert.ok(banners.length >= 1, '应至少返回当前期次');
   for (const b of banners) assert.notEqual(b.status, '已结束', 'HSR 不应显示已结束期次（4.6 应被过滤）');
   const current = banners.find((b) => b.start_at === '2026-11-11T00:00:00+08:00');

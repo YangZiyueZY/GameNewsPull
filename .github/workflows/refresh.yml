@@ -103,7 +103,7 @@ jobs:
         run: |
           node -e "const d=require('./docs/feed.json');console.log('generated_at',d.generated_at);console.log('games',d.data.games.length,'news',d.news.length);"
           node -e "let c=null;try{c=require('./data/crosscheck.json')}catch(e){console.log('crosscheck: 未生成（脚本可能整体失败，已 continue-on-error）')}if(c){console.log('crosscheck ok',c.ok,'conflicts',c.conflicts,'feed_behind',c.feed_behind);for(const g of c.games)console.log('  '+g.key+' checks '+g.checks.map(x=>x.field+':'+x.status).join(' '))}"
-          node -e "const h=require('./data/health.json');console.log('health',h.status,h.checked_at);console.log('trigger',JSON.stringify(h.trigger||null));console.log('banner sources',JSON.stringify(h.banner_sources||[]));console.log('curio sources',JSON.stringify(h.curio_sources||[]));console.log('next node missing',JSON.stringify(h.next_node_missing||[]));console.log('banner warnings',JSON.stringify(h.banner_warnings||[]));console.log('curio warnings',JSON.stringify(h.curio_warnings||[]));"
+          node -e "const h=require('./data/health.json');console.log('health',h.status,h.checked_at,'bili_login',h.bili_login,'reason',h.reason||'-');console.log('trigger',JSON.stringify(h.trigger||null));console.log('banner sources',JSON.stringify(h.banner_sources||[]));console.log('curio sources',JSON.stringify(h.curio_sources||[]));console.log('next node missing',JSON.stringify(h.next_node_missing||[]));console.log('banner warnings',JSON.stringify(h.banner_warnings||[]));console.log('curio warnings',JSON.stringify(h.curio_warnings||[]));"
           node -e "const d=require('./docs/feed.json');for(const g of d.data.games){const cs=(g.seasonal_curios||[]);if(cs.length)console.log('  '+g.key+' 当季奇物: '+cs.map(x=>x.pool_name+'('+x.kind_label+'/'+x.status+')').join('、'));}"
           node -e "const d=require('./docs/feed.json');for(const g of d.data.games){console.log('  '+(g.key||'').padEnd(15)+' 下个节点: '+(g.next_node_label||g.next_version||'-')+' @ '+(g.next_node_at||'-')+' | 距离 '+(g.days_to_next_version==null?'-':g.days_to_next_version+' 天'))}"
 
@@ -133,3 +133,10 @@ jobs:
               git push && break || { echo "push 失败，第 $i 次重试"; sleep 10; git pull --rebase --autostash; }
             done
           fi
+
+      # 之前的漏洞：B 站 Cookie 过期后 crawl 仍以 0 退出并照常提交，Actions 连续多天显示成功但 health 早已 stale。
+      # 这里在最后强制把关：health.status !== ok 就红灯并打 ::error::（提交仍会完成，站点照常用库存重建）。
+      - name: 健康检查（stale 即红灯）
+        if: always()
+        run: |
+          node -e "const fs=require('fs');let h=null;try{h=JSON.parse(fs.readFileSync('data/health.json','utf8'))}catch{};if(!h){console.log('::warning::缺少 data/health.json，跳过健康检查');process.exit(0)};console.log('health:',h.status,'| bili_login:',h.bili_login,'| reason:',h.reason||'-');if(h.status==='stale'){console.error('::error::数据陈旧(stale) — '+(h.reason||'B 站动态抓取失败')+'。若 bili_login=false，请重新登录 B 站并更新 GitHub Secret BILIBILI_COOKIE，本地先跑 npm run doctor:bili 验证。');process.exit(1)}"

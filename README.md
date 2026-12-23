@@ -46,7 +46,8 @@ GitHub Actions (定时)  →  抓取B站官方API + 官方/社区信源  →  �
 
 每次抓取都写 `data/health.json`，字段含 `status`（`ok` / `degraded` / `stale`）、`checked_at`（东八区 ISO）与 `checked_at_utc`、`stale_since`、`reason`、`failed_games`、`endpoint_check`、`store_count`、`feed_generated_at`，以及卡池侧的 `banner_warnings` / `banner_sources` 等：
 
-- **全部游戏抓取失败**（fetched=0）：**不覆盖** `feed.json` / `feed.rss`，保留上一次成功产出的内容，状态记 `stale` 并递增 `stale_since`，CI 红灯（`process.exitCode = 1`），避免空数据顶掉线上。
+- **全部游戏抓取失败**（fetched=0，含 Cookie 失效时主动跳过 13 个官号）：库存为空时**不覆盖** `feed.json` / `feed.rss` 并 `process.exitCode = 1`；库存非空时用「库存 + 多信源」照常重建站点（站点不停更），状态记 `stale` 并保留 `stale_since`。无论哪种，工作流末尾的「健康检查（stale 即红灯）」步骤都会让 Actions 红灯并打 `::error::`（2026-12-23 新增；此前 stale 仍显示绿色，导致 Cookie 过期 7 天无人发现）。
+- **B 站登录态**：`health.bili_login` 记录 nav 接口的 `isLogin`。为 `false` 表示 `BILIBILI_COOKIE` 已失效/未登录（nav 返回 `-101`，动态接口对匿名请求返回 `code=0` + 空列表），`reason` 会直接写「BILIBILI_COOKIE 已失效/未登录…」；本地用 `npm run doctor:bili` 自检。
 - **部分游戏失败**：用其余游戏数据正常输出，状态记 `degraded` 并在日志与 `reason` 中列出失败游戏；同时对失败账号调用投稿接口做端点健康检查（`endpoint_check`），区分「账号/网络异常」与「动态接口不可用」。
 - **结构性回归**（解析失败率 ≥ 20%、首屏覆盖率 < 90% 或抓取异常）才让 CI 红灯；轻度异常（> 5% 失败率或覆盖率 < 100%）只输出 `WARN`，避免个别新动态类型导致整条数据管线停摆。
 - **卡池解析为空**：按 q4 隐藏卡池块并写 health 告警，不猜角色、不回填人工角色名。
@@ -72,7 +73,9 @@ npm run fixtures        # 重新抓取 5 款游戏首屏，生成/覆盖 data/fi
 npm test                # 离线运行 tests/*.test.ts（node:test + node:assert，通过 tsx）
 ```
 
-`npm test`（当前 204 个用例）断言：原神 12 条 opus-only 动态 normalize 后文本与图片均非空；祈愿公告解析出 `['兹白', '莉奈娅']`、开池时间 `2026-11-24T18:00:00+08:00`；视频与转发条目不回归；5 个游戏 fixture 全部可解析；HSR 深度快照解析出 4.7 期（`2026-11-11T00:00:00+08:00` ~ `2026-12-22T15:00:00+08:00`，含星神★阿哈/银狼LV.999/火花/爻光）且已结束期次不显示；`compactRaw` 压缩后解析结果等价且幂等；原神下个节点语义（`next_version_kind='phase'`、label 含「第 2 期」）；另覆盖多信源裁决（`tests/pools.test.ts` / `sources-*.test.ts`）、三地址图片（`media.test.ts`）、静态 API（`api.test.ts`）与跨时区时间（`time.test.ts`）、多信源交叉验证的解析与裁决（`crosscheck.test.ts`）。测试无需联网与 Cookie。
+`npm test`（当前 264 个用例）断言：原神 12 条 opus-only 动态 normalize 后文本与图片均非空；祈愿公告解析出 `['兹白', '莉奈娅']`、开池时间 `2026-11-24T18:00:00+08:00`；视频与转发条目不回归；5 个游戏 fixture 全部可解析；HSR 深度快照解析出 4.7 期（`2026-11-11T00:00:00+08:00` ~ `2026-12-22T15:00:00+08:00`，含星神★阿哈/银狼LV.999/火花/爻光）且已结束期次不显示；`compactRaw` 压缩后解析结果等价且幂等；原神下个节点语义（`next_version_kind='phase'`、label 含「第 2 期」）；另覆盖多信源裁决（`tests/pools.test.ts` / `sources-*.test.ts`）、三地址图片（`media.test.ts`）、静态 API（`api.test.ts`）与跨时区时间（`time.test.ts`）、多信源交叉验证的解析与裁决（`crosscheck.test.ts`）、官网资讯源与去重（`sources-news.test.ts`）、B 站 Cookie 失效判定（`bili-client.test.ts`）。测试无需联网与 Cookie。
+
+> **回归测试禁止依赖真实时钟**：对时间敏感的断言（`buildBanners` / `buildFeed` / `extractVersion` / `eventStatus` 等）必须传固定 `now`。2026-12-22 就是因为 `tests/regression.test.ts` 的 HSR 卡池用例没传 `now`，4.7 期在 12-22 15:00 到期后用例断言失败，导致 Actions 连续两天在「离线回归测试」步骤红灯、整条管线不产出数据。
 
 ## 首次部署
 
@@ -115,18 +118,34 @@ npm test                # 离线运行 tests/*.test.ts（node:test + node:assert
 `offset_minutes` 约等于 0 → 准时；**约等于 480（+8 小时）→ cron 里写的是北京时间**，按上表改回 UTC；几十分钟量级 → 官方承认的整点高负载排队，属正常抖动（日志里超过 90 分钟会打 WARN）。
 3. 改了 cron 仍不生效：GitHub 对 schedule 有缓存，去 Actions → 选中工作流 → 右上角 `···` → **Disable workflow 再 Enable**（或随便改一行 workflow 再推一次）强制重新注册。
 
+### 排障：Actions 变红 / 数据 stale（B 站 Cookie 过期）
+
+**症状**：`data/health.json` 的 `status: "stale"`、`failed_games` 列出全部 13 款游戏、`endpoint_check` 全 `false`、`bili_login: false`、`reason` 写「BILIBILI_COOKIE 已失效/未登录」；所有游戏的 `feed.news` 停在 Cookie 过期那天（只有官网资讯源覆盖的星布谷地/白银之城还在更新），卡池停在旧期次。
+
+**原因**：`BILIBILI_COOKIE`（`SESSDATA`）过期或被登出/风控。nav 接口返回 `code=-101 账号未登录`（但 `data.wbi_img` 仍会给，旧实现因此只报「获取 WBI key 失败: -101」），而动态接口对匿名请求返回 `code=0 + 空列表`，不是报错。
+
+**处理**：
+1. 浏览器重新登录 bilibili.com → 任意接口请求头里复制完整 Cookie（至少 `SESSDATA` / `bili_jct` / `DedeUserID` / `buvid3`）；
+2. 更新 **GitHub → Settings → Secrets and variables → Actions → `BILIBILI_COOKIE`**，同时更新本地 `.env`；
+3. 本地先验证：`npm run doctor:bili`（应输出 `isLogin = true` + 动态接口 `items > 0`）；
+4. 到 Actions 手动 **Run workflow**；成功后 `health.status` 回 `ok`、`bili_login: true`。
+
+**不要再让绿色掩盖 stale**：工作流末尾新增「健康检查（stale 即红灯）」步骤——`health.status !== ok` 时打 `::error::` 并退出码 1（数据仍先提交，站点照常用库存 + 多信源重建）。另：本地多次连续重跑全量 `crawl:once` 容易触发 B 站风控/登出，验证改动优先跑 `npm test` + `npm run doctor:bili`，不要反复全量抓。
+
 ## 本地开发
 
 ```bash
 npm install
 cp .env.example .env        # 填入 BILIBILI_COOKIE
 
+npm run doctor:bili         # B 站 Cookie 体检（登录态 + 动态接口抽样，更新 Cookie 后先跑它）
 npm run crawl:once          # 抓取一次，生成数据并本地化图片
+npm run audit:news          # 全站资讯体检（重复 / 错挂 / 坏数据 / 过期）
 npm run web:dev             # http://localhost:5173 （dev 有图片代理）
 npm run web:build           # 构建到 docs/（纯静态，无代理）
 npm run verify:facts        # 多信源交叉验证（官网 CMS / App Store / bwiki / 垂媒 对照 feed）
 npm run fixtures            # 更新首屏 fixture 快照
-npm test                    # 离线回归测试（当前 204 个用例）
+npm test                    # 离线回归测试（当前 264 个用例）
 ```
 
 本地 dev 模式保留 Vite 图片代理便于调试；构建后的 `docs/` 是纯静态：配额内图片走本地文件并由 jsDelivr `docs/img/` 提供主地址，配额外图片保留官方 B 站原链并标 `external`。前端所有日期用 `Intl.DateTimeFormat('zh-CN', { timeZone: 'Asia/Shanghai', ... })` 固定北京时间，不跟随浏览器时区。
@@ -306,7 +325,7 @@ docs/                           构建产物（Pages 托管源）
 | 步骤 | 命令 / 动作 | 说明 |
 |---|---|---|
 | 安装依赖 | `npm ci` | Node 22 + npm 缓存（`cache: npm`） |
-| 回归测试 | `npm test` | 260 个离线用例（时区 / 卡池解析 / 外观奖池 / 官网资讯 / API 契约 / 交叉验证），失败则本次不产出 |
+| 回归测试 | `npm test` | 264 个离线用例（时区 / 卡池解析 / 外观奖池 / 官网资讯 / B 站登录态 / API 契约 / 交叉验证），失败则本次不产出 |
 | 抓取与生成 | `npm run crawl:once` | 13 款游戏的 B 站官号 + 各信源 → `data/` 与 `docs/` |
 | 交叉验证 | `npx tsx scripts/crosscheck.ts` | 官网 CMS / 海外官网 / App Store / bwiki / 垂媒 与 feed 逐字段对照 → `data/crosscheck.json`（`continue-on-error`，不阻断发布） |
 | 资讯体检（本地/可选） | `npm run audit:news` | 逐游戏扫描 500 条资讯与卡池/活动字段（重复、错挂、坏链接、跨游戏提及、状态与时间不符…）→ `data/audit-news.json`；`--strict` 时 med 也判失败 |
@@ -319,7 +338,7 @@ docs/                           构建产物（Pages 托管源）
 
 - **提交回 main**：工作流把 `data/`（库存、健康、生日簿、角色字典、图片清单、信源快照）与 `docs/`（站点 + API JSON）直接 commit 到 `main`，commit message 形如 `chore: 定时刷新资讯 2026-11-26 20:35 (CST)`。
 - **发布**：GitHub Pages 从 `main / docs` 直接托管，无需额外部署步骤；`https://<owner>.github.io/<repo>/`，API 在 `/api/v1/`。
-- **并发与失败**：`concurrency: refresh`（不取消进行中的运行）；抓取全失败时保留上一版 `feed.json`/`feed.rss` 不覆盖，`data/health.json` 记 `stale` 并让 CI 红灯。
+- **并发与失败**：`concurrency: refresh`（不取消进行中的运行）；抓取全失败时：库存为空则保留上一版 `feed.json`/`feed.rss` 不覆盖，库存非空则用库存 + 多信源重建；`data/health.json` 记 `stale`，工作流末尾「健康检查（stale 即红灯）」步骤会 `exit 1` 让 Actions 变红（步骤在提交之后，数据仍照常提交）。
 - **体积控制**：`data/image-manifest.json` 记录图片字节数，配额 `最新 150 条资讯 × 每条 ≤2 张 / 全局 ≤200MB`（`config/site.ts` 的 `IMAGE_QUOTA`）。
 
 #### 可选：改成「发布制品」而不污染 git
@@ -474,6 +493,27 @@ npx tsx scripts/crosscheck.ts --game petitplanet
   - `med` 3 条均已人工核对，属正常：因缘精灵处于预约期、最新资讯停在 11-27 的幸福测试；蔚蓝档案同日两条「档案启封」是不同角色（兰舞 / 铃美）；异环「1.6版本前瞻特别节目回顾」是 20:05 视频 + 20:06 动态，内容不同。
   - `low` 36 条：27 条跨天同题（连载栏目：明日方舟四格漫画、蔚蓝档案档案启封、碧蓝航线维护公告、异环回顾…）、9 条卡池置信度 low（单源/待核实：明日方舟常驻寻访 ×3、星铁其二、鸣潮 4 条、蓝色星原 1 条）。
   - 已修的真问题：白银之城「预下载开启」重复（近重复去重）、碧蓝航线 9 条泛化标题、星布谷地官网资讯滞后（`feed_behind`）、官网条目时间口径（`dtStartTime`）。
+
+## 2026-12-23 故障复盘：B 站 Cookie 过期 7 天 + CI 时间炸弹红灯
+
+**现象**：12-22、12-23 的 Actions 连续红灯（卡在「离线回归测试」）；更早的 12-15 ~ 12-21 每天运行虽然显示绿色并照常提交，但站点数据早已停滞。
+
+**根因 1：`BILIBILI_COOKIE` 过期（12-15 起）**
+- 12-15 00:07 那次运行开始，`health.status` 就是 `stale`、`failed_games` 全部 13 款、`endpoint_check` 全 false，`store.json` 一直停在 1659 条。
+- B 站行为：Cookie 失效后 `nav` 返回 `code=-101 账号未登录`（但 `data.wbi_img` 仍然返回），动态接口对匿名请求返回 `code=0` + 空 `items`（不是报错）。旧客户端在 `refreshWbi` 里按 `res.code !== 0` 直接抛「获取 WBI key 失败: -101」，13 个号逐一轮询失败，日志里完全看不出是 Cookie 问题。
+- 影响面：13 款游戏的官号资讯与卡池公告全部停在 12-14（只有官网资讯源覆盖的星布谷地/白银之城靠官网接口继续更新）；旧期次卡池/活动状态停摆，`verify:facts` 也会误报 `source_missing`。
+
+**根因 2：回归测试里的「时间炸弹」（12-22 起 CI 红灯）**
+- `tests/regression.test.ts` 的 `HSR buildBanners 只返回未结束期次，且角色完整` 调 `buildBanners('hsr', items)` 没传 `now`，用的是真实时钟。HSR 4.7 期结束时间是 `2026-12-22T15:00:00+08:00`，过了这一刻 4.7 被判「已结束」→ 断言 `不应显示已结束期次` 失败 → 整个 `npm test` 失败、后续抓取/构建/提交全部跳过（两天没有新 commit）。
+
+**修复（本次提交）**
+1. **冻结时间**：该用例改为 `buildBanners('hsr', items, HSR_BANNER_NOW=2026-12-01)`；README 明确「对时间敏感的断言必须传固定 now」。
+2. **Cookie 失效可识别**：`BiliClient.refreshWbi` 只要有 `wbi_img` 就继续（不再因 `-101` 抛错），并记录 `isLogin`；新增 `checkLogin()`。`getDynamicFeed` 遇到「未登录 + 空列表」直接抛明确错误「B 站 Cookie 已失效或未登录…请更新 BILIBILI_COOKIE」（不再空转 3 个变体）。
+3. **入口前置判定**：`runOnce` 先 `checkLogin`，失效则跳过 13 个官号的空抓取，直接走「库存 + 多信源」重建，并把原因写进 `health.reason` / `banner_warnings`；`health.bili_login=false` 便于机器判断。
+4. **不再绿色掩盖 stale**：工作流末尾新增「健康检查（stale 即红灯）」步骤（`if: always()`，在提交之后），`health.status==='stale'` 时打 `::error::` 并 `exit 1`；摘要步骤也打印 `bili_login` 与 `reason`。
+5. **自助诊断**：新增 `npm run doctor:bili`（`scripts/doctor-bili.ts`）：打印 Cookie 是否设置、`isLogin`/账号名、动态接口抽样条数，并在失效时给出更新步骤；新增 4 条离线回归用例 `tests/bili-client.test.ts`（用桩 fetch 覆盖 -101 / 空列表 / 正常 / 无 wbi_img）。
+
+**恢复数据需要的人工步骤**：重新登录 B 站 → 更新 GitHub Secret `BILIBILI_COOKIE` 与本地 `.env` → `npm run doctor:bili` 确认 `isLogin=true` → Actions 手动 Run workflow。
 
 ## 部署到其他静态托管（帽子云 / Cloudflare Pages / Vercel 等）
 

@@ -30,6 +30,8 @@ function normalized(key: string): NewsItem[] {
 }
 
 const genshinNews = normalized('genshin');
+/** 固定「当前时间」：2026-12-01（HSR 4.7 / 原神 7.2 第 2 期均在期内，避免真实时钟推进后误判已结束） */
+const BANNER_NOW = Date.parse('2026-12-01T00:00:00+08:00');
 
 test('normalizeCharacterName 归一化角色名', () => {
   assert.equal(normalizeCharacterName('驹隙隐泉·兹白(岩)'), '兹白');
@@ -75,7 +77,8 @@ test('视频/转发条目不会被误判为卡期或混入角色名', () => {
 });
 
 test('buildBanners 以人工 config 为骨架，官方公告补充角色（并集、不删人工项）', () => {
-  const banners = buildBanners('genshin', genshinNews);
+  // 固定时钟：buildBanners 会按真实时间给卡池算状态/过滤，测试统一注入 NOW 避免时间炸弹
+  const banners = buildBanners('genshin', genshinNews, BANNER_NOW);
   assert.ok(banners.length >= 2, '应保留 config 的期次');
   const phase2 = banners.find((b) => b.start_at === '2026-11-24T18:00:00+08:00');
   assert.ok(phase2, '应存在第 2 期（开池时间与公告一致）');
@@ -98,7 +101,7 @@ test('全部游戏 fixture 的卡池解析不抛错，角色名均合法', () =>
       }
       if (p.start) assert.match(p.start, /[+-]\d{2}:\d{2}$/, 'start 应带时区');
     }
-    const banners = buildBanners(game.key, news);
+    const banners = buildBanners(game.key, news, BANNER_NOW);
     assert.ok(Array.isArray(banners));
   }
 });

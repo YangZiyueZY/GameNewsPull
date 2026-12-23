@@ -5,12 +5,15 @@ const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
 const BASE = 'https://api.bilibili.com';
 
 export interface ApiResponse<T> { code: number; message: string; data: T }
+export interface BiliLoginState { isLogin: boolean; uname: string | null }
 
 export class BiliClient {
   private cookie: string;
   private imgUrl = '';
   private subUrl = '';
   private lastWbiFetch = 0;
+  /** 最近一次 nav 返回的登录态（Cookie 是否还有效） */
+  private loginState: BiliLoginState | null = null;
 
   constructor() {
     this.cookie = process.env.BILIBILI_COOKIE || '';
@@ -32,14 +35,25 @@ export class BiliClient {
     catch { throw new Error(`B站返回非 JSON（HTTP ${res.status}）: ${text.slice(0, 120)}`); }
   }
 
-  async refreshWbi(): Promise<void> {
-    if (Date.now() - this.lastWbiFetch < 3_600_000 && this.imgUrl) return;
-    const res = await this.request<{ wbi_img: { img_url: string; sub_url: string }; isLogin: boolean }>(`${BASE}/x/web-interface/nav`);
-    if (res.code !== 0 || !res.data.wbi_img) throw new Error(`获取 WBI key 失败: ${res.code} ${res.message}`);
-    this.imgUrl = res.data.wbi_img.img_url;
-    this.subUrl = res.data.wbi_img.sub_url;
+  async refreshWbi(force = false): Promise<void> {
+    if (!force && Date.now() - this.lastWbiFetch < 3_600_000 && this.imgUrl) return;
+    const res = await this.request<{ wbi_img?: { img_url: string; sub_url: string }; isLogin?: boolean; uname?: string }>(`${BASE}/x/web-interface/nav`);
+    // 未登录时 B 站返回 code=-101（账号未登录），但 data.wbi_img 仍会给——WBI key 本身是公开的。
+    // 旧实现按 res.code !== 0 直接抛「获取 WBI key 失败: -101」，Cookie 一过期只剩这句，看不出真正原因。
+    // 现在：有 wbi_img 就继续，同时把 isLogin 记下来，由 runOnce 明确报「Cookie 已失效」。
+    const img = res.data?.wbi_img;
+    if (!img?.img_url || !img?.sub_url) throw new Error(`获取 WBI key 失败: ${res.code} ${res.message}`);
+    this.imgUrl = img.img_url;
+    this.subUrl = img.sub_url;
     this.lastWbiFetch = Date.now();
-    console.log(`[bili] WBI key 已刷新，登录状态: ${res.data.isLogin}`);
+    this.loginState = { isLogin: res.data?.isLogin === true, uname: res.data?.uname ?? null };
+    console.log(`[bili] WBI key 已刷新，登录状态: ${this.loginState.isLogin}${this.loginState.uname ? '（' + this.loginState.uname + '）' : ''}`);
+  }
+
+  /** 显式检查 B 站登录态（Cookie 是否有效）。force=true 绕过 1 小时 WBI 缓存。 */
+  async checkLogin(force = true): Promise<BiliLoginState> {
+    await this.refreshWbi(force);
+    return this.loginState ?? { isLogin: false, uname: null };
   }
 
   async getSigned<T>(path: string, params: Record<string, string | number | boolean>): Promise<ApiResponse<T>> {
@@ -90,8 +104,17 @@ export class BiliClient {
           '/x/polymer/web-dynamic/v1/feed/space', variants[i]
         );
         if (r.code !== 0) throw new Error(`拉取动态失败 mid=${mid}: ${r.code} ${r.message}`);
-        return { items: r.data?.items || [], offset: r.data?.offset || '', hasMore: !!r.data?.has_more };
+        const items = r.data?.items || [];
+        // 实测：Cookie 过期后 B 站对匿名请求返回 code=0 + 空列表（不是报错），逐变体重试毫无意义；
+        // 识别为登录态失效并直接抛出明确原因，避免被当成「账号没有动态」。
+        if (!items.length && !r.data?.offset && r.data?.has_more !== true && this.loginState && !this.loginState.isLogin) {
+          const err: any = new Error(`B 站 Cookie 已失效或未登录（nav isLogin=false），动态接口返回空列表 mid=${mid}；请重新登录 B 站并更新 BILIBILI_COOKIE`);
+          err.fatal = true;
+          throw err;
+        }
+        return { items, offset: r.data?.offset || '', hasMore: !!r.data?.has_more };
       } catch (e: any) {
+        if (e?.fatal) throw e;
         lastError = e;
         if (i < variants.length - 1) {
           console.warn(`[bili] 动态接口变体 ${i + 1} 失败（${e.message}），改用变体 ${i + 2} 重试`);

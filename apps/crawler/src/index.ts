@@ -86,6 +86,8 @@ interface HealthReport {
   banner_warnings?: string[];
   /** 每个信源贡献的候选池数量与健康状态 */
   banner_sources?: Array<{ id: string; candidates: number; ok: boolean; error?: string }>;
+  /** B 站登录态（nav isLogin）：false = BILIBILI_COOKIE 已失效/未登录（需更新 GitHub Secret） */
+  bili_login?: boolean | null;
   /** 官网外部资讯信源健康（星布谷地 CMS / 白银之城官网资讯列表） */
   news_sources?: Array<{ id: string; candidates: number; ok: boolean; error?: string }>;
   /** 官网资讯与 B 站动态重复而被丢弃的条数（去重审计；明细在 data/external-news.json） */
@@ -250,6 +252,20 @@ async function resolveIcons(): Promise<Record<string, string>> {
 
 async function runOnce() {
   log('开始抓取...');
+  // B 站登录态前置检查：Cookie 过期时 nav 返回 -101、动态接口对匿名请求返回「code=0 + 空列表」。
+  // 以前这种情况会逐游戏重试 13 遍并报「获取 WBI key 失败: -101」，既刷屏又看不出原因；现在先判定，
+  // 失效就跳过动态抓取、直接走「库存 + 多信源」重建，并把原因写进 health。
+  let biliLoginOk: boolean | null = null;
+  try {
+    const state = await client.checkLogin(true);
+    biliLoginOk = state.isLogin;
+    if (state.isLogin) log(`[bili] 登录态正常：${state.uname ?? '已登录'}`);
+    else {
+      console.error('[crawler] ERROR BILIBILI_COOKIE 已失效/未登录（nav isLogin=false）：请重新登录 B 站并更新 GitHub Secret BILIBILI_COOKIE（本地 .env 同步），再用 npm run doctor:bili 验证');
+    }
+  } catch (e: any) {
+    log('[bili] 登录态检查失败（按未知处理，继续尝试抓取）:', e?.message ?? e);
+  }
   let added = 0;
   const statsList: CrawlStats[] = [];
   const failures: string[] = [];   // 结构性失败：CI 红灯
@@ -263,6 +279,11 @@ async function runOnce() {
   const curioWarnings: string[] = [];
   let curioStats: CurioSourceStats = [];
 
+  if (biliLoginOk === false) {
+    // Cookie 失效：不去逐游戏撞空列表，直接记为全部失败（后面走 stale 重建），health 写明原因
+    for (const game of BILI_GAMES) failedGames.push(game.name);
+    log(`[crawl] 跳过 ${BILI_GAMES.length} 个官号的动态抓取（BILIBILI_COOKIE 已失效/未登录）`);
+  } else {
   for (const game of BILI_GAMES) {
     try {
       const stats = await crawlGame(game);
@@ -296,6 +317,7 @@ async function runOnce() {
       log(`${game.name} 端点健康检查（投稿接口）: ${endpointCheck[game.name] ? '可达' : '不可达'}`);
     }
     await sleep(1000 + Math.random() * 1500);
+  }
   }
 
   const totalFetched = statsList.reduce((n, s) => n + s.fetched, 0);
@@ -333,7 +355,10 @@ async function runOnce() {
         checked_at: nowCstIso(),
         checked_at_utc: new Date().toISOString(),
         stale_since: staleSinceValue,
-        reason: failures.length ? failures.join('；') : '全部游戏抓取失败且库存为空',
+        reason: biliLoginOk === false
+          ? 'BILIBILI_COOKIE 已失效/未登录（nav isLogin=false），且库存为空'
+          : (failures.length ? failures.join('；') : '全部游戏抓取失败且库存为空'),
+        bili_login: biliLoginOk,
         games: gamesHealth,
         failed_games: failedGames.length ? failedGames : GAMES.map(g => g.name),
         endpoint_check: endpointCheck,
@@ -344,8 +369,11 @@ async function runOnce() {
       process.exitCode = 1;
       return;
     }
-    console.warn('[crawler] WARN B 站动态全部抓取失败（fetched=0），改用「库存 + 多信源」重建，health 记为 stale 并红灯');
-    bannerWarnings.push('B 站动态抓取失败，本次用库存 + 多信源重建');
+    const cookieWarn = biliLoginOk === false
+      ? 'BILIBILI_COOKIE 已失效/未登录（nav isLogin=false）：本次用库存 + 多信源重建；请重新登录 B 站并更新 GitHub Secret BILIBILI_COOKIE'
+      : 'B 站动态抓取失败，本次用库存 + 多信源重建';
+    console.warn('[crawler] WARN ' + cookieWarn);
+    bannerWarnings.push(cookieWarn);
   }
 
   // 多信源上下文（卡池 / 外观奖池 / 官网资讯共用）：放在这里，官网资讯合并要先用
@@ -537,7 +565,10 @@ async function runOnce() {
     checked_at: nowCstIso(),
     checked_at_utc: new Date().toISOString(),
     stale_since: staleSinceValue,
-    reason: failedGames.length ? `部分游戏抓取失败：${failedGames.join('、')}` : null,
+    reason: biliLoginOk === false
+      ? 'BILIBILI_COOKIE 已失效/未登录（nav isLogin=false）：请重新登录 B 站更新 GitHub Secret BILIBILI_COOKIE'
+      : (failedGames.length ? `部分游戏抓取失败：${failedGames.join('、')}` : null),
+    bili_login: biliLoginOk,
     games: gamesHealth,
     failed_games: failedGames,
     endpoint_check: endpointCheck,
@@ -554,7 +585,8 @@ async function runOnce() {
     trigger: TRIGGER_AUDIT,
   });
   if (failedGames.length) {
-    console.warn(`[crawler] WARN 部分游戏抓取失败（${failedGames.join('、')}），已用其余游戏数据输出，health.json 记为 degraded`);
+    console.warn(`[crawler] WARN 部分游戏抓取失败（${failedGames.join('、')}），已用库存/其余游戏数据输出，health.json 记为 ${staleSinceValue ? 'stale' : 'degraded'}` +
+      (biliLoginOk === false ? '（原因：BILIBILI_COOKIE 已失效/未登录）' : ''));
   }
 
   if (warnings.length) {
@@ -575,6 +607,12 @@ async function main() {
     console.warn('[crawler] WARN 本次触发比 cron 排期晚 ' + TRIGGER_AUDIT.offset_minutes +
       ' 分钟：cron=' + (TRIGGER_AUDIT.schedule ?? '?') + '（GitHub 按 UTC 解析；北京时间要减 8 小时再写）');
   }
+  try {
+    const login = await client.checkLogin(true);
+    if (login.isLogin) log(`[bili] 当前登录账号：${login.uname ?? '已登录'}`);
+    else console.error('[crawler] ERROR BILIBILI_COOKIE 已失效/未登录（nav isLogin=false）：官号动态将抓不到，请更新 BILIBILI_COOKIE');
+  } catch (e: any) { console.warn('[bili] 登录态检查失败:', e?.message ?? e); }
+
   log('初始化：核验官方账号...');
   for (const game of BILI_GAMES) {
     try {

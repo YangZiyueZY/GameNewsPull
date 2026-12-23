@@ -21,15 +21,18 @@ description: 面向仓库运维人员与 AI 智能体：对「手写信源」做
 
 ## 1. 执行前检查
 
-1. 本地：`npm ci`，`.env` 里 `BILIBILI_COOKIE` 有效（B 站风控必需）。
+1. 本地：`npm ci`，`.env` 里 `BILIBILI_COOKIE` 有效（B 站风控必需）；不确定就跑 `npm run doctor:bili`（应输出 `isLogin = true` 且动态接口 `items > 0`）。
 2. 拉最新：`git pull --rebase`（Action 每天会提交数据，本地落后会很常见）。
 3. 基线：`npm test` 必须全绿；不是全绿先别改数据。
+4. **不要连续重跑全量 `npm run crawl:once`**：短时间多次全量抓取容易触发 B 站风控/登出（Cookie 失效后 `health.status=stale`、所有官号停更）；验证改动优先跑离线测试。
 
 ## 2. 体检（看每天自动跑出来的结果）
 
 ```bash
 npm run feed:rebuild        # 用库存 + 信源缓存离线重建，不联网、不下载图片
-npm test                    # 解析契约 + 卡池口径 + 交叉验证裁决，193 用例
+npm test                    # 解析契约 + 卡池口径 + 交叉验证裁决，264 用例
+npm run audit:news          # 全站资讯体检（重复/错挂/坏数据/过期）→ data/audit-news.json
+npm run doctor:bili         # B 站 Cookie 体检（登录态 + 动态接口抽样）
 npm run verify:facts        # 官网 CMS / App Store / bwiki / 垂媒 与 feed 对照 → data/crosscheck.json
 ```
 
@@ -41,7 +44,7 @@ npm run verify:facts        # 官网 CMS / App Store / bwiki / 垂媒 与 feed �
 
 然后看 `data/health.json` 三个字段：
 
-- `status`：`ok / degraded / stale`。`stale` = 当天 B 站整体抓取失败（站点仍在用库存渲染）。
+- `status`：`ok / degraded / stale`。`stale` = 当天 B 站整体抓取失败（站点仍在用库存渲染）。同时看 `bili_login`（false = Cookie 失效）与 `reason`；工作流末尾的「健康检查（stale 即红灯）」会让 Actions 变红（此前 stale 仍显示绿色，Cookie 过期 7 天都没人发现）。
 - `banner_sources[]`：每个信源本轮候选数。**某源突然变 0 或骤降 → 大概率网站改版**。
 - `banner_warnings[]`：解析失败、守卫丢弃、信源骤降告警都在这里。
 - `trigger`：本次运行的调度审计（`schedule` = GitHub 实际注册的 cron，`offset_minutes` = 比排期晚多少分钟）。**`offset_minutes` 接近 480 就是 cron 里写了北京时间**，见 §5。
@@ -122,7 +125,9 @@ git push
 | 卡池齐但 `confidence: low` | 只有单一非官方源 | 补第二源，或把官方源适配器修好 |
 | 角色显示「待核实」 | 字典覆盖不足或单源 | 补字典到 8 条以上 / 增加信源 |
 | 出现「时间待公布」空卡 | 解析残片 | 不应出现：`visiblePools()` 会丢弃无时间池；若出现说明规则被绕过 |
-| `health.status: stale` | B 站整体抓取失败 | 检查 `BILIBILI_COOKIE` 是否过期；站点仍会用库存渲染 |
+| `health.status: stale` + `failed_games` 全部 13 款 + `bili_login: false` | `BILIBILI_COOKIE` 已失效/未登录（nav 返回 -101；动态接口对匿名请求返回 `code=0` + 空列表） | 重新登录 B 站 → 更新 GitHub Secret `BILIBILI_COOKIE` 与本地 `.env` → `npm run doctor:bili` 确认 `isLogin=true` → Actions 手动 Run workflow；站点期间仍会用库存 + 多信源渲染 |
+| Actions 在「离线回归测试」步骤红灯 | 回归用例对真实时钟敏感（未传固定 `now`）：如 2026-12-22 HSR 4.7 期 15:00 到期后，`tests/regression.test.ts` 的「只返回未结束期次」用例误报 | 给 `buildBanners`/`buildFeed`/`extractVersion` 等时间敏感断言传固定 `now`（例：`Date.parse('2026-12-01T00:00:00+08:00')`），不要依赖 `Date.now()` |
+| Actions 绿色但数据不更新 | 旧版 `crawl:once` 在 stale 时仍以 0 退出 | 已加「健康检查（stale 即红灯）」步骤；若仍见绿色停更，先看 `data/health.json` 的 `status/bili_login/reason` 与提交记录时间 |
 | **每天在北京 17:00 左右才刷新**（不是 09:30） | 时区事故：GitHub `cron` 按 **UTC** 解析，有人把北京时间写了进去（`30 9` 当 UTC 跑 = 17:30 北京） | 改回 UTC：北京 09:30 → `'30 1 * * *'`；先看 `health.trigger.schedule` 与 Actions「触发自检」步骤确认 GitHub 实际注册的 cron |
 | 新版上线当天，某游戏卡池停在上一期 | ① 官方换了公告句式 → 适配器解析出 0 候选；② 新角色不在 `data/char-names.json` → 单源候选被判无 UP 角色 | 看 `banner_warnings` 里「字典未收录」；补字典（`cn` 即可）或按新句式更新对应 `parseXxxText`，并补一条回归用例 |
 
