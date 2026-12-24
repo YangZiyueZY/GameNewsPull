@@ -1,14 +1,37 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-24T00:09:47+08:00",
-  "generated_at_utc": "2026-12-23T16:09:47.000Z",
-  "count": 15,
+  "generated_at": "2026-12-24T15:43:46+08:00",
+  "generated_at_utc": "2026-12-24T07:43:46.000Z",
+  "count": 16,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "wutheringwaves:BV1fZSszVEnE",
+      "game_name": "鸣潮",
+      "game_key": "wutheringwaves",
+      "category": "short_film",
+      "category_label": "动画短片",
+      "title": "《鸣潮》剧情动画 | 失焦的旧梦",
+      "description": "直到枪声划过耳畔，子弹粉碎正义……孩提时憧憬的梦想，烂在了混杂着血与泪的泥沼。",
+      "version": null,
+      "bvid": "BV1fZSszVEnE",
+      "published_at": "2026-12-24T12:00:28+08:00",
+      "duration": "07:47",
+      "url": "https://www.bilibili.com/video/BV1fZSszVEnE",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV1fZSszVEnE",
+      "poster_url": "https://i1.hdslb.com/bfs/archive/d80b5d57a444439f4791d3c65f37fba8e9e6d6fa.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "1955897084",
+        "dynamic_url": "https://www.bilibili.com/video/BV1fZSszVEnE"
+      },
+      "poster_url_fallback": "https://i1.hdslb.com/bfs/archive/d80b5d57a444439f4791d3c65f37fba8e9e6d6fa.jpg",
+      "poster_url_local": "https://i1.hdslb.com/bfs/archive/d80b5d57a444439f4791d3c65f37fba8e9e6d6fa.jpg"
+    },
     {
       "id": "wutheringwaves:BV1ErSNzWEi3",
       "game_name": "鸣潮",

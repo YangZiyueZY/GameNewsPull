@@ -1,8 +1,8 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-24T00:09:47+08:00",
-  "generated_at_utc": "2026-12-23T16:09:47.000Z",
+  "generated_at": "2026-12-24T15:43:46+08:00",
+  "generated_at_utc": "2026-12-24T07:43:46.000Z",
   "count": 1,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
@@ -93,116 +93,6 @@
     ],
     "up_banners": [
       {
-        "label": "3.7 但愿长圆如此夜",
-        "phase": null,
-        "pool_name": "但愿长圆如此夜",
-        "pool_type": "limited_character",
-        "pool_type_label": "限定角色",
-        "characters": [
-          "心"
-        ],
-        "start_at": "2026-09-30T11:00:00+08:00",
-        "end_at": "2026-11-12T11:00:00+08:00",
-        "status": "已结束",
-        "days_remaining": null,
-        "confidence": "high",
-        "sources": [
-          {
-            "id": "kuro-site",
-            "tier": "L0",
-            "url": "https://media-cdn-mingchao.kurogame.com/akiwebsite/website2.0/json/G152/zh/article/5569.json",
-            "fetched_at": "2026-12-24T00:09:37+08:00"
-          }
-        ],
-        "version": "3.7",
-        "note": "公告未给出该池的直接时间（版本说明常见）；同篇维护窗口 2026-09-30T04:00:00+08:00 ~ 2026-09-30T11:00:00+08:00；起点按同篇维护结束时刻 2026-09-30T11:00:00+08:00 近似；结束时间按下一期开池时间近似",
-        "source": "kuro-site"
-      },
-      {
-        "label": "3.8 盛放于昨日梦土的花朵",
-        "phase": null,
-        "pool_name": "盛放于昨日梦土的花朵",
-        "pool_type": "limited_character",
-        "pool_type_label": "限定角色",
-        "characters": [
-          "莉莉"
-        ],
-        "start_at": "2026-11-12T11:00:00+08:00",
-        "end_at": "2026-12-22T11:00:00+08:00",
-        "status": "已结束",
-        "days_remaining": null,
-        "confidence": "high",
-        "sources": [
-          {
-            "id": "kuro-site",
-            "tier": "L0",
-            "url": "https://media-cdn-mingchao.kurogame.com/akiwebsite/website2.0/json/G152/zh/article/5779.json",
-            "fetched_at": "2026-12-24T00:09:37+08:00"
-          }
-        ],
-        "version": "3.8",
-        "note": "公告未给出该池的直接时间（版本说明常见）；同篇维护窗口 2026-11-12T04:00:00+08:00 ~ 2026-11-12T11:00:00+08:00；起点按同篇维护结束时刻 2026-11-12T11:00:00+08:00 近似；结束时间按下一期开池时间近似",
-        "source": "kuro-site"
-      },
-      {
-        "label": "4.0 沉溺猩红夜色",
-        "phase": null,
-        "pool_name": "沉溺猩红夜色",
-        "pool_type": "limited_character",
-        "pool_type_label": "限定角色",
-        "characters": [
-          "安娜"
-        ],
-        "start_at": "2026-12-22T11:00:00+08:00",
-        "end_at": "2027-01-14T09:59:00+08:00",
-        "status": "进行中",
-        "days_remaining": 21,
-        "confidence": "high",
-        "sources": [
-          {
-            "id": "kuro-site",
-            "tier": "L0",
-            "url": "https://media-cdn-mingchao.kurogame.com/akiwebsite/website2.0/json/G152/zh/article/6045.json",
-            "fetched_at": "2026-12-24T00:09:37+08:00"
-          },
-          {
-            "id": "bili-dynamics",
-            "tier": "L0",
-            "url": "https://www.bilibili.com/opus/1284128651716067332",
-            "fetched_at": "2026-12-24T00:09:37+08:00"
-          }
-        ],
-        "version": "4.0",
-        "note": "公告未给出该池的直接时间（版本说明常见）；同篇维护窗口 2026-12-22T04:00:00+08:00 ~ 2026-12-22T11:00:00+08:00；起点按同篇维护结束时刻 2026-12-22T11:00:00+08:00 近似",
-        "source": "kuro-site"
-      },
-      {
-        "label": "4.0 沙与泪的晨曲",
-        "phase": null,
-        "pool_name": "沙与泪的晨曲",
-        "pool_type": "limited_character",
-        "pool_type_label": "限定角色",
-        "characters": [
-          "露希尔"
-        ],
-        "start_at": "2026-12-22T11:00:00+08:00",
-        "end_at": null,
-        "status": "进行中",
-        "days_remaining": null,
-        "confidence": "high",
-        "sources": [
-          {
-            "id": "kuro-site",
-            "tier": "L0",
-            "url": "https://media-cdn-mingchao.kurogame.com/akiwebsite/website2.0/json/G152/zh/article/6045.json",
-            "fetched_at": "2026-12-24T00:09:37+08:00"
-          }
-        ],
-        "version": "4.0",
-        "note": "公告未给出该池的直接时间（版本说明常见）；同篇维护窗口 2026-12-22T04:00:00+08:00 ~ 2026-12-22T11:00:00+08:00；起点按同篇维护结束时刻 2026-12-22T11:00:00+08:00 近似",
-        "source": "kuro-site"
-      },
-      {
         "label": "4.0 怒 烬中重燃",
         "phase": null,
         "pool_name": "怒 烬中重燃",
@@ -221,7 +111,7 @@
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1284132517143642133",
-            "fetched_at": "2026-12-24T00:09:37+08:00"
+            "fetched_at": "2026-12-24T15:43:32+08:00"
           }
         ],
         "version": "4.0",
@@ -247,7 +137,7 @@
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1284129940209401877",
-            "fetched_at": "2026-12-24T00:09:37+08:00"
+            "fetched_at": "2026-12-24T15:43:32+08:00"
           }
         ],
         "version": "4.0",
@@ -256,8 +146,8 @@
       }
     ],
     "current_up_characters": [
-      "安娜",
-      "露希尔"
+      "丽贝卡",
+      "露西"
     ],
     "seasonal_curios": [],
     "sources": [
@@ -266,45 +156,45 @@
         "url": "https://www.bilibili.com/opus/1262370036001013827",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-24T00:09:47+08:00"
+        "checked_at": "2026-12-24T15:43:46+08:00"
       },
       {
         "title": "啪嗒♪啪嗒♪啪嗒啪嗒啪嗒♪",
         "url": "https://www.bilibili.com/video/BV1w5na61EAx",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-24T00:09:47+08:00"
+        "checked_at": "2026-12-24T15:43:46+08:00"
       },
       {
         "title": "先约电台傍晚频道 | 锁暝",
         "url": "https://www.bilibili.com/video/BV1Arnt6rEvX",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-24T00:09:47+08:00"
+        "checked_at": "2026-12-24T15:43:46+08:00"
       },
       {
         "title": "#鸣潮# 朝月良辰",
         "url": "https://www.bilibili.com/opus/1262721136687317000",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-24T00:09:47+08:00"
+        "checked_at": "2026-12-24T15:43:46+08:00"
       },
       {
         "title": "《鸣潮》世界观PV | 超验TRANSCENDO",
         "url": "https://www.bilibili.com/video/BV1p8nh61Efm",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-24T00:09:47+08:00"
+        "checked_at": "2026-12-24T15:43:46+08:00"
       },
       {
         "title": "#鸣潮# #鸣潮3.7版本# 登录累计领取10连唤取赠礼！",
         "url": "https://www.bilibili.com/opus/1262988393168502807",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-24T00:09:47+08:00"
+        "checked_at": "2026-12-24T15:43:46+08:00"
       }
     ],
-    "facts_checked_at": "2026-12-24T00:09:47+08:00",
+    "facts_checked_at": "2026-12-24T15:43:46+08:00",
     "pact_banners": [],
     "next_node_at": "2027-02-01T11:59:00+08:00",
     "next_node_label": "本期卡池结束（怒 烬中重燃）",

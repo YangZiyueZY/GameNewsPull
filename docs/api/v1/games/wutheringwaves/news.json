@@ -1,14 +1,30 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-24T00:09:47+08:00",
-  "generated_at_utc": "2026-12-23T16:09:47.000Z",
-  "count": 83,
+  "generated_at": "2026-12-24T15:43:46+08:00",
+  "generated_at_utc": "2026-12-24T07:43:46.000Z",
+  "count": 82,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "1285253621765636132",
+      "game_key": "wutheringwaves",
+      "game_name": "鸣潮",
+      "title": "《鸣潮》剧情动画 | 失焦的旧梦",
+      "summary": "直到枪声划过耳畔，子弹粉碎正义……孩提时憧憬的梦想，烂在了混杂着血与泪的泥沼。",
+      "url": "https://www.bilibili.com/video/BV1fZSszVEnE",
+      "published_at": "2026-12-24T12:00:28+08:00",
+      "type": "video",
+      "images": [],
+      "cover": {
+        "url": "https://i1.hdslb.com/bfs/archive/d80b5d57a444439f4791d3c65f37fba8e9e6d6fa.jpg",
+        "fallback": "https://i1.hdslb.com/bfs/archive/d80b5d57a444439f4791d3c65f37fba8e9e6d6fa.jpg",
+        "local": "https://i1.hdslb.com/bfs/archive/d80b5d57a444439f4791d3c65f37fba8e9e6d6fa.jpg"
+      }
+    },
     {
       "id": "1284975189774303234",
       "game_key": "wutheringwaves",
@@ -1882,87 +1898,6 @@
           "url": "https://i0.hdslb.com/bfs/new_dyn/96f9344a1540f5044656324b9901ed951955897084.jpg",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/96f9344a1540f5044656324b9901ed951955897084.jpg",
           "local": "https://i0.hdslb.com/bfs/new_dyn/96f9344a1540f5044656324b9901ed951955897084.jpg"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1277089629788438533",
-      "game_key": "wutheringwaves",
-      "game_name": "鸣潮",
-      "title": "#鸣潮# #鸣潮3.8版本# #鸣潮绯雪# 档案回顾 | 预求身——绯雪",
-      "summary": "#鸣潮# #鸣潮3.8版本# #鸣潮绯雪#\n档案回顾 | 预求身——绯雪\n来自苇原的灼樱巫女，现今以特别对策组唯一成员的身份在拉海洛停留。\n——————————————————\n《鸣潮》3.8版本「旧梦凋零的百合」已开启！\n下载游戏：https://www.biligame.com/detail/?id=108820",
-      "url": "https://www.bilibili.com/opus/1277089629788438533",
-      "published_at": "2026-12-02T12:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/bf2a598b00e19aad85ff5f7904e048681955897084.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/bf2a598b00e19aad85ff5f7904e048681955897084.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/bf2a598b00e19aad85ff5f7904e048681955897084.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/6c740f98fbc64cbbb8281fb40cfa18d51955897084.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/6c740f98fbc64cbbb8281fb40cfa18d51955897084.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/6c740f98fbc64cbbb8281fb40cfa18d51955897084.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/b1038a6064e45e7909a362bc5336e91b1955897084.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/b1038a6064e45e7909a362bc5336e91b1955897084.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/b1038a6064e45e7909a362bc5336e91b1955897084.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/1159b2d3d720e5ad5934b3dd5e597d501955897084.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/1159b2d3d720e5ad5934b3dd5e597d501955897084.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/1159b2d3d720e5ad5934b3dd5e597d501955897084.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/c3e8d3d3a4ef4cc077d9772ea974870c1955897084.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/c3e8d3d3a4ef4cc077d9772ea974870c1955897084.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/c3e8d3d3a4ef4cc077d9772ea974870c1955897084.png"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1277074167887298592",
-      "game_key": "wutheringwaves",
-      "game_name": "鸣潮",
-      "title": "#鸣潮# #鸣潮3.8版本# 【3.8版本】[角色/武器活动唤取・第二期]",
-      "summary": "#鸣潮# #鸣潮3.8版本# \n【3.8版本】[角色/武器活动唤取・第二期]\n[牵翎祈万声]、[斟雨祝荷风]、[雪色所映千般未来]角色活动唤取，「天之苍苍」、「栖霞饮露」、「灼霜」武器活动唤取限时开启！\n✦活动时间：2026年12月3日10:00 ~ 2026年12月21日11:59（服务器时间）\n✦更多活动详细说明，请前往游戏内【唤取】界面查看。\n——————————————————\n《鸣潮》3.8版本「旧梦凋零的百合」已开启！\n下载游戏：https://www.biligame.com/detail/?id=108820",
-      "url": "https://www.bilibili.com/opus/1277074167887298592",
-      "published_at": "2026-12-02T11:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/fedda4a6b21b08b186cb5b7d919adae01955897084.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/fedda4a6b21b08b186cb5b7d919adae01955897084.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/fedda4a6b21b08b186cb5b7d919adae01955897084.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/33ffe25357664714080b7aec8c9e2b171955897084.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/33ffe25357664714080b7aec8c9e2b171955897084.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/33ffe25357664714080b7aec8c9e2b171955897084.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/e06e280255eae7decc737d093d31c0071955897084.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/e06e280255eae7decc737d093d31c0071955897084.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/e06e280255eae7decc737d093d31c0071955897084.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/78ae2df723ca845f6dcdd54c975afd591955897084.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/78ae2df723ca845f6dcdd54c975afd591955897084.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/78ae2df723ca845f6dcdd54c975afd591955897084.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/d26d0e26f2658603bedabef0906379691955897084.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/d26d0e26f2658603bedabef0906379691955897084.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/d26d0e26f2658603bedabef0906379691955897084.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/933a3cb73e46e15eb11df4961c50d0d41955897084.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/933a3cb73e46e15eb11df4961c50d0d41955897084.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/933a3cb73e46e15eb11df4961c50d0d41955897084.jpg"
         }
       ],
       "cover": null

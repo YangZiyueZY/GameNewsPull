@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T00:09:47+08:00",
+  "generated_at": "2026-12-24T15:43:46+08:00",
   "sources": [
     {
       "id": "planet-cms-news",
@@ -8,7 +8,7 @@
     },
     {
       "id": "silverpalace-site-news",
-      "candidates": 18,
+      "candidates": 19,
       "ok": true
     }
   ],
@@ -387,6 +387,22 @@
       ],
       "source_mid": "3546622923377024",
       "source_name": "星布谷地官网"
+    },
+    {
+      "id": "sp-site:54",
+      "game_key": "silverpalace",
+      "game_name": "白银之城",
+      "type": "dynamic",
+      "title": "修复与优化说明",
+      "summary": "",
+      "published_at": "2026-12-24T15:08:51+08:00",
+      "url": "https://www.silverpalace.cn/zh-cn/newsDetail?id=54",
+      "cover": "https://tinystatic.happyelements.cn/official/image/20261224/a44f677cb178496aa57c7b8c7d041609.jpg",
+      "images": [
+        "https://tinystatic.happyelements.cn/official/image/20261224/a44f677cb178496aa57c7b8c7d041609.jpg"
+      ],
+      "source_mid": "3546879304403742",
+      "source_name": "白银之城官网"
     },
     {
       "id": "sp-site:52",

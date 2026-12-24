@@ -1,9 +1,9 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-24T00:09:47+08:00",
-  "generated_at_utc": "2026-12-23T16:09:47.000Z",
-  "count": 1151,
+  "generated_at": "2026-12-24T15:43:46+08:00",
+  "generated_at_utc": "2026-12-24T07:43:46.000Z",
+  "count": 1147,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
@@ -591,6 +591,26 @@
           "type": "media",
           "id": "azurlane:BV14QynzPEUj",
           "title": "《碧蓝航线》「真理学院的转校生」活动前瞻"
+        }
+      ]
+    },
+    {
+      "url": "https://i0.hdslb.com/bfs/archive/6cf17b3e12db6c258bfca35e6a7586a7f67890d6.jpg",
+      "fallback": "https://i0.hdslb.com/bfs/archive/6cf17b3e12db6c258bfca35e6a7586a7f67890d6.jpg",
+      "local": "https://i0.hdslb.com/bfs/archive/6cf17b3e12db6c258bfca35e6a7586a7f67890d6.jpg",
+      "kind": "media_poster",
+      "game_key": "azurlane",
+      "game_name": "碧蓝航线",
+      "usages": [
+        {
+          "type": "media",
+          "id": "azurlane:BV154SszvELj",
+          "title": "《碧蓝航线》「致我的主角」主题换装PV"
+        },
+        {
+          "type": "news",
+          "id": "1285253643184898052",
+          "title": "《碧蓝航线》「致我的主角」主题换装PV"
         }
       ]
     },
@@ -1461,11 +1481,6 @@
           "type": "media",
           "id": "petitplanet:BV1zi1YzdE84",
           "title": "《星布谷地》主题家具PV |「花野栖居」"
-        },
-        {
-          "type": "news",
-          "id": "1277089666276786193",
-          "title": "《星布谷地》主题家具PV |「花野栖居」"
         }
       ]
     },
@@ -1911,6 +1926,26 @@
           "type": "news",
           "id": "1283753750461153392",
           "title": "《鸣潮》共鸣者「安娜」PV | 筹码"
+        }
+      ]
+    },
+    {
+      "url": "https://i1.hdslb.com/bfs/archive/d80b5d57a444439f4791d3c65f37fba8e9e6d6fa.jpg",
+      "fallback": "https://i1.hdslb.com/bfs/archive/d80b5d57a444439f4791d3c65f37fba8e9e6d6fa.jpg",
+      "local": "https://i1.hdslb.com/bfs/archive/d80b5d57a444439f4791d3c65f37fba8e9e6d6fa.jpg",
+      "kind": "media_poster",
+      "game_key": "wutheringwaves",
+      "game_name": "鸣潮",
+      "usages": [
+        {
+          "type": "media",
+          "id": "wutheringwaves:BV1fZSszVEnE",
+          "title": "《鸣潮》剧情动画 | 失焦的旧梦"
+        },
+        {
+          "type": "news",
+          "id": "1285253621765636132",
+          "title": "《鸣潮》剧情动画 | 失焦的旧梦"
         }
       ]
     },
@@ -3061,21 +3096,6 @@
           "type": "news",
           "id": "1280042849301168144",
           "title": "#123罗德岛！？##明日方舟# 明日方舟官方四格漫画《123罗德岛！？》"
-        }
-      ]
-    },
-    {
-      "url": "https://i0.hdslb.com/bfs/new_dyn/a83fc0f7abfc722b0abe9b8b7e1a6bdd161775300.jpg",
-      "fallback": "https://i0.hdslb.com/bfs/new_dyn/a83fc0f7abfc722b0abe9b8b7e1a6bdd161775300.jpg",
-      "local": "https://i0.hdslb.com/bfs/new_dyn/a83fc0f7abfc722b0abe9b8b7e1a6bdd161775300.jpg",
-      "kind": "news_image",
-      "game_key": "arknights",
-      "game_name": "明日方舟",
-      "usages": [
-        {
-          "type": "news",
-          "id": "1277089629815701539",
-          "title": "SideStory「星星不愿入睡」现已开启！"
         }
       ]
     },
@@ -5210,6 +5230,21 @@
       ]
     },
     {
+      "url": "https://i0.hdslb.com/bfs/new_dyn/bf4eccefa287adcd72d99ae4587886f51603498.jpg",
+      "fallback": "https://i0.hdslb.com/bfs/new_dyn/bf4eccefa287adcd72d99ae4587886f51603498.jpg",
+      "local": "https://i0.hdslb.com/bfs/new_dyn/bf4eccefa287adcd72d99ae4587886f51603498.jpg",
+      "kind": "news_image",
+      "game_key": "azurpromilia",
+      "game_name": "蓝色星原：旅谣",
+      "usages": [
+        {
+          "type": "news",
+          "id": "1285284463914254338",
+          "title": "热门游戏《蓝色星原:旅谣》 诺诺1/7手办登场！12月24日开始预定！"
+        }
+      ]
+    },
+    {
       "url": "https://i0.hdslb.com/bfs/new_dyn/bf7785d2f38fc165b8335cf2b993c1593546569016085336.jpg",
       "fallback": "https://i0.hdslb.com/bfs/new_dyn/bf7785d2f38fc165b8335cf2b993c1593546569016085336.jpg",
       "local": "https://i0.hdslb.com/bfs/new_dyn/bf7785d2f38fc165b8335cf2b993c1593546569016085336.jpg",
@@ -5375,6 +5410,21 @@
       ]
     },
     {
+      "url": "https://i0.hdslb.com/bfs/new_dyn/172326c9d661109f5f34c328b8f225743493265644980448.jpg",
+      "fallback": "https://i0.hdslb.com/bfs/new_dyn/172326c9d661109f5f34c328b8f225743493265644980448.jpg",
+      "local": "https://i0.hdslb.com/bfs/new_dyn/172326c9d661109f5f34c328b8f225743493265644980448.jpg",
+      "kind": "news_image",
+      "game_key": "bluearchive",
+      "game_name": "蔚蓝档案",
+      "usages": [
+        {
+          "type": "news",
+          "id": "1285238041740312581",
+          "title": "#蔚蓝档案# 山海经与红冬展开了一场交流会。"
+        }
+      ]
+    },
+    {
       "url": "https://i0.hdslb.com/bfs/new_dyn/22cfb75a1b50fdf37a8b721fdedca33e3493265644980448.jpg",
       "fallback": "https://i0.hdslb.com/bfs/new_dyn/22cfb75a1b50fdf37a8b721fdedca33e3493265644980448.jpg",
       "local": "https://i0.hdslb.com/bfs/new_dyn/22cfb75a1b50fdf37a8b721fdedca33e3493265644980448.jpg",
@@ -5446,21 +5496,6 @@
           "type": "news",
           "id": "1280831405318733830",
           "title": "#蔚蓝档案# //////////档案启封//////////"
-        }
-      ]
-    },
-    {
-      "url": "https://i0.hdslb.com/bfs/new_dyn/3f242c13ce932afcc3cb71af85cd38743493265644980448.jpg",
-      "fallback": "https://i0.hdslb.com/bfs/new_dyn/3f242c13ce932afcc3cb71af85cd38743493265644980448.jpg",
-      "local": "https://i0.hdslb.com/bfs/new_dyn/3f242c13ce932afcc3cb71af85cd38743493265644980448.jpg",
-      "kind": "news_image",
-      "game_key": "bluearchive",
-      "game_name": "蔚蓝档案",
-      "usages": [
-        {
-          "type": "news",
-          "id": "1277074167918755845",
-          "title": "#蔚蓝档案# 限时活动：沙勒总决算即将开启！完成活动可获得秘仪之书碎片等奖励。"
         }
       ]
     },
@@ -5611,6 +5646,21 @@
           "type": "news",
           "id": "1281527189969305624",
           "title": "#蔚蓝档案# //////////档案启封//////////"
+        }
+      ]
+    },
+    {
+      "url": "https://i0.hdslb.com/bfs/new_dyn/7892c3e150d40812bc53f40406c857d03493265644980448.png",
+      "fallback": "https://i0.hdslb.com/bfs/new_dyn/7892c3e150d40812bc53f40406c857d03493265644980448.png",
+      "local": "https://i0.hdslb.com/bfs/new_dyn/7892c3e150d40812bc53f40406c857d03493265644980448.png",
+      "kind": "news_image",
+      "game_key": "bluearchive",
+      "game_name": "蔚蓝档案",
+      "usages": [
+        {
+          "type": "news",
+          "id": "1285253503639355395",
+          "title": "#蔚蓝档案# 《蔚蓝档案》× QQ超级会员 全新头像&气泡联动装扮第三期现已上架！"
         }
       ]
     },
@@ -5931,6 +5981,21 @@
           "type": "news",
           "id": "1282029737653305366",
           "title": "#明日方舟终末地##终末回响# 「2027明日方舟：终末地终末回响专场演出-镌宇留声」将于【12月15日 19:00】…"
+        }
+      ]
+    },
+    {
+      "url": "https://i0.hdslb.com/bfs/new_dyn/295c98738c24c3827d838e0d9a18c26b1265652806.jpg",
+      "fallback": "https://i0.hdslb.com/bfs/new_dyn/295c98738c24c3827d838e0d9a18c26b1265652806.jpg",
+      "local": "https://i0.hdslb.com/bfs/new_dyn/295c98738c24c3827d838e0d9a18c26b1265652806.jpg",
+      "kind": "news_image",
+      "game_key": "endfield",
+      "game_name": "明日方舟：终末地",
+      "usages": [
+        {
+          "type": "news",
+          "id": "1285300363841241096",
+          "title": "#明日方舟终末地##苍白的终结者# 《明日方舟：终末地》周年庆典&2.0版本前瞻特别节目即将于12月29日晚19:30…"
         }
       ]
     },
@@ -6445,6 +6510,21 @@
       ]
     },
     {
+      "url": "https://i0.hdslb.com/bfs/new_dyn/13839985f562dc5c0f24c7e44b7959e5401742377.jpg",
+      "fallback": "https://i0.hdslb.com/bfs/new_dyn/13839985f562dc5c0f24c7e44b7959e5401742377.jpg",
+      "local": "https://i0.hdslb.com/bfs/new_dyn/13839985f562dc5c0f24c7e44b7959e5401742377.jpg",
+      "kind": "news_image",
+      "game_key": "genshin",
+      "game_name": "原神",
+      "usages": [
+        {
+          "type": "news",
+          "id": "1285253503645646857",
+          "title": "#原神# #达妮卡# 作为宫廷女仆长，达妮卡不仅要维持至冬宫的整洁与秩序、处理繁杂的日常事务，还需要对预备女仆进行培训。"
+        }
+      ]
+    },
+    {
       "url": "https://i0.hdslb.com/bfs/new_dyn/15489a07647c7638644c97cba5b1f2a5401742377.jpg",
       "fallback": "https://i0.hdslb.com/bfs/new_dyn/15489a07647c7638644c97cba5b1f2a5401742377.jpg",
       "local": "https://i0.hdslb.com/bfs/new_dyn/15489a07647c7638644c97cba5b1f2a5401742377.jpg",
@@ -6741,21 +6821,6 @@
           "type": "news",
           "id": "1279317429352136706",
           "title": "#原神# #原神7.3版本# #她所眷爱的世界# 旅行者好！「神铸赋形」祈愿将于12月16日7.3版本更新后开启，期间…"
-        }
-      ]
-    },
-    {
-      "url": "https://i0.hdslb.com/bfs/new_dyn/3bb5ecbae0dc02687aa4a088d92b9054401742377.jpg",
-      "fallback": "https://i0.hdslb.com/bfs/new_dyn/3bb5ecbae0dc02687aa4a088d92b9054401742377.jpg",
-      "local": "https://i0.hdslb.com/bfs/new_dyn/3bb5ecbae0dc02687aa4a088d92b9054401742377.jpg",
-      "kind": "news_image",
-      "game_key": "genshin",
-      "game_name": "原神",
-      "usages": [
-        {
-          "type": "news",
-          "id": "1277089629759078408",
-          "title": "#原神# #甘雨# #生日快乐# 唔，我看看，旅行者要找的资料文件在——书架第三排的中间位置。"
         }
       ]
     },
@@ -8070,6 +8135,21 @@
       ]
     },
     {
+      "url": "https://i0.hdslb.com/bfs/new_dyn/4089fd1deff1169f91614c79709bcf4c1340190821.png",
+      "fallback": "https://i0.hdslb.com/bfs/new_dyn/4089fd1deff1169f91614c79709bcf4c1340190821.png",
+      "local": "https://i0.hdslb.com/bfs/new_dyn/4089fd1deff1169f91614c79709bcf4c1340190821.png",
+      "kind": "news_image",
+      "game_key": "hsr",
+      "game_name": "崩坏：星穹铁道",
+      "usages": [
+        {
+          "type": "news",
+          "id": "1285238041753944116",
+          "title": "#崩坏星穹铁道# #来自胶卷的旅客# 欢迎来到千星城 | 异常事物收容须知"
+        }
+      ]
+    },
+    {
       "url": "https://i0.hdslb.com/bfs/new_dyn/4f8cfdf17fafc02e4e571f5f7d7485b31340190821.gif",
       "fallback": "https://i0.hdslb.com/bfs/new_dyn/4f8cfdf17fafc02e4e571f5f7d7485b31340190821.gif",
       "local": "https://i0.hdslb.com/bfs/new_dyn/4f8cfdf17fafc02e4e571f5f7d7485b31340190821.gif",
@@ -8081,6 +8161,21 @@
           "type": "news",
           "id": "1282640445513400326",
           "title": "#崩坏星穹铁道# #来自胶卷的旅客# #星穹铁道绝区零联动# 角色前瞻 | 耀嘉音"
+        }
+      ]
+    },
+    {
+      "url": "https://i0.hdslb.com/bfs/new_dyn/561df025e44bbd5784f6cffb1e703fa31340190821.png",
+      "fallback": "https://i0.hdslb.com/bfs/new_dyn/561df025e44bbd5784f6cffb1e703fa31340190821.png",
+      "local": "https://i0.hdslb.com/bfs/new_dyn/561df025e44bbd5784f6cffb1e703fa31340190821.png",
+      "kind": "news_image",
+      "game_key": "hsr",
+      "game_name": "崩坏：星穹铁道",
+      "usages": [
+        {
+          "type": "news",
+          "id": "1285238041753944116",
+          "title": "#崩坏星穹铁道# #来自胶卷的旅客# 欢迎来到千星城 | 异常事物收容须知"
         }
       ]
     },
@@ -8220,6 +8315,21 @@
       ]
     },
     {
+      "url": "https://i0.hdslb.com/bfs/new_dyn/7b5155d5469245f54455f6fe2217fbe71340190821.png",
+      "fallback": "https://i0.hdslb.com/bfs/new_dyn/7b5155d5469245f54455f6fe2217fbe71340190821.png",
+      "local": "https://i0.hdslb.com/bfs/new_dyn/7b5155d5469245f54455f6fe2217fbe71340190821.png",
+      "kind": "news_image",
+      "game_key": "hsr",
+      "game_name": "崩坏：星穹铁道",
+      "usages": [
+        {
+          "type": "news",
+          "id": "1285238041753944116",
+          "title": "#崩坏星穹铁道# #来自胶卷的旅客# 欢迎来到千星城 | 异常事物收容须知"
+        }
+      ]
+    },
+    {
       "url": "https://i0.hdslb.com/bfs/new_dyn/8106741829f039c9771069511fc3f9d21340190821.jpg",
       "fallback": "https://i0.hdslb.com/bfs/new_dyn/8106741829f039c9771069511fc3f9d21340190821.jpg",
       "local": "https://i0.hdslb.com/bfs/new_dyn/8106741829f039c9771069511fc3f9d21340190821.jpg",
@@ -8230,6 +8340,11 @@
         {
           "type": "news",
           "id": "1284990651661811735",
+          "title": "#崩坏星穹铁道# #星穹铁道音乐# 活动音乐专辑《星空剧场4》即将上线"
+        },
+        {
+          "type": "news",
+          "id": "1285223140392173572",
           "title": "#崩坏星穹铁道# #星穹铁道音乐# 活动音乐专辑《星空剧场4》即将上线"
         }
       ]
@@ -8361,6 +8476,21 @@
           "type": "news",
           "id": "1282640445513400326",
           "title": "#崩坏星穹铁道# #来自胶卷的旅客# #星穹铁道绝区零联动# 角色前瞻 | 耀嘉音"
+        }
+      ]
+    },
+    {
+      "url": "https://i0.hdslb.com/bfs/new_dyn/98db1087a72e46052bbb27283b6f64061340190821.png",
+      "fallback": "https://i0.hdslb.com/bfs/new_dyn/98db1087a72e46052bbb27283b6f64061340190821.png",
+      "local": "https://i0.hdslb.com/bfs/new_dyn/98db1087a72e46052bbb27283b6f64061340190821.png",
+      "kind": "news_image",
+      "game_key": "hsr",
+      "game_name": "崩坏：星穹铁道",
+      "usages": [
+        {
+          "type": "news",
+          "id": "1285238041753944116",
+          "title": "#崩坏星穹铁道# #来自胶卷的旅客# 欢迎来到千星城 | 异常事物收容须知"
         }
       ]
     },
@@ -8530,6 +8660,36 @@
       ]
     },
     {
+      "url": "https://i0.hdslb.com/bfs/new_dyn/d10e7eff8c2de767e38b66ed6f10c9d61340190821.png",
+      "fallback": "https://i0.hdslb.com/bfs/new_dyn/d10e7eff8c2de767e38b66ed6f10c9d61340190821.png",
+      "local": "https://i0.hdslb.com/bfs/new_dyn/d10e7eff8c2de767e38b66ed6f10c9d61340190821.png",
+      "kind": "news_image",
+      "game_key": "hsr",
+      "game_name": "崩坏：星穹铁道",
+      "usages": [
+        {
+          "type": "news",
+          "id": "1285238041753944116",
+          "title": "#崩坏星穹铁道# #来自胶卷的旅客# 欢迎来到千星城 | 异常事物收容须知"
+        }
+      ]
+    },
+    {
+      "url": "https://i0.hdslb.com/bfs/new_dyn/d2cbd390dcb431eac714ebeeccda8d9b1340190821.png",
+      "fallback": "https://i0.hdslb.com/bfs/new_dyn/d2cbd390dcb431eac714ebeeccda8d9b1340190821.png",
+      "local": "https://i0.hdslb.com/bfs/new_dyn/d2cbd390dcb431eac714ebeeccda8d9b1340190821.png",
+      "kind": "news_image",
+      "game_key": "hsr",
+      "game_name": "崩坏：星穹铁道",
+      "usages": [
+        {
+          "type": "news",
+          "id": "1285238041753944116",
+          "title": "#崩坏星穹铁道# #来自胶卷的旅客# 欢迎来到千星城 | 异常事物收容须知"
+        }
+      ]
+    },
+    {
       "url": "https://i0.hdslb.com/bfs/new_dyn/d41395cb7ced7f3a538c38e65f5a31b31340190821.png",
       "fallback": "https://i0.hdslb.com/bfs/new_dyn/d41395cb7ced7f3a538c38e65f5a31b31340190821.png",
       "local": "https://i0.hdslb.com/bfs/new_dyn/d41395cb7ced7f3a538c38e65f5a31b31340190821.png",
@@ -8666,6 +8826,21 @@
           "type": "news",
           "id": "1282996199793623060",
           "title": "#星穹铁道绝区零联动# #萌物大乱斗# 「萌物大乱斗」线下展览活动情报"
+        }
+      ]
+    },
+    {
+      "url": "https://i0.hdslb.com/bfs/new_dyn/f972bd5fa711dc328c9b3a713bca75471340190821.png",
+      "fallback": "https://i0.hdslb.com/bfs/new_dyn/f972bd5fa711dc328c9b3a713bca75471340190821.png",
+      "local": "https://i0.hdslb.com/bfs/new_dyn/f972bd5fa711dc328c9b3a713bca75471340190821.png",
+      "kind": "news_image",
+      "game_key": "hsr",
+      "game_name": "崩坏：星穹铁道",
+      "usages": [
+        {
+          "type": "news",
+          "id": "1285238041753944116",
+          "title": "#崩坏星穹铁道# #来自胶卷的旅客# 欢迎来到千星城 | 异常事物收容须知"
         }
       ]
     },
@@ -13200,6 +13375,21 @@
       ]
     },
     {
+      "url": "https://tinystatic.happyelements.cn/official/image/20261224/a44f677cb178496aa57c7b8c7d041609.jpg",
+      "fallback": "https://tinystatic.happyelements.cn/official/image/20261224/a44f677cb178496aa57c7b8c7d041609.jpg",
+      "local": "https://tinystatic.happyelements.cn/official/image/20261224/a44f677cb178496aa57c7b8c7d041609.jpg",
+      "kind": "news_image",
+      "game_key": "silverpalace",
+      "game_name": "白银之城",
+      "usages": [
+        {
+          "type": "news",
+          "id": "sp-site:54",
+          "title": "修复与优化说明"
+        }
+      ]
+    },
+    {
       "url": "https://i0.hdslb.com/bfs/new_dyn/00ec7a001ff24fffd57d9b127bb624dc1955897084.png",
       "fallback": "https://i0.hdslb.com/bfs/new_dyn/00ec7a001ff24fffd57d9b127bb624dc1955897084.png",
       "local": "https://i0.hdslb.com/bfs/new_dyn/00ec7a001ff24fffd57d9b127bb624dc1955897084.png",
@@ -13346,21 +13536,6 @@
           "type": "news",
           "id": "1281527189990277139",
           "title": "#鸣潮# #鸣潮4.0版本# #鸣潮永明的烬焰# #鸣潮年度篇章# 全新共鸣模态解明 | 恒谐"
-        }
-      ]
-    },
-    {
-      "url": "https://i0.hdslb.com/bfs/new_dyn/1159b2d3d720e5ad5934b3dd5e597d501955897084.jpg",
-      "fallback": "https://i0.hdslb.com/bfs/new_dyn/1159b2d3d720e5ad5934b3dd5e597d501955897084.jpg",
-      "local": "https://i0.hdslb.com/bfs/new_dyn/1159b2d3d720e5ad5934b3dd5e597d501955897084.jpg",
-      "kind": "news_image",
-      "game_key": "wutheringwaves",
-      "game_name": "鸣潮",
-      "usages": [
-        {
-          "type": "news",
-          "id": "1277089629788438533",
-          "title": "#鸣潮# #鸣潮3.8版本# #鸣潮绯雪# 档案回顾 | 预求身——绯雪"
         }
       ]
     },
@@ -13736,21 +13911,6 @@
           "type": "news",
           "id": "1282006508319539201",
           "title": "#鸣潮# #鸣潮4.0版本# #鸣潮永明的烬焰# #鸣潮年度篇章# 全新载具介绍 | 隧铠"
-        }
-      ]
-    },
-    {
-      "url": "https://i0.hdslb.com/bfs/new_dyn/33ffe25357664714080b7aec8c9e2b171955897084.jpg",
-      "fallback": "https://i0.hdslb.com/bfs/new_dyn/33ffe25357664714080b7aec8c9e2b171955897084.jpg",
-      "local": "https://i0.hdslb.com/bfs/new_dyn/33ffe25357664714080b7aec8c9e2b171955897084.jpg",
-      "kind": "news_image",
-      "game_key": "wutheringwaves",
-      "game_name": "鸣潮",
-      "usages": [
-        {
-          "type": "news",
-          "id": "1277074167887298592",
-          "title": "#鸣潮# #鸣潮3.8版本# 【3.8版本】[角色/武器活动唤取・第二期]"
         }
       ]
     },
@@ -14190,21 +14350,6 @@
       ]
     },
     {
-      "url": "https://i0.hdslb.com/bfs/new_dyn/6c740f98fbc64cbbb8281fb40cfa18d51955897084.jpg",
-      "fallback": "https://i0.hdslb.com/bfs/new_dyn/6c740f98fbc64cbbb8281fb40cfa18d51955897084.jpg",
-      "local": "https://i0.hdslb.com/bfs/new_dyn/6c740f98fbc64cbbb8281fb40cfa18d51955897084.jpg",
-      "kind": "news_image",
-      "game_key": "wutheringwaves",
-      "game_name": "鸣潮",
-      "usages": [
-        {
-          "type": "news",
-          "id": "1277089629788438533",
-          "title": "#鸣潮# #鸣潮3.8版本# #鸣潮绯雪# 档案回顾 | 预求身——绯雪"
-        }
-      ]
-    },
-    {
       "url": "https://i0.hdslb.com/bfs/new_dyn/70abea5066438c82565ce81505074cb81955897084.png",
       "fallback": "https://i0.hdslb.com/bfs/new_dyn/70abea5066438c82565ce81505074cb81955897084.png",
       "local": "https://i0.hdslb.com/bfs/new_dyn/70abea5066438c82565ce81505074cb81955897084.png",
@@ -14326,21 +14471,6 @@
           "type": "news",
           "id": "1280877790945607688",
           "title": "#鸣潮# #鸣潮4.0版本# #鸣潮永明的烬焰# #鸣潮年度篇章# 《寰宇人类注疏：威胁集录》——新联邦·布法罗山脉 …"
-        }
-      ]
-    },
-    {
-      "url": "https://i0.hdslb.com/bfs/new_dyn/78ae2df723ca845f6dcdd54c975afd591955897084.jpg",
-      "fallback": "https://i0.hdslb.com/bfs/new_dyn/78ae2df723ca845f6dcdd54c975afd591955897084.jpg",
-      "local": "https://i0.hdslb.com/bfs/new_dyn/78ae2df723ca845f6dcdd54c975afd591955897084.jpg",
-      "kind": "news_image",
-      "game_key": "wutheringwaves",
-      "game_name": "鸣潮",
-      "usages": [
-        {
-          "type": "news",
-          "id": "1277074167887298592",
-          "title": "#鸣潮# #鸣潮3.8版本# 【3.8版本】[角色/武器活动唤取・第二期]"
         }
       ]
     },
@@ -14635,21 +14765,6 @@
       ]
     },
     {
-      "url": "https://i0.hdslb.com/bfs/new_dyn/933a3cb73e46e15eb11df4961c50d0d41955897084.jpg",
-      "fallback": "https://i0.hdslb.com/bfs/new_dyn/933a3cb73e46e15eb11df4961c50d0d41955897084.jpg",
-      "local": "https://i0.hdslb.com/bfs/new_dyn/933a3cb73e46e15eb11df4961c50d0d41955897084.jpg",
-      "kind": "news_image",
-      "game_key": "wutheringwaves",
-      "game_name": "鸣潮",
-      "usages": [
-        {
-          "type": "news",
-          "id": "1277074167887298592",
-          "title": "#鸣潮# #鸣潮3.8版本# 【3.8版本】[角色/武器活动唤取・第二期]"
-        }
-      ]
-    },
-    {
       "url": "https://i0.hdslb.com/bfs/new_dyn/93f41a348c3e035ee355681b7dc9685f1955897084.jpg",
       "fallback": "https://i0.hdslb.com/bfs/new_dyn/93f41a348c3e035ee355681b7dc9685f1955897084.jpg",
       "local": "https://i0.hdslb.com/bfs/new_dyn/93f41a348c3e035ee355681b7dc9685f1955897084.jpg",
@@ -14815,21 +14930,6 @@
       ]
     },
     {
-      "url": "https://i0.hdslb.com/bfs/new_dyn/b1038a6064e45e7909a362bc5336e91b1955897084.jpg",
-      "fallback": "https://i0.hdslb.com/bfs/new_dyn/b1038a6064e45e7909a362bc5336e91b1955897084.jpg",
-      "local": "https://i0.hdslb.com/bfs/new_dyn/b1038a6064e45e7909a362bc5336e91b1955897084.jpg",
-      "kind": "news_image",
-      "game_key": "wutheringwaves",
-      "game_name": "鸣潮",
-      "usages": [
-        {
-          "type": "news",
-          "id": "1277089629788438533",
-          "title": "#鸣潮# #鸣潮3.8版本# #鸣潮绯雪# 档案回顾 | 预求身——绯雪"
-        }
-      ]
-    },
-    {
       "url": "https://i0.hdslb.com/bfs/new_dyn/b4b5a01170c5e7e85282af3bcc69d6b31955897084.gif",
       "fallback": "https://i0.hdslb.com/bfs/new_dyn/b4b5a01170c5e7e85282af3bcc69d6b31955897084.gif",
       "local": "https://i0.hdslb.com/bfs/new_dyn/b4b5a01170c5e7e85282af3bcc69d6b31955897084.gif",
@@ -14890,21 +14990,6 @@
       ]
     },
     {
-      "url": "https://i0.hdslb.com/bfs/new_dyn/bf2a598b00e19aad85ff5f7904e048681955897084.jpg",
-      "fallback": "https://i0.hdslb.com/bfs/new_dyn/bf2a598b00e19aad85ff5f7904e048681955897084.jpg",
-      "local": "https://i0.hdslb.com/bfs/new_dyn/bf2a598b00e19aad85ff5f7904e048681955897084.jpg",
-      "kind": "news_image",
-      "game_key": "wutheringwaves",
-      "game_name": "鸣潮",
-      "usages": [
-        {
-          "type": "news",
-          "id": "1277089629788438533",
-          "title": "#鸣潮# #鸣潮3.8版本# #鸣潮绯雪# 档案回顾 | 预求身——绯雪"
-        }
-      ]
-    },
-    {
       "url": "https://i0.hdslb.com/bfs/new_dyn/c2138b4b9af09a2011e84945256f98ab1955897084.png",
       "fallback": "https://i0.hdslb.com/bfs/new_dyn/c2138b4b9af09a2011e84945256f98ab1955897084.png",
       "local": "https://i0.hdslb.com/bfs/new_dyn/c2138b4b9af09a2011e84945256f98ab1955897084.png",
@@ -14916,21 +15001,6 @@
           "type": "news",
           "id": "1280877790945607688",
           "title": "#鸣潮# #鸣潮4.0版本# #鸣潮永明的烬焰# #鸣潮年度篇章# 《寰宇人类注疏：威胁集录》——新联邦·布法罗山脉 …"
-        }
-      ]
-    },
-    {
-      "url": "https://i0.hdslb.com/bfs/new_dyn/c3e8d3d3a4ef4cc077d9772ea974870c1955897084.png",
-      "fallback": "https://i0.hdslb.com/bfs/new_dyn/c3e8d3d3a4ef4cc077d9772ea974870c1955897084.png",
-      "local": "https://i0.hdslb.com/bfs/new_dyn/c3e8d3d3a4ef4cc077d9772ea974870c1955897084.png",
-      "kind": "news_image",
-      "game_key": "wutheringwaves",
-      "game_name": "鸣潮",
-      "usages": [
-        {
-          "type": "news",
-          "id": "1277089629788438533",
-          "title": "#鸣潮# #鸣潮3.8版本# #鸣潮绯雪# 档案回顾 | 预求身——绯雪"
         }
       ]
     },
@@ -15036,21 +15106,6 @@
           "type": "news",
           "id": "1284233019430797316",
           "title": "#鸣潮# #鸣潮莫宁# #鸣潮4.0版本# #鸣潮永明的烬焰# #鸣潮年度篇章# 档案回顾 | 星枢演构——莫宁"
-        }
-      ]
-    },
-    {
-      "url": "https://i0.hdslb.com/bfs/new_dyn/d26d0e26f2658603bedabef0906379691955897084.jpg",
-      "fallback": "https://i0.hdslb.com/bfs/new_dyn/d26d0e26f2658603bedabef0906379691955897084.jpg",
-      "local": "https://i0.hdslb.com/bfs/new_dyn/d26d0e26f2658603bedabef0906379691955897084.jpg",
-      "kind": "news_image",
-      "game_key": "wutheringwaves",
-      "game_name": "鸣潮",
-      "usages": [
-        {
-          "type": "news",
-          "id": "1277074167887298592",
-          "title": "#鸣潮# #鸣潮3.8版本# 【3.8版本】[角色/武器活动唤取・第二期]"
         }
       ]
     },
@@ -15325,21 +15380,6 @@
       ]
     },
     {
-      "url": "https://i0.hdslb.com/bfs/new_dyn/e06e280255eae7decc737d093d31c0071955897084.jpg",
-      "fallback": "https://i0.hdslb.com/bfs/new_dyn/e06e280255eae7decc737d093d31c0071955897084.jpg",
-      "local": "https://i0.hdslb.com/bfs/new_dyn/e06e280255eae7decc737d093d31c0071955897084.jpg",
-      "kind": "news_image",
-      "game_key": "wutheringwaves",
-      "game_name": "鸣潮",
-      "usages": [
-        {
-          "type": "news",
-          "id": "1277074167887298592",
-          "title": "#鸣潮# #鸣潮3.8版本# 【3.8版本】[角色/武器活动唤取・第二期]"
-        }
-      ]
-    },
-    {
       "url": "https://i0.hdslb.com/bfs/new_dyn/e5d4c33231b7c1a442d30aa05937dc8f1955897084.jpg",
       "fallback": "https://i0.hdslb.com/bfs/new_dyn/e5d4c33231b7c1a442d30aa05937dc8f1955897084.jpg",
       "local": "https://i0.hdslb.com/bfs/new_dyn/e5d4c33231b7c1a442d30aa05937dc8f1955897084.jpg",
@@ -15576,21 +15616,6 @@
           "type": "news",
           "id": "1284126074740932644",
           "title": "#鸣潮# #鸣潮4.0版本# #鸣潮安娜# #鸣潮永明的烬焰# #鸣潮年度篇章# 「魇欲」武器活动唤取"
-        }
-      ]
-    },
-    {
-      "url": "https://i0.hdslb.com/bfs/new_dyn/fedda4a6b21b08b186cb5b7d919adae01955897084.jpg",
-      "fallback": "https://i0.hdslb.com/bfs/new_dyn/fedda4a6b21b08b186cb5b7d919adae01955897084.jpg",
-      "local": "https://i0.hdslb.com/bfs/new_dyn/fedda4a6b21b08b186cb5b7d919adae01955897084.jpg",
-      "kind": "news_image",
-      "game_key": "wutheringwaves",
-      "game_name": "鸣潮",
-      "usages": [
-        {
-          "type": "news",
-          "id": "1277074167887298592",
-          "title": "#鸣潮# #鸣潮3.8版本# 【3.8版本】[角色/武器活动唤取・第二期]"
         }
       ]
     },
@@ -16315,21 +16340,6 @@
       ]
     },
     {
-      "url": "https://i0.hdslb.com/bfs/new_dyn/2a00a54ccc12e3637e3a074d7a875ad31636034895.png",
-      "fallback": "https://i0.hdslb.com/bfs/new_dyn/2a00a54ccc12e3637e3a074d7a875ad31636034895.png",
-      "local": "https://i0.hdslb.com/bfs/new_dyn/2a00a54ccc12e3637e3a074d7a875ad31636034895.png",
-      "kind": "news_image",
-      "game_key": "zzz",
-      "game_name": "绝区零",
-      "usages": [
-        {
-          "type": "news",
-          "id": "1277091448723865651",
-          "title": "#绝区零# #长日终尽# 购买挽昼时装「晴夜闲游」相关问题说明&处理方案"
-        }
-      ]
-    },
-    {
       "url": "https://i0.hdslb.com/bfs/new_dyn/3b9c952f309a784e22d6829e9aae8a5c1636034895.png",
       "fallback": "https://i0.hdslb.com/bfs/new_dyn/3b9c952f309a784e22d6829e9aae8a5c1636034895.png",
       "local": "https://i0.hdslb.com/bfs/new_dyn/3b9c952f309a784e22d6829e9aae8a5c1636034895.png",
@@ -16431,21 +16441,6 @@
           "type": "news",
           "id": "1284140248116232211",
           "title": "#绝区零# #长日终尽# 「『嗯呢』从天降」活动说明"
-        }
-      ]
-    },
-    {
-      "url": "https://i0.hdslb.com/bfs/new_dyn/73d87fede2cd1b30b3ac57ca2b75d2e21636034895.jpg",
-      "fallback": "https://i0.hdslb.com/bfs/new_dyn/73d87fede2cd1b30b3ac57ca2b75d2e21636034895.jpg",
-      "local": "https://i0.hdslb.com/bfs/new_dyn/73d87fede2cd1b30b3ac57ca2b75d2e21636034895.jpg",
-      "kind": "news_image",
-      "game_key": "zzz",
-      "game_name": "绝区零",
-      "usages": [
-        {
-          "type": "news",
-          "id": "1277074167908270086",
-          "title": "#绝区零# #长日终尽# 长日终尽丨3.4版本内容一览（上期）"
         }
       ]
     },
@@ -16570,36 +16565,6 @@
       ]
     },
     {
-      "url": "https://i0.hdslb.com/bfs/new_dyn/cb7b949e41d98777b60d4154f338d4be1636034895.png",
-      "fallback": "https://i0.hdslb.com/bfs/new_dyn/cb7b949e41d98777b60d4154f338d4be1636034895.png",
-      "local": "https://i0.hdslb.com/bfs/new_dyn/cb7b949e41d98777b60d4154f338d4be1636034895.png",
-      "kind": "news_image",
-      "game_key": "zzz",
-      "game_name": "绝区零",
-      "usages": [
-        {
-          "type": "news",
-          "id": "1277097360724328466",
-          "title": "#绝区零# #长日终尽# 邦布们的说明书丨梦游布"
-        }
-      ]
-    },
-    {
-      "url": "https://i0.hdslb.com/bfs/new_dyn/cc2f7bcfdfe836be36ec17571f0c71b21636034895.jpg",
-      "fallback": "https://i0.hdslb.com/bfs/new_dyn/cc2f7bcfdfe836be36ec17571f0c71b21636034895.jpg",
-      "local": "https://i0.hdslb.com/bfs/new_dyn/cc2f7bcfdfe836be36ec17571f0c71b21636034895.jpg",
-      "kind": "news_image",
-      "game_key": "zzz",
-      "game_name": "绝区零",
-      "usages": [
-        {
-          "type": "news",
-          "id": "1277089629789487123",
-          "title": "#绝区零# #长日终尽# #绝区零星穹铁道联动# 邦布们的说明书丨「帕姆」"
-        }
-      ]
-    },
-    {
       "url": "https://i0.hdslb.com/bfs/new_dyn/d7e05f404386c92416d68085d0f9a70c1636034895.png",
       "fallback": "https://i0.hdslb.com/bfs/new_dyn/d7e05f404386c92416d68085d0f9a70c1636034895.png",
       "local": "https://i0.hdslb.com/bfs/new_dyn/d7e05f404386c92416d68085d0f9a70c1636034895.png",
@@ -16701,21 +16666,6 @@
           "type": "news",
           "id": "1285013859506061321",
           "title": "「特别的一天」纪念录像2026"
-        }
-      ]
-    },
-    {
-      "url": "https://i2.hdslb.com/bfs/archive/c14c724b7fd2a59e586e916dd2f4f61260fdbc3e.jpg",
-      "fallback": "https://i2.hdslb.com/bfs/archive/c14c724b7fd2a59e586e916dd2f4f61260fdbc3e.jpg",
-      "local": "https://i2.hdslb.com/bfs/archive/c14c724b7fd2a59e586e916dd2f4f61260fdbc3e.jpg",
-      "kind": "news_cover",
-      "game_key": "arknights",
-      "game_name": "明日方舟",
-      "usages": [
-        {
-          "type": "news",
-          "id": "1277074187220942889",
-          "title": "《明日方舟》EP - 午夜钟敲十三下"
         }
       ]
     },
@@ -16836,21 +16786,6 @@
           "type": "news",
           "id": "1281527239396032597",
           "title": "《明日方舟：终末地》「穿越甚大蘑境与你相逢」版本更新情报"
-        }
-      ]
-    },
-    {
-      "url": "https://i2.hdslb.com/bfs/archive/09a89ff348086b5999c7df4c37a18177889cadd1.jpg",
-      "fallback": "https://i2.hdslb.com/bfs/archive/09a89ff348086b5999c7df4c37a18177889cadd1.jpg",
-      "local": "https://i2.hdslb.com/bfs/archive/09a89ff348086b5999c7df4c37a18177889cadd1.jpg",
-      "kind": "news_cover",
-      "game_key": "endfield",
-      "game_name": "明日方舟：终末地",
-      "usages": [
-        {
-          "type": "news",
-          "id": "1277089722124992537",
-          "title": "铁痕电台游离信号 | 穿越甚大蘑境与你相逢OST"
         }
       ]
     },
@@ -16986,6 +16921,21 @@
           "type": "news",
           "id": "1282655961115263065",
           "title": "《崩坏：星穹铁道》走近星穹——「耀嘉音：是嘉音，也是佳音」"
+        }
+      ]
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/ef22b68175d05c62.jpg",
+      "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/ef22b68175d05c62.jpg",
+      "local": "img/ef22b68175d05c62.jpg",
+      "kind": "news_cover",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "usages": [
+        {
+          "type": "news",
+          "id": "1285238043879407712",
+          "title": "变装像呼吸一样简单"
         }
       ]
     },

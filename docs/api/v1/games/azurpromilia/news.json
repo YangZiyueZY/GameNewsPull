@@ -1,14 +1,32 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-24T00:09:47+08:00",
-  "generated_at_utc": "2026-12-23T16:09:47.000Z",
-  "count": 29,
+  "generated_at": "2026-12-24T15:43:46+08:00",
+  "generated_at_utc": "2026-12-24T07:43:46.000Z",
+  "count": 30,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "1285284463914254338",
+      "game_key": "azurpromilia",
+      "game_name": "蓝色星原：旅谣",
+      "title": "热门游戏《蓝色星原:旅谣》 诺诺1/7手办登场！12月24日开始预定！",
+      "summary": "心思单纯的小帕米「诺诺」手办化登场！星临者，速来收藏属于她的可爱瞬间！\n热门游戏《蓝色星原:旅谣》 诺诺1/7手办登场！12月24日开始预定！\n零售价:648元\n高度:约15cm\n材质:ABS PVC\n版权所有：上海蛮啾网络科技有限公司",
+      "url": "https://www.bilibili.com/opus/1285284463914254338",
+      "published_at": "2026-12-24T14:00:09+08:00",
+      "type": "forward",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/bf4eccefa287adcd72d99ae4587886f51603498.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/bf4eccefa287adcd72d99ae4587886f51603498.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/bf4eccefa287adcd72d99ae4587886f51603498.jpg"
+        }
+      ],
+      "cover": null
+    },
     {
       "id": "1284542257062477840",
       "game_key": "azurpromilia",

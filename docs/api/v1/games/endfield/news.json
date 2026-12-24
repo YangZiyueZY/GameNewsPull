@@ -1,14 +1,32 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-24T00:09:47+08:00",
-  "generated_at_utc": "2026-12-23T16:09:47.000Z",
+  "generated_at": "2026-12-24T15:43:46+08:00",
+  "generated_at_utc": "2026-12-24T07:43:46.000Z",
   "count": 21,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "1285300363841241096",
+      "game_key": "endfield",
+      "game_name": "明日方舟：终末地",
+      "title": "#明日方舟终末地##苍白的终结者# 《明日方舟：终末地》周年庆典&2.0版本前瞻特别节目即将于12月29日晚19:30…",
+      "summary": "#明日方舟终末地##苍白的终结者#\n《明日方舟：终末地》周年庆典&2.0版本前瞻特别节目即将于12月29日晚19:30播出。\n巨舰启程，风过荒原。\n管理员，随我们驶向前方吧，沉寂的土地正静候您的足音。\n\n观看地址:\nBilibili：https://live.bilibili.com/1921300321\n\n点击下方【预约直播】",
+      "url": "https://www.bilibili.com/opus/1285300363841241096",
+      "published_at": "2026-12-24T15:01:51+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/295c98738c24c3827d838e0d9a18c26b1265652806.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/295c98738c24c3827d838e0d9a18c26b1265652806.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/295c98738c24c3827d838e0d9a18c26b1265652806.jpg"
+        }
+      ],
+      "cover": null
+    },
     {
       "id": "1284511333319966792",
       "game_key": "endfield",
@@ -442,22 +460,6 @@
         }
       ],
       "cover": null
-    },
-    {
-      "id": "1277089722124992537",
-      "game_key": "endfield",
-      "game_name": "明日方舟：终末地",
-      "title": "铁痕电台游离信号 | 穿越甚大蘑境与你相逢OST",
-      "summary": "错误的频道，正确的质感。\n这里是铁痕电台，希望我们的信号没有被那些蘑菇干扰。\n等等，CheChe，你手上的蘑菇是从哪儿来的？",
-      "url": "https://www.bilibili.com/video/BV1aX1vzXEou",
-      "published_at": "2026-12-02T12:00:22+08:00",
-      "type": "video",
-      "images": [],
-      "cover": {
-        "url": "https://i2.hdslb.com/bfs/archive/09a89ff348086b5999c7df4c37a18177889cadd1.jpg",
-        "fallback": "https://i2.hdslb.com/bfs/archive/09a89ff348086b5999c7df4c37a18177889cadd1.jpg",
-        "local": "https://i2.hdslb.com/bfs/archive/09a89ff348086b5999c7df4c37a18177889cadd1.jpg"
-      }
     }
   ]
 }

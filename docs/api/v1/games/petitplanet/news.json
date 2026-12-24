@@ -1,14 +1,30 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-24T00:09:47+08:00",
-  "generated_at_utc": "2026-12-23T16:09:47.000Z",
+  "generated_at": "2026-12-24T15:43:46+08:00",
+  "generated_at_utc": "2026-12-24T07:43:46.000Z",
   "count": 68,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "1285238043879407712",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "title": "变装像呼吸一样简单",
+      "summary": "当我用色卡变装的方式打开星布谷地，所有人严肃感受(`・ω・´)\n\n⚝──✧─冬日得闲时─✧──⚝\n➤「沐雪季」现已开启，bilibili搜索《星布谷地》>>立即下载，共度暖冬~",
+      "url": "https://www.bilibili.com/video/BV11ZUSz4ES8",
+      "published_at": "2026-12-24T11:00:01+08:00",
+      "type": "video",
+      "images": [],
+      "cover": {
+        "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/ef22b68175d05c62.jpg",
+        "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/ef22b68175d05c62.jpg",
+        "local": "img/ef22b68175d05c62.jpg"
+      }
+    },
     {
       "id": "1284975226262650976",
       "game_key": "petitplanet",
@@ -2039,22 +2055,6 @@
         "url": "https://i0.hdslb.com/bfs/archive/edb29e41b9e99e1fbb5781ccc33c7557f06e2c2e.jpg",
         "fallback": "https://i0.hdslb.com/bfs/archive/edb29e41b9e99e1fbb5781ccc33c7557f06e2c2e.jpg",
         "local": "https://i0.hdslb.com/bfs/archive/edb29e41b9e99e1fbb5781ccc33c7557f06e2c2e.jpg"
-      }
-    },
-    {
-      "id": "1277089666276786193",
-      "game_key": "petitplanet",
-      "game_name": "星布谷地",
-      "title": "《星布谷地》主题家具PV |「花野栖居」",
-      "summary": "传说中，奥陌陌的彩色尾巴会指引着人们，\n悉心呵护一颗小小的星球从发芽到长大……\n\n2026年12月4日公测开服后 - 2027年2月24日 5:29:59（UTC+8），「星海唤舟」限时上新，欢迎种星人前往获取「花野栖居」主题家具套组。\n\n⚝──✧─上线倒计时2天─✧──⚝\n➤预下载现已开启！bilibili搜索《星布谷地》>>立即下载，期待与你相聚在繁星盛开处~\n➤预约即将截止！锁定「星空贴贴手灯」&「小星苗」套装等公测好礼。",
-      "url": "https://www.bilibili.com/video/BV1zi1YzdE84",
-      "published_at": "2026-12-02T12:00:09+08:00",
-      "type": "video",
-      "images": [],
-      "cover": {
-        "url": "https://i0.hdslb.com/bfs/archive/4a9b62f45db59bb2bfc57b327a668f90ff321c5c.jpg",
-        "fallback": "https://i0.hdslb.com/bfs/archive/4a9b62f45db59bb2bfc57b327a668f90ff321c5c.jpg",
-        "local": "https://i0.hdslb.com/bfs/archive/4a9b62f45db59bb2bfc57b327a668f90ff321c5c.jpg"
       }
     }
   ]

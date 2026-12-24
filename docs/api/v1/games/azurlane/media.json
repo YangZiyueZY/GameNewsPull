@@ -1,14 +1,37 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-24T00:09:47+08:00",
-  "generated_at_utc": "2026-12-23T16:09:47.000Z",
-  "count": 5,
+  "generated_at": "2026-12-24T15:43:46+08:00",
+  "generated_at_utc": "2026-12-24T07:43:46.000Z",
+  "count": 6,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "azurlane:BV154SszvELj",
+      "game_name": "碧蓝航线",
+      "game_key": "azurlane",
+      "category": "promotional_pv",
+      "category_label": "宣传影像",
+      "title": "《碧蓝航线》「致我的主角」主题换装PV",
+      "description": "冬夜的微光落进吧台，映亮杯盏、玫瑰与少女的侧影。\n女仆的裙摆掠过烛影，兔耳耳饰在灯下轻轻一晃~\n愿今夜的温暖，陪伴你的下一段旅程——\n更多信息可前往：https://game.bilibili.com/blhx/2026ndfyyjqx/\n\n>>全新换装限时登场<<\n上架时间：2026年12月24日维护后~2026年12月30日23:59 \n阿尔萨斯-「受缚的幻梦」【双形态换装】\n玛克西米莉安·伊梅拉-「宝藏与守护之龙」【Live2D+】\n瓦尔帕莱索-「独享偏爱」【Live2D+】\n法戈-「专属特派服务」",
+      "version": null,
+      "bvid": "BV154SszvELj",
+      "published_at": "2026-12-24T12:00:33+08:00",
+      "duration": "00:51",
+      "url": "https://www.bilibili.com/video/BV154SszvELj",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV154SszvELj",
+      "poster_url": "https://i0.hdslb.com/bfs/archive/6cf17b3e12db6c258bfca35e6a7586a7f67890d6.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "233114659",
+        "dynamic_url": "https://www.bilibili.com/video/BV154SszvELj"
+      },
+      "poster_url_fallback": "https://i0.hdslb.com/bfs/archive/6cf17b3e12db6c258bfca35e6a7586a7f67890d6.jpg",
+      "poster_url_local": "https://i0.hdslb.com/bfs/archive/6cf17b3e12db6c258bfca35e6a7586a7f67890d6.jpg"
+    },
     {
       "id": "azurlane:BV1gpUWzxEDo",
       "game_name": "碧蓝航线",
