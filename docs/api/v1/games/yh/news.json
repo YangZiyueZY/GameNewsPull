@@ -1,14 +1,50 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-24T15:43:46+08:00",
-  "generated_at_utc": "2026-12-24T07:43:46.000Z",
-  "count": 30,
+  "generated_at": "2026-12-25T15:56:19+08:00",
+  "generated_at_utc": "2026-12-25T07:56:19.000Z",
+  "count": 32,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "1285593665022984199",
+      "game_key": "yh",
+      "game_name": "异环",
+      "title": "海特洛之声丨办公室一隅",
+      "summary": "#异环#\n「干嘛，都说了不要在我的角上乱挂东西……」\n「哎呀果果就一次嘛！等等拍完照我就帮你摘掉~~」\n「带子再挂高点吧～方塔苏斯，你手上的东西是不是在向地面做加速直线运动？」\n「咳咳……💢💢」",
+      "url": "https://www.bilibili.com/opus/1285593665022984199",
+      "published_at": "2026-12-25T10:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/a4d519e21eb2bf04b67e94f279ab64a73546636978489848.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/a4d519e21eb2bf04b67e94f279ab64a73546636978489848.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/a4d519e21eb2bf04b67e94f279ab64a73546636978489848.jpg"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1285353157647400960",
+      "game_key": "yh",
+      "game_name": "异环",
+      "title": "轨外之境「缄默环线」特别路线即将开启",
+      "summary": "#绯愿的终幕曲# #异环# \n亲爱的乘客，欢迎乘坐海特洛市异象列车「幽灵号」。特别路线「缄默环线」即将开放，列车即将启程，祝您旅途愉快。\n▸活动时间：2026/12/25 5:00:00 - 2027/1/8 4:59:59\n▸活动奖励：「缄默环线」特别路线开启期间，完成挑战即有机会获得[环石] [方斯] [行车日志]等奖励！\n▸参与条件：完成正篇任务「序章 - 全新的目的地 - 前往『伊波恩古董店』」。\n*更多信息请点击游戏内活动详情查看。 \n\n超自然都市开放世界RPG《异环》全新版本「绯愿的终幕曲」现已开启！立刻下载>>>https://www.biligame.com/detail/?id=111795",
+      "url": "https://www.bilibili.com/opus/1285353157647400960",
+      "published_at": "2026-12-24T18:26:43+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/1d2833cc0dd9e2051c3c78d63bfcec9a3546636978489848.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/1d2833cc0dd9e2051c3c78d63bfcec9a3546636978489848.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/1d2833cc0dd9e2051c3c78d63bfcec9a3546636978489848.jpg"
+        }
+      ],
+      "cover": null
+    },
     {
       "id": "1284866956541820928",
       "game_key": "yh",

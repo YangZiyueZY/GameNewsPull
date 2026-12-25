@@ -1,14 +1,37 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-24T15:43:46+08:00",
-  "generated_at_utc": "2026-12-24T07:43:46.000Z",
-  "count": 121,
+  "generated_at": "2026-12-25T15:56:19+08:00",
+  "generated_at_utc": "2026-12-25T07:56:19.000Z",
+  "count": 122,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "wutheringwaves:BV1hTSYznEx4",
+      "game_name": "鸣潮",
+      "game_key": "wutheringwaves",
+      "category": "short_film",
+      "category_label": "动画短片",
+      "title": "《鸣潮》过场动画 | 此刻或永不",
+      "description": "“对了，你喜欢看西部电影吗？”",
+      "version": null,
+      "bvid": "BV1hTSYznEx4",
+      "published_at": "2026-12-25T12:00:43+08:00",
+      "duration": "26:55",
+      "url": "https://www.bilibili.com/video/BV1hTSYznEx4",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV1hTSYznEx4",
+      "poster_url": "https://i1.hdslb.com/bfs/archive/23e514b1d630958c4a3874d146028859087fd767.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "1955897084",
+        "dynamic_url": "https://www.bilibili.com/video/BV1hTSYznEx4"
+      },
+      "poster_url_fallback": "https://i1.hdslb.com/bfs/archive/23e514b1d630958c4a3874d146028859087fd767.jpg",
+      "poster_url_local": "https://i1.hdslb.com/bfs/archive/23e514b1d630958c4a3874d146028859087fd767.jpg"
+    },
     {
       "id": "azurlane:BV154SszvELj",
       "game_name": "碧蓝航线",

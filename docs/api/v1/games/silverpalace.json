@@ -1,8 +1,8 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-24T15:43:46+08:00",
-  "generated_at_utc": "2026-12-24T07:43:46.000Z",
+  "generated_at": "2026-12-25T15:56:19+08:00",
+  "generated_at_utc": "2026-12-25T07:56:19.000Z",
   "count": 1,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
@@ -39,7 +39,7 @@
         "status": "进行中",
         "start_at": "2026-12-14T10:00:00+08:00",
         "end_at": "2027-01-25T23:59:59+08:00",
-        "days_remaining": 33,
+        "days_remaining": 32,
         "note": "官方公告：活动期 12 月 14 日 10:00 ~ 2027 年 1 月 25 日 23:59，结果公示 2027 年 2 月 26 日",
         "url": "https://t.bilibili.com/1281527189974548514",
         "source": "curated"
@@ -83,7 +83,7 @@
     "next_version_at": null,
     "next_version_kind": null,
     "next_content": [],
-    "days_to_next_version": 11,
+    "days_to_next_version": 10,
     "preview_status": "已发布",
     "preview_title": "《白银之城》公测前瞻特别节目回顾",
     "preview_start_at": "2026-12-05T20:30:06+08:00",
@@ -104,14 +104,14 @@
         "start_at": null,
         "end_at": "2027-01-04T11:59:59+08:00",
         "status": "进行中",
-        "days_remaining": 11,
+        "days_remaining": 10,
         "confidence": "high",
         "sources": [
           {
             "id": "silverpalace-site",
             "tier": "L0",
             "url": "https://www.silverpalace.cn/server/index.php/home/news_detail?id=33&lang=zh-cn",
-            "fetched_at": "2026-12-24T15:43:32+08:00"
+            "fetched_at": "2026-12-25T15:55:38+08:00"
           }
         ],
         "version": null,
@@ -146,14 +146,14 @@
         "start_at": null,
         "end_at": "2027-01-25T05:59:59+08:00",
         "status": "进行中",
-        "days_remaining": 32,
+        "days_remaining": 31,
         "confidence": "high",
         "sources": [
           {
             "id": "bili-dynamics-curios",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1280815943397670935",
-            "fetched_at": "2026-12-24T15:43:32+08:00"
+            "fetched_at": "2026-12-25T15:55:38+08:00"
           }
         ],
         "evidence": "1.0版本更新后 ~ 2027年1月25日5:59:59（UTC+8）；奖池包含以下奖励：马匹「夜驰」、角色外观「魔法一夜」、审视弹*10、演绎弹*5、解谜弹*5、事务所名片「少女的心愿」、荣誉头衔「新衣照旧影」、画框「难忘之夜」、《万物研究》精通篇*10、溯源的晶石书签*10",
@@ -166,45 +166,45 @@
         "url": "https://www.bilibili.com/video/BV1MnhJ6JEAW",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-24T15:43:46+08:00"
+        "checked_at": "2026-12-25T15:56:19+08:00"
       },
       {
         "title": "互动抽奖 #白银之城#",
         "url": "https://www.bilibili.com/opus/1251840399643770912",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-24T15:43:46+08:00"
+        "checked_at": "2026-12-25T15:56:19+08:00"
       },
       {
         "title": "互动抽奖 #白银之城#",
         "url": "https://www.bilibili.com/opus/1256649040787931174",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-24T15:43:46+08:00"
+        "checked_at": "2026-12-25T15:56:19+08:00"
       },
       {
         "title": "互动抽奖  #白银之城#",
         "url": "https://www.bilibili.com/opus/1256649053637181456",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-24T15:43:46+08:00"
+        "checked_at": "2026-12-25T15:56:19+08:00"
       },
       {
         "title": "角色扉页丨「侦探」",
         "url": "https://www.bilibili.com/opus/1264457325643563008",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-24T15:43:46+08:00"
+        "checked_at": "2026-12-25T15:56:19+08:00"
       },
       {
         "title": "隐藏的书页丨「镜中你我之谜」",
         "url": "https://www.bilibili.com/video/BV13qsf6JEP1",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-24T15:43:46+08:00"
+        "checked_at": "2026-12-25T15:56:19+08:00"
       }
     ],
-    "facts_checked_at": "2026-12-24T15:43:46+08:00",
+    "facts_checked_at": "2026-12-25T15:56:19+08:00",
     "pact_banners": [],
     "next_node_at": "2027-01-04T11:59:59+08:00",
     "next_node_label": "本期卡池结束（蝼蚁的复仇）",

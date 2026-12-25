@@ -1,14 +1,30 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-24T15:43:46+08:00",
-  "generated_at_utc": "2026-12-24T07:43:46.000Z",
-  "count": 33,
+  "generated_at": "2026-12-25T15:56:19+08:00",
+  "generated_at_utc": "2026-12-25T07:56:19.000Z",
+  "count": 32,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "1285330918306742313",
+      "game_key": "arknights",
+      "game_name": "明日方舟",
+      "title": "《明日方舟》EP - December Will Shine",
+      "summary": "12 月 24 日 December Will Shine 正式上架各音乐平台\n\n【专辑介绍】\n磐蟹系好红丝带，雪人倚着小木墙。\n再添上舞步、欢笑，和窗边摇曳的火光。\n十二月的冬夜，正悄悄披上盛装。\n\n【歌曲列表】\nDecember Will Shine\nDecember Will Shine (Instrumental)",
+      "url": "https://www.bilibili.com/video/BV1T6S4zeEfK",
+      "published_at": "2026-12-24T17:00:25+08:00",
+      "type": "video",
+      "images": [],
+      "cover": {
+        "url": "https://i2.hdslb.com/bfs/archive/224844dbd9016c88813bc8c3d7d1479a78d8b319.jpg",
+        "fallback": "https://i2.hdslb.com/bfs/archive/224844dbd9016c88813bc8c3d7d1479a78d8b319.jpg",
+        "local": "https://i2.hdslb.com/bfs/archive/224844dbd9016c88813bc8c3d7d1479a78d8b319.jpg"
+      }
+    },
     {
       "id": "1285104038762774536",
       "game_key": "arknights",
@@ -772,42 +788,6 @@
           "url": "https://i0.hdslb.com/bfs/new_dyn/f09021ba7d3b3fc391ac59be31f4bf26161775300.jpg",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/f09021ba7d3b3fc391ac59be31f4bf26161775300.jpg",
           "local": "https://i0.hdslb.com/bfs/new_dyn/f09021ba7d3b3fc391ac59be31f4bf26161775300.jpg"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1277151477346861077",
-      "game_key": "arknights",
-      "game_name": "明日方舟",
-      "title": "【常驻标准寻访】",
-      "summary": "【常驻标准寻访】\n起止时间：12月3日04:00 ~ 12月17日03:59\n寻访说明：常驻标准寻访更新，该寻访中以下干员获得概率提升；\n★★★★★★：司霆惊蛰 / 仇白（占6★出率的50%）\n★★★★★：阿兰娜 / 温米 / 蒂比（占5★出率的50%）\n*本次寻访期间，以下干员可于凭证交易所内使用高级凭证兑换：仇白、温米\n\n更多后续活动内容及最新消息请关注《明日方舟》游戏内公告，感谢大家的支持",
-      "url": "https://www.bilibili.com/opus/1277151477346861077",
-      "published_at": "2026-12-02T16:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/0fb0769f4380cf4c7b31516cd7257f0f161775300.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/0fb0769f4380cf4c7b31516cd7257f0f161775300.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/0fb0769f4380cf4c7b31516cd7257f0f161775300.jpg"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1277105091676995591",
-      "game_key": "arknights",
-      "game_name": "明日方舟",
-      "title": "《明日方舟》UP主应援计划 - 星星不愿入睡 正式开启，投稿直播双赛道，丰厚奖励等你拿！",
-      "summary": "《明日方舟》UP主应援计划 - 星星不愿入睡 正式开启，投稿直播双赛道，丰厚奖励等你拿！\n\n活动地址：https://www.bilibili.com/blackboard/era/O6flcIhFTdY2K7pc.html\n\n活动开始：2026年12月2日 12:00\n数据截止：2027年1月4日 23:59\n结果公示：2027年1月20日\n\n投稿时请手动选择#明日方舟创作者应援计划#活动话题，即可成功参与投稿赛道。\n直播时选择#明日方舟#分区开播，即可参与直播赛道，并有机会赢取直播礼物！\n\n详情见活动详情长图与活动链接，期待大家的参与！",
-      "url": "https://www.bilibili.com/opus/1277105091676995591",
-      "published_at": "2026-12-02T13:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/c33114e182f347bb6a3942c217141f6f161775300.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/c33114e182f347bb6a3942c217141f6f161775300.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/c33114e182f347bb6a3942c217141f6f161775300.jpg"
         }
       ],
       "cover": null

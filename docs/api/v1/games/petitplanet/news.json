@@ -1,14 +1,36 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-24T15:43:46+08:00",
-  "generated_at_utc": "2026-12-24T07:43:46.000Z",
-  "count": 68,
+  "generated_at": "2026-12-25T15:56:19+08:00",
+  "generated_at_utc": "2026-12-25T07:56:19.000Z",
+  "count": 67,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "planet-cms:168494",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "title": "违规行为处理公示（2026年12月16日~12月23日）",
+      "summary": "违规行为处理公示",
+      "url": "https://planet.mihoyo.com/news?tab=0&detail=168494",
+      "published_at": "2026-12-24T19:30:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://fastcdn.mihoyo.com/content-v2/hyg/168494/a04533aa7a1e235149b04632a32e15e3_2011354632870929726.png",
+          "fallback": "https://fastcdn.mihoyo.com/content-v2/hyg/168494/a04533aa7a1e235149b04632a32e15e3_2011354632870929726.png",
+          "local": "https://fastcdn.mihoyo.com/content-v2/hyg/168494/a04533aa7a1e235149b04632a32e15e3_2011354632870929726.png"
+        }
+      ],
+      "cover": {
+        "url": "https://fastcdn.mihoyo.com/content-v2/hyg/168494/a04533aa7a1e235149b04632a32e15e3_2011354632870929726.png",
+        "fallback": "https://fastcdn.mihoyo.com/content-v2/hyg/168494/a04533aa7a1e235149b04632a32e15e3_2011354632870929726.png",
+        "local": "https://fastcdn.mihoyo.com/content-v2/hyg/168494/a04533aa7a1e235149b04632a32e15e3_2011354632870929726.png"
+      }
+    },
     {
       "id": "1285238043879407712",
       "game_key": "petitplanet",
@@ -2016,45 +2038,6 @@
         "url": "https://i1.hdslb.com/bfs/archive/4eb834ef4954b85c194f8a47fac07eb8284d4600.jpg",
         "fallback": "https://i1.hdslb.com/bfs/archive/4eb834ef4954b85c194f8a47fac07eb8284d4600.jpg",
         "local": "https://i1.hdslb.com/bfs/archive/4eb834ef4954b85c194f8a47fac07eb8284d4600.jpg"
-      }
-    },
-    {
-      "id": "1277182401082032152",
-      "game_key": "petitplanet",
-      "game_name": "星布谷地",
-      "title": "《星布谷地》官方周边上新速览",
-      "summary": "《星布谷地》官方周边店铺，将于12月4日20:00启动首期上新，开业活动同步开启！ 🛒\n\n星海之外，也有另一方小小天地——\n这一次，友邻们想去的地方，是你的身边。\n\n✨「星野伴居」「星旅奇遇」系列\n奥陌陌、阿奇宝与诸位友邻化身毛绒抱枕、挂件、收纳包…成为这个冬日里摸得到的毛茸茸。\n\n✨「历星记」2027年台历、「寰宇行纪」系列便签本套组、「奇趣」系列旋转金属徽章\n桌面好搭子已就位，新的一年365天，不缺席种星人的每一天。\n\n※上新当天 19:30-20:30，天猫店铺直播间还准备了新品实物展示与限定优惠，欢迎前来做客~ \n\n⚝──✧─上线倒计时2天─✧──⚝\n➤预下载现已开启！前往https://www.biligame.com/detail/?id=116506&sourceType=adPut&sourceFrom=2000040011&spm_id_from=333.337.0.0&spm_id_from=333.1369.0.0 >>立即下载，期待与你相聚在繁星盛开处~\n➤预约即将截止！锁定「星空贴贴手灯」&「小星苗」套装等公测好礼。\n#星布谷地# #星布谷地1204上线#",
-      "url": "https://www.bilibili.com/opus/1277182401082032152",
-      "published_at": "2026-12-02T18:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/2e6f34e5314bddbab7adc800fdd6b1b13546622923377024.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/2e6f34e5314bddbab7adc800fdd6b1b13546622923377024.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/2e6f34e5314bddbab7adc800fdd6b1b13546622923377024.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/83e4336ce44300136e54a2b5ff8422fa3546622923377024.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/83e4336ce44300136e54a2b5ff8422fa3546622923377024.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/83e4336ce44300136e54a2b5ff8422fa3546622923377024.jpg"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1277151479444013058",
-      "game_key": "petitplanet",
-      "game_name": "星布谷地",
-      "title": "《星布谷地》当季好礼PV | 露芽初萌，晴雨有时",
-      "summary": "从星海打捞起一株嫩芽，陪伴着种星星的人们一同生长——\n在夏日午后，去云端的国度打滚；于无人知晓处，寻觅一阵雨的痕迹……\n\n⭐当季好礼⭐\n✦服饰套装「云摇晴空」\n✦服饰套装「乌有雨」\n✦主题家具「露芽星」\n\n2026年12月4日公测开服后 - 2027年1月5日 5:59:59（UTC+8），「星海唤舟」限时上新，欢迎种星人前往奇兑「云摇晴空」、「乌有雨」服饰套装及「露芽星」主题家具套组。\n\n⚝──✧─上线倒计时2天─✧──⚝\n➤预下载现已开启！bilibili搜索《星布谷地》>>立即下载，期待与你相聚在繁",
-      "url": "https://www.bilibili.com/video/BV1Uj1YzzE4S",
-      "published_at": "2026-12-02T16:00:01+08:00",
-      "type": "video",
-      "images": [],
-      "cover": {
-        "url": "https://i0.hdslb.com/bfs/archive/edb29e41b9e99e1fbb5781ccc33c7557f06e2c2e.jpg",
-        "fallback": "https://i0.hdslb.com/bfs/archive/edb29e41b9e99e1fbb5781ccc33c7557f06e2c2e.jpg",
-        "local": "https://i0.hdslb.com/bfs/archive/edb29e41b9e99e1fbb5781ccc33c7557f06e2c2e.jpg"
       }
     }
   ]

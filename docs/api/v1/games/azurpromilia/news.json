@@ -1,14 +1,32 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-24T15:43:46+08:00",
-  "generated_at_utc": "2026-12-24T07:43:46.000Z",
-  "count": 30,
+  "generated_at": "2026-12-25T15:56:19+08:00",
+  "generated_at_utc": "2026-12-25T07:56:19.000Z",
+  "count": 29,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "1285361769045295105",
+      "game_key": "azurpromilia",
+      "game_name": "蓝色星原：旅谣",
+      "title": "关于近期外挂违规行为处理情况的公告",
+      "summary": "亲爱的星临者，\n近期，我们关注到各位星临者对游戏内外挂问题及相关治理进展的讨论与反馈。\n自开服以来，我们持续对使用外挂、脚本、修改器及擅自修改游戏客户端等违规行为进行监测、核查与处置，并不断完善安全防护机制，维护公平、健康的游戏环境。\n截至2026年12月24日，我们已累计封禁违规账号3213个。现将开服以来的外挂治理情况及相关风险提示向各位星临者进行说明。\n▶ 外挂治理进展\n自开服至2026年12月17日，我们已分8批次对查实存在违规行为的账号进行封禁处理，累计封禁违规账号2306个。\n...",
+      "url": "https://www.bilibili.com/opus/1285361769045295105",
+      "published_at": "2026-12-24T19:00:08+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/4b49647b62ca6ca52f5ce92b0a4af1213546569016085336.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/4b49647b62ca6ca52f5ce92b0a4af1213546569016085336.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/4b49647b62ca6ca52f5ce92b0a4af1213546569016085336.png"
+        }
+      ],
+      "cover": null
+    },
     {
       "id": "1285284463914254338",
       "game_key": "azurpromilia",
@@ -585,52 +603,6 @@
           "url": "https://i0.hdslb.com/bfs/new_dyn/ba7176ce7bc1f408ea7585bbdc01b0673546569016085336.jpg",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/ba7176ce7bc1f408ea7585bbdc01b0673546569016085336.jpg",
           "local": "https://i0.hdslb.com/bfs/new_dyn/ba7176ce7bc1f408ea7585bbdc01b0673546569016085336.jpg"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1277190132006387717",
-      "game_key": "azurpromilia",
-      "game_name": "蓝色星原：旅谣",
-      "title": "星旅指南 | Vol.08",
-      "summary": "星旅指南 | Vol.08\n\n“日渡尘影”\n\n循环高难副本「日渡尘影」等待着星临者的挑战：通关常驻关卡「塑流圜影」、「恒溯圜影」后，在高难度轮替关卡「汐变圜影」中赢取丰厚周期奖励。 \n\n———————————————————\n《蓝色星原：旅谣》11/26正式公测！\n顶级美术！海量福利！各种美少女角色、全新载具、灵子、星彩奇波等奖励等你拿！ \n✦《蓝色星原：旅谣》下载地址：https://www.biligame.com/detail/?id=111392&spm_id_from=333.1369.0.0\n#蓝色星原旅谣# #蓝色星原旅谣公测#",
-      "url": "https://www.bilibili.com/opus/1277190132006387717",
-      "published_at": "2026-12-02T18:30:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/fa9161f5aee3fc5966b157204a34f72b3546569016085336.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/fa9161f5aee3fc5966b157204a34f72b3546569016085336.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/fa9161f5aee3fc5966b157204a34f72b3546569016085336.png"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/2fe13f18b6642d2089fdbbcb68572a333546569016085336.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/2fe13f18b6642d2089fdbbcb68572a333546569016085336.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/2fe13f18b6642d2089fdbbcb68572a333546569016085336.png"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1277182401066303489",
-      "game_key": "azurpromilia",
-      "game_name": "蓝色星原：旅谣",
-      "title": "✦ 奇波图鉴 | 柯瑞夏 ✦",
-      "summary": "✦ 奇波图鉴 | 柯瑞夏 ✦\n\n▘ 种族：幻生类-精怪族\n▘ 属性：木·光\n\n作为象征「黄金」与「丰饶」的神秘奇波，柯瑞夏大部分时候都保持着高高在上的端庄姿态。它只把丰收的祝福，赐给那些懂得踏实积累、敬畏法则的人。\n\n「多亏了我辛勤劳作，咱们村今年才有大丰收！」\n「是是是，要不是柯瑞夏大人在暗地里帮忙，你那几亩地连草都长不齐。」 \n\n———————————————————\n《蓝色星原：旅谣》11/26正式公测！\n顶级美术！海量福利！各种美少女角色、全新载具、灵子、星彩奇波等奖励等你拿！ \n✦《蓝色星原：旅谣》下载地址：https://www.biligame.com/detail/?id=111392&spm_id_from=333.1369.0.0\n#蓝色星原旅谣# #蓝色星原旅谣公测# #柯瑞夏#",
-      "url": "https://www.bilibili.com/opus/1277182401066303489",
-      "published_at": "2026-12-02T18:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/26a1b7472df5020f9b417f86e53222d23546569016085336.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/26a1b7472df5020f9b417f86e53222d23546569016085336.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/26a1b7472df5020f9b417f86e53222d23546569016085336.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/848ba23491f716a28bf7c14a79084cf33546569016085336.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/848ba23491f716a28bf7c14a79084cf33546569016085336.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/848ba23491f716a28bf7c14a79084cf33546569016085336.jpg"
         }
       ],
       "cover": null

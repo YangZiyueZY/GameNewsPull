@@ -1,14 +1,265 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-24T15:43:46+08:00",
-  "generated_at_utc": "2026-12-24T07:43:46.000Z",
+  "generated_at": "2026-12-25T15:56:19+08:00",
+  "generated_at_utc": "2026-12-25T07:56:19.000Z",
   "count": 500,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "1285632721337450502",
+      "game_key": "zzz",
+      "game_name": "绝区零",
+      "title": "#绝区零# #广州萤火虫漫展# 《绝区零》确认参展40th 广州萤火虫动漫游戏嘉年华！",
+      "summary": "[星星眼][星星眼][星星眼]\n#绝区零# #广州萤火虫漫展#\n《绝区零》确认参展40th 广州萤火虫动漫游戏嘉年华！\n亲爱的绳匠，2027年的第一场线下相遇，期待有你的到来~\n ‌\n▼ 展会地址\n广州·琶洲保利世贸博览馆\n\n▼ 展会时间\n2027年1月1日-3日\n\n▼ 展台位置\nB02\n\n—— 欢迎来到新艾利都！——",
+      "url": "https://www.bilibili.com/opus/1285632721337450502",
+      "published_at": "2026-12-25T12:31:34+08:00",
+      "type": "forward",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/5d5c8cdd026a5edfc68b35f428da617e3546687932991974.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/5d5c8cdd026a5edfc68b35f428da617e3546687932991974.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/5d5c8cdd026a5edfc68b35f428da617e3546687932991974.jpg"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1285632319716065281",
+      "game_key": "azurlane",
+      "game_name": "碧蓝航线",
+      "title": "#碧蓝航线# OST「致我的主角」已上线！",
+      "summary": "#碧蓝航线#\nOST「致我的主角」已上线！\n欢迎指挥官前往收听~\n\n〓「致我的主角」OST专辑链接〓\n网易云音乐收听地址：https://music.163.com/#/album?id=617071775\nQQ音乐收听地址：https://y.qq.com/w/album.html?albumId=110662245&ADTAG=hz_wb_sf&channelId=10081987\n酷狗音乐收听地址：https://www.kugou.com/album/219780664.html\n酷我音乐收听地址：https://m.kuwo.cn/newh5app/album_detail/111070647\n\n〓「致我的主角」OST专辑曲目信息〓\n1.穿越雨幕\n2.征服者纪行\n3.空庭绘梦\n4.无许可失序\n5.像神圣的鸢尾花那般\n6.湮烬之核~铁龙~\n7.曙光进行曲\n8.相约于更美好的明天",
+      "url": "https://www.bilibili.com/opus/1285632319716065281",
+      "published_at": "2026-12-25T12:30:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/ddf252d8525d57e23bb60e86b2c3ffa7233114659.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/ddf252d8525d57e23bb60e86b2c3ffa7233114659.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/ddf252d8525d57e23bb60e86b2c3ffa7233114659.jpg"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1285624771367665669",
+      "game_key": "wutheringwaves",
+      "game_name": "鸣潮",
+      "title": "《鸣潮》过场动画 | 此刻或永不",
+      "summary": "“对了，你喜欢看西部电影吗？”",
+      "url": "https://www.bilibili.com/video/BV1hTSYznEx4",
+      "published_at": "2026-12-25T12:00:43+08:00",
+      "type": "video",
+      "images": [],
+      "cover": {
+        "url": "https://i1.hdslb.com/bfs/archive/23e514b1d630958c4a3874d146028859087fd767.jpg",
+        "fallback": "https://i1.hdslb.com/bfs/archive/23e514b1d630958c4a3874d146028859087fd767.jpg",
+        "local": "https://i1.hdslb.com/bfs/archive/23e514b1d630958c4a3874d146028859087fd767.jpg"
+      }
+    },
+    {
+      "id": "1285609126908395520",
+      "game_key": "bluearchive",
+      "game_name": "蔚蓝档案",
+      "title": "#蔚蓝档案# 【逝水年华的清唱剧篇】第3章（01~10话）即将更新！",
+      "summary": "#蔚蓝档案# \n【逝水年华的清唱剧篇】第3章（01~10话）即将更新！\n故事来到了最为紧张的时刻。\n阿里乌斯的未来，究竟会走向何方呢……？\n\n■ 更新时间\n12月31日 14:00后\n\n■ 更新剧情\n第01话《属于我们的憎恨》\n第02话《即便如此》\n第03话《吹号的天使》\n第04话《皇室血脉》\n第05话《口琴 2》\n第06话《在谷底》\n第07话《尝试》\n第08话《下午茶时间》\n第09话《备考》\n第10话《为了不会消失之物而存的召会》",
+      "url": "https://www.bilibili.com/opus/1285609126908395520",
+      "published_at": "2026-12-25T11:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/fb869d2dfc4d52163f692a8efc0c5dbd3493265644980448.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/fb869d2dfc4d52163f692a8efc0c5dbd3493265644980448.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/fb869d2dfc4d52163f692a8efc0c5dbd3493265644980448.jpg"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1285593665022984199",
+      "game_key": "yh",
+      "game_name": "异环",
+      "title": "海特洛之声丨办公室一隅",
+      "summary": "#异环#\n「干嘛，都说了不要在我的角上乱挂东西……」\n「哎呀果果就一次嘛！等等拍完照我就帮你摘掉~~」\n「带子再挂高点吧～方塔苏斯，你手上的东西是不是在向地面做加速直线运动？」\n「咳咳……💢💢」",
+      "url": "https://www.bilibili.com/opus/1285593665022984199",
+      "published_at": "2026-12-25T10:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/a4d519e21eb2bf04b67e94f279ab64a73546636978489848.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/a4d519e21eb2bf04b67e94f279ab64a73546636978489848.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/a4d519e21eb2bf04b67e94f279ab64a73546636978489848.jpg"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1285429732593106949",
+      "game_key": "azurlane",
+      "game_name": "碧蓝航线",
+      "title": "司令部已于23:10进行在线更新，修复了以下问题（不需要停服维护，重新进入游戏后进行更新）：",
+      "summary": "各位亲爱的指挥官：\n       司令部已于23:10进行在线更新，修复了以下问题（不需要停服维护，重新进入游戏后进行更新）：\n\n『涉及港区』\niOS全港区、安卓全港区、HarmonyOS NEXT全港区\n\n『改建内容』\n1.修复了部分情况下，鳄换装「只为你献上的应援」无法更换服装组件的问题；\n2.修复了暴风雨换装「兔女郎的秘密空间」部分表情资源显示错误的问题；\n3.修复了阿尔萨斯换装「受缚的幻梦」眉毛部分显示异常的问题；\n4.修复了部分情况下，玛克西米莉安·伊梅拉换装「宝藏与守护之龙」丝袜组件无法完全脱去的问题；\n5.修正了阿尔萨斯换装「受缚的幻梦」脚部组件显示效果；\n6.修正了空想换装「怦然心动！」在后宅内的显示位置；\n\nFrom 司令部\n在这里联系我们↓↓↓\n在线客服：https://game.bilibili.com/sdk/cs-h5/\n电话：400-178-2233",
+      "url": "https://www.bilibili.com/opus/1285429732593106949",
+      "published_at": "2026-12-24T23:23:52+08:00",
+      "type": "dynamic",
+      "images": [],
+      "cover": null
+    },
+    {
+      "id": "planet-cms:168494",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "title": "违规行为处理公示（2026年12月16日~12月23日）",
+      "summary": "违规行为处理公示",
+      "url": "https://planet.mihoyo.com/news?tab=0&detail=168494",
+      "published_at": "2026-12-24T19:30:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://fastcdn.mihoyo.com/content-v2/hyg/168494/a04533aa7a1e235149b04632a32e15e3_2011354632870929726.png",
+          "fallback": "https://fastcdn.mihoyo.com/content-v2/hyg/168494/a04533aa7a1e235149b04632a32e15e3_2011354632870929726.png",
+          "local": "https://fastcdn.mihoyo.com/content-v2/hyg/168494/a04533aa7a1e235149b04632a32e15e3_2011354632870929726.png"
+        }
+      ],
+      "cover": {
+        "url": "https://fastcdn.mihoyo.com/content-v2/hyg/168494/a04533aa7a1e235149b04632a32e15e3_2011354632870929726.png",
+        "fallback": "https://fastcdn.mihoyo.com/content-v2/hyg/168494/a04533aa7a1e235149b04632a32e15e3_2011354632870929726.png",
+        "local": "https://fastcdn.mihoyo.com/content-v2/hyg/168494/a04533aa7a1e235149b04632a32e15e3_2011354632870929726.png"
+      }
+    },
+    {
+      "id": "1285361769045295105",
+      "game_key": "azurpromilia",
+      "game_name": "蓝色星原：旅谣",
+      "title": "关于近期外挂违规行为处理情况的公告",
+      "summary": "亲爱的星临者，\n近期，我们关注到各位星临者对游戏内外挂问题及相关治理进展的讨论与反馈。\n自开服以来，我们持续对使用外挂、脚本、修改器及擅自修改游戏客户端等违规行为进行监测、核查与处置，并不断完善安全防护机制，维护公平、健康的游戏环境。\n截至2026年12月24日，我们已累计封禁违规账号3213个。现将开服以来的外挂治理情况及相关风险提示向各位星临者进行说明。\n▶ 外挂治理进展\n自开服至2026年12月17日，我们已分8批次对查实存在违规行为的账号进行封禁处理，累计封禁违规账号2306个。\n...",
+      "url": "https://www.bilibili.com/opus/1285361769045295105",
+      "published_at": "2026-12-24T19:00:08+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/4b49647b62ca6ca52f5ce92b0a4af1213546569016085336.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/4b49647b62ca6ca52f5ce92b0a4af1213546569016085336.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/4b49647b62ca6ca52f5ce92b0a4af1213546569016085336.png"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1285354005904490504",
+      "game_key": "azurlane",
+      "game_name": "碧蓝航线",
+      "title": "#碧蓝航线# #碧蓝玩家团激励计划# 第62期激励计划及「新服攻略赛道」获奖名单揭晓~",
+      "summary": "#碧蓝航线# #碧蓝玩家团激励计划#\n第62期激励计划及「新服攻略赛道」获奖名单揭晓~\n恭喜获奖的指挥官！同时也非常感谢大家的热情投稿哦~ヾ(☆'∀'☆)\n\n💌热心提示~★碧蓝玩家团激励计划第63期★ 双旦特辑 已经开启，时间截至2027年1月14日00:00。投稿还请不要忘记带上活动话题#碧蓝玩家团激励计划#哦~\n💌「港区冬日专栏」赛道同期开放征集！活动详情请戳：https://www.bilibili.com/blackboard/era/O0ISPAZ41N5ftpQ9.html\n\n—— 奖励说明——\n※获得实物奖励的指挥官我们将通过站内信联络，请获奖指挥官注意查看站内信；\n※游戏内奖励（优秀奖、明日之星、≥50000播放量的梯度激励及≥5000、≥10000播放量梯度奖励获得3份及以上等情况）将通过游戏内邮件发放，请获奖指挥官注意查看私信并填写游戏信息收集问卷；\n※其他游戏内奖项将通过站内信的形式发放；\n※各项奖励将于获奖名单公示后60日内发放。",
+      "url": "https://www.bilibili.com/opus/1285354005904490504",
+      "published_at": "2026-12-24T18:30:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/7428f3f298106269f541d717cbc76c40233114659.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/7428f3f298106269f541d717cbc76c40233114659.png",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/7428f3f298106269f541d717cbc76c40233114659.png"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1285353157647400960",
+      "game_key": "yh",
+      "game_name": "异环",
+      "title": "轨外之境「缄默环线」特别路线即将开启",
+      "summary": "#绯愿的终幕曲# #异环# \n亲爱的乘客，欢迎乘坐海特洛市异象列车「幽灵号」。特别路线「缄默环线」即将开放，列车即将启程，祝您旅途愉快。\n▸活动时间：2026/12/25 5:00:00 - 2027/1/8 4:59:59\n▸活动奖励：「缄默环线」特别路线开启期间，完成挑战即有机会获得[环石] [方斯] [行车日志]等奖励！\n▸参与条件：完成正篇任务「序章 - 全新的目的地 - 前往『伊波恩古董店』」。\n*更多信息请点击游戏内活动详情查看。 \n\n超自然都市开放世界RPG《异环》全新版本「绯愿的终幕曲」现已开启！立刻下载>>>https://www.biligame.com/detail/?id=111795",
+      "url": "https://www.bilibili.com/opus/1285353157647400960",
+      "published_at": "2026-12-24T18:26:43+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/1d2833cc0dd9e2051c3c78d63bfcec9a3546636978489848.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/1d2833cc0dd9e2051c3c78d63bfcec9a3546636978489848.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/1d2833cc0dd9e2051c3c78d63bfcec9a3546636978489848.jpg"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1285346274906734595",
+      "game_key": "zzz",
+      "game_name": "绝区零",
+      "title": "#绝区零# #长日终尽# #绝区零星穹铁道联动# 岁末将至丨聚光灯外",
+      "summary": "#绝区零# #长日终尽# #绝区零星穹铁道联动#\n岁末将至丨聚光灯外\n\n久违的假期，还是好好休息比较重要，不是吗？\n可今天的大明星们也——\n\n「伊芙~别忙啦，快过来！你看你都没空吃你带回来的馅饼派啦~张嘴，啊——」\n「唔——好、好吧…不过，小姐你就别再惦记通告和行程了…」\n\n「不愧是寰宇闻名的明星歌者，知更鸟小姐，就算来到异界，也还是兢兢业业对待每一份『工作』。」\n「别打趣我了，卡芙卡女士…对了，导演托人送来了一份点心，说是节日贺礼，等我看完剧本，要不要一起尝尝？」\n\n感谢画师 Daniel Deng 邓奕铭 的作品！\n   \n—— 欢迎来到罗斯凯利法！——\n▼《绝区零》3.4版本「长日终尽」现已上线！\n限定S级全新虚狩、首位结使代理人「挽昼」&「知更鸟」现已加入调频。\n版本期间，登录即领联动限定S级代理人「知更鸟」及其养成材料，参与签到即可领取加密母带×10、菲林×1840、配饰：「帕姆」趴趴等奖励，参与活动还可免费领取邦布「帕姆」。\nbilibili安卓端下载地址：https://www.biligame.com/detail/?id=108434\nbilibiliPC端下载地址：",
+      "url": "https://www.bilibili.com/opus/1285346274906734595",
+      "published_at": "2026-12-24T18:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/2648509ebc7a8465d3777589c3d5c1b61636034895.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/2648509ebc7a8465d3777589c3d5c1b61636034895.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/2648509ebc7a8465d3777589c3d5c1b61636034895.jpg"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1285346274963357699",
+      "game_key": "wutheringwaves",
+      "game_name": "鸣潮",
+      "title": "#鸣潮# #鸣潮安娜# #鸣潮永明的烬焰# 致安娜·一封夹杂着植物气息的来信",
+      "summary": "#鸣潮# #鸣潮安娜# #鸣潮永明的烬焰#\n致安娜·一封夹杂着植物气息的来信\n希望这封信，能顺利地寄到姐姐手里。也希望无论什么时候，您都能平安快乐。\n——————————————————\n《鸣潮：永明的烬焰》全新年度篇章现已正式开启！\n下载游戏：https://www.biligame.com/detail/?id=108820",
+      "url": "https://www.bilibili.com/opus/1285346274963357699",
+      "published_at": "2026-12-24T18:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/230a9d7d540cf201d65111754e4c600b1955897084.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/230a9d7d540cf201d65111754e4c600b1955897084.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/230a9d7d540cf201d65111754e4c600b1955897084.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/c1c291e49c2eccace0fc78fc2d4376e11955897084.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/c1c291e49c2eccace0fc78fc2d4376e11955897084.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/c1c291e49c2eccace0fc78fc2d4376e11955897084.jpg"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1285330918306742313",
+      "game_key": "arknights",
+      "game_name": "明日方舟",
+      "title": "《明日方舟》EP - December Will Shine",
+      "summary": "12 月 24 日 December Will Shine 正式上架各音乐平台\n\n【专辑介绍】\n磐蟹系好红丝带，雪人倚着小木墙。\n再添上舞步、欢笑，和窗边摇曳的火光。\n十二月的冬夜，正悄悄披上盛装。\n\n【歌曲列表】\nDecember Will Shine\nDecember Will Shine (Instrumental)",
+      "url": "https://www.bilibili.com/video/BV1T6S4zeEfK",
+      "published_at": "2026-12-24T17:00:25+08:00",
+      "type": "video",
+      "images": [],
+      "cover": {
+        "url": "https://i2.hdslb.com/bfs/archive/224844dbd9016c88813bc8c3d7d1479a78d8b319.jpg",
+        "fallback": "https://i2.hdslb.com/bfs/archive/224844dbd9016c88813bc8c3d7d1479a78d8b319.jpg",
+        "local": "https://i2.hdslb.com/bfs/archive/224844dbd9016c88813bc8c3d7d1479a78d8b319.jpg"
+      }
+    },
+    {
+      "id": "1285315426336636930",
+      "game_key": "azurlane",
+      "game_name": "碧蓝航线",
+      "title": "全新换装即将登场！12月24日10:00港区改建",
+      "summary": "改建已经完成，全港区正常开放(`・ω・´)ゞ\n各位亲爱的指挥官： \n       司令部将于12月24日10:00~16:00对以下港区进行为期6小时的改造建设（如有变动将会另行发布通知）。改建期间将暂时无法进入港区，还请各位指挥官提前做好下线准备，给各位带来的不便敬请谅解。\n \n『涉及港区』 \n安卓全港区、iOS全港区、HarmonyOS NEXT全港区\n \n『改建内容』\n一、内容新增\n1.「宿舍计划」入住角色新增：约克城\n「约克城」将于本次维护后入住「宿舍计划」，指挥官可于解锁场景后进入「约克城」角色房间进行聊天等多样互动；\n...",
+      "url": "https://www.bilibili.com/opus/1285315426336636930",
+      "published_at": "2026-12-24T16:00:18+08:00",
+      "type": "forward",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/8ed23e02756d8db36237471d9e025496233114659.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/8ed23e02756d8db36237471d9e025496233114659.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/8ed23e02756d8db36237471d9e025496233114659.jpg"
+        }
+      ],
+      "cover": null
+    },
     {
       "id": "sp-site:54",
       "game_key": "silverpalace",
@@ -11359,264 +11610,6 @@
         "fallback": "https://i1.hdslb.com/bfs/archive/4eb834ef4954b85c194f8a47fac07eb8284d4600.jpg",
         "local": "https://i1.hdslb.com/bfs/archive/4eb834ef4954b85c194f8a47fac07eb8284d4600.jpg"
       }
-    },
-    {
-      "id": "1277190132006387717",
-      "game_key": "azurpromilia",
-      "game_name": "蓝色星原：旅谣",
-      "title": "星旅指南 | Vol.08",
-      "summary": "星旅指南 | Vol.08\n\n“日渡尘影”\n\n循环高难副本「日渡尘影」等待着星临者的挑战：通关常驻关卡「塑流圜影」、「恒溯圜影」后，在高难度轮替关卡「汐变圜影」中赢取丰厚周期奖励。 \n\n———————————————————\n《蓝色星原：旅谣》11/26正式公测！\n顶级美术！海量福利！各种美少女角色、全新载具、灵子、星彩奇波等奖励等你拿！ \n✦《蓝色星原：旅谣》下载地址：https://www.biligame.com/detail/?id=111392&spm_id_from=333.1369.0.0\n#蓝色星原旅谣# #蓝色星原旅谣公测#",
-      "url": "https://www.bilibili.com/opus/1277190132006387717",
-      "published_at": "2026-12-02T18:30:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/fa9161f5aee3fc5966b157204a34f72b3546569016085336.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/fa9161f5aee3fc5966b157204a34f72b3546569016085336.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/fa9161f5aee3fc5966b157204a34f72b3546569016085336.png"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/2fe13f18b6642d2089fdbbcb68572a333546569016085336.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/2fe13f18b6642d2089fdbbcb68572a333546569016085336.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/2fe13f18b6642d2089fdbbcb68572a333546569016085336.png"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1277190132047282216",
-      "game_key": "azurlane",
-      "game_name": "碧蓝航线",
-      "title": "#碧蓝航线# ◆限时重返上架注意◆",
-      "summary": "#碧蓝航线#\n◆限时重返上架注意◆\n※以下角色换装将限时重返上架换装商城：\n上架时间：\n12月3日（周四）00:00~12月4日（周五）23:59\n12月7日（周一）00:00~12月9日（周三）23:59\n\n企业-「天际的潜水者」【Live2D】\n海伦娜-「耀眼的波纹」【Live2D】\n克莱蒙梭-「金日煦风」【Live2D】\n伴尔维-「俩人的柔软体操」【动态立绘】\n凯尔圣-「阳光下的跑者」【动态立绘】\n吉尚-「冰上的魔女」\n里昂-「双人特训？」\n絮弗伦-「心跳加速Accident」\n西弗吉尼亚-「海色摇滚」\n\n以上信息还请指挥官注意(`・ω・´)ゞ",
-      "url": "https://www.bilibili.com/opus/1277190132047282216",
-      "published_at": "2026-12-02T18:30:00+08:00",
-      "type": "dynamic",
-      "images": [],
-      "cover": null
-    },
-    {
-      "id": "1277182424706449444",
-      "game_key": "azurlane",
-      "game_name": "碧蓝航线",
-      "title": "「自选轻量复刻」即将开启！12月3日10:00港区改建",
-      "summary": "各位亲爱的指挥官：\n司令部将于12月3日10:00~15:00对以下港区进行为期5小时的改造建设（如有变动将会另行发布通知）。改建期间将暂时无法进入港区，还请各位指挥官提前做好下线准备，给各位带来的不便敬请谅解。 \n\n『涉及港区』 \n安卓全港区、iOS全港区、HarmonyOS NEXT全港区\n \n『改建内容』\n一、内容新增\n1.开启限时活动「自选轻量复刻」，活动时间12月3日维护后~12月10日维护\n活动期间，指挥官可于「自选轻量复刻」界面选择一个活动，并开启对应活动的轻量化复刻。每次活动期间，仅有1次开启轻量化复刻活动的机会，选择并开启对应活动后不可更改。\n...",
-      "url": "https://www.bilibili.com/opus/1277182424706449444",
-      "published_at": "2026-12-02T18:00:06+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/e23ad5c0096f62f730c9aaed3c6fc824233114659.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/e23ad5c0096f62f730c9aaed3c6fc824233114659.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/e23ad5c0096f62f730c9aaed3c6fc824233114659.jpg"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1277182401066303489",
-      "game_key": "azurpromilia",
-      "game_name": "蓝色星原：旅谣",
-      "title": "✦ 奇波图鉴 | 柯瑞夏 ✦",
-      "summary": "✦ 奇波图鉴 | 柯瑞夏 ✦\n\n▘ 种族：幻生类-精怪族\n▘ 属性：木·光\n\n作为象征「黄金」与「丰饶」的神秘奇波，柯瑞夏大部分时候都保持着高高在上的端庄姿态。它只把丰收的祝福，赐给那些懂得踏实积累、敬畏法则的人。\n\n「多亏了我辛勤劳作，咱们村今年才有大丰收！」\n「是是是，要不是柯瑞夏大人在暗地里帮忙，你那几亩地连草都长不齐。」 \n\n———————————————————\n《蓝色星原：旅谣》11/26正式公测！\n顶级美术！海量福利！各种美少女角色、全新载具、灵子、星彩奇波等奖励等你拿！ \n✦《蓝色星原：旅谣》下载地址：https://www.biligame.com/detail/?id=111392&spm_id_from=333.1369.0.0\n#蓝色星原旅谣# #蓝色星原旅谣公测# #柯瑞夏#",
-      "url": "https://www.bilibili.com/opus/1277182401066303489",
-      "published_at": "2026-12-02T18:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/26a1b7472df5020f9b417f86e53222d23546569016085336.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/26a1b7472df5020f9b417f86e53222d23546569016085336.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/26a1b7472df5020f9b417f86e53222d23546569016085336.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/848ba23491f716a28bf7c14a79084cf33546569016085336.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/848ba23491f716a28bf7c14a79084cf33546569016085336.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/848ba23491f716a28bf7c14a79084cf33546569016085336.jpg"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1277182401066303524",
-      "game_key": "zzz",
-      "game_name": "绝区零",
-      "title": "#绝区零# #长日终尽# 战绩更新 | 战绩新增「启幕编演」作战记录，快来查看吧！",
-      "summary": "#绝区零# #长日终尽# \n战绩更新 | 战绩新增「启幕编演」作战记录，快来查看吧！\n     \n绳匠们好呀，战绩工具更新啦！\n◆ 新增「启幕编演」作战记录：绳匠们可在「作战」页签中找到「启幕编演」模块，即可查看挑战记录，包括：第四幕通关的最佳总得分、排名~点击「查看详情」还可进入挑战记录详情页，查看更多挑战信息~\n◆ 以上就是本次战绩更新的全部内容！如果绳匠有其他功能、使用体验上的建议，可以在评论区或问卷中反馈，我们将持续迭代优化战绩工具的使用体验，感谢绳匠的支持！\n  \n—— 欢迎来到罗斯凯利法！——\n▼《绝区零》3.4版本「长日终尽」现已上线！\n限定S级全新虚狩、首位结使代理人「挽昼」&「知更鸟」现已加入调频。\n版本期间，登录即领联动限定S级代理人「知更鸟」及其养成材料，参与签到即可领取加密母带×10、菲林×1840、配饰：「帕姆」趴趴等奖励，参与活动还可免费领取邦布「帕姆」。\nbilibili安卓端下载地址：https://www.biligame.com/detail/?id=108434\nbilibiliPC端下载地址：https://www.biligame.com/de",
-      "url": "https://www.bilibili.com/opus/1277182401066303524",
-      "published_at": "2026-12-02T18:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/9e2b031a57ea68fe96904646d58c87a21636034895.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/9e2b031a57ea68fe96904646d58c87a21636034895.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/9e2b031a57ea68fe96904646d58c87a21636034895.jpg"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1277182401069449224",
-      "game_key": "wutheringwaves",
-      "game_name": "鸣潮",
-      "title": "#鸣潮# #鸣潮3.8版本# 《鸣潮》3.8版本近期活动汇总",
-      "summary": "#鸣潮# #鸣潮3.8版本#\n《鸣潮》3.8版本近期活动汇总\n为漂泊者带来3.8版本即将开启的活动资讯，欢迎漂泊者查看！\n——————————————————\n《鸣潮》3.8版本「旧梦凋零的百合」已开启！\n下载游戏：https://www.biligame.com/detail/?id=108820",
-      "url": "https://www.bilibili.com/opus/1277182401069449224",
-      "published_at": "2026-12-02T18:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/1f8f34aceb880c0bd344d5294724160d1955897084.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/1f8f34aceb880c0bd344d5294724160d1955897084.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/1f8f34aceb880c0bd344d5294724160d1955897084.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/f104cbc732a40eb023abf487330bef721955897084.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/f104cbc732a40eb023abf487330bef721955897084.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/f104cbc732a40eb023abf487330bef721955897084.jpg"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1277182401082032152",
-      "game_key": "petitplanet",
-      "game_name": "星布谷地",
-      "title": "《星布谷地》官方周边上新速览",
-      "summary": "《星布谷地》官方周边店铺，将于12月4日20:00启动首期上新，开业活动同步开启！ 🛒\n\n星海之外，也有另一方小小天地——\n这一次，友邻们想去的地方，是你的身边。\n\n✨「星野伴居」「星旅奇遇」系列\n奥陌陌、阿奇宝与诸位友邻化身毛绒抱枕、挂件、收纳包…成为这个冬日里摸得到的毛茸茸。\n\n✨「历星记」2027年台历、「寰宇行纪」系列便签本套组、「奇趣」系列旋转金属徽章\n桌面好搭子已就位，新的一年365天，不缺席种星人的每一天。\n\n※上新当天 19:30-20:30，天猫店铺直播间还准备了新品实物展示与限定优惠，欢迎前来做客~ \n\n⚝──✧─上线倒计时2天─✧──⚝\n➤预下载现已开启！前往https://www.biligame.com/detail/?id=116506&sourceType=adPut&sourceFrom=2000040011&spm_id_from=333.337.0.0&spm_id_from=333.1369.0.0 >>立即下载，期待与你相聚在繁星盛开处~\n➤预约即将截止！锁定「星空贴贴手灯」&「小星苗」套装等公测好礼。\n#星布谷地# #星布谷地1204上线#",
-      "url": "https://www.bilibili.com/opus/1277182401082032152",
-      "published_at": "2026-12-02T18:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/2e6f34e5314bddbab7adc800fdd6b1b13546622923377024.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/2e6f34e5314bddbab7adc800fdd6b1b13546622923377024.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/2e6f34e5314bddbab7adc800fdd6b1b13546622923377024.jpg"
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/83e4336ce44300136e54a2b5ff8422fa3546622923377024.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/83e4336ce44300136e54a2b5ff8422fa3546622923377024.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/83e4336ce44300136e54a2b5ff8422fa3546622923377024.jpg"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1277166939178795010",
-      "game_key": "azurlane",
-      "game_name": "碧蓝航线",
-      "title": "#碧蓝航线# ◆活动时间注意◆",
-      "summary": "#碧蓝航线#\n◆活动时间注意◆\n「蓝图补完计划·贝亚德」将于12月3日10:00结束\n※还请指挥官注意研发项目的完成；\n\n以上信息还请指挥官注意(`・ω・´)ゞ",
-      "url": "https://www.bilibili.com/opus/1277166939178795010",
-      "published_at": "2026-12-02T17:00:00+08:00",
-      "type": "dynamic",
-      "images": [],
-      "cover": null
-    },
-    {
-      "id": "1277166939205009416",
-      "game_key": "wutheringwaves",
-      "game_name": "鸣潮",
-      "title": "#鸣潮# #鸣潮3.8版本# [梦野寻奇]战斗活动",
-      "summary": "#鸣潮# #鸣潮3.8版本# \n[梦野寻奇]战斗活动 \n一扇新出现的门扉通向了心之集域一处不为人知的区域，白色守门人希望你探索这处被它称为“荒寂梦野”的区域，并找到门扉出现的原因。\n\n✦活动时间✦\n2026年12月3日10:00 ~ 2026年12月21日03:59（服务器时间）\n\n✦奖励内容✦\n星声*300、「穿越梦野之旅」*1（活动称号）、特级调谐器*400、特级密音筒*31、凝素特级物资箱・拉海洛*24、特级拾遗封装箱・玄方地界*42、贝币*520000，以及其他养成材料等。\n\n✦开放条件✦\n联觉等级达到14级。\n\n✦活动说明✦\n- 在此活动中，可选择1个主要角色以及2个助力角色连续进行挑战，挑战分为数个【界碑】，每个【界碑】包含数个【节点】。在每个【界碑】开始时，可选择携带不同的梦境沉淀物。\n- 在挑战过程中，剩余时间会不断流逝。击败敌人或进行部分战斗内操作可获取更多时间，在完成挑战时剩余的时间越多，评价就越高。\n- 完成挑战并达成探索任务中【个人之旅】、【集体意识】的任务目标，即可获得对应的任务奖励，累计完成任务数量至对应要求可获得星声奖励以及活动称号「穿越梦野之旅」。\n\n✦",
-      "url": "https://www.bilibili.com/opus/1277166939205009416",
-      "published_at": "2026-12-02T17:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/f760decdf1cb6385f10b702d540eef351955897084.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/f760decdf1cb6385f10b702d540eef351955897084.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/f760decdf1cb6385f10b702d540eef351955897084.jpg"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1277153601198751748",
-      "game_key": "wutheringwaves",
-      "game_name": "鸣潮",
-      "title": "#鸣潮# #鸣潮3.8版本# [呜呜企划・整备]限时委托活动",
-      "summary": "#鸣潮# #鸣潮3.8版本# \n[呜呜企划・整备]限时委托活动 \n听说呜呜物流的马计正在为一场远行进行整备——当然，在整备的间隙他也没有忘记自己的老朋友，并准备了全新的赞助企划。\n活动期间，完成每日任务即可获得呜呜物流的谢礼——「呜呜邮币」。「呜呜邮币」可用于兑换呜呜物流回赠的「助呜为乐」特别邮递。\n\n✦活动时间✦\n2026年12月3日10:00 ~ 2026年12月17日03:59（服务器时间）\n\n✦奖励内容✦\n星声*400、唤声涡纹*5、特级调谐器*40、特级拾遗封装箱・玄方地界*5、凝素特级物资箱・拉海洛*10、结晶溶剂*5、贝币*340000，以及其他养成材料等。\n\n✦开放条件✦\n联觉等级达到14级。\n\n✦活动说明✦\n- 活动期间，漂泊者每天通过完成活动目标，可获得一定数目的呜呜邮币。\n- 每次消耗一枚呜呜邮币，可随机获赠一份「助呜为乐」特别邮递。\n- 「助呜为乐」特别邮递总计三轮库存，获得前序库存内的全部邮递后，将开启下一库存。\n- 若于本轮中抽取到「呜闪达」专送服务，即可获得当前库存内的全部邮递。\n\n※活动结束时，将无法继续参与「呜呜企划」相关活动，并统一回收未被使用的呜呜",
-      "url": "https://www.bilibili.com/opus/1277153601198751748",
-      "published_at": "2026-12-02T16:08:15+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/96f9344a1540f5044656324b9901ed951955897084.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/96f9344a1540f5044656324b9901ed951955897084.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/96f9344a1540f5044656324b9901ed951955897084.jpg"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1277151479444013058",
-      "game_key": "petitplanet",
-      "game_name": "星布谷地",
-      "title": "《星布谷地》当季好礼PV | 露芽初萌，晴雨有时",
-      "summary": "从星海打捞起一株嫩芽，陪伴着种星星的人们一同生长——\n在夏日午后，去云端的国度打滚；于无人知晓处，寻觅一阵雨的痕迹……\n\n⭐当季好礼⭐\n✦服饰套装「云摇晴空」\n✦服饰套装「乌有雨」\n✦主题家具「露芽星」\n\n2026年12月4日公测开服后 - 2027年1月5日 5:59:59（UTC+8），「星海唤舟」限时上新，欢迎种星人前往奇兑「云摇晴空」、「乌有雨」服饰套装及「露芽星」主题家具套组。\n\n⚝──✧─上线倒计时2天─✧──⚝\n➤预下载现已开启！bilibili搜索《星布谷地》>>立即下载，期待与你相聚在繁",
-      "url": "https://www.bilibili.com/video/BV1Uj1YzzE4S",
-      "published_at": "2026-12-02T16:00:01+08:00",
-      "type": "video",
-      "images": [],
-      "cover": {
-        "url": "https://i0.hdslb.com/bfs/archive/edb29e41b9e99e1fbb5781ccc33c7557f06e2c2e.jpg",
-        "fallback": "https://i0.hdslb.com/bfs/archive/edb29e41b9e99e1fbb5781ccc33c7557f06e2c2e.jpg",
-        "local": "https://i0.hdslb.com/bfs/archive/edb29e41b9e99e1fbb5781ccc33c7557f06e2c2e.jpg"
-      }
-    },
-    {
-      "id": "1277151477288140836",
-      "game_key": "azurlane",
-      "game_name": "碧蓝航线",
-      "title": "#碧蓝航线# #AZURLANE人气投票2025# >>AZUR LANE人气投票2025<<",
-      "summary": "#碧蓝航线# #AZURLANE人气投票2025#\n\n>>AZUR LANE人气投票2025<<\n人气投票·心意回礼特殊外观装备登场！\n\n☆ 最受欢迎舰船 Top.1——长风\n☆ 最受欢迎舰船 Top.2——金狮\n☆ 最受欢迎舰船 Top.3——阿尔萨斯\n\n活动时间：12月3日维护后~12月24日维护\n※活动期间，可领取以「AZUR LANE人气投票2025」最受欢迎舰船Top.1、Top.2、Top.3角色为主题分别制作的特殊外观装备奖励！o(*≧▽≦)ツ",
-      "url": "https://www.bilibili.com/opus/1277151477288140836",
-      "published_at": "2026-12-02T16:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/7e0bc4ec3d529e23779753821918564d233114659.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/7e0bc4ec3d529e23779753821918564d233114659.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/7e0bc4ec3d529e23779753821918564d233114659.png"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1277151477346861077",
-      "game_key": "arknights",
-      "game_name": "明日方舟",
-      "title": "【常驻标准寻访】",
-      "summary": "【常驻标准寻访】\n起止时间：12月3日04:00 ~ 12月17日03:59\n寻访说明：常驻标准寻访更新，该寻访中以下干员获得概率提升；\n★★★★★★：司霆惊蛰 / 仇白（占6★出率的50%）\n★★★★★：阿兰娜 / 温米 / 蒂比（占5★出率的50%）\n*本次寻访期间，以下干员可于凭证交易所内使用高级凭证兑换：仇白、温米\n\n更多后续活动内容及最新消息请关注《明日方舟》游戏内公告，感谢大家的支持",
-      "url": "https://www.bilibili.com/opus/1277151477346861077",
-      "published_at": "2026-12-02T16:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/0fb0769f4380cf4c7b31516cd7257f0f161775300.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/0fb0769f4380cf4c7b31516cd7257f0f161775300.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/0fb0769f4380cf4c7b31516cd7257f0f161775300.jpg"
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1277105091676995591",
-      "game_key": "arknights",
-      "game_name": "明日方舟",
-      "title": "《明日方舟》UP主应援计划 - 星星不愿入睡 正式开启，投稿直播双赛道，丰厚奖励等你拿！",
-      "summary": "《明日方舟》UP主应援计划 - 星星不愿入睡 正式开启，投稿直播双赛道，丰厚奖励等你拿！\n\n活动地址：https://www.bilibili.com/blackboard/era/O6flcIhFTdY2K7pc.html\n\n活动开始：2026年12月2日 12:00\n数据截止：2027年1月4日 23:59\n结果公示：2027年1月20日\n\n投稿时请手动选择#明日方舟创作者应援计划#活动话题，即可成功参与投稿赛道。\n直播时选择#明日方舟#分区开播，即可参与直播赛道，并有机会赢取直播礼物！\n\n详情见活动详情长图与活动链接，期待大家的参与！",
-      "url": "https://www.bilibili.com/opus/1277105091676995591",
-      "published_at": "2026-12-02T13:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/c33114e182f347bb6a3942c217141f6f161775300.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/c33114e182f347bb6a3942c217141f6f161775300.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/c33114e182f347bb6a3942c217141f6f161775300.jpg"
-        }
-      ],
-      "cover": null
     },
     {
       "id": "1275326975196528691",

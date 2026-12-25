@@ -1,9 +1,9 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-24T15:43:46+08:00",
-  "generated_at_utc": "2026-12-24T07:43:46.000Z",
-  "count": 1147,
+  "generated_at": "2026-12-25T15:56:19+08:00",
+  "generated_at_utc": "2026-12-25T07:56:19.000Z",
+  "count": 1146,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
@@ -1536,11 +1536,6 @@
           "type": "media",
           "id": "petitplanet:BV1Uj1YzzE4S",
           "title": "《星布谷地》当季好礼PV | 露芽初萌，晴雨有时"
-        },
-        {
-          "type": "news",
-          "id": "1277151479444013058",
-          "title": "《星布谷地》当季好礼PV | 露芽初萌，晴雨有时"
         }
       ]
     },
@@ -1886,6 +1881,26 @@
           "type": "news",
           "id": "1280567266986950660",
           "title": "《鸣潮：永明的烬焰》PV｜Time to Dream"
+        }
+      ]
+    },
+    {
+      "url": "https://i1.hdslb.com/bfs/archive/23e514b1d630958c4a3874d146028859087fd767.jpg",
+      "fallback": "https://i1.hdslb.com/bfs/archive/23e514b1d630958c4a3874d146028859087fd767.jpg",
+      "local": "https://i1.hdslb.com/bfs/archive/23e514b1d630958c4a3874d146028859087fd767.jpg",
+      "kind": "media_poster",
+      "game_key": "wutheringwaves",
+      "game_name": "鸣潮",
+      "usages": [
+        {
+          "type": "media",
+          "id": "wutheringwaves:BV1hTSYznEx4",
+          "title": "《鸣潮》过场动画 | 此刻或永不"
+        },
+        {
+          "type": "news",
+          "id": "1285624771367665669",
+          "title": "《鸣潮》过场动画 | 此刻或永不"
         }
       ]
     },
@@ -2346,21 +2361,6 @@
           "type": "news",
           "id": "1277808607294914566",
           "title": "#123罗德岛！？##明日方舟# 明日方舟官方四格漫画《123罗德岛！？》"
-        }
-      ]
-    },
-    {
-      "url": "https://i0.hdslb.com/bfs/new_dyn/0fb0769f4380cf4c7b31516cd7257f0f161775300.jpg",
-      "fallback": "https://i0.hdslb.com/bfs/new_dyn/0fb0769f4380cf4c7b31516cd7257f0f161775300.jpg",
-      "local": "https://i0.hdslb.com/bfs/new_dyn/0fb0769f4380cf4c7b31516cd7257f0f161775300.jpg",
-      "kind": "news_image",
-      "game_key": "arknights",
-      "game_name": "明日方舟",
-      "usages": [
-        {
-          "type": "news",
-          "id": "1277151477346861077",
-          "title": "【常驻标准寻访】"
         }
       ]
     },
@@ -3156,21 +3156,6 @@
           "type": "news",
           "id": "1285013586747326464",
           "title": "【新增服饰】"
-        }
-      ]
-    },
-    {
-      "url": "https://i0.hdslb.com/bfs/new_dyn/c33114e182f347bb6a3942c217141f6f161775300.jpg",
-      "fallback": "https://i0.hdslb.com/bfs/new_dyn/c33114e182f347bb6a3942c217141f6f161775300.jpg",
-      "local": "https://i0.hdslb.com/bfs/new_dyn/c33114e182f347bb6a3942c217141f6f161775300.jpg",
-      "kind": "news_image",
-      "game_key": "arknights",
-      "game_name": "明日方舟",
-      "usages": [
-        {
-          "type": "news",
-          "id": "1277105091676995591",
-          "title": "《明日方舟》UP主应援计划 - 星星不愿入睡 正式开启，投稿直播双赛道，丰厚奖励等你拿！"
         }
       ]
     },
@@ -4055,6 +4040,21 @@
       ]
     },
     {
+      "url": "https://i0.hdslb.com/bfs/new_dyn/7428f3f298106269f541d717cbc76c40233114659.png",
+      "fallback": "https://i0.hdslb.com/bfs/new_dyn/7428f3f298106269f541d717cbc76c40233114659.png",
+      "local": "https://i0.hdslb.com/bfs/new_dyn/7428f3f298106269f541d717cbc76c40233114659.png",
+      "kind": "news_image",
+      "game_key": "azurlane",
+      "game_name": "碧蓝航线",
+      "usages": [
+        {
+          "type": "news",
+          "id": "1285354005904490504",
+          "title": "#碧蓝航线# #碧蓝玩家团激励计划# 第62期激励计划及「新服攻略赛道」获奖名单揭晓~"
+        }
+      ]
+    },
+    {
       "url": "https://i0.hdslb.com/bfs/new_dyn/746475219ae01c411fd28729d5274cfa233114659.png",
       "fallback": "https://i0.hdslb.com/bfs/new_dyn/746475219ae01c411fd28729d5274cfa233114659.png",
       "local": "https://i0.hdslb.com/bfs/new_dyn/746475219ae01c411fd28729d5274cfa233114659.png",
@@ -4081,21 +4081,6 @@
           "type": "news",
           "id": "1283135225790988288",
           "title": "#碧蓝航线# #碧蓝航线漫展# #港区冬日快闪# ◆2026港区冬日快闪·上海站Day1◆"
-        }
-      ]
-    },
-    {
-      "url": "https://i0.hdslb.com/bfs/new_dyn/7e0bc4ec3d529e23779753821918564d233114659.png",
-      "fallback": "https://i0.hdslb.com/bfs/new_dyn/7e0bc4ec3d529e23779753821918564d233114659.png",
-      "local": "https://i0.hdslb.com/bfs/new_dyn/7e0bc4ec3d529e23779753821918564d233114659.png",
-      "kind": "news_image",
-      "game_key": "azurlane",
-      "game_name": "碧蓝航线",
-      "usages": [
-        {
-          "type": "news",
-          "id": "1277151477288140836",
-          "title": "#碧蓝航线# #AZURLANE人气投票2025# >>AZUR LANE人气投票2025<<"
         }
       ]
     },
@@ -4155,6 +4140,11 @@
         {
           "type": "news",
           "id": "1284611859171770519",
+          "title": "全新换装即将登场！12月24日10:00港区改建"
+        },
+        {
+          "type": "news",
+          "id": "1285315426336636930",
           "title": "全新换装即将登场！12月24日10:00港区改建"
         }
       ]
@@ -4580,6 +4570,21 @@
       ]
     },
     {
+      "url": "https://i0.hdslb.com/bfs/new_dyn/ddf252d8525d57e23bb60e86b2c3ffa7233114659.jpg",
+      "fallback": "https://i0.hdslb.com/bfs/new_dyn/ddf252d8525d57e23bb60e86b2c3ffa7233114659.jpg",
+      "local": "https://i0.hdslb.com/bfs/new_dyn/ddf252d8525d57e23bb60e86b2c3ffa7233114659.jpg",
+      "kind": "news_image",
+      "game_key": "azurlane",
+      "game_name": "碧蓝航线",
+      "usages": [
+        {
+          "type": "news",
+          "id": "1285632319716065281",
+          "title": "#碧蓝航线# OST「致我的主角」已上线！"
+        }
+      ]
+    },
+    {
       "url": "https://i0.hdslb.com/bfs/new_dyn/e08273bc1ab4193a815594fca0427633233114659.jpg",
       "fallback": "https://i0.hdslb.com/bfs/new_dyn/e08273bc1ab4193a815594fca0427633233114659.jpg",
       "local": "https://i0.hdslb.com/bfs/new_dyn/e08273bc1ab4193a815594fca0427633233114659.jpg",
@@ -4602,11 +4607,6 @@
       "game_key": "azurlane",
       "game_name": "碧蓝航线",
       "usages": [
-        {
-          "type": "news",
-          "id": "1277182424706449444",
-          "title": "「自选轻量复刻」即将开启！12月3日10:00港区改建"
-        },
         {
           "type": "news",
           "id": "1277507132813475860",
@@ -4795,21 +4795,6 @@
       ]
     },
     {
-      "url": "https://i0.hdslb.com/bfs/new_dyn/26a1b7472df5020f9b417f86e53222d23546569016085336.jpg",
-      "fallback": "https://i0.hdslb.com/bfs/new_dyn/26a1b7472df5020f9b417f86e53222d23546569016085336.jpg",
-      "local": "https://i0.hdslb.com/bfs/new_dyn/26a1b7472df5020f9b417f86e53222d23546569016085336.jpg",
-      "kind": "news_image",
-      "game_key": "azurpromilia",
-      "game_name": "蓝色星原：旅谣",
-      "usages": [
-        {
-          "type": "news",
-          "id": "1277182401066303489",
-          "title": "✦ 奇波图鉴 | 柯瑞夏 ✦"
-        }
-      ]
-    },
-    {
       "url": "https://i0.hdslb.com/bfs/new_dyn/28cb2ec426402e32bd7ee096390d7df73546569016085336.jpg",
       "fallback": "https://i0.hdslb.com/bfs/new_dyn/28cb2ec426402e32bd7ee096390d7df73546569016085336.jpg",
       "local": "https://i0.hdslb.com/bfs/new_dyn/28cb2ec426402e32bd7ee096390d7df73546569016085336.jpg",
@@ -4855,21 +4840,6 @@
       ]
     },
     {
-      "url": "https://i0.hdslb.com/bfs/new_dyn/2fe13f18b6642d2089fdbbcb68572a333546569016085336.png",
-      "fallback": "https://i0.hdslb.com/bfs/new_dyn/2fe13f18b6642d2089fdbbcb68572a333546569016085336.png",
-      "local": "https://i0.hdslb.com/bfs/new_dyn/2fe13f18b6642d2089fdbbcb68572a333546569016085336.png",
-      "kind": "news_image",
-      "game_key": "azurpromilia",
-      "game_name": "蓝色星原：旅谣",
-      "usages": [
-        {
-          "type": "news",
-          "id": "1277190132006387717",
-          "title": "星旅指南 | Vol.08"
-        }
-      ]
-    },
-    {
       "url": "https://i0.hdslb.com/bfs/new_dyn/349956b5c4db60d48c440109a64f565e3546569016085336.jpg",
       "fallback": "https://i0.hdslb.com/bfs/new_dyn/349956b5c4db60d48c440109a64f565e3546569016085336.jpg",
       "local": "https://i0.hdslb.com/bfs/new_dyn/349956b5c4db60d48c440109a64f565e3546569016085336.jpg",
@@ -4911,6 +4881,21 @@
           "type": "news",
           "id": "1279037826987458567",
           "title": "✦ 奇波装扮 | 电锯螳·像素狂想 ✦"
+        }
+      ]
+    },
+    {
+      "url": "https://i0.hdslb.com/bfs/new_dyn/4b49647b62ca6ca52f5ce92b0a4af1213546569016085336.png",
+      "fallback": "https://i0.hdslb.com/bfs/new_dyn/4b49647b62ca6ca52f5ce92b0a4af1213546569016085336.png",
+      "local": "https://i0.hdslb.com/bfs/new_dyn/4b49647b62ca6ca52f5ce92b0a4af1213546569016085336.png",
+      "kind": "news_image",
+      "game_key": "azurpromilia",
+      "game_name": "蓝色星原：旅谣",
+      "usages": [
+        {
+          "type": "news",
+          "id": "1285361769045295105",
+          "title": "关于近期外挂违规行为处理情况的公告"
         }
       ]
     },
@@ -5076,21 +5061,6 @@
           "type": "news",
           "id": "1281913769294823465",
           "title": "[新品上架] [GSAS] 粘土人 阿比  蓝色星原：旅谣"
-        }
-      ]
-    },
-    {
-      "url": "https://i0.hdslb.com/bfs/new_dyn/848ba23491f716a28bf7c14a79084cf33546569016085336.jpg",
-      "fallback": "https://i0.hdslb.com/bfs/new_dyn/848ba23491f716a28bf7c14a79084cf33546569016085336.jpg",
-      "local": "https://i0.hdslb.com/bfs/new_dyn/848ba23491f716a28bf7c14a79084cf33546569016085336.jpg",
-      "kind": "news_image",
-      "game_key": "azurpromilia",
-      "game_name": "蓝色星原：旅谣",
-      "usages": [
-        {
-          "type": "news",
-          "id": "1277182401066303489",
-          "title": "✦ 奇波图鉴 | 柯瑞夏 ✦"
         }
       ]
     },
@@ -5376,21 +5346,6 @@
           "type": "news",
           "id": "1278666741798404134",
           "title": "✦ 奇波装扮 | 森彩灵蝶·嬉意登场 ✦"
-        }
-      ]
-    },
-    {
-      "url": "https://i0.hdslb.com/bfs/new_dyn/fa9161f5aee3fc5966b157204a34f72b3546569016085336.png",
-      "fallback": "https://i0.hdslb.com/bfs/new_dyn/fa9161f5aee3fc5966b157204a34f72b3546569016085336.png",
-      "local": "https://i0.hdslb.com/bfs/new_dyn/fa9161f5aee3fc5966b157204a34f72b3546569016085336.png",
-      "kind": "news_image",
-      "game_key": "azurpromilia",
-      "game_name": "蓝色星原：旅谣",
-      "usages": [
-        {
-          "type": "news",
-          "id": "1277190132006387717",
-          "title": "星旅指南 | Vol.08"
         }
       ]
     },
@@ -5921,6 +5876,21 @@
           "type": "news",
           "id": "1279671764124696577",
           "title": "#蔚蓝档案# 限时复刻招募活动即将开启，请老师不要错过哦！"
+        }
+      ]
+    },
+    {
+      "url": "https://i0.hdslb.com/bfs/new_dyn/fb869d2dfc4d52163f692a8efc0c5dbd3493265644980448.jpg",
+      "fallback": "https://i0.hdslb.com/bfs/new_dyn/fb869d2dfc4d52163f692a8efc0c5dbd3493265644980448.jpg",
+      "local": "https://i0.hdslb.com/bfs/new_dyn/fb869d2dfc4d52163f692a8efc0c5dbd3493265644980448.jpg",
+      "kind": "news_image",
+      "game_key": "bluearchive",
+      "game_name": "蔚蓝档案",
+      "usages": [
+        {
+          "type": "news",
+          "id": "1285609126908395520",
+          "title": "#蔚蓝档案# 【逝水年华的清唱剧篇】第3章（01~10话）即将更新！"
         }
       ]
     },
@@ -9250,6 +9220,21 @@
       ]
     },
     {
+      "url": "https://fastcdn.mihoyo.com/content-v2/hyg/168494/a04533aa7a1e235149b04632a32e15e3_2011354632870929726.png",
+      "fallback": "https://fastcdn.mihoyo.com/content-v2/hyg/168494/a04533aa7a1e235149b04632a32e15e3_2011354632870929726.png",
+      "local": "https://fastcdn.mihoyo.com/content-v2/hyg/168494/a04533aa7a1e235149b04632a32e15e3_2011354632870929726.png",
+      "kind": "news_image",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "usages": [
+        {
+          "type": "news",
+          "id": "planet-cms:168494",
+          "title": "违规行为处理公示（2026年12月16日~12月23日）"
+        }
+      ]
+    },
+    {
       "url": "https://i0.hdslb.com/bfs/new_dyn/008976d2771843bf3f9b93741a72faf73546622923377024.png",
       "fallback": "https://i0.hdslb.com/bfs/new_dyn/008976d2771843bf3f9b93741a72faf73546622923377024.png",
       "local": "https://i0.hdslb.com/bfs/new_dyn/008976d2771843bf3f9b93741a72faf73546622923377024.png",
@@ -9786,21 +9771,6 @@
           "type": "news",
           "id": "1282764140585156624",
           "title": "种星人们，一起登星啦！ 🪐"
-        }
-      ]
-    },
-    {
-      "url": "https://i0.hdslb.com/bfs/new_dyn/2e6f34e5314bddbab7adc800fdd6b1b13546622923377024.jpg",
-      "fallback": "https://i0.hdslb.com/bfs/new_dyn/2e6f34e5314bddbab7adc800fdd6b1b13546622923377024.jpg",
-      "local": "https://i0.hdslb.com/bfs/new_dyn/2e6f34e5314bddbab7adc800fdd6b1b13546622923377024.jpg",
-      "kind": "news_image",
-      "game_key": "petitplanet",
-      "game_name": "星布谷地",
-      "usages": [
-        {
-          "type": "news",
-          "id": "1277182401082032152",
-          "title": "《星布谷地》官方周边上新速览"
         }
       ]
     },
@@ -10776,21 +10746,6 @@
           "type": "news",
           "id": "1279764535404658692",
           "title": "​种星进阶指南：从第一桶碎钱开始"
-        }
-      ]
-    },
-    {
-      "url": "https://i0.hdslb.com/bfs/new_dyn/83e4336ce44300136e54a2b5ff8422fa3546622923377024.jpg",
-      "fallback": "https://i0.hdslb.com/bfs/new_dyn/83e4336ce44300136e54a2b5ff8422fa3546622923377024.jpg",
-      "local": "https://i0.hdslb.com/bfs/new_dyn/83e4336ce44300136e54a2b5ff8422fa3546622923377024.jpg",
-      "kind": "news_image",
-      "game_key": "petitplanet",
-      "game_name": "星布谷地",
-      "usages": [
-        {
-          "type": "news",
-          "id": "1277182401082032152",
-          "title": "《星布谷地》官方周边上新速览"
         }
       ]
     },
@@ -13750,21 +13705,6 @@
       ]
     },
     {
-      "url": "https://i0.hdslb.com/bfs/new_dyn/1f8f34aceb880c0bd344d5294724160d1955897084.jpg",
-      "fallback": "https://i0.hdslb.com/bfs/new_dyn/1f8f34aceb880c0bd344d5294724160d1955897084.jpg",
-      "local": "https://i0.hdslb.com/bfs/new_dyn/1f8f34aceb880c0bd344d5294724160d1955897084.jpg",
-      "kind": "news_image",
-      "game_key": "wutheringwaves",
-      "game_name": "鸣潮",
-      "usages": [
-        {
-          "type": "news",
-          "id": "1277182401069449224",
-          "title": "#鸣潮# #鸣潮3.8版本# 《鸣潮》3.8版本近期活动汇总"
-        }
-      ]
-    },
-    {
       "url": "https://i0.hdslb.com/bfs/new_dyn/22bef61899574a156752e0f1e3589f671955897084.png",
       "fallback": "https://i0.hdslb.com/bfs/new_dyn/22bef61899574a156752e0f1e3589f671955897084.png",
       "local": "https://i0.hdslb.com/bfs/new_dyn/22bef61899574a156752e0f1e3589f671955897084.png",
@@ -13776,6 +13716,21 @@
           "type": "news",
           "id": "1282362131614793729",
           "title": "#鸣潮# #鸣潮4.0版本# #鸣潮永明的烬焰# #鸣潮年度篇章# 《寰宇人类注疏：威胁集录》——波莱莫斯"
+        }
+      ]
+    },
+    {
+      "url": "https://i0.hdslb.com/bfs/new_dyn/230a9d7d540cf201d65111754e4c600b1955897084.jpg",
+      "fallback": "https://i0.hdslb.com/bfs/new_dyn/230a9d7d540cf201d65111754e4c600b1955897084.jpg",
+      "local": "https://i0.hdslb.com/bfs/new_dyn/230a9d7d540cf201d65111754e4c600b1955897084.jpg",
+      "kind": "news_image",
+      "game_key": "wutheringwaves",
+      "game_name": "鸣潮",
+      "usages": [
+        {
+          "type": "news",
+          "id": "1285346274963357699",
+          "title": "#鸣潮# #鸣潮安娜# #鸣潮永明的烬焰# 致安娜·一封夹杂着植物气息的来信"
         }
       ]
     },
@@ -14795,21 +14750,6 @@
       ]
     },
     {
-      "url": "https://i0.hdslb.com/bfs/new_dyn/96f9344a1540f5044656324b9901ed951955897084.jpg",
-      "fallback": "https://i0.hdslb.com/bfs/new_dyn/96f9344a1540f5044656324b9901ed951955897084.jpg",
-      "local": "https://i0.hdslb.com/bfs/new_dyn/96f9344a1540f5044656324b9901ed951955897084.jpg",
-      "kind": "news_image",
-      "game_key": "wutheringwaves",
-      "game_name": "鸣潮",
-      "usages": [
-        {
-          "type": "news",
-          "id": "1277153601198751748",
-          "title": "#鸣潮# #鸣潮3.8版本# [呜呜企划・整备]限时委托活动"
-        }
-      ]
-    },
-    {
       "url": "https://i0.hdslb.com/bfs/new_dyn/9746774cbeec751b97c3171ca54da3a21955897084.png",
       "fallback": "https://i0.hdslb.com/bfs/new_dyn/9746774cbeec751b97c3171ca54da3a21955897084.png",
       "local": "https://i0.hdslb.com/bfs/new_dyn/9746774cbeec751b97c3171ca54da3a21955897084.png",
@@ -14986,6 +14926,21 @@
           "type": "news",
           "id": "1283498579989626882",
           "title": "#鸣潮# #鸣潮4.0版本# #鸣潮边缘行者联动# 档案回顾 | 异域骇入——露西"
+        }
+      ]
+    },
+    {
+      "url": "https://i0.hdslb.com/bfs/new_dyn/c1c291e49c2eccace0fc78fc2d4376e11955897084.jpg",
+      "fallback": "https://i0.hdslb.com/bfs/new_dyn/c1c291e49c2eccace0fc78fc2d4376e11955897084.jpg",
+      "local": "https://i0.hdslb.com/bfs/new_dyn/c1c291e49c2eccace0fc78fc2d4376e11955897084.jpg",
+      "kind": "news_image",
+      "game_key": "wutheringwaves",
+      "game_name": "鸣潮",
+      "usages": [
+        {
+          "type": "news",
+          "id": "1285346274963357699",
+          "title": "#鸣潮# #鸣潮安娜# #鸣潮永明的烬焰# 致安娜·一封夹杂着植物气息的来信"
         }
       ]
     },
@@ -15440,21 +15395,6 @@
       ]
     },
     {
-      "url": "https://i0.hdslb.com/bfs/new_dyn/f104cbc732a40eb023abf487330bef721955897084.jpg",
-      "fallback": "https://i0.hdslb.com/bfs/new_dyn/f104cbc732a40eb023abf487330bef721955897084.jpg",
-      "local": "https://i0.hdslb.com/bfs/new_dyn/f104cbc732a40eb023abf487330bef721955897084.jpg",
-      "kind": "news_image",
-      "game_key": "wutheringwaves",
-      "game_name": "鸣潮",
-      "usages": [
-        {
-          "type": "news",
-          "id": "1277182401069449224",
-          "title": "#鸣潮# #鸣潮3.8版本# 《鸣潮》3.8版本近期活动汇总"
-        }
-      ]
-    },
-    {
       "url": "https://i0.hdslb.com/bfs/new_dyn/f261c7d605e6a62a19010ea9fbfbc96a1955897084.gif",
       "fallback": "https://i0.hdslb.com/bfs/new_dyn/f261c7d605e6a62a19010ea9fbfbc96a1955897084.gif",
       "local": "https://i0.hdslb.com/bfs/new_dyn/f261c7d605e6a62a19010ea9fbfbc96a1955897084.gif",
@@ -15526,21 +15466,6 @@
           "type": "news",
           "id": "1284975189774303234",
           "title": "#鸣潮# #鸣潮安娜# #鸣潮4.0版本# #鸣潮永明的烬焰# #鸣潮年度篇章# 致安娜·一封共鸣者战争期间的来信"
-        }
-      ]
-    },
-    {
-      "url": "https://i0.hdslb.com/bfs/new_dyn/f760decdf1cb6385f10b702d540eef351955897084.jpg",
-      "fallback": "https://i0.hdslb.com/bfs/new_dyn/f760decdf1cb6385f10b702d540eef351955897084.jpg",
-      "local": "https://i0.hdslb.com/bfs/new_dyn/f760decdf1cb6385f10b702d540eef351955897084.jpg",
-      "kind": "news_image",
-      "game_key": "wutheringwaves",
-      "game_name": "鸣潮",
-      "usages": [
-        {
-          "type": "news",
-          "id": "1277166939205009416",
-          "title": "#鸣潮# #鸣潮3.8版本# [梦野寻奇]战斗活动"
         }
       ]
     },
@@ -15646,6 +15571,21 @@
           "type": "news",
           "id": "1279812467280576535",
           "title": "《异环》1.6版本前瞻特别节目回顾"
+        }
+      ]
+    },
+    {
+      "url": "https://i0.hdslb.com/bfs/new_dyn/1d2833cc0dd9e2051c3c78d63bfcec9a3546636978489848.jpg",
+      "fallback": "https://i0.hdslb.com/bfs/new_dyn/1d2833cc0dd9e2051c3c78d63bfcec9a3546636978489848.jpg",
+      "local": "https://i0.hdslb.com/bfs/new_dyn/1d2833cc0dd9e2051c3c78d63bfcec9a3546636978489848.jpg",
+      "kind": "news_image",
+      "game_key": "yh",
+      "game_name": "异环",
+      "usages": [
+        {
+          "type": "news",
+          "id": "1285353157647400960",
+          "title": "轨外之境「缄默环线」特别路线即将开启"
         }
       ]
     },
@@ -16025,6 +15965,21 @@
       ]
     },
     {
+      "url": "https://i0.hdslb.com/bfs/new_dyn/a4d519e21eb2bf04b67e94f279ab64a73546636978489848.jpg",
+      "fallback": "https://i0.hdslb.com/bfs/new_dyn/a4d519e21eb2bf04b67e94f279ab64a73546636978489848.jpg",
+      "local": "https://i0.hdslb.com/bfs/new_dyn/a4d519e21eb2bf04b67e94f279ab64a73546636978489848.jpg",
+      "kind": "news_image",
+      "game_key": "yh",
+      "game_name": "异环",
+      "usages": [
+        {
+          "type": "news",
+          "id": "1285593665022984199",
+          "title": "海特洛之声丨办公室一隅"
+        }
+      ]
+    },
+    {
       "url": "https://i0.hdslb.com/bfs/new_dyn/a51cecca8734797707e1a8b52daf9d2f3546636978489848.jpg",
       "fallback": "https://i0.hdslb.com/bfs/new_dyn/a51cecca8734797707e1a8b52daf9d2f3546636978489848.jpg",
       "local": "https://i0.hdslb.com/bfs/new_dyn/a51cecca8734797707e1a8b52daf9d2f3546636978489848.jpg",
@@ -16325,6 +16280,21 @@
       ]
     },
     {
+      "url": "https://i0.hdslb.com/bfs/new_dyn/2648509ebc7a8465d3777589c3d5c1b61636034895.jpg",
+      "fallback": "https://i0.hdslb.com/bfs/new_dyn/2648509ebc7a8465d3777589c3d5c1b61636034895.jpg",
+      "local": "https://i0.hdslb.com/bfs/new_dyn/2648509ebc7a8465d3777589c3d5c1b61636034895.jpg",
+      "kind": "news_image",
+      "game_key": "zzz",
+      "game_name": "绝区零",
+      "usages": [
+        {
+          "type": "news",
+          "id": "1285346274906734595",
+          "title": "#绝区零# #长日终尽# #绝区零星穹铁道联动# 岁末将至丨聚光灯外"
+        }
+      ]
+    },
+    {
       "url": "https://i0.hdslb.com/bfs/new_dyn/29b9220e98ae6fb18f03c498ce8698601636034895.png",
       "fallback": "https://i0.hdslb.com/bfs/new_dyn/29b9220e98ae6fb18f03c498ce8698601636034895.png",
       "local": "https://i0.hdslb.com/bfs/new_dyn/29b9220e98ae6fb18f03c498ce8698601636034895.png",
@@ -16415,6 +16385,21 @@
       ]
     },
     {
+      "url": "https://i0.hdslb.com/bfs/new_dyn/5d5c8cdd026a5edfc68b35f428da617e3546687932991974.jpg",
+      "fallback": "https://i0.hdslb.com/bfs/new_dyn/5d5c8cdd026a5edfc68b35f428da617e3546687932991974.jpg",
+      "local": "https://i0.hdslb.com/bfs/new_dyn/5d5c8cdd026a5edfc68b35f428da617e3546687932991974.jpg",
+      "kind": "news_image",
+      "game_key": "zzz",
+      "game_name": "绝区零",
+      "usages": [
+        {
+          "type": "news",
+          "id": "1285632721337450502",
+          "title": "#绝区零# #广州萤火虫漫展# 《绝区零》确认参展40th 广州萤火虫动漫游戏嘉年华！"
+        }
+      ]
+    },
+    {
       "url": "https://i0.hdslb.com/bfs/new_dyn/5f8e3d8cc2b9517b75e0b9cbbbd6e1521636034895.png",
       "fallback": "https://i0.hdslb.com/bfs/new_dyn/5f8e3d8cc2b9517b75e0b9cbbbd6e1521636034895.png",
       "local": "https://i0.hdslb.com/bfs/new_dyn/5f8e3d8cc2b9517b75e0b9cbbbd6e1521636034895.png",
@@ -16486,21 +16471,6 @@
           "type": "news",
           "id": "1284147979073093635",
           "title": "#绝区零# #长日终尽# 「满格音浪大作战」活动说明"
-        }
-      ]
-    },
-    {
-      "url": "https://i0.hdslb.com/bfs/new_dyn/9e2b031a57ea68fe96904646d58c87a21636034895.jpg",
-      "fallback": "https://i0.hdslb.com/bfs/new_dyn/9e2b031a57ea68fe96904646d58c87a21636034895.jpg",
-      "local": "https://i0.hdslb.com/bfs/new_dyn/9e2b031a57ea68fe96904646d58c87a21636034895.jpg",
-      "kind": "news_image",
-      "game_key": "zzz",
-      "game_name": "绝区零",
-      "usages": [
-        {
-          "type": "news",
-          "id": "1277182401066303524",
-          "title": "#绝区零# #长日终尽# 战绩更新 | 战绩新增「启幕编演」作战记录，快来查看吧！"
         }
       ]
     },
@@ -16666,6 +16636,21 @@
           "type": "news",
           "id": "1285013859506061321",
           "title": "「特别的一天」纪念录像2026"
+        }
+      ]
+    },
+    {
+      "url": "https://i2.hdslb.com/bfs/archive/224844dbd9016c88813bc8c3d7d1479a78d8b319.jpg",
+      "fallback": "https://i2.hdslb.com/bfs/archive/224844dbd9016c88813bc8c3d7d1479a78d8b319.jpg",
+      "local": "https://i2.hdslb.com/bfs/archive/224844dbd9016c88813bc8c3d7d1479a78d8b319.jpg",
+      "kind": "news_cover",
+      "game_key": "arknights",
+      "game_name": "明日方舟",
+      "usages": [
+        {
+          "type": "news",
+          "id": "1285330918306742313",
+          "title": "《明日方舟》EP - December Will Shine"
         }
       ]
     },

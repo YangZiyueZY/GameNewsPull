@@ -1,14 +1,32 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-24T15:43:46+08:00",
-  "generated_at_utc": "2026-12-24T07:43:46.000Z",
-  "count": 23,
+  "generated_at": "2026-12-25T15:56:19+08:00",
+  "generated_at_utc": "2026-12-25T07:56:19.000Z",
+  "count": 24,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "1285609126908395520",
+      "game_key": "bluearchive",
+      "game_name": "蔚蓝档案",
+      "title": "#蔚蓝档案# 【逝水年华的清唱剧篇】第3章（01~10话）即将更新！",
+      "summary": "#蔚蓝档案# \n【逝水年华的清唱剧篇】第3章（01~10话）即将更新！\n故事来到了最为紧张的时刻。\n阿里乌斯的未来，究竟会走向何方呢……？\n\n■ 更新时间\n12月31日 14:00后\n\n■ 更新剧情\n第01话《属于我们的憎恨》\n第02话《即便如此》\n第03话《吹号的天使》\n第04话《皇室血脉》\n第05话《口琴 2》\n第06话《在谷底》\n第07话《尝试》\n第08话《下午茶时间》\n第09话《备考》\n第10话《为了不会消失之物而存的召会》",
+      "url": "https://www.bilibili.com/opus/1285609126908395520",
+      "published_at": "2026-12-25T11:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/fb869d2dfc4d52163f692a8efc0c5dbd3493265644980448.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/fb869d2dfc4d52163f692a8efc0c5dbd3493265644980448.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/fb869d2dfc4d52163f692a8efc0c5dbd3493265644980448.jpg"
+        }
+      ],
+      "cover": null
+    },
     {
       "id": "1285253503639355395",
       "game_key": "bluearchive",

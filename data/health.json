@@ -1,7 +1,7 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-24T15:45:09+08:00",
-  "checked_at_utc": "2026-12-24T07:45:09.530Z",
+  "checked_at": "2026-12-25T15:57:16+08:00",
+  "checked_at_utc": "2026-12-25T07:57:16.306Z",
   "stale_since": null,
   "reason": null,
   "bili_login": true,
@@ -9,22 +9,22 @@
     {
       "name": "原神",
       "mid": "401742377",
-      "pages": 2,
-      "fetched": 25,
-      "parsed": 25,
-      "inserted": 1,
+      "pages": 1,
+      "fetched": 13,
+      "parsed": 13,
+      "inserted": 0,
       "coverage": 100,
-      "opus": "18/18"
+      "opus": "10/10"
     },
     {
       "name": "绝区零",
       "mid": "1636034895",
-      "pages": 1,
-      "fetched": 12,
-      "parsed": 12,
-      "inserted": 0,
+      "pages": 2,
+      "fetched": 24,
+      "parsed": 24,
+      "inserted": 3,
       "coverage": 100,
-      "opus": "9/9"
+      "opus": "14/14"
     },
     {
       "name": "崩坏：星穹铁道",
@@ -34,17 +34,17 @@
       "parsed": 24,
       "inserted": 2,
       "coverage": 100,
-      "opus": "13/13"
+      "opus": "14/14"
     },
     {
       "name": "星布谷地",
       "mid": "3546622923377024",
-      "pages": 2,
-      "fetched": 25,
-      "parsed": 25,
-      "inserted": 1,
+      "pages": 1,
+      "fetched": 13,
+      "parsed": 13,
+      "inserted": 0,
       "coverage": 100,
-      "opus": "15/15"
+      "opus": "5/5"
     },
     {
       "name": "崩坏：因缘精灵",
@@ -52,7 +52,7 @@
       "pages": 1,
       "fetched": 13,
       "parsed": 13,
-      "inserted": 0,
+      "inserted": 1,
       "coverage": 100,
       "opus": "10/10"
     },
@@ -64,7 +64,7 @@
       "parsed": 24,
       "inserted": 2,
       "coverage": 100,
-      "opus": "17/17"
+      "opus": "16/16"
     },
     {
       "name": "明日方舟：终末地",
@@ -72,9 +72,9 @@
       "pages": 2,
       "fetched": 24,
       "parsed": 24,
-      "inserted": 1,
+      "inserted": 2,
       "coverage": 100,
-      "opus": "11/11"
+      "opus": "10/10"
     },
     {
       "name": "鸣潮",
@@ -82,9 +82,9 @@
       "pages": 2,
       "fetched": 25,
       "parsed": 25,
-      "inserted": 1,
+      "inserted": 3,
       "coverage": 100,
-      "opus": "16/16"
+      "opus": "15/15"
     },
     {
       "name": "蔚蓝档案",
@@ -92,9 +92,9 @@
       "pages": 2,
       "fetched": 24,
       "parsed": 24,
-      "inserted": 2,
+      "inserted": 3,
       "coverage": 100,
-      "opus": "22/22"
+      "opus": "20/20"
     },
     {
       "name": "蓝色星原：旅谣",
@@ -102,17 +102,17 @@
       "pages": 2,
       "fetched": 25,
       "parsed": 25,
-      "inserted": 2,
+      "inserted": 4,
       "coverage": 100,
-      "opus": "15/15"
+      "opus": "14/14"
     },
     {
       "name": "白银之城",
       "mid": "3546879304403742",
       "pages": 2,
-      "fetched": 23,
-      "parsed": 23,
-      "inserted": 2,
+      "fetched": 24,
+      "parsed": 24,
+      "inserted": 3,
       "coverage": 100,
       "opus": "11/11"
     },
@@ -122,26 +122,36 @@
       "pages": 2,
       "fetched": 24,
       "parsed": 24,
-      "inserted": 2,
+      "inserted": 6,
       "coverage": 100,
-      "opus": "19/19"
+      "opus": "18/18"
     },
     {
       "name": "异环",
       "mid": "3546636978489848",
-      "pages": 1,
-      "fetched": 13,
-      "parsed": 13,
-      "inserted": 0,
+      "pages": 2,
+      "fetched": 24,
+      "parsed": 24,
+      "inserted": 3,
       "coverage": 100,
-      "opus": "1/1"
+      "opus": "9/9"
     }
   ],
   "failed_games": [],
   "endpoint_check": {},
-  "store_count": 1993,
-  "feed_generated_at": "2026-12-24T15:43:46+08:00",
+  "store_count": 2025,
+  "feed_generated_at": "2026-12-25T15:56:19+08:00",
   "banner_warnings": [
+    "[wutheringwaves] 「但愿长圆如此夜」字典未收录（官方源，已保留）: 心",
+    "[wutheringwaves] 「余心所向九死未悔」字典未收录（官方源，已保留）: 锁暝",
+    "[wutheringwaves] 「仙风玉影水天清」字典未收录（官方源，已保留）: 清宵",
+    "[wutheringwaves] 「身赴三途」字典未收录（官方源，已保留）: 景燃",
+    "[wutheringwaves] 「牵翎祈万声」字典未收录（官方源，已保留）: 玄翎",
+    "[wutheringwaves] 「斟雨祝荷风」字典未收录（官方源，已保留）: 穗穗",
+    "[wutheringwaves] 「显影于明日」字典未收录（官方源，已保留）: 洛瑟菈",
+    "[wutheringwaves] 「雪色所映千般未来」字典未收录（官方源，已保留）: 绯雪",
+    "[wutheringwaves] 「予明日以谎言」字典未收录（官方源，已保留）: 达妮娅",
+    "[wutheringwaves] 「符文烁醒之刻」字典未收录（官方源，已保留）: 西格莉卡",
     "[azurpromilia] 角色字典覆盖不足(4 条)，已跳过名单校验并降级置信度",
     "[bluearchive] 「威震七海的温柔月光」字典未收录（官方源，已保留）: 日奈",
     "[bluearchive] 「扰乱夏日的无情艳阳」字典未收录（官方源，已保留）: 伊织",
@@ -167,6 +177,8 @@
     "[arknights] 「常驻标准寻访」字典未收录（社区源，已保留并降级为 low）: 老鲤",
     "[arknights] 「常驻标准寻访」字典未收录（社区源，已保留并降级为 low）: 赫德雷、司霆惊蛰",
     "[hsr] 「行于流逝的岸、比阳光更明亮的、拂晓之前」字典未收录（社区源，已保留并降级为 low）: 丹恒•饮月、景元",
+    "[wutheringwaves] 「4.0 沉溺猩红夜色」结束时间由 bili-dynamics(L0)补齐",
+    "[wutheringwaves] 「4.0 魇欲」结束时间由 bili-dynamics(L0)补齐",
     "[hsr] 「其一」开始时间由 akasha(L2)补齐",
     "[hsr] 「其一」开始时间由 akasha(L2)补齐",
     "[hsr] 「其二」开始时间由 akasha(L2)补齐",
@@ -178,18 +190,14 @@
     "[genshin] 卡池 id 冲突已去重: genshin:0pb6jwn",
     "[genshin] 卡池 id 冲突已去重: genshin:0jjq5kg",
     "[genshin] 丢弃无 UP 角色的卡池: 7.2 版本",
-    "[genshin] 丢弃无 UP 角色的卡池: 7.2 版本",
-    "[genshin] 丢弃无 UP 角色的卡池: 7.2 版本",
     "[zzz] 丢弃无起止时间的卡池: 3.3 代理人调频",
     "[petitplanet] 未解析到卡池，up_banners 置空",
     "[arknights] 丢弃无 UP 角色的卡池: 跨年欢庆寻访",
     "[endfield] 丢弃无起止时间的卡池: 重构寻访1",
-    "[wutheringwaves] 丢弃无 UP 角色的卡池: 4.0 沉溺猩红夜色",
     "[wutheringwaves] 丢弃无 UP 角色的卡池: 4.0 飞星自春天启航",
     "[wutheringwaves] 丢弃无 UP 角色的卡池: 4.0 纵使星光于无穷远",
     "[silverpalace] 丢弃无 UP 角色的卡池: 她心、炉芯",
-    "[节点告警] 以下游戏既无版本日期也无卡池排期，页面只能显示「暂未公布」: petitplanet、endfield",
-    "[信源告警] kuro-site 本轮 0 条（上轮 27 条），可能失效"
+    "[节点告警] 以下游戏既无版本日期也无卡池排期，页面只能显示「暂未公布」: petitplanet"
   ],
   "banner_sources": [
     {
@@ -199,7 +207,7 @@
     },
     {
       "id": "kuro-site",
-      "candidates": 0,
+      "candidates": 27,
       "ok": true
     },
     {
@@ -240,7 +248,7 @@
     },
     {
       "id": "akasha",
-      "candidates": 18,
+      "candidates": 14,
       "ok": true
     },
     {
@@ -262,7 +270,7 @@
   "news_sources": [
     {
       "id": "planet-cms-news",
-      "candidates": 24,
+      "candidates": 25,
       "ok": true
     },
     {
@@ -289,15 +297,14 @@
     }
   ],
   "next_node_missing": [
-    "petitplanet",
-    "endfield"
+    "petitplanet"
   ],
   "trigger": {
     "event": "schedule",
     "schedule": "30 1 * * *",
-    "at_utc": "2026-12-24T07:42:44Z",
-    "at_cst": "2026-12-24T15:42:44+08:00",
-    "expected_utc": "2026-12-24T01:30:00Z",
-    "offset_minutes": 373
+    "at_utc": "2026-12-25T07:54:48Z",
+    "at_cst": "2026-12-25T15:54:48+08:00",
+    "expected_utc": "2026-12-25T01:30:00Z",
+    "offset_minutes": 385
   }
 }
