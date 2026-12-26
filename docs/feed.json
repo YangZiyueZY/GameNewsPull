@@ -1,7 +1,7 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-26T15:38:37+08:00",
-  "generated_at_utc": "2026-12-26T07:38:37.272Z",
+  "generated_at": "2026-12-27T04:14:35+08:00",
+  "generated_at_utc": "2026-12-26T20:14:35.112Z",
   "publishers": [
     {
       "key": "mihoyo",
@@ -102,7 +102,7 @@
       {
         "game_name": "原神",
         "key": "genshin",
-        "icon_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/a98c83cc3d922f29.jpg",
+        "icon_url": "/img/a98c83cc3d922f29.jpg",
         "publisher_key": "mihoyo",
         "publisher_name": "米哈游",
         "publisher_color": "#7cc7ff",
@@ -165,8 +165,8 @@
             "character": "叶洛亚",
             "month_day": "12-23",
             "next_at": "2027-12-23T00:00:00+08:00",
-            "days_until": 362,
-            "days_since": 3,
+            "days_until": 361,
+            "days_since": 4,
             "state": "recent",
             "url": "https://www.bilibili.com/opus/1284882418495389703",
             "source": "official"
@@ -175,8 +175,8 @@
             "character": "嘉明",
             "month_day": "12-22",
             "next_at": "2027-12-22T00:00:00+08:00",
-            "days_until": 361,
-            "days_since": 4,
+            "days_until": 360,
+            "days_since": 5,
             "state": "recent",
             "url": "https://www.bilibili.com/opus/1284511333278023686",
             "source": "official"
@@ -185,8 +185,8 @@
             "character": "安娜丝塔夏",
             "month_day": "12-22",
             "next_at": "2027-12-22T00:00:00+08:00",
-            "days_until": 361,
-            "days_since": 4,
+            "days_until": 360,
+            "days_since": 5,
             "state": "recent",
             "url": "https://www.bilibili.com/opus/1284511333251809286",
             "source": "official"
@@ -195,33 +195,37 @@
             "character": "多莉",
             "month_day": "12-21",
             "next_at": "2027-12-21T00:00:00+08:00",
-            "days_until": 360,
-            "days_since": 5,
+            "days_until": 359,
+            "days_since": 6,
             "state": "recent",
             "url": "https://www.bilibili.com/opus/1284140248072192006",
             "source": "official"
           }
         ],
-        "current_version": "7.3版本",
+        "current_version": "7.3版本「她所眷爱的世界」",
         "current_content": [
           "#原神# #判测胜券本征# 亲爱的旅行者，「判测胜券本征」活动即将开启～",
           "#原神# #丝柯克# 旅行者好呀！",
           "#原神# #原神表情包# ‌",
           "#原神# #爱可菲# 旅行者好呀！"
         ],
-        "current_version_days": 22,
-        "current_version_started_at": "2026-12-04T12:00:00+08:00",
-        "next_version": "「暖冬欢趣乐园游」版本",
-        "next_version_at": "2026-12-28T12:00:00+08:00",
-        "next_version_kind": "version",
+        "current_version_days": 11,
+        "current_version_started_at": "2026-12-16T12:00:00+08:00",
+        "next_version": "暂未公布",
+        "next_version_at": null,
+        "next_version_kind": null,
+        "next_node_at": "2027-01-05T17:59:00+08:00",
+        "next_node_label": "本期卡池结束（活动祈愿）",
+        "next_node_kind": "pool_end",
+        "days_to_next_node": 9,
         "next_content": [],
-        "days_to_next_version": 2,
+        "days_to_next_version": null,
         "preview_status": "已发布",
         "preview_title": "《原神》7.2版本「坏灭肇始之时」前瞻特别节目",
         "preview_start_at": "2026-10-23T20:50:01+08:00",
         "preview_replay_url": "https://www.bilibili.com/video/BV14Enb6LEBX",
         "preview_images": [
-          "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/f42d402100f2e69e.jpg"
+          "/img/f42d402100f2e69e.jpg"
         ],
         "up_banners": [
           {
@@ -244,7 +248,7 @@
                 "id": "bili-dynamics",
                 "tier": "L0",
                 "url": "https://www.bilibili.com/opus/1273842634488545282",
-                "fetched_at": "2026-12-26T15:38:28+08:00"
+                "fetched_at": "2026-12-27T04:14:35+08:00"
               }
             ],
             "version": "7.2",
@@ -270,13 +274,13 @@
                 "id": "bili-dynamics",
                 "tier": "L0",
                 "url": "https://www.bilibili.com/opus/1273378778045743106",
-                "fetched_at": "2026-12-26T15:38:28+08:00"
+                "fetched_at": "2026-12-27T04:14:35+08:00"
               },
               {
                 "id": "akasha",
                 "tier": "L2",
                 "url": "https://www.miyoushe.com/ys/article/79660850",
-                "fetched_at": "2026-12-26T15:38:28+08:00"
+                "fetched_at": "2026-12-27T04:14:35+08:00"
               }
             ],
             "version": "7.2",
@@ -296,14 +300,14 @@
             "start_at": null,
             "end_at": "2027-01-05T17:59:00+08:00",
             "status": "进行中",
-            "days_remaining": 10,
+            "days_remaining": 9,
             "confidence": "high",
             "sources": [
               {
                 "id": "bili-dynamics",
                 "tier": "L0",
                 "url": "https://www.bilibili.com/opus/1282006508365676544",
-                "fetched_at": "2026-12-26T15:38:28+08:00"
+                "fetched_at": "2026-12-27T04:14:35+08:00"
               }
             ],
             "version": "7.3",
@@ -322,54 +326,51 @@
             "url": "https://www.bilibili.com/opus/1257422373227855878",
             "type": "official_community",
             "claims": [],
-            "checked_at": "2026-12-26T15:38:37+08:00"
+            "checked_at": "2026-12-27T04:14:35+08:00"
           },
           {
             "title": "#原神# #丝柯克# 旅行者好呀！",
             "url": "https://www.bilibili.com/opus/1257423404049367043",
             "type": "official_community",
             "claims": [],
-            "checked_at": "2026-12-26T15:38:37+08:00"
+            "checked_at": "2026-12-27T04:14:35+08:00"
           },
           {
             "title": "#原神# #原神表情包# ‌",
             "url": "https://www.bilibili.com/opus/1257793200720969750",
             "type": "official_community",
             "claims": [],
-            "checked_at": "2026-12-26T15:38:37+08:00"
+            "checked_at": "2026-12-27T04:14:35+08:00"
           },
           {
             "title": "#原神# #爱可菲# 旅行者好呀！",
             "url": "https://www.bilibili.com/opus/1257794489195429889",
             "type": "official_community",
             "claims": [],
-            "checked_at": "2026-12-26T15:38:37+08:00"
+            "checked_at": "2026-12-27T04:14:35+08:00"
           },
           {
             "title": "互动抽奖 #原神# #死之执政#",
             "url": "https://www.bilibili.com/opus/1257824135229210673",
             "type": "official_community",
             "claims": [],
-            "checked_at": "2026-12-26T15:38:37+08:00"
+            "checked_at": "2026-12-27T04:14:35+08:00"
           },
           {
             "title": "#原神# #判测胜券本征# 旅行者好呀~听说在纳塔正在举办用「预测沙盘」模拟战局的活动，这里有一份赛事传单，一起看看吧。",
             "url": "https://www.bilibili.com/opus/1258164285882761255",
             "type": "official_community",
             "claims": [],
-            "checked_at": "2026-12-26T15:38:37+08:00"
+            "checked_at": "2026-12-27T04:14:35+08:00"
           }
         ],
-        "facts_checked_at": "2026-12-26T15:38:37+08:00",
+        "facts_checked_at": "2026-12-27T04:14:35+08:00",
         "pact_banners": [],
-        "next_node_at": "2027-01-05T17:59:00+08:00",
-        "next_node_label": "本期卡池结束（活动祈愿）",
-        "next_node_kind": "pool_end",
         "next_node_source": "bili-dynamics",
-        "icon_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/a98c83cc3d922f29.jpg",
+        "icon_url_fallback": "/img/a98c83cc3d922f29.jpg",
         "icon_url_local": "img/a98c83cc3d922f29.jpg",
         "preview_images_fallback": [
-          "https://yangziyuezy.github.io/GameNewsPull/img/f42d402100f2e69e.jpg"
+          "/img/f42d402100f2e69e.jpg"
         ],
         "preview_images_local": [
           "img/f42d402100f2e69e.jpg"
@@ -378,7 +379,7 @@
       {
         "game_name": "绝区零",
         "key": "zzz",
-        "icon_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/97329efbfc6004aa.jpg",
+        "icon_url": "/img/97329efbfc6004aa.jpg",
         "publisher_key": "mihoyo",
         "publisher_name": "米哈游",
         "publisher_color": "#7cc7ff",
@@ -444,19 +445,23 @@
           "#绝区零# #重返天空的旅程# 新剧情：主线第三季第四章「重返天空的旅程」",
           "菲欧妮EP | 1% Battery Girl 低电量女孩"
         ],
-        "current_version_days": 24,
+        "current_version_days": 25,
         "current_version_started_at": "2026-12-02T12:00:00+08:00",
         "next_version": "3.5版本「在我们的时代里」",
-        "next_version_at": "2026-12-30T12:00:00+08:00",
+        "next_version_at": null,
         "next_version_kind": "version",
+        "next_node_at": "2027-01-12T14:59:00+08:00",
+        "next_node_label": "本期卡池结束（代理人调频）",
+        "next_node_kind": "pool_end",
+        "days_to_next_node": 16,
         "next_content": [],
-        "days_to_next_version": 4,
+        "days_to_next_version": null,
         "preview_status": "已发布",
         "preview_title": "《绝区零》3.4 版本「长日终尽」前瞻特别节目",
         "preview_start_at": "2026-11-20T19:35:01+08:00",
         "preview_replay_url": "https://www.bilibili.com/video/BV1WwyWzNEXz",
         "preview_images": [
-          "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/b464ad7c6ef8c19a.jpg"
+          "/img/b464ad7c6ef8c19a.jpg"
         ],
         "up_banners": [
           {
@@ -479,13 +484,13 @@
                 "id": "bili-dynamics",
                 "tier": "L0",
                 "url": "https://www.bilibili.com/opus/1271894437347196948",
-                "fetched_at": "2026-12-26T15:38:28+08:00"
+                "fetched_at": "2026-12-27T04:14:35+08:00"
               },
               {
                 "id": "akasha",
                 "tier": "L2",
                 "url": "https://www.miyoushe.com/zzz/article/79450581",
-                "fetched_at": "2026-12-26T15:38:28+08:00"
+                "fetched_at": "2026-12-27T04:14:35+08:00"
               }
             ],
             "version": "3.3",
@@ -505,20 +510,20 @@
             "start_at": "2026-12-02T11:00:00+08:00",
             "end_at": "2027-01-12T14:59:00+08:00",
             "status": "进行中",
-            "days_remaining": 17,
+            "days_remaining": 16,
             "confidence": "high",
             "sources": [
               {
                 "id": "bili-dynamics",
                 "tier": "L0",
                 "url": "https://www.bilibili.com/opus/1276350036406435861",
-                "fetched_at": "2026-12-26T15:38:28+08:00"
+                "fetched_at": "2026-12-27T04:14:35+08:00"
               },
               {
                 "id": "akasha",
                 "tier": "L2",
                 "url": "https://www.miyoushe.com/zzz/article/79855979",
-                "fetched_at": "2026-12-26T15:38:28+08:00"
+                "fetched_at": "2026-12-27T04:14:35+08:00"
               }
             ],
             "version": "3.4",
@@ -537,54 +542,51 @@
             "url": "https://www.bilibili.com/opus/1260792805851136022",
             "type": "official_community",
             "claims": [],
-            "checked_at": "2026-12-26T15:38:37+08:00"
+            "checked_at": "2026-12-27T04:14:35+08:00"
           },
           {
             "title": "#绝区零# #重返天空的旅程# 3.3版本「商城」上新说明",
             "url": "https://www.bilibili.com/opus/1260796671365742598",
             "type": "official_community",
             "claims": [],
-            "checked_at": "2026-12-26T15:38:37+08:00"
+            "checked_at": "2026-12-27T04:14:35+08:00"
           },
           {
             "title": "#绝区零# #重返天空的旅程# 新剧情：主线第三季第四章「重返天空的旅程」",
             "url": "https://www.bilibili.com/opus/1260800536842600465",
             "type": "official_community",
             "claims": [],
-            "checked_at": "2026-12-26T15:38:37+08:00"
+            "checked_at": "2026-12-27T04:14:35+08:00"
           },
           {
             "title": "互动抽奖 #绝区零# #重返天空的旅程# #绝区零菲欧妮#",
             "url": "https://www.bilibili.com/opus/1261132986649149504",
             "type": "official_community",
             "claims": [],
-            "checked_at": "2026-12-26T15:38:37+08:00"
+            "checked_at": "2026-12-27T04:14:35+08:00"
           },
           {
             "title": "《绝区零》菲欧妮EP | 1% Battery Girl 低电量女孩",
             "url": "https://www.bilibili.com/video/BV1SknF6KE5g",
             "type": "official_community",
             "claims": [],
-            "checked_at": "2026-12-26T15:38:37+08:00"
+            "checked_at": "2026-12-27T04:14:35+08:00"
           },
           {
             "title": "#绝区零# #重返天空的旅程# 丽都修葺漫谈Vol.15丨系统优化篇",
             "url": "https://www.bilibili.com/opus/1261140698243006465",
             "type": "official_community",
             "claims": [],
-            "checked_at": "2026-12-26T15:38:37+08:00"
+            "checked_at": "2026-12-27T04:14:35+08:00"
           }
         ],
-        "facts_checked_at": "2026-12-26T15:38:37+08:00",
+        "facts_checked_at": "2026-12-27T04:14:35+08:00",
         "pact_banners": [],
-        "next_node_at": "2027-01-12T14:59:00+08:00",
-        "next_node_label": "本期卡池结束（代理人调频）",
-        "next_node_kind": "pool_end",
         "next_node_source": "bili-dynamics",
-        "icon_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/97329efbfc6004aa.jpg",
+        "icon_url_fallback": "/img/97329efbfc6004aa.jpg",
         "icon_url_local": "img/97329efbfc6004aa.jpg",
         "preview_images_fallback": [
-          "https://yangziyuezy.github.io/GameNewsPull/img/b464ad7c6ef8c19a.jpg"
+          "/img/b464ad7c6ef8c19a.jpg"
         ],
         "preview_images_local": [
           "img/b464ad7c6ef8c19a.jpg"
@@ -593,7 +595,7 @@
       {
         "game_name": "崩坏：星穹铁道",
         "key": "hsr",
-        "icon_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/0f01306058505549.jpg",
+        "icon_url": "/img/0f01306058505549.jpg",
         "publisher_key": "mihoyo",
         "publisher_name": "米哈游",
         "publisher_color": "#7cc7ff",
@@ -659,19 +661,23 @@
           "#崩坏星穹铁道# #月升之前与兽共舞# 4.6版本活动跃迁（其二）",
           "「乐子神智取米哈游」第五话 | 改命"
         ],
-        "current_version_days": 3,
+        "current_version_days": 4,
         "current_version_started_at": "2026-12-23T12:00:00+08:00",
         "next_version": "5.0版本",
         "next_version_at": null,
         "next_version_kind": "version",
+        "next_node_at": "2027-02-01T03:59:00+08:00",
+        "next_node_label": "本期卡池结束（艾莲、耀嘉音）",
+        "next_node_kind": "pool_end",
+        "days_to_next_node": 36,
         "next_content": [],
-        "days_to_next_version": 37,
+        "days_to_next_version": null,
         "preview_status": "已发布",
         "preview_title": "《崩坏：星穹铁道》4.7版本「此刻，将群星付之一笑」前瞻特别节目",
         "preview_start_at": "2026-10-30T20:30:05+08:00",
         "preview_replay_url": "https://www.bilibili.com/video/BV1wpxq6VEX5",
         "preview_images": [
-          "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/4bc4f3f0c134b35f.jpg"
+          "/img/4bc4f3f0c134b35f.jpg"
         ],
         "up_banners": [
           {
@@ -693,13 +699,13 @@
                 "id": "bili-dynamics",
                 "tier": "L0",
                 "url": "https://www.bilibili.com/opus/1276718544632938496",
-                "fetched_at": "2026-12-26T15:38:28+08:00"
+                "fetched_at": "2026-12-27T04:14:35+08:00"
               },
               {
                 "id": "akasha",
                 "tier": "L2",
                 "url": "https://www.miyoushe.com/sr/article/79466344",
-                "fetched_at": "2026-12-26T15:38:28+08:00"
+                "fetched_at": "2026-12-27T04:14:35+08:00"
               }
             ],
             "version": "4.7",
@@ -727,13 +733,13 @@
                 "id": "bili-dynamics",
                 "tier": "L0",
                 "url": "https://www.bilibili.com/opus/1276718544632938496",
-                "fetched_at": "2026-12-26T15:38:28+08:00"
+                "fetched_at": "2026-12-27T04:14:35+08:00"
               },
               {
                 "id": "akasha",
                 "tier": "L2",
                 "url": "https://www.miyoushe.com/sr/article/79878794",
-                "fetched_at": "2026-12-26T15:38:28+08:00"
+                "fetched_at": "2026-12-27T04:14:35+08:00"
               }
             ],
             "version": "4.7",
@@ -753,20 +759,20 @@
             "start_at": "2026-12-23T11:00:00+08:00",
             "end_at": "2027-02-01T03:59:00+08:00",
             "status": "进行中",
-            "days_remaining": 37,
+            "days_remaining": 36,
             "confidence": "high",
             "sources": [
               {
                 "id": "bili-dynamics",
                 "tier": "L0",
                 "url": "https://www.bilibili.com/opus/1284542257026826258",
-                "fetched_at": "2026-12-26T15:38:28+08:00"
+                "fetched_at": "2026-12-27T04:14:35+08:00"
               },
               {
                 "id": "akasha",
                 "tier": "L2",
                 "url": "https://www.miyoushe.com/sr/article/80452264",
-                "fetched_at": "2026-12-26T15:38:28+08:00"
+                "fetched_at": "2026-12-27T04:14:35+08:00"
               }
             ],
             "version": "4.8",
@@ -785,20 +791,20 @@
             "start_at": "2026-12-23T11:00:00+08:00",
             "end_at": "2027-01-13T11:59:00+08:00",
             "status": "进行中",
-            "days_remaining": 18,
+            "days_remaining": 17,
             "confidence": "high",
             "sources": [
               {
                 "id": "bili-dynamics",
                 "tier": "L0",
                 "url": "https://www.bilibili.com/opus/1284542257026826258",
-                "fetched_at": "2026-12-26T15:38:28+08:00"
+                "fetched_at": "2026-12-27T04:14:35+08:00"
               },
               {
                 "id": "akasha",
                 "tier": "L2",
                 "url": "https://www.miyoushe.com/sr/article/80452264",
-                "fetched_at": "2026-12-26T15:38:28+08:00"
+                "fetched_at": "2026-12-27T04:14:35+08:00"
               }
             ],
             "version": "4.8",
@@ -818,54 +824,51 @@
             "url": "https://www.bilibili.com/opus/1258954660790665223",
             "type": "official_community",
             "claims": [],
-            "checked_at": "2026-12-26T15:38:37+08:00"
+            "checked_at": "2026-12-27T04:14:35+08:00"
           },
           {
             "title": "「乐子神智取米哈游」第四话 | 参会",
             "url": "https://www.bilibili.com/video/BV1bMJX6jE5c",
             "type": "official_community",
             "claims": [],
-            "checked_at": "2026-12-26T15:38:37+08:00"
+            "checked_at": "2026-12-27T04:14:35+08:00"
           },
           {
             "title": "互动抽奖 #崩坏星穹铁道# #乐子神智取米哈游# #星穹铁道星神阿哈#",
             "url": "https://www.bilibili.com/opus/1260019786958504018",
             "type": "official_community",
             "claims": [],
-            "checked_at": "2026-12-26T15:38:37+08:00"
+            "checked_at": "2026-12-27T04:14:35+08:00"
           },
           {
             "title": "互动抽奖 #崩坏星穹铁道# #乐子神智取米哈游# #星穹铁道星神阿哈#",
             "url": "https://www.bilibili.com/opus/1260810082418950162",
             "type": "official_community",
             "claims": [],
-            "checked_at": "2026-12-26T15:38:37+08:00"
+            "checked_at": "2026-12-27T04:14:35+08:00"
           },
           {
             "title": "#崩坏星穹铁道# #月升之前与兽共舞# 战斗上演！一镜到底！",
             "url": "https://www.bilibili.com/opus/1261117505429045250",
             "type": "official_community",
             "claims": [],
-            "checked_at": "2026-12-26T15:38:37+08:00"
+            "checked_at": "2026-12-27T04:14:35+08:00"
           },
           {
             "title": "#崩坏星穹铁道# #月升之前与兽共舞# 4.6版本活动跃迁（其二）",
             "url": "https://www.bilibili.com/opus/1261163891038093314",
             "type": "official_community",
             "claims": [],
-            "checked_at": "2026-12-26T15:38:37+08:00"
+            "checked_at": "2026-12-27T04:14:35+08:00"
           }
         ],
-        "facts_checked_at": "2026-12-26T15:38:37+08:00",
+        "facts_checked_at": "2026-12-27T04:14:35+08:00",
         "pact_banners": [],
-        "next_node_at": "2027-02-01T03:59:00+08:00",
-        "next_node_label": "本期卡池结束（艾莲、耀嘉音）",
-        "next_node_kind": "pool_end",
         "next_node_source": "bili-dynamics",
-        "icon_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/0f01306058505549.jpg",
+        "icon_url_fallback": "/img/0f01306058505549.jpg",
         "icon_url_local": "img/0f01306058505549.jpg",
         "preview_images_fallback": [
-          "https://yangziyuezy.github.io/GameNewsPull/img/4bc4f3f0c134b35f.jpg"
+          "/img/4bc4f3f0c134b35f.jpg"
         ],
         "preview_images_local": [
           "img/4bc4f3f0c134b35f.jpg"
@@ -940,11 +943,15 @@
           "绵朵莉 | 种星操直拍💖",
           "「连接测试」更新内容一览"
         ],
-        "current_version_days": 15,
+        "current_version_days": 16,
         "current_version_started_at": "2026-12-11T12:00:00+08:00",
         "next_version": "暂未公布",
         "next_version_at": null,
         "next_version_kind": null,
+        "next_node_at": null,
+        "next_node_label": null,
+        "next_node_kind": null,
+        "days_to_next_node": null,
         "next_content": [],
         "days_to_next_version": null,
         "preview_status": "已发布",
@@ -971,14 +978,14 @@
             "start_at": "2026-12-04T06:00:00+08:00",
             "end_at": "2027-01-05T05:59:59+08:00",
             "status": "进行中",
-            "days_remaining": 10,
+            "days_remaining": 9,
             "confidence": "high",
             "sources": [
               {
                 "id": "planet-gacha",
                 "tier": "L0",
                 "url": "https://prod-gacha-public-cn-outer.hygxbgd.com/api/v1/gacha/public/activities?region=cn&lang=sc",
-                "fetched_at": "2026-12-26T15:38:28+08:00"
+                "fetched_at": "2026-12-27T04:14:35+08:00"
               }
             ],
             "evidence": "2026-12-04 06:00:00 UTC+8 ~ 2027-01-05 05:59:59 当季奇物「云摇晴空」已开启，开启期间内，种星人可在服装奇兑时用 小星线 ，奇兑当季服饰「 云摇晴空 」。 ※一般情况下本季物品均适用基础概率，如触发保底以具体规则为准。 〓服装奇造规则〓 在当季奇物「云摇晴空」中： 单次奇造获得 100个小星线 基础概率为 2.0000% ，综合概率（含保底）为 1.8",
@@ -998,14 +1005,14 @@
             "start_at": "2026-12-04T06:00:00+08:00",
             "end_at": "2027-01-05T05:59:59+08:00",
             "status": "进行中",
-            "days_remaining": 10,
+            "days_remaining": 9,
             "confidence": "high",
             "sources": [
               {
                 "id": "planet-gacha",
                 "tier": "L0",
                 "url": "https://prod-gacha-public-cn-outer.hygxbgd.com/api/v1/gacha/public/activities?region=cn&lang=sc",
-                "fetched_at": "2026-12-26T15:38:28+08:00"
+                "fetched_at": "2026-12-27T04:14:35+08:00"
               }
             ],
             "evidence": "2026-12-04 06:00:00 UTC+8 ~ 2027-01-05 05:59:59 当季奇物「露芽星」已开启，开启期间内，种星人可在奇兑好礼时用 小积木 ，奇兑当季家具「 露芽星 」。 ※一般情况下本季物品均适用基础概率，如触发保底以具体规则为准。 〓家具奇造规则〓 在当季奇物「露芽星」中： 单次奇造获得 100个小积木 基础概率为 2.0000% ，综合概率（含保底）为 1.8664",
@@ -1025,14 +1032,14 @@
             "start_at": "2026-12-04T06:00:00+08:00",
             "end_at": "2027-01-05T05:59:59+08:00",
             "status": "进行中",
-            "days_remaining": 10,
+            "days_remaining": 9,
             "confidence": "high",
             "sources": [
               {
                 "id": "planet-gacha",
                 "tier": "L0",
                 "url": "https://prod-gacha-public-cn-outer.hygxbgd.com/api/v1/gacha/public/activities?region=cn&lang=sc",
-                "fetched_at": "2026-12-26T15:38:28+08:00"
+                "fetched_at": "2026-12-27T04:14:35+08:00"
               }
             ],
             "evidence": "2026-12-04 06:00:00 UTC+8 ~ 2027-01-05 05:59:59 当季奇物「乌有雨」已开启，开启期间内，种星人可在服装奇兑时用 小星线 ，奇兑当季服饰「 乌有雨 」。 ※一般情况下本季物品均适用基础概率，如触发保底以具体规则为准。 〓服装奇造规则〓 在当季奇物「乌有雨」中： 单次奇造获得 100个小星线 基础概率为 2.0000% ，综合概率（含保底）为 1.8664",
@@ -1052,14 +1059,14 @@
             "start_at": "2026-12-04T06:00:00+08:00",
             "end_at": "2027-01-13T05:59:59+08:00",
             "status": "进行中",
-            "days_remaining": 18,
+            "days_remaining": 17,
             "confidence": "high",
             "sources": [
               {
                 "id": "planet-gacha",
                 "tier": "L0",
                 "url": "https://prod-gacha-public-cn-outer.hygxbgd.com/api/v1/gacha/public/activities?region=cn&lang=sc",
-                "fetched_at": "2026-12-26T15:38:28+08:00"
+                "fetched_at": "2026-12-27T04:14:35+08:00"
               }
             ],
             "evidence": "2026-12-04 06:00:00 UTC+8 ~ 2027-01-13 05:59:59 当季奇物「寻梦星河」已起航！开启期间，种星人使用奇物海哨可「星海唤舟」，获得全新服饰套装「 寻梦星河 」及当季服饰单品。集齐「 寻梦星河 」全套服饰可获得套装奇巧。 ※一般情况下本季物品均适用基础概率，如触发保底以具体规则为准。 〓星海唤舟规则〓 【套装服饰】 在当季奇物「寻梦星河」中，「 寻梦星河 」",
@@ -1079,14 +1086,14 @@
             "start_at": "2026-12-04T06:00:00+08:00",
             "end_at": "2027-01-13T05:59:59+08:00",
             "status": "进行中",
-            "days_remaining": 18,
+            "days_remaining": 17,
             "confidence": "high",
             "sources": [
               {
                 "id": "planet-gacha",
                 "tier": "L0",
                 "url": "https://prod-gacha-public-cn-outer.hygxbgd.com/api/v1/gacha/public/activities?region=cn&lang=sc",
-                "fetched_at": "2026-12-26T15:38:28+08:00"
+                "fetched_at": "2026-12-27T04:14:35+08:00"
               }
             ],
             "evidence": "2026-12-04 06:00:00 UTC+8 ~ 2027-01-13 05:59:59 当季奇物「寻梦星辰」已起航！开启期间，种星人使用奇物海哨可「星海唤舟」，获得全新服饰套装「 寻梦星辰 」及当季服饰单品。集齐「 寻梦星辰 」全套服饰可获得套装奇巧。 ※一般情况下本季物品均适用基础概率，如触发保底以具体规则为准。 〓星海唤舟规则〓 【套装服饰】 在当季奇物「寻梦星辰」中，「 寻梦星辰 」",
@@ -1106,14 +1113,14 @@
             "start_at": "2026-12-04T06:00:00+08:00",
             "end_at": "2027-02-24T05:29:59+08:00",
             "status": "进行中",
-            "days_remaining": 60,
+            "days_remaining": 59,
             "confidence": "high",
             "sources": [
               {
                 "id": "planet-gacha",
                 "tier": "L0",
                 "url": "https://prod-gacha-public-cn-outer.hygxbgd.com/api/v1/gacha/public/activities?region=cn&lang=sc",
-                "fetched_at": "2026-12-26T15:38:28+08:00"
+                "fetched_at": "2026-12-27T04:14:35+08:00"
               }
             ],
             "evidence": "2026-12-04 06:00:00 UTC+8 ~ 2027-02-24 05:29:59 UTC+8 当季奇物「花野栖居」已起航！开启期间，种星人使用奇物海哨可「星海唤舟」，获得全新主题家具「 花野栖居 」。 ※一般情况下本季物品均适用基础概率，如触发保底以具体规则为准。 〓星海唤舟规则〓 在当季奇物「花野栖居」中， 奇迹品质的家具 的基础概率为 1.4000% ，综合概率（含保底）为 2.",
@@ -1126,45 +1133,45 @@
             "url": "https://www.bilibili.com/video/BV1m3ee6aEms",
             "type": "official_community",
             "claims": [],
-            "checked_at": "2026-12-26T15:38:37+08:00"
+            "checked_at": "2026-12-27T04:14:35+08:00"
           },
           {
             "title": "艾莎莎尼 | 种星操直拍💞",
             "url": "https://www.bilibili.com/video/BV1noet6qErR",
             "type": "official_community",
             "claims": [],
-            "checked_at": "2026-12-26T15:38:37+08:00"
+            "checked_at": "2026-12-27T04:14:35+08:00"
           },
           {
             "title": "绵朵莉 | 种星操直拍💖",
             "url": "https://www.bilibili.com/video/BV1Gbeq6mESn",
             "type": "official_community",
             "claims": [],
-            "checked_at": "2026-12-26T15:38:37+08:00"
+            "checked_at": "2026-12-27T04:14:35+08:00"
           },
           {
             "title": "「连接测试」更新内容一览",
             "url": "https://www.bilibili.com/opus/1250502923239030807",
             "type": "official_community",
             "claims": [],
-            "checked_at": "2026-12-26T15:38:37+08:00"
+            "checked_at": "2026-12-27T04:14:35+08:00"
           },
           {
             "title": "萨飞里 | 种星操直拍💘",
             "url": "https://www.bilibili.com/video/BV1SUhi6PE9V",
             "type": "official_community",
             "claims": [],
-            "checked_at": "2026-12-26T15:38:37+08:00"
+            "checked_at": "2026-12-27T04:14:35+08:00"
           },
           {
             "title": "格连 | 种星操直拍❣️",
             "url": "https://www.bilibili.com/video/BV1yrhj6KECc",
             "type": "official_community",
             "claims": [],
-            "checked_at": "2026-12-26T15:38:37+08:00"
+            "checked_at": "2026-12-27T04:14:35+08:00"
           }
         ],
-        "facts_checked_at": "2026-12-26T15:38:37+08:00",
+        "facts_checked_at": "2026-12-27T04:14:35+08:00",
         "pact_banners": [],
         "icon_url_fallback": "https://i2.hdslb.com/bfs/face/1038ad4682a9784daaade52b8172766b492aeca2.jpg",
         "icon_url_local": "https://i2.hdslb.com/bfs/face/1038ad4682a9784daaade52b8172766b492aeca2.jpg",
@@ -1178,7 +1185,7 @@
       {
         "game_name": "崩坏：因缘精灵",
         "key": "nexusanima",
-        "icon_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/835f9f6b8e4350e9.jpg",
+        "icon_url": "/img/835f9f6b8e4350e9.jpg",
         "publisher_key": "mihoyo",
         "publisher_name": "米哈游",
         "publisher_color": "#7cc7ff",
@@ -1237,6 +1244,10 @@
         "next_version": "待定档",
         "next_version_at": null,
         "next_version_kind": null,
+        "next_node_at": null,
+        "next_node_label": null,
+        "next_node_kind": null,
+        "days_to_next_node": null,
         "next_content": [],
         "days_to_next_version": null,
         "preview_status": "尚未发布",
@@ -1253,53 +1264,53 @@
             "url": "https://www.bilibili.com/video/BV1nm4g6NE71",
             "type": "official_community",
             "claims": [],
-            "checked_at": "2026-12-26T15:38:37+08:00"
+            "checked_at": "2026-12-27T04:14:35+08:00"
           },
           {
             "title": "互动抽奖 #崩坏因缘精灵# #幸福测试# #崩坏因缘精灵公测定档#",
             "url": "https://www.bilibili.com/opus/1267070422448341012",
             "type": "official_community",
             "claims": [],
-            "checked_at": "2026-12-26T15:38:37+08:00"
+            "checked_at": "2026-12-27T04:14:35+08:00"
           },
           {
             "title": "#崩坏因缘精灵# #幸福测试# 《崩坏：因缘精灵》「幸福测试」招募开启！",
             "url": "https://www.bilibili.com/opus/1267071618546401313",
             "type": "official_community",
             "claims": [],
-            "checked_at": "2026-12-26T15:38:37+08:00"
+            "checked_at": "2026-12-27T04:14:35+08:00"
           },
           {
             "title": "互动抽奖 #崩坏因缘精灵# #幸福测试#",
             "url": "https://www.bilibili.com/opus/1267074219167973426",
             "type": "official_community",
             "claims": [],
-            "checked_at": "2026-12-26T15:38:37+08:00"
+            "checked_at": "2026-12-27T04:14:35+08:00"
           },
           {
             "title": "互动抽奖  #崩坏因缘精灵# #幸福测试#",
             "url": "https://www.bilibili.com/opus/1267074970778861573",
             "type": "official_community",
             "claims": [],
-            "checked_at": "2026-12-26T15:38:37+08:00"
+            "checked_at": "2026-12-27T04:14:35+08:00"
           },
           {
             "title": "#崩坏因缘精灵# #幸福测试# 「幸福测试」充值返还规则",
             "url": "https://www.bilibili.com/opus/1267078061021462584",
             "type": "official_community",
             "claims": [],
-            "checked_at": "2026-12-26T15:38:37+08:00"
+            "checked_at": "2026-12-27T04:14:35+08:00"
           }
         ],
-        "facts_checked_at": "2026-12-26T15:38:37+08:00",
+        "facts_checked_at": "2026-12-27T04:14:35+08:00",
         "pact_banners": [],
-        "icon_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/835f9f6b8e4350e9.jpg",
+        "icon_url_fallback": "/img/835f9f6b8e4350e9.jpg",
         "icon_url_local": "img/835f9f6b8e4350e9.jpg"
       },
       {
         "game_name": "明日方舟",
         "key": "arknights",
-        "icon_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/7b9eaa62e6d43d44.jpg",
+        "icon_url": "/img/7b9eaa62e6d43d44.jpg",
         "publisher_key": "hypergryph",
         "publisher_name": "鹰角网络",
         "publisher_color": "#e8e8e8",
@@ -1358,26 +1369,30 @@
           }
         ],
         "birthdays": [],
-        "current_version": "「玲珑心愿」版本",
+        "current_version": "版本资讯更新中",
         "current_content": [
           "2026感谢庆典特别直播节目将于10月24日19:30进行，届时欢迎大家前来观看本次直播。",
           "【常驻标准寻访】",
           "《港都那些事》",
           "◤视相博物馆：演化◢"
         ],
-        "current_version_days": 3,
-        "current_version_started_at": "2026-12-23T12:00:00+08:00",
+        "current_version_days": 0,
+        "current_version_started_at": null,
         "next_version": "暂未公布",
         "next_version_at": null,
         "next_version_kind": null,
+        "next_node_at": "2026-12-31T03:59:00+08:00",
+        "next_node_label": "本期卡池结束（常驻标准寻访）",
+        "next_node_kind": "pool_end",
+        "days_to_next_node": 4,
         "next_content": [],
-        "days_to_next_version": 5,
+        "days_to_next_version": null,
         "preview_status": "已发布",
         "preview_title": "《明日方舟》2026「感谢庆典」前瞻特别直播节目（附字幕）",
         "preview_start_at": "2026-10-27T19:30:04+08:00",
         "preview_replay_url": "https://www.bilibili.com/video/BV1Y8xg6XESs",
         "preview_images": [
-          "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/8b191be7dc095629.jpg"
+          "/img/8b191be7dc095629.jpg"
         ],
         "up_banners": [
           {
@@ -1400,7 +1415,7 @@
                 "id": "prts-smw",
                 "tier": "L2",
                 "url": "https://prts.wiki/w/%E5%8D%A1%E6%B1%A0%E4%B8%80%E8%A7%88%2F%E5%B8%B8%E9%A9%BB%E6%A0%87%E5%87%86%E5%AF%BB%E8%AE%BF%2F2026",
-                "fetched_at": "2026-12-26T15:38:28+08:00"
+                "fetched_at": "2026-12-27T04:14:35+08:00"
               }
             ],
             "version": null,
@@ -1427,7 +1442,7 @@
                 "id": "prts-smw",
                 "tier": "L2",
                 "url": "https://prts.wiki/w/%E5%8D%A1%E6%B1%A0%E4%B8%80%E8%A7%88%2F%E5%B8%B8%E9%A9%BB%E6%A0%87%E5%87%86%E5%AF%BB%E8%AE%BF%2F2026",
-                "fetched_at": "2026-12-26T15:38:28+08:00"
+                "fetched_at": "2026-12-27T04:14:35+08:00"
               }
             ],
             "version": null,
@@ -1447,14 +1462,14 @@
             "start_at": "2026-12-17T04:00:00+08:00",
             "end_at": "2026-12-31T03:59:00+08:00",
             "status": "进行中",
-            "days_remaining": 5,
+            "days_remaining": 4,
             "confidence": "low",
             "sources": [
               {
                 "id": "prts-smw",
                 "tier": "L2",
                 "url": "https://prts.wiki/w/%E5%8D%A1%E6%B1%A0%E4%B8%80%E8%A7%88%2F%E5%B8%B8%E9%A9%BB%E6%A0%87%E5%87%86%E5%AF%BB%E8%AE%BF%2F2026",
-                "fetched_at": "2026-12-26T15:38:28+08:00"
+                "fetched_at": "2026-12-27T04:14:35+08:00"
               }
             ],
             "version": null,
@@ -1473,54 +1488,51 @@
             "url": "https://www.bilibili.com/opus/1261194881386151943",
             "type": "official_community",
             "claims": [],
-            "checked_at": "2026-12-26T15:38:37+08:00"
+            "checked_at": "2026-12-27T04:14:35+08:00"
           },
           {
             "title": "【常驻标准寻访】",
             "url": "https://www.bilibili.com/opus/1261565899999019014",
             "type": "official_community",
             "claims": [],
-            "checked_at": "2026-12-26T15:38:37+08:00"
+            "checked_at": "2026-12-27T04:14:35+08:00"
           },
           {
             "title": "《港都那些事》",
             "url": "https://www.bilibili.com/opus/1261612285632184336",
             "type": "official_community",
             "claims": [],
-            "checked_at": "2026-12-26T15:38:37+08:00"
+            "checked_at": "2026-12-27T04:14:35+08:00"
           },
           {
             "title": "◤视相博物馆：演化◢",
             "url": "https://www.bilibili.com/opus/1261936985144033287",
             "type": "official_community",
             "claims": [],
-            "checked_at": "2026-12-26T15:38:37+08:00"
+            "checked_at": "2026-12-27T04:14:35+08:00"
           },
           {
             "title": "【新增主题场景】",
             "url": "https://www.bilibili.com/opus/1262292608479133696",
             "type": "official_community",
             "claims": [],
-            "checked_at": "2026-12-26T15:38:37+08:00"
+            "checked_at": "2026-12-27T04:14:35+08:00"
           },
           {
             "title": "//【明日方舟×国家图书馆】，新装限时上架",
             "url": "https://www.bilibili.com/opus/1262308070372933640",
             "type": "official_community",
             "claims": [],
-            "checked_at": "2026-12-26T15:38:37+08:00"
+            "checked_at": "2026-12-27T04:14:35+08:00"
           }
         ],
-        "facts_checked_at": "2026-12-26T15:38:37+08:00",
+        "facts_checked_at": "2026-12-27T04:14:35+08:00",
         "pact_banners": [],
-        "next_node_at": "2026-12-31T03:59:00+08:00",
-        "next_node_label": "本期卡池结束（常驻标准寻访）",
-        "next_node_kind": "pool_end",
         "next_node_source": "prts-smw",
-        "icon_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/7b9eaa62e6d43d44.jpg",
+        "icon_url_fallback": "/img/7b9eaa62e6d43d44.jpg",
         "icon_url_local": "img/7b9eaa62e6d43d44.jpg",
         "preview_images_fallback": [
-          "https://yangziyuezy.github.io/GameNewsPull/img/8b191be7dc095629.jpg"
+          "/img/8b191be7dc095629.jpg"
         ],
         "preview_images_local": [
           "img/8b191be7dc095629.jpg"
@@ -1529,7 +1541,7 @@
       {
         "game_name": "明日方舟：终末地",
         "key": "endfield",
-        "icon_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/21014115f43d4219.jpg",
+        "icon_url": "/img/21014115f43d4219.jpg",
         "publisher_key": "hypergryph",
         "publisher_name": "鹰角网络",
         "publisher_color": "#e8e8e8",
@@ -1588,26 +1600,30 @@
           }
         ],
         "birthdays": [],
-        "current_version": "「2027明日方舟：终末地终末回响专场演出-镌宇留声」版本",
+        "current_version": "「穿越甚大蘑境与你相逢」版本",
         "current_content": [
           "「丹青渡」 幕后创作分享",
           "#明日方舟终末地##丹青渡# //塔卫二畅游指南//特别篇7//",
           "× 八达岭长城「关塞万里，环带一系」合作宣传PV",
           "#明日方舟终末地# #终末地长城联动# #关塞万里环带一系# 联动定制拍照贴纸道具"
         ],
-        "current_version_days": 11,
-        "current_version_started_at": "2026-12-15T12:00:00+08:00",
-        "next_version": "「1周年庆典」版本",
-        "next_version_at": "2027-01-01T12:00:00+08:00",
+        "current_version_days": 32,
+        "current_version_started_at": "2026-11-25T12:00:00+08:00",
+        "next_version": "2.0版本",
+        "next_version_at": null,
         "next_version_kind": "version",
+        "next_node_at": null,
+        "next_node_label": null,
+        "next_node_kind": null,
+        "days_to_next_node": null,
         "next_content": [],
-        "days_to_next_version": 6,
+        "days_to_next_version": null,
         "preview_status": "已发布",
         "preview_title": "时间于此停滞，蘑境悄然生长。《明日方舟：终末地》全新版本&2.0揭幕前瞻特别节目即将于11月21日19:30播出。",
         "preview_start_at": "2026-11-18T12:02:20+08:00",
         "preview_replay_url": "https://www.bilibili.com/video/BV1Uis16kEnY",
         "preview_images": [
-          "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/b05bfbac05f4ad96.jpg"
+          "/img/b05bfbac05f4ad96.jpg"
         ],
         "up_banners": [
           {
@@ -1629,7 +1645,7 @@
                 "id": "hypergryph-cms",
                 "tier": "L0",
                 "url": "https://endfield.hypergryph.com/news/8535",
-                "fetched_at": "2026-12-26T15:38:28+08:00"
+                "fetched_at": "2026-12-27T04:14:35+08:00"
               }
             ],
             "version": null,
@@ -1655,7 +1671,7 @@
                 "id": "hypergryph-cms",
                 "tier": "L0",
                 "url": "https://endfield.hypergryph.com/news/7201",
-                "fetched_at": "2026-12-26T15:38:28+08:00"
+                "fetched_at": "2026-12-27T04:14:35+08:00"
               }
             ],
             "version": null,
@@ -1681,7 +1697,7 @@
                 "id": "hypergryph-cms",
                 "tier": "L0",
                 "url": "https://endfield.hypergryph.com/news/7200",
-                "fetched_at": "2026-12-26T15:38:28+08:00"
+                "fetched_at": "2026-12-27T04:14:35+08:00"
               }
             ],
             "version": null,
@@ -1699,54 +1715,51 @@
             "url": "https://www.bilibili.com/opus/1262253964517179463",
             "type": "official_community",
             "claims": [],
-            "checked_at": "2026-12-26T15:38:37+08:00"
+            "checked_at": "2026-12-27T04:14:35+08:00"
           },
           {
             "title": "互动抽奖 #明日方舟终末地##雪凇幽梦#",
             "url": "https://www.bilibili.com/opus/1262253968805855235",
             "type": "official_community",
             "claims": [],
-            "checked_at": "2026-12-26T15:38:37+08:00"
+            "checked_at": "2026-12-27T04:14:35+08:00"
           },
           {
             "title": "互动抽奖 #明日方舟终末地# #奈雪终末地联名# #奈雪的茶#  #奈雪饮料#",
             "url": "https://www.bilibili.com/opus/1262253968768106594",
             "type": "official_community",
             "claims": [],
-            "checked_at": "2026-12-26T15:38:37+08:00"
+            "checked_at": "2026-12-27T04:14:35+08:00"
           },
           {
             "title": "《明日方舟：终末地》「丹青渡」 幕后创作分享",
             "url": "https://www.bilibili.com/video/BV1psnb63Epe",
             "type": "official_community",
             "claims": [],
-            "checked_at": "2026-12-26T15:38:37+08:00"
+            "checked_at": "2026-12-27T04:14:35+08:00"
           },
           {
             "title": "#明日方舟终末地##丹青渡# //塔卫二畅游指南//特别篇7//",
             "url": "https://www.bilibili.com/opus/1262601846105571345",
             "type": "official_community",
             "claims": [],
-            "checked_at": "2026-12-26T15:38:37+08:00"
+            "checked_at": "2026-12-27T04:14:35+08:00"
           },
           {
             "title": "《明日方舟：终末地》× 八达岭长城「关塞万里，环带一系」合作宣传PV",
             "url": "https://www.bilibili.com/video/BV1ngn866EQ8",
             "type": "official_community",
             "claims": [],
-            "checked_at": "2026-12-26T15:38:37+08:00"
+            "checked_at": "2026-12-27T04:14:35+08:00"
           }
         ],
-        "facts_checked_at": "2026-12-26T15:38:37+08:00",
+        "facts_checked_at": "2026-12-27T04:14:35+08:00",
         "pact_banners": [],
-        "next_node_at": null,
-        "next_node_label": null,
-        "next_node_kind": null,
         "next_node_source": null,
-        "icon_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/21014115f43d4219.jpg",
+        "icon_url_fallback": "/img/21014115f43d4219.jpg",
         "icon_url_local": "img/21014115f43d4219.jpg",
         "preview_images_fallback": [
-          "https://yangziyuezy.github.io/GameNewsPull/img/b05bfbac05f4ad96.jpg"
+          "/img/b05bfbac05f4ad96.jpg"
         ],
         "preview_images_local": [
           "img/b05bfbac05f4ad96.jpg"
@@ -1814,26 +1827,30 @@
           }
         ],
         "birthdays": [],
-        "current_version": "4.0版本",
+        "current_version": "4.0版本「归于暮乡的旧痂」",
         "current_content": [
           "啪嗒♪啪嗒♪啪嗒啪嗒啪嗒♪",
           "先约电台傍晚频道 | 锁暝",
           "#鸣潮# 朝月良辰",
           "世界观PV | 超验TRANSCENDO"
         ],
-        "current_version_days": 4,
+        "current_version_days": 5,
         "current_version_started_at": "2026-12-22T12:00:00+08:00",
         "next_version": "暂未公布",
         "next_version_at": null,
         "next_version_kind": null,
+        "next_node_at": "2027-02-01T11:59:00+08:00",
+        "next_node_label": "本期卡池结束（怒 烬中重燃）",
+        "next_node_kind": "pool_end",
+        "days_to_next_node": 36,
         "next_content": [],
-        "days_to_next_version": 37,
+        "days_to_next_version": null,
         "preview_status": "已发布",
         "preview_title": "《鸣潮》3.8版本前瞻通讯 | 回顾影像",
         "preview_start_at": "2026-11-06T19:40:01+08:00",
         "preview_replay_url": "https://www.bilibili.com/video/BV1Di4q64EfC",
         "preview_images": [
-          "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/ed0971ade0bd28e6.jpg"
+          "/img/ed0971ade0bd28e6.jpg"
         ],
         "up_banners": [
           {
@@ -1855,7 +1872,7 @@
                 "id": "kuro-site",
                 "tier": "L0",
                 "url": "https://media-cdn-mingchao.kurogame.com/akiwebsite/website2.0/json/G152/zh/article/5569.json",
-                "fetched_at": "2026-12-26T15:38:28+08:00"
+                "fetched_at": "2026-12-27T04:14:35+08:00"
               }
             ],
             "version": "3.7",
@@ -1881,7 +1898,7 @@
                 "id": "kuro-site",
                 "tier": "L0",
                 "url": "https://media-cdn-mingchao.kurogame.com/akiwebsite/website2.0/json/G152/zh/article/5779.json",
-                "fetched_at": "2026-12-26T15:38:28+08:00"
+                "fetched_at": "2026-12-27T04:14:35+08:00"
               }
             ],
             "version": "3.8",
@@ -1900,20 +1917,20 @@
             "start_at": "2026-12-22T11:00:00+08:00",
             "end_at": "2027-01-14T09:59:00+08:00",
             "status": "进行中",
-            "days_remaining": 19,
+            "days_remaining": 18,
             "confidence": "high",
             "sources": [
               {
                 "id": "kuro-site",
                 "tier": "L0",
                 "url": "https://media-cdn-mingchao.kurogame.com/akiwebsite/website2.0/json/G152/zh/article/6045.json",
-                "fetched_at": "2026-12-26T15:38:28+08:00"
+                "fetched_at": "2026-12-27T04:14:35+08:00"
               },
               {
                 "id": "bili-dynamics",
                 "tier": "L0",
                 "url": "https://www.bilibili.com/opus/1284128651716067332",
-                "fetched_at": "2026-12-26T15:38:28+08:00"
+                "fetched_at": "2026-12-27T04:14:35+08:00"
               }
             ],
             "version": "4.0",
@@ -1939,7 +1956,7 @@
                 "id": "kuro-site",
                 "tier": "L0",
                 "url": "https://media-cdn-mingchao.kurogame.com/akiwebsite/website2.0/json/G152/zh/article/6045.json",
-                "fetched_at": "2026-12-26T15:38:28+08:00"
+                "fetched_at": "2026-12-27T04:14:35+08:00"
               }
             ],
             "version": "4.0",
@@ -1958,14 +1975,14 @@
             "start_at": null,
             "end_at": "2027-02-01T11:59:00+08:00",
             "status": "进行中",
-            "days_remaining": 37,
+            "days_remaining": 36,
             "confidence": "high",
             "sources": [
               {
                 "id": "bili-dynamics",
                 "tier": "L0",
                 "url": "https://www.bilibili.com/opus/1284132517143642133",
-                "fetched_at": "2026-12-26T15:38:28+08:00"
+                "fetched_at": "2026-12-27T04:14:35+08:00"
               }
             ],
             "version": "4.0",
@@ -1984,14 +2001,14 @@
             "start_at": null,
             "end_at": "2027-02-01T11:59:00+08:00",
             "status": "进行中",
-            "days_remaining": 37,
+            "days_remaining": 36,
             "confidence": "high",
             "sources": [
               {
                 "id": "bili-dynamics",
                 "tier": "L0",
                 "url": "https://www.bilibili.com/opus/1284129940209401877",
-                "fetched_at": "2026-12-26T15:38:28+08:00"
+                "fetched_at": "2026-12-27T04:14:35+08:00"
               }
             ],
             "version": "4.0",
@@ -2010,54 +2027,51 @@
             "url": "https://www.bilibili.com/opus/1262370036001013827",
             "type": "official_community",
             "claims": [],
-            "checked_at": "2026-12-26T15:38:37+08:00"
+            "checked_at": "2026-12-27T04:14:35+08:00"
           },
           {
             "title": "啪嗒♪啪嗒♪啪嗒啪嗒啪嗒♪",
             "url": "https://www.bilibili.com/video/BV1w5na61EAx",
             "type": "official_community",
             "claims": [],
-            "checked_at": "2026-12-26T15:38:37+08:00"
+            "checked_at": "2026-12-27T04:14:35+08:00"
           },
           {
             "title": "先约电台傍晚频道 | 锁暝",
             "url": "https://www.bilibili.com/video/BV1Arnt6rEvX",
             "type": "official_community",
             "claims": [],
-            "checked_at": "2026-12-26T15:38:37+08:00"
+            "checked_at": "2026-12-27T04:14:35+08:00"
           },
           {
             "title": "#鸣潮# 朝月良辰",
             "url": "https://www.bilibili.com/opus/1262721136687317000",
             "type": "official_community",
             "claims": [],
-            "checked_at": "2026-12-26T15:38:37+08:00"
+            "checked_at": "2026-12-27T04:14:35+08:00"
           },
           {
             "title": "《鸣潮》世界观PV | 超验TRANSCENDO",
             "url": "https://www.bilibili.com/video/BV1p8nh61Efm",
             "type": "official_community",
             "claims": [],
-            "checked_at": "2026-12-26T15:38:37+08:00"
+            "checked_at": "2026-12-27T04:14:35+08:00"
           },
           {
             "title": "#鸣潮# #鸣潮3.7版本# 登录累计领取10连唤取赠礼！",
             "url": "https://www.bilibili.com/opus/1262988393168502807",
             "type": "official_community",
             "claims": [],
-            "checked_at": "2026-12-26T15:38:37+08:00"
+            "checked_at": "2026-12-27T04:14:35+08:00"
           }
         ],
-        "facts_checked_at": "2026-12-26T15:38:37+08:00",
+        "facts_checked_at": "2026-12-27T04:14:35+08:00",
         "pact_banners": [],
-        "next_node_at": "2027-02-01T11:59:00+08:00",
-        "next_node_label": "本期卡池结束（怒 烬中重燃）",
-        "next_node_kind": "pool_end",
         "next_node_source": "bili-dynamics",
         "icon_url_fallback": "https://i2.hdslb.com/bfs/face/fcd9d7e3160d552562987e8ae0094254c548d107.jpg",
         "icon_url_local": "https://i2.hdslb.com/bfs/face/fcd9d7e3160d552562987e8ae0094254c548d107.jpg",
         "preview_images_fallback": [
-          "https://yangziyuezy.github.io/GameNewsPull/img/ed0971ade0bd28e6.jpg"
+          "/img/ed0971ade0bd28e6.jpg"
         ],
         "preview_images_local": [
           "img/ed0971ade0bd28e6.jpg"
@@ -2066,7 +2080,7 @@
       {
         "game_name": "蔚蓝档案",
         "key": "bluearchive",
-        "icon_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/5420ec47013166fa.jpg",
+        "icon_url": "/img/5420ec47013166fa.jpg",
         "publisher_key": "yostar",
         "publisher_name": "悠星网络",
         "publisher_color": "#6fe0c4",
@@ -2137,8 +2151,12 @@
         "next_version": "暂未公布",
         "next_version_at": null,
         "next_version_kind": null,
+        "next_node_at": "2026-12-31T13:59:00+08:00",
+        "next_node_label": "本期卡池结束（京极皋月绝不放弃）",
+        "next_node_kind": "pool_end",
+        "days_to_next_node": 4,
         "next_content": [],
-        "days_to_next_version": 5,
+        "days_to_next_version": null,
         "preview_status": "尚未发布",
         "preview_title": null,
         "preview_start_at": null,
@@ -2164,7 +2182,7 @@
                 "id": "bili-dynamics",
                 "tier": "L0",
                 "url": "https://www.bilibili.com/opus/1279671764124696577",
-                "fetched_at": "2026-12-26T15:38:28+08:00"
+                "fetched_at": "2026-12-27T04:14:35+08:00"
               },
               {
                 "id": "bluearchive-site",
@@ -2196,7 +2214,7 @@
                 "id": "bili-dynamics",
                 "tier": "L0",
                 "url": "https://www.bilibili.com/opus/1279671764124696577",
-                "fetched_at": "2026-12-26T15:38:28+08:00"
+                "fetched_at": "2026-12-27T04:14:35+08:00"
               },
               {
                 "id": "bluearchive-site",
@@ -2221,7 +2239,7 @@
             "start_at": "2026-12-17T14:00:00+08:00",
             "end_at": "2026-12-31T13:59:00+08:00",
             "status": "进行中",
-            "days_remaining": 5,
+            "days_remaining": 4,
             "confidence": "high",
             "sources": [
               {
@@ -2247,7 +2265,7 @@
             "start_at": "2026-12-17T14:00:00+08:00",
             "end_at": "2026-12-31T13:59:00+08:00",
             "status": "进行中",
-            "days_remaining": 5,
+            "days_remaining": 4,
             "confidence": "high",
             "sources": [
               {
@@ -2273,7 +2291,7 @@
             "start_at": "2026-12-17T14:00:00+08:00",
             "end_at": "2026-12-31T13:59:00+08:00",
             "status": "进行中",
-            "days_remaining": 5,
+            "days_remaining": 4,
             "confidence": "high",
             "sources": [
               {
@@ -2299,7 +2317,7 @@
             "start_at": "2026-12-17T14:00:00+08:00",
             "end_at": "2026-12-31T13:59:00+08:00",
             "status": "进行中",
-            "days_remaining": 5,
+            "days_remaining": 4,
             "confidence": "high",
             "sources": [
               {
@@ -2327,57 +2345,54 @@
             "url": "https://www.bilibili.com/opus/1256680050429788165",
             "type": "official_community",
             "claims": [],
-            "checked_at": "2026-12-26T15:38:37+08:00"
+            "checked_at": "2026-12-27T04:14:35+08:00"
           },
           {
             "title": "互动抽奖 #蔚蓝档案#",
             "url": "https://www.bilibili.com/opus/1256680067577151489",
             "type": "official_community",
             "claims": [],
-            "checked_at": "2026-12-26T15:38:37+08:00"
+            "checked_at": "2026-12-27T04:14:35+08:00"
           },
           {
             "title": "#蔚蓝档案# 老师，限时复刻活动【-ive aLIVE! 】现已开启！",
             "url": "https://www.bilibili.com/opus/1256710868980203525",
             "type": "official_community",
             "claims": [],
-            "checked_at": "2026-12-26T15:38:37+08:00"
+            "checked_at": "2026-12-27T04:14:35+08:00"
           },
           {
             "title": "互动抽奖 #蔚蓝档案#",
             "url": "https://www.bilibili.com/opus/1257136081464197252",
             "type": "official_community",
             "claims": [],
-            "checked_at": "2026-12-26T15:38:37+08:00"
+            "checked_at": "2026-12-27T04:14:35+08:00"
           },
           {
             "title": "互动抽奖 #蔚蓝档案#",
             "url": "https://www.bilibili.com/opus/1257143821022527587",
             "type": "official_community",
             "claims": [],
-            "checked_at": "2026-12-26T15:38:37+08:00"
+            "checked_at": "2026-12-27T04:14:35+08:00"
           },
           {
             "title": "#蔚蓝档案# “欢迎连接【什亭之箱】，老师。”",
             "url": "https://www.bilibili.com/opus/1258299944611086340",
             "type": "official_community",
             "claims": [],
-            "checked_at": "2026-12-26T15:38:37+08:00"
+            "checked_at": "2026-12-27T04:14:35+08:00"
           }
         ],
-        "facts_checked_at": "2026-12-26T15:38:37+08:00",
+        "facts_checked_at": "2026-12-27T04:14:35+08:00",
         "pact_banners": [],
-        "next_node_at": "2026-12-31T13:59:00+08:00",
-        "next_node_label": "本期卡池结束（京极皋月绝不放弃）",
-        "next_node_kind": "pool_end",
         "next_node_source": "bluearchive-site",
-        "icon_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/5420ec47013166fa.jpg",
+        "icon_url_fallback": "/img/5420ec47013166fa.jpg",
         "icon_url_local": "img/5420ec47013166fa.jpg"
       },
       {
         "game_name": "蓝色星原：旅谣",
         "key": "azurpromilia",
-        "icon_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/021859f48f32205c.jpg",
+        "icon_url": "/img/021859f48f32205c.jpg",
         "publisher_key": "manjuu",
         "publisher_name": "蛮啾网络",
         "publisher_color": "#9bb8ff",
@@ -2436,26 +2451,30 @@
           }
         ],
         "birthdays": [],
-        "current_version": "「星云伊欧·宵火巡游」版本",
+        "current_version": "「星跃始动」版本",
         "current_content": [
           "予你，启程的祝福 | 法兰塔篇",
           "亲爱的星临者，感谢您的关注与支持。",
           "「旅迹测试」正式结束",
           "「旅迹测试」趣味数据"
         ],
-        "current_version_days": 9,
-        "current_version_started_at": "2026-12-17T12:00:00+08:00",
+        "current_version_days": 31,
+        "current_version_started_at": "2026-11-26T00:00:00+08:00",
         "next_version": "暂未公布",
         "next_version_at": null,
         "next_version_kind": null,
+        "next_node_at": "2027-01-05T03:59:00+08:00",
+        "next_node_label": "本期卡池结束（胧月绮影）",
+        "next_node_kind": "pool_end",
+        "days_to_next_node": 9,
         "next_content": [],
-        "days_to_next_version": 10,
+        "days_to_next_version": null,
         "preview_status": "已发布",
         "preview_title": "《蓝色星原：旅谣》公测前瞻节目回顾",
         "preview_start_at": "2026-11-20T20:30:01+08:00",
         "preview_replay_url": "https://www.bilibili.com/video/BV13Fsb6AEam",
         "preview_images": [
-          "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/881a153ec86be306.jpg"
+          "/img/881a153ec86be306.jpg"
         ],
         "up_banners": [
           {
@@ -2470,14 +2489,14 @@
             "start_at": null,
             "end_at": "2027-01-05T03:59:00+08:00",
             "status": "进行中",
-            "days_remaining": 10,
+            "days_remaining": 9,
             "confidence": "low",
             "sources": [
               {
                 "id": "bili-dynamics",
                 "tier": "L0",
                 "url": "https://www.bilibili.com/opus/1282655926748184724",
-                "fetched_at": "2026-12-26T15:38:28+08:00"
+                "fetched_at": "2026-12-27T04:14:35+08:00"
               }
             ],
             "version": null,
@@ -2503,7 +2522,7 @@
                 "id": "bili-dynamics",
                 "tier": "L0",
                 "url": "https://www.bilibili.com/opus/1274151900107767840",
-                "fetched_at": "2026-12-26T15:38:28+08:00"
+                "fetched_at": "2026-12-27T04:14:35+08:00"
               }
             ],
             "version": null,
@@ -2521,54 +2540,51 @@
             "url": "https://www.bilibili.com/opus/1255922312955297833",
             "type": "official_community",
             "claims": [],
-            "checked_at": "2026-12-26T15:38:37+08:00"
+            "checked_at": "2026-12-27T04:14:35+08:00"
           },
           {
             "title": "亲爱的星临者，感谢您的关注与支持。",
             "url": "https://www.bilibili.com/opus/1256355265002864695",
             "type": "official_community",
             "claims": [],
-            "checked_at": "2026-12-26T15:38:37+08:00"
+            "checked_at": "2026-12-27T04:14:35+08:00"
           },
           {
             "title": "《蓝色星原：旅谣》「旅迹测试」正式结束",
             "url": "https://www.bilibili.com/opus/1256370707585040425",
             "type": "official_community",
             "claims": [],
-            "checked_at": "2026-12-26T15:38:37+08:00"
+            "checked_at": "2026-12-27T04:14:35+08:00"
           },
           {
             "title": "《蓝色星原：旅谣》「旅迹测试」趣味数据",
             "url": "https://www.bilibili.com/opus/1257089685056913447",
             "type": "official_community",
             "claims": [],
-            "checked_at": "2026-12-26T15:38:37+08:00"
+            "checked_at": "2026-12-27T04:14:35+08:00"
           },
           {
             "title": "互动抽奖",
             "url": "https://www.bilibili.com/opus/1258241610370515024",
             "type": "official_community",
             "claims": [],
-            "checked_at": "2026-12-26T15:38:37+08:00"
+            "checked_at": "2026-12-27T04:14:35+08:00"
           },
           {
             "title": "《蓝色星原：旅谣》「旅迹测试」项目组来信",
             "url": "https://www.bilibili.com/opus/1258999233980137478",
             "type": "official_community",
             "claims": [],
-            "checked_at": "2026-12-26T15:38:37+08:00"
+            "checked_at": "2026-12-27T04:14:35+08:00"
           }
         ],
-        "facts_checked_at": "2026-12-26T15:38:37+08:00",
+        "facts_checked_at": "2026-12-27T04:14:35+08:00",
         "pact_banners": [],
-        "next_node_at": "2027-01-05T03:59:00+08:00",
-        "next_node_label": "本期卡池结束（胧月绮影）",
-        "next_node_kind": "pool_end",
         "next_node_source": "bili-dynamics",
-        "icon_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/021859f48f32205c.jpg",
+        "icon_url_fallback": "/img/021859f48f32205c.jpg",
         "icon_url_local": "img/021859f48f32205c.jpg",
         "preview_images_fallback": [
-          "https://yangziyuezy.github.io/GameNewsPull/img/881a153ec86be306.jpg"
+          "/img/881a153ec86be306.jpg"
         ],
         "preview_images_local": [
           "img/881a153ec86be306.jpg"
@@ -2577,7 +2593,7 @@
       {
         "game_name": "白银之城",
         "key": "silverpalace",
-        "icon_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/d46b90c7d46dfe05.jpg",
+        "icon_url": "/img/d46b90c7d46dfe05.jpg",
         "publisher_key": "happyelements",
         "publisher_name": "乐元素",
         "publisher_color": "#ffb3c7",
@@ -2605,7 +2621,7 @@
             "status": "进行中",
             "start_at": "2026-12-14T10:00:00+08:00",
             "end_at": "2027-01-25T23:59:59+08:00",
-            "days_remaining": 31,
+            "days_remaining": 30,
             "note": "官方公告：活动期 12 月 14 日 10:00 ~ 2027 年 1 月 25 日 23:59，结果公示 2027 年 2 月 26 日",
             "url": "https://t.bilibili.com/1281527189974548514",
             "source": "curated"
@@ -2636,20 +2652,24 @@
           }
         ],
         "birthdays": [],
-        "current_version": "版本资讯更新中",
+        "current_version": "1.0版本「焚尽灰姑娘」",
         "current_content": [
           "移动端Lumen技术和ANF技术演示",
           "隐藏的书页丨「镜中你我之谜」",
           "隐藏的书页丨「骑士精神之谜」",
           "12月14日全球公测 |《白银之城》角色PV - 库拉蒂：愚者与勇者"
         ],
-        "current_version_days": 0,
-        "current_version_started_at": null,
+        "current_version_days": 13,
+        "current_version_started_at": "2026-12-14T11:00:00+08:00",
         "next_version": "暂未公布",
         "next_version_at": null,
         "next_version_kind": null,
+        "next_node_at": "2027-01-04T11:59:59+08:00",
+        "next_node_label": "本期卡池结束（蝼蚁的复仇）",
+        "next_node_kind": "pool_end",
+        "days_to_next_node": 8,
         "next_content": [],
-        "days_to_next_version": 9,
+        "days_to_next_version": null,
         "preview_status": "已发布",
         "preview_title": "《白银之城》公测前瞻特别节目回顾",
         "preview_start_at": "2026-12-05T20:30:06+08:00",
@@ -2670,14 +2690,14 @@
             "start_at": null,
             "end_at": "2027-01-04T11:59:59+08:00",
             "status": "进行中",
-            "days_remaining": 9,
+            "days_remaining": 8,
             "confidence": "high",
             "sources": [
               {
                 "id": "silverpalace-site",
                 "tier": "L0",
                 "url": "https://www.silverpalace.cn/server/index.php/home/news_detail?id=33&lang=zh-cn",
-                "fetched_at": "2026-12-26T15:38:28+08:00"
+                "fetched_at": "2026-12-27T04:14:35+08:00"
               }
             ],
             "version": null,
@@ -2712,14 +2732,14 @@
             "start_at": null,
             "end_at": "2027-01-25T05:59:59+08:00",
             "status": "进行中",
-            "days_remaining": 30,
+            "days_remaining": 29,
             "confidence": "high",
             "sources": [
               {
                 "id": "bili-dynamics-curios",
                 "tier": "L0",
                 "url": "https://www.bilibili.com/opus/1280815943397670935",
-                "fetched_at": "2026-12-26T15:38:28+08:00"
+                "fetched_at": "2026-12-27T04:14:35+08:00"
               }
             ],
             "evidence": "1.0版本更新后 ~ 2027年1月25日5:59:59（UTC+8）；奖池包含以下奖励：马匹「夜驰」、角色外观「魔法一夜」、审视弹*10、演绎弹*5、解谜弹*5、事务所名片「少女的心愿」、荣誉头衔「新衣照旧影」、画框「难忘之夜」、《万物研究》精通篇*10、溯源的晶石书签*10",
@@ -2732,51 +2752,48 @@
             "url": "https://www.bilibili.com/video/BV1MnhJ6JEAW",
             "type": "official_community",
             "claims": [],
-            "checked_at": "2026-12-26T15:38:37+08:00"
+            "checked_at": "2026-12-27T04:14:35+08:00"
           },
           {
             "title": "互动抽奖 #白银之城#",
             "url": "https://www.bilibili.com/opus/1251840399643770912",
             "type": "official_community",
             "claims": [],
-            "checked_at": "2026-12-26T15:38:37+08:00"
+            "checked_at": "2026-12-27T04:14:35+08:00"
           },
           {
             "title": "互动抽奖 #白银之城#",
             "url": "https://www.bilibili.com/opus/1256649040787931174",
             "type": "official_community",
             "claims": [],
-            "checked_at": "2026-12-26T15:38:37+08:00"
+            "checked_at": "2026-12-27T04:14:35+08:00"
           },
           {
             "title": "互动抽奖  #白银之城#",
             "url": "https://www.bilibili.com/opus/1256649053637181456",
             "type": "official_community",
             "claims": [],
-            "checked_at": "2026-12-26T15:38:37+08:00"
+            "checked_at": "2026-12-27T04:14:35+08:00"
           },
           {
             "title": "角色扉页丨「侦探」",
             "url": "https://www.bilibili.com/opus/1264457325643563008",
             "type": "official_community",
             "claims": [],
-            "checked_at": "2026-12-26T15:38:37+08:00"
+            "checked_at": "2026-12-27T04:14:35+08:00"
           },
           {
             "title": "隐藏的书页丨「镜中你我之谜」",
             "url": "https://www.bilibili.com/video/BV13qsf6JEP1",
             "type": "official_community",
             "claims": [],
-            "checked_at": "2026-12-26T15:38:37+08:00"
+            "checked_at": "2026-12-27T04:14:35+08:00"
           }
         ],
-        "facts_checked_at": "2026-12-26T15:38:37+08:00",
+        "facts_checked_at": "2026-12-27T04:14:35+08:00",
         "pact_banners": [],
-        "next_node_at": "2027-01-04T11:59:59+08:00",
-        "next_node_label": "本期卡池结束（蝼蚁的复仇）",
-        "next_node_kind": "pool_end",
         "next_node_source": "silverpalace-site",
-        "icon_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/d46b90c7d46dfe05.jpg",
+        "icon_url_fallback": "/img/d46b90c7d46dfe05.jpg",
         "icon_url_local": "img/d46b90c7d46dfe05.jpg",
         "preview_images_fallback": [
           "https://i2.hdslb.com/bfs/archive/36adbb956d1ddf0d2247691b0cf36a9098d7fe09.jpg"
@@ -2788,7 +2805,7 @@
       {
         "game_name": "碧蓝航线",
         "key": "azurlane",
-        "icon_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/31f9e1a61dc8469c.jpg",
+        "icon_url": "/img/31f9e1a61dc8469c.jpg",
         "publisher_key": "manjuu",
         "publisher_name": "蛮啾网络",
         "publisher_color": "#9bb8ff",
@@ -2816,7 +2833,7 @@
             "status": "进行中",
             "start_at": "2026-12-01T00:00:00+08:00",
             "end_at": "2027-01-31T23:59:00+08:00",
-            "days_remaining": 37,
+            "days_remaining": 36,
             "note": "官方动态自动识别",
             "url": "https://www.bilibili.com/opus/1276362921292595235",
             "source": "official"
@@ -2859,14 +2876,18 @@
         "next_version": "暂未公布",
         "next_version_at": null,
         "next_version_kind": null,
+        "next_node_at": "2027-01-07T14:59:00+08:00",
+        "next_node_label": "本期卡池结束（Event Construction Pool）",
+        "next_node_kind": "pool_end",
+        "days_to_next_node": 11,
         "next_content": [],
-        "days_to_next_version": 12,
+        "days_to_next_version": null,
         "preview_status": "已发布",
         "preview_title": "《碧蓝航线》「飓风与雾霭回廊」活动前瞻",
         "preview_start_at": "2026-10-21T18:01:26+08:00",
         "preview_replay_url": "https://www.bilibili.com/video/BV14Bnz6GExo",
         "preview_images": [
-          "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/52cfe311f83ea757.jpg"
+          "/img/52cfe311f83ea757.jpg"
         ],
         "up_banners": [
           {
@@ -2883,7 +2904,7 @@
             "start_at": "2026-12-16T23:00:00+08:00",
             "end_at": "2027-01-07T14:59:00+08:00",
             "status": "进行中",
-            "days_remaining": 12,
+            "days_remaining": 11,
             "confidence": "high",
             "sources": [
               {
@@ -2910,54 +2931,51 @@
             "url": "https://www.bilibili.com/opus/1253440743116111894",
             "type": "official_community",
             "claims": [],
-            "checked_at": "2026-12-26T15:38:37+08:00"
+            "checked_at": "2026-12-27T04:14:35+08:00"
           },
           {
             "title": "#碧蓝航线# #中秋快乐#互动抽奖",
             "url": "https://www.bilibili.com/opus/1254809076750090244",
             "type": "official_community",
             "claims": [],
-            "checked_at": "2026-12-26T15:38:37+08:00"
+            "checked_at": "2026-12-27T04:14:35+08:00"
           },
           {
             "title": "#碧蓝航线# ◆活动时间注意◆",
             "url": "https://www.bilibili.com/opus/1256015084246794305",
             "type": "official_community",
             "claims": [],
-            "checked_at": "2026-12-26T15:38:37+08:00"
+            "checked_at": "2026-12-27T04:14:35+08:00"
           },
           {
             "title": "「自选轻量复刻」即将开启！10月8日10:00港区改建",
             "url": "https://www.bilibili.com/opus/1256030552568365078",
             "type": "official_community",
             "claims": [],
-            "checked_at": "2026-12-26T15:38:37+08:00"
+            "checked_at": "2026-12-27T04:14:35+08:00"
           },
           {
             "title": "「自选轻量复刻」即将开启！10月8日10:00港区改建",
             "url": "https://www.bilibili.com/opus/1256741820676702233",
             "type": "official_community",
             "claims": [],
-            "checked_at": "2026-12-26T15:38:37+08:00"
+            "checked_at": "2026-12-27T04:14:35+08:00"
           },
           {
             "title": "司令部已于20:45进行在线更新，修复了以下问题（不需要停服维护，重新进入游戏后进行更新）：",
             "url": "https://www.bilibili.com/opus/1256819108613193753",
             "type": "official_community",
             "claims": [],
-            "checked_at": "2026-12-26T15:38:37+08:00"
+            "checked_at": "2026-12-27T04:14:35+08:00"
           }
         ],
-        "facts_checked_at": "2026-12-26T15:38:37+08:00",
+        "facts_checked_at": "2026-12-27T04:14:35+08:00",
         "pact_banners": [],
-        "next_node_at": "2027-01-07T14:59:00+08:00",
-        "next_node_label": "本期卡池结束（Event Construction Pool）",
-        "next_node_kind": "pool_end",
         "next_node_source": "azurlane-en",
-        "icon_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/31f9e1a61dc8469c.jpg",
+        "icon_url_fallback": "/img/31f9e1a61dc8469c.jpg",
         "icon_url_local": "img/31f9e1a61dc8469c.jpg",
         "preview_images_fallback": [
-          "https://yangziyuezy.github.io/GameNewsPull/img/52cfe311f83ea757.jpg"
+          "/img/52cfe311f83ea757.jpg"
         ],
         "preview_images_local": [
           "img/52cfe311f83ea757.jpg"
@@ -2966,7 +2984,7 @@
       {
         "game_name": "异环",
         "key": "yh",
-        "icon_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/633672ebf3738e81.jpg",
+        "icon_url": "/img/633672ebf3738e81.jpg",
         "publisher_key": "perfectworld",
         "publisher_name": "完美世界",
         "publisher_color": "#c9a6ff",
@@ -3013,26 +3031,30 @@
           }
         ],
         "birthdays": [],
-        "current_version": "1.6版本",
+        "current_version": "1.6版本「绯愿的终幕曲」",
         "current_content": [
           "拾光切片丨黑羽",
           "海特洛散记丨卖与买",
           "海特洛特别资讯 | 曳尔沐",
           "海特洛特别资讯 | Exe"
         ],
-        "current_version_days": 9,
+        "current_version_days": 10,
         "current_version_started_at": "2026-12-17T12:00:00+08:00",
         "next_version": "2.0版本",
         "next_version_at": null,
         "next_version_kind": "version",
+        "next_node_at": "2027-01-13T05:59:00+08:00",
+        "next_node_label": "本期卡池结束（流形理论）",
+        "next_node_kind": "pool_end",
+        "days_to_next_node": 17,
         "next_content": [],
-        "days_to_next_version": 18,
+        "days_to_next_version": null,
         "preview_status": "已发布",
         "preview_title": "《异环》1.5版本前瞻特别节目回顾",
         "preview_start_at": "2026-10-28T20:05:01+08:00",
         "preview_replay_url": "https://www.bilibili.com/video/BV1AtxT6tETW",
         "preview_images": [
-          "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/9dcffaa31bb48599.jpg"
+          "/img/9dcffaa31bb48599.jpg"
         ],
         "up_banners": [],
         "current_up_characters": [
@@ -3046,45 +3068,45 @@
             "url": "https://www.bilibili.com/opus/1254546205417930791",
             "type": "official_community",
             "claims": [],
-            "checked_at": "2026-12-26T15:38:37+08:00"
+            "checked_at": "2026-12-27T04:14:35+08:00"
           },
           {
             "title": "海特洛散记丨卖与买",
             "url": "https://www.bilibili.com/video/BV1YRH86YEU9",
             "type": "official_community",
             "claims": [],
-            "checked_at": "2026-12-26T15:38:37+08:00"
+            "checked_at": "2026-12-27T04:14:35+08:00"
           },
           {
             "title": "海特洛特别资讯 | 曳尔沐",
             "url": "https://www.bilibili.com/opus/1255180142604451845",
             "type": "official_community",
             "claims": [],
-            "checked_at": "2026-12-26T15:38:37+08:00"
+            "checked_at": "2026-12-27T04:14:35+08:00"
           },
           {
             "title": "海特洛特别资讯 | Exe",
             "url": "https://www.bilibili.com/opus/1255551227812380675",
             "type": "official_community",
             "claims": [],
-            "checked_at": "2026-12-26T15:38:37+08:00"
+            "checked_at": "2026-12-27T04:14:35+08:00"
           },
           {
             "title": "#祷歌为谁而诵# #异环黑羽# #异环# 《异环》黑羽EP丨Timetrial现已上架音乐平台！",
             "url": "https://www.bilibili.com/opus/1256664483321872407",
             "type": "official_community",
             "claims": [],
-            "checked_at": "2026-12-26T15:38:37+08:00"
+            "checked_at": "2026-12-27T04:14:35+08:00"
           },
           {
             "title": "海特洛档案丨明音凛",
             "url": "https://www.bilibili.com/opus/1257406653637066756",
             "type": "official_community",
             "claims": [],
-            "checked_at": "2026-12-26T15:38:37+08:00"
+            "checked_at": "2026-12-27T04:14:35+08:00"
           }
         ],
-        "facts_checked_at": "2026-12-26T15:38:37+08:00",
+        "facts_checked_at": "2026-12-27T04:14:35+08:00",
         "pact_banners": [
           {
             "label": "无归路",
@@ -3105,13 +3127,13 @@
                 "id": "bili-dynamics",
                 "tier": "L0",
                 "url": "https://www.bilibili.com/opus/1274182795947671576",
-                "fetched_at": "2026-12-26T15:38:28+08:00"
+                "fetched_at": "2026-12-27T04:14:35+08:00"
               },
               {
                 "id": "nte-site",
                 "tier": "L0",
                 "url": "https://nte.perfectworld.com/cn/article/news/gamenews/20261201/265319.html",
-                "fetched_at": "2026-12-26T15:38:28+08:00"
+                "fetched_at": "2026-12-27T04:14:35+08:00"
               }
             ],
             "version": null,
@@ -3137,13 +3159,13 @@
                 "id": "bili-dynamics",
                 "tier": "L0",
                 "url": "https://www.bilibili.com/opus/1274120948395540484",
-                "fetched_at": "2026-12-26T15:38:28+08:00"
+                "fetched_at": "2026-12-27T04:14:35+08:00"
               },
               {
                 "id": "nte-site",
                 "tier": "L0",
                 "url": "https://nte.perfectworld.com/cn/article/news/gamenews/20261201/265319.html",
-                "fetched_at": "2026-12-26T15:38:28+08:00"
+                "fetched_at": "2026-12-27T04:14:35+08:00"
               }
             ],
             "version": null,
@@ -3162,20 +3184,20 @@
             "start_at": "2026-12-23T11:00:00+08:00",
             "end_at": "2027-01-13T05:59:00+08:00",
             "status": "进行中",
-            "days_remaining": 18,
+            "days_remaining": 17,
             "confidence": "high",
             "sources": [
               {
                 "id": "bili-dynamics",
                 "tier": "L0",
                 "url": "https://www.bilibili.com/opus/1281913737065791523",
-                "fetched_at": "2026-12-26T15:38:28+08:00"
+                "fetched_at": "2026-12-27T04:14:35+08:00"
               },
               {
                 "id": "nte-site",
                 "tier": "L0",
                 "url": "https://nte.perfectworld.com/cn/article/news/gamenews/20261221/265732.html",
-                "fetched_at": "2026-12-26T15:38:28+08:00"
+                "fetched_at": "2026-12-27T04:14:35+08:00"
               }
             ],
             "version": "1.6",
@@ -3194,20 +3216,20 @@
             "start_at": "2026-12-23T11:00:00+08:00",
             "end_at": "2027-01-13T05:59:00+08:00",
             "status": "进行中",
-            "days_remaining": 18,
+            "days_remaining": 17,
             "confidence": "high",
             "sources": [
               {
                 "id": "bili-dynamics",
                 "tier": "L0",
                 "url": "https://www.bilibili.com/opus/1281975584555008008",
-                "fetched_at": "2026-12-26T15:38:28+08:00"
+                "fetched_at": "2026-12-27T04:14:35+08:00"
               },
               {
                 "id": "nte-site",
                 "tier": "L0",
                 "url": "https://nte.perfectworld.com/cn/article/news/gamenews/20261221/265732.html",
-                "fetched_at": "2026-12-26T15:38:28+08:00"
+                "fetched_at": "2026-12-27T04:14:35+08:00"
               }
             ],
             "version": "1.6",
@@ -3215,14 +3237,11 @@
             "source": "bili-dynamics"
           }
         ],
-        "next_node_at": "2027-01-13T05:59:00+08:00",
-        "next_node_label": "本期卡池结束（流形理论）",
-        "next_node_kind": "pool_end",
         "next_node_source": "bili-dynamics",
-        "icon_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/633672ebf3738e81.jpg",
+        "icon_url_fallback": "/img/633672ebf3738e81.jpg",
         "icon_url_local": "img/633672ebf3738e81.jpg",
         "preview_images_fallback": [
-          "https://yangziyuezy.github.io/GameNewsPull/img/9dcffaa31bb48599.jpg"
+          "/img/9dcffaa31bb48599.jpg"
         ],
         "preview_images_local": [
           "img/9dcffaa31bb48599.jpg"
@@ -4579,13 +4598,13 @@
         "duration": "04:36",
         "url": "https://www.bilibili.com/video/BV1UByzzRE4K",
         "player_url": "https://player.bilibili.com/player.html?bvid=BV1UByzzRE4K",
-        "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/449ca376aaba346e.jpg",
+        "poster_url": "/img/449ca376aaba346e.jpg",
         "source": {
           "platform": "bilibili",
           "official_mid": "3546569016085336",
           "dynamic_url": "https://www.bilibili.com/video/BV1UByzzRE4K"
         },
-        "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/449ca376aaba346e.jpg",
+        "poster_url_fallback": "/img/449ca376aaba346e.jpg",
         "poster_url_local": "img/449ca376aaba346e.jpg"
       },
       {
@@ -4602,13 +4621,13 @@
         "duration": "20:00",
         "url": "https://www.bilibili.com/video/BV1esyZz7ExF",
         "player_url": "https://player.bilibili.com/player.html?bvid=BV1esyZz7ExF",
-        "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/7b70784cafc07f50.jpg",
+        "poster_url": "/img/7b70784cafc07f50.jpg",
         "source": {
           "platform": "bilibili",
           "official_mid": "1636034895",
           "dynamic_url": "https://www.bilibili.com/video/BV1esyZz7ExF"
         },
-        "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/7b70784cafc07f50.jpg",
+        "poster_url_fallback": "/img/7b70784cafc07f50.jpg",
         "poster_url_local": "img/7b70784cafc07f50.jpg"
       },
       {
@@ -4625,13 +4644,13 @@
         "duration": "13:18",
         "url": "https://www.bilibili.com/video/BV1wYsq6kEeg",
         "player_url": "https://player.bilibili.com/player.html?bvid=BV1wYsq6kEeg",
-        "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/5ec1e88e6ade97cf.jpg",
+        "poster_url": "/img/5ec1e88e6ade97cf.jpg",
         "source": {
           "platform": "bilibili",
           "official_mid": "3546636978489848",
           "dynamic_url": "https://www.bilibili.com/video/BV1wYsq6kEeg"
         },
-        "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/5ec1e88e6ade97cf.jpg",
+        "poster_url_fallback": "/img/5ec1e88e6ade97cf.jpg",
         "poster_url_local": "img/5ec1e88e6ade97cf.jpg"
       },
       {
@@ -4648,13 +4667,13 @@
         "duration": "05:56",
         "url": "https://www.bilibili.com/video/BV1j3yHznECD",
         "player_url": "https://player.bilibili.com/player.html?bvid=BV1j3yHznECD",
-        "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/4afa7f101e12a559.jpg",
+        "poster_url": "/img/4afa7f101e12a559.jpg",
         "source": {
           "platform": "bilibili",
           "official_mid": "3546569016085336",
           "dynamic_url": "https://www.bilibili.com/video/BV1j3yHznECD"
         },
-        "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/4afa7f101e12a559.jpg",
+        "poster_url_fallback": "/img/4afa7f101e12a559.jpg",
         "poster_url_local": "img/4afa7f101e12a559.jpg"
       },
       {
@@ -4671,13 +4690,13 @@
         "duration": "01:31",
         "url": "https://www.bilibili.com/video/BV14QynzPEUj",
         "player_url": "https://player.bilibili.com/player.html?bvid=BV14QynzPEUj",
-        "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/8bf2aca13724b9f8.jpg",
+        "poster_url": "/img/8bf2aca13724b9f8.jpg",
         "source": {
           "platform": "bilibili",
           "official_mid": "233114659",
           "dynamic_url": "https://www.bilibili.com/video/BV14QynzPEUj"
         },
-        "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/8bf2aca13724b9f8.jpg",
+        "poster_url_fallback": "/img/8bf2aca13724b9f8.jpg",
         "poster_url_local": "img/8bf2aca13724b9f8.jpg"
       },
       {
@@ -4694,13 +4713,13 @@
         "duration": "01:01:59",
         "url": "https://www.bilibili.com/video/BV1pvyhzdER5",
         "player_url": "https://player.bilibili.com/player.html?bvid=BV1pvyhzdER5",
-        "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/62d28e52d8989aba.jpg",
+        "poster_url": "/img/62d28e52d8989aba.jpg",
         "source": {
           "platform": "bilibili",
           "official_mid": "1265652806",
           "dynamic_url": "https://www.bilibili.com/video/BV1pvyhzdER5"
         },
-        "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/62d28e52d8989aba.jpg",
+        "poster_url_fallback": "/img/62d28e52d8989aba.jpg",
         "poster_url_local": "img/62d28e52d8989aba.jpg"
       },
       {
@@ -4717,13 +4736,13 @@
         "duration": "01:51",
         "url": "https://www.bilibili.com/video/BV1oRsu6XE2o",
         "player_url": "https://player.bilibili.com/player.html?bvid=BV1oRsu6XE2o",
-        "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/97c17a9165715e5c.jpg",
+        "poster_url": "/img/97c17a9165715e5c.jpg",
         "source": {
           "platform": "bilibili",
           "official_mid": "3546569016085336",
           "dynamic_url": "https://www.bilibili.com/video/BV1oRsu6XE2o"
         },
-        "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/97c17a9165715e5c.jpg",
+        "poster_url_fallback": "/img/97c17a9165715e5c.jpg",
         "poster_url_local": "img/97c17a9165715e5c.jpg"
       },
       {
@@ -4740,13 +4759,13 @@
         "duration": "18:21",
         "url": "https://www.bilibili.com/video/BV1nHyazWEDV",
         "player_url": "https://player.bilibili.com/player.html?bvid=BV1nHyazWEDV",
-        "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/cc7538a399a72191.jpg",
+        "poster_url": "/img/cc7538a399a72191.jpg",
         "source": {
           "platform": "bilibili",
           "official_mid": "1265652806",
           "dynamic_url": "https://www.bilibili.com/video/BV1nHyazWEDV"
         },
-        "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/cc7538a399a72191.jpg",
+        "poster_url_fallback": "/img/cc7538a399a72191.jpg",
         "poster_url_local": "img/cc7538a399a72191.jpg"
       },
       {
@@ -4763,13 +4782,13 @@
         "duration": "14:19",
         "url": "https://www.bilibili.com/video/BV1S4yhzcEgW",
         "player_url": "https://player.bilibili.com/player.html?bvid=BV1S4yhzcEgW",
-        "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/4d70768df59ca5ca.jpg",
+        "poster_url": "/img/4d70768df59ca5ca.jpg",
         "source": {
           "platform": "bilibili",
           "official_mid": "1636034895",
           "dynamic_url": "https://www.bilibili.com/video/BV1S4yhzcEgW"
         },
-        "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/4d70768df59ca5ca.jpg",
+        "poster_url_fallback": "/img/4d70768df59ca5ca.jpg",
         "poster_url_local": "img/4d70768df59ca5ca.jpg"
       },
       {
@@ -4786,13 +4805,13 @@
         "duration": "49:23",
         "url": "https://www.bilibili.com/video/BV13Fsb6AEam",
         "player_url": "https://player.bilibili.com/player.html?bvid=BV13Fsb6AEam",
-        "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/881a153ec86be306.jpg",
+        "poster_url": "/img/881a153ec86be306.jpg",
         "source": {
           "platform": "bilibili",
           "official_mid": "3546569016085336",
           "dynamic_url": "https://www.bilibili.com/video/BV13Fsb6AEam"
         },
-        "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/881a153ec86be306.jpg",
+        "poster_url_fallback": "/img/881a153ec86be306.jpg",
         "poster_url_local": "img/881a153ec86be306.jpg"
       },
       {
@@ -4809,13 +4828,13 @@
         "duration": "56:18",
         "url": "https://www.bilibili.com/video/BV1WwyWzNEXz",
         "player_url": "https://player.bilibili.com/player.html?bvid=BV1WwyWzNEXz",
-        "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/b464ad7c6ef8c19a.jpg",
+        "poster_url": "/img/b464ad7c6ef8c19a.jpg",
         "source": {
           "platform": "bilibili",
           "official_mid": "1636034895",
           "dynamic_url": "https://www.bilibili.com/video/BV1WwyWzNEXz"
         },
-        "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/b464ad7c6ef8c19a.jpg",
+        "poster_url_fallback": "/img/b464ad7c6ef8c19a.jpg",
         "poster_url_local": "img/b464ad7c6ef8c19a.jpg"
       },
       {
@@ -4832,13 +4851,13 @@
         "duration": "44:04",
         "url": "https://www.bilibili.com/video/BV1nuyWz8Eji",
         "player_url": "https://player.bilibili.com/player.html?bvid=BV1nuyWz8Eji",
-        "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/b2424390991dc361.jpg",
+        "poster_url": "/img/b2424390991dc361.jpg",
         "source": {
           "platform": "bilibili",
           "official_mid": "1636034895",
           "dynamic_url": "https://www.bilibili.com/video/BV1nuyWz8Eji"
         },
-        "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/b2424390991dc361.jpg",
+        "poster_url_fallback": "/img/b2424390991dc361.jpg",
         "poster_url_local": "img/b2424390991dc361.jpg"
       },
       {
@@ -4855,13 +4874,13 @@
         "duration": "00:17",
         "url": "https://www.bilibili.com/video/BV1NgsB67EYH",
         "player_url": "https://player.bilibili.com/player.html?bvid=BV1NgsB67EYH",
-        "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/22e72faa2a522119.jpg",
+        "poster_url": "/img/22e72faa2a522119.jpg",
         "source": {
           "platform": "bilibili",
           "official_mid": "1265652806",
           "dynamic_url": "https://www.bilibili.com/video/BV1NgsB67EYH"
         },
-        "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/22e72faa2a522119.jpg",
+        "poster_url_fallback": "/img/22e72faa2a522119.jpg",
         "poster_url_local": "img/22e72faa2a522119.jpg"
       },
       {
@@ -4878,13 +4897,13 @@
         "duration": "00:16",
         "url": "https://www.bilibili.com/video/BV1mPs46QEtr",
         "player_url": "https://player.bilibili.com/player.html?bvid=BV1mPs46QEtr",
-        "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/1aa97e0e60b10ce9.jpg",
+        "poster_url": "/img/1aa97e0e60b10ce9.jpg",
         "source": {
           "platform": "bilibili",
           "official_mid": "1265652806",
           "dynamic_url": "https://www.bilibili.com/video/BV1mPs46QEtr"
         },
-        "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/1aa97e0e60b10ce9.jpg",
+        "poster_url_fallback": "/img/1aa97e0e60b10ce9.jpg",
         "poster_url_local": "img/1aa97e0e60b10ce9.jpg"
       },
       {
@@ -4901,13 +4920,13 @@
         "duration": "02:37",
         "url": "https://www.bilibili.com/video/BV1kTs36eEaL",
         "player_url": "https://player.bilibili.com/player.html?bvid=BV1kTs36eEaL",
-        "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/b0dda776941fd39d.jpg",
+        "poster_url": "/img/b0dda776941fd39d.jpg",
         "source": {
           "platform": "bilibili",
           "official_mid": "3493265644980448",
           "dynamic_url": "https://www.bilibili.com/video/BV1kTs36eEaL"
         },
-        "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/b0dda776941fd39d.jpg",
+        "poster_url_fallback": "/img/b0dda776941fd39d.jpg",
         "poster_url_local": "img/b0dda776941fd39d.jpg"
       },
       {
@@ -4924,13 +4943,13 @@
         "duration": "00:16",
         "url": "https://www.bilibili.com/video/BV1Uis16kEnY",
         "player_url": "https://player.bilibili.com/player.html?bvid=BV1Uis16kEnY",
-        "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/b05bfbac05f4ad96.jpg",
+        "poster_url": "/img/b05bfbac05f4ad96.jpg",
         "source": {
           "platform": "bilibili",
           "official_mid": "1265652806",
           "dynamic_url": "https://www.bilibili.com/video/BV1Uis16kEnY"
         },
-        "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/b05bfbac05f4ad96.jpg",
+        "poster_url_fallback": "/img/b05bfbac05f4ad96.jpg",
         "poster_url_local": "img/b05bfbac05f4ad96.jpg"
       },
       {
@@ -4947,13 +4966,13 @@
         "duration": "00:52",
         "url": "https://www.bilibili.com/video/BV1oiWi6oEqR",
         "player_url": "https://player.bilibili.com/player.html?bvid=BV1oiWi6oEqR",
-        "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/f086f1a9f2ff53d8.jpg",
+        "poster_url": "/img/f086f1a9f2ff53d8.jpg",
         "source": {
           "platform": "bilibili",
           "official_mid": "401742377",
           "dynamic_url": "https://www.bilibili.com/video/BV1oiWi6oEqR"
         },
-        "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/f086f1a9f2ff53d8.jpg",
+        "poster_url_fallback": "/img/f086f1a9f2ff53d8.jpg",
         "poster_url_local": "img/f086f1a9f2ff53d8.jpg"
       },
       {
@@ -4970,13 +4989,13 @@
         "duration": "24:43",
         "url": "https://www.bilibili.com/video/BV1vFsJ63Eg4",
         "player_url": "https://player.bilibili.com/player.html?bvid=BV1vFsJ63Eg4",
-        "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/050f6e201b98c6d3.jpg",
+        "poster_url": "/img/050f6e201b98c6d3.jpg",
         "source": {
           "platform": "bilibili",
           "official_mid": "1955897084",
           "dynamic_url": "https://www.bilibili.com/video/BV1vFsJ63Eg4"
         },
-        "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/050f6e201b98c6d3.jpg",
+        "poster_url_fallback": "/img/050f6e201b98c6d3.jpg",
         "poster_url_local": "img/050f6e201b98c6d3.jpg"
       },
       {
@@ -4993,13 +5012,13 @@
         "duration": "08:38",
         "url": "https://www.bilibili.com/video/BV1jiWi6dEQg",
         "player_url": "https://player.bilibili.com/player.html?bvid=BV1jiWi6dEQg",
-        "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/5fedaa60c8127d89.jpg",
+        "poster_url": "/img/5fedaa60c8127d89.jpg",
         "source": {
           "platform": "bilibili",
           "official_mid": "401742377",
           "dynamic_url": "https://www.bilibili.com/video/BV1jiWi6dEQg"
         },
-        "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/5fedaa60c8127d89.jpg",
+        "poster_url_fallback": "/img/5fedaa60c8127d89.jpg",
         "poster_url_local": "img/5fedaa60c8127d89.jpg"
       },
       {
@@ -5016,13 +5035,13 @@
         "duration": "08:37",
         "url": "https://www.bilibili.com/video/BV1okWB6hE55",
         "player_url": "https://player.bilibili.com/player.html?bvid=BV1okWB6hE55",
-        "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/eb79ac514454676a.jpg",
+        "poster_url": "/img/eb79ac514454676a.jpg",
         "source": {
           "platform": "bilibili",
           "official_mid": "1955897084",
           "dynamic_url": "https://www.bilibili.com/video/BV1okWB6hE55"
         },
-        "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/eb79ac514454676a.jpg",
+        "poster_url_fallback": "/img/eb79ac514454676a.jpg",
         "poster_url_local": "img/eb79ac514454676a.jpg"
       },
       {
@@ -5039,13 +5058,13 @@
         "duration": "05:45",
         "url": "https://www.bilibili.com/video/BV1zTWd6EE6o",
         "player_url": "https://player.bilibili.com/player.html?bvid=BV1zTWd6EE6o",
-        "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/e3eebea8c5d4918a.jpg",
+        "poster_url": "/img/e3eebea8c5d4918a.jpg",
         "source": {
           "platform": "bilibili",
           "official_mid": "401742377",
           "dynamic_url": "https://www.bilibili.com/video/BV1zTWd6EE6o"
         },
-        "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/e3eebea8c5d4918a.jpg",
+        "poster_url_fallback": "/img/e3eebea8c5d4918a.jpg",
         "poster_url_local": "img/e3eebea8c5d4918a.jpg"
       },
       {
@@ -5062,13 +5081,13 @@
         "duration": "01:57",
         "url": "https://www.bilibili.com/video/BV1NdWo6vEQL",
         "player_url": "https://player.bilibili.com/player.html?bvid=BV1NdWo6vEQL",
-        "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/bb8f757e1f0c746b.jpg",
+        "poster_url": "/img/bb8f757e1f0c746b.jpg",
         "source": {
           "platform": "bilibili",
           "official_mid": "3546569016085336",
           "dynamic_url": "https://www.bilibili.com/video/BV1NdWo6vEQL"
         },
-        "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/bb8f757e1f0c746b.jpg",
+        "poster_url_fallback": "/img/bb8f757e1f0c746b.jpg",
         "poster_url_local": "img/bb8f757e1f0c746b.jpg"
       },
       {
@@ -5085,13 +5104,13 @@
         "duration": "06:05",
         "url": "https://www.bilibili.com/video/BV1aTWm6jEL8",
         "player_url": "https://player.bilibili.com/player.html?bvid=BV1aTWm6jEL8",
-        "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/4823a669677791df.jpg",
+        "poster_url": "/img/4823a669677791df.jpg",
         "source": {
           "platform": "bilibili",
           "official_mid": "401742377",
           "dynamic_url": "https://www.bilibili.com/video/BV1aTWm6jEL8"
         },
-        "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/4823a669677791df.jpg",
+        "poster_url_fallback": "/img/4823a669677791df.jpg",
         "poster_url_local": "img/4823a669677791df.jpg"
       },
       {
@@ -5108,13 +5127,13 @@
         "duration": "09:49",
         "url": "https://www.bilibili.com/video/BV1PoW16NEZN",
         "player_url": "https://player.bilibili.com/player.html?bvid=BV1PoW16NEZN",
-        "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/0f4b893e69ca03be.jpg",
+        "poster_url": "/img/0f4b893e69ca03be.jpg",
         "source": {
           "platform": "bilibili",
           "official_mid": "3546879304403742",
           "dynamic_url": "https://www.bilibili.com/video/BV1PoW16NEZN"
         },
-        "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/0f4b893e69ca03be.jpg",
+        "poster_url_fallback": "/img/0f4b893e69ca03be.jpg",
         "poster_url_local": "img/0f4b893e69ca03be.jpg"
       },
       {
@@ -5131,13 +5150,13 @@
         "duration": "25:00",
         "url": "https://www.bilibili.com/video/BV1gHWg6GEqj",
         "player_url": "https://player.bilibili.com/player.html?bvid=BV1gHWg6GEqj",
-        "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/770951d8f37d9c5b.jpg",
+        "poster_url": "/img/770951d8f37d9c5b.jpg",
         "source": {
           "platform": "bilibili",
           "official_mid": "1340190821",
           "dynamic_url": "https://www.bilibili.com/video/BV1gHWg6GEqj"
         },
-        "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/770951d8f37d9c5b.jpg",
+        "poster_url_fallback": "/img/770951d8f37d9c5b.jpg",
         "poster_url_local": "img/770951d8f37d9c5b.jpg"
       },
       {
@@ -5154,13 +5173,13 @@
         "duration": "11:02",
         "url": "https://www.bilibili.com/video/BV1ShWx6nEp8",
         "player_url": "https://player.bilibili.com/player.html?bvid=BV1ShWx6nEp8",
-        "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/3338aaf10a8f4a44.jpg",
+        "poster_url": "/img/3338aaf10a8f4a44.jpg",
         "source": {
           "platform": "bilibili",
           "official_mid": "1340190821",
           "dynamic_url": "https://www.bilibili.com/video/BV1ShWx6nEp8"
         },
-        "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/3338aaf10a8f4a44.jpg",
+        "poster_url_fallback": "/img/3338aaf10a8f4a44.jpg",
         "poster_url_local": "img/3338aaf10a8f4a44.jpg"
       },
       {
@@ -5177,13 +5196,13 @@
         "duration": "17:06",
         "url": "https://www.bilibili.com/video/BV1VmW46bEfC",
         "player_url": "https://player.bilibili.com/player.html?bvid=BV1VmW46bEfC",
-        "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/c6443e52c7a4dcec.jpg",
+        "poster_url": "/img/c6443e52c7a4dcec.jpg",
         "source": {
           "platform": "bilibili",
           "official_mid": "1955897084",
           "dynamic_url": "https://www.bilibili.com/video/BV1VmW46bEfC"
         },
-        "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/c6443e52c7a4dcec.jpg",
+        "poster_url_fallback": "/img/c6443e52c7a4dcec.jpg",
         "poster_url_local": "img/c6443e52c7a4dcec.jpg"
       },
       {
@@ -5200,13 +5219,13 @@
         "duration": "07:28",
         "url": "https://www.bilibili.com/video/BV1W34z6pEkT",
         "player_url": "https://player.bilibili.com/player.html?bvid=BV1W34z6pEkT",
-        "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/79c099277f968648.jpg",
+        "poster_url": "/img/79c099277f968648.jpg",
         "source": {
           "platform": "bilibili",
           "official_mid": "1265652806",
           "dynamic_url": "https://www.bilibili.com/video/BV1W34z6pEkT"
         },
-        "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/79c099277f968648.jpg",
+        "poster_url_fallback": "/img/79c099277f968648.jpg",
         "poster_url_local": "img/79c099277f968648.jpg"
       },
       {
@@ -5223,13 +5242,13 @@
         "duration": "12:39",
         "url": "https://www.bilibili.com/video/BV1tS4n6CEoJ",
         "player_url": "https://player.bilibili.com/player.html?bvid=BV1tS4n6CEoJ",
-        "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/750222c346c7aae4.jpg",
+        "poster_url": "/img/750222c346c7aae4.jpg",
         "source": {
           "platform": "bilibili",
           "official_mid": "1340190821",
           "dynamic_url": "https://www.bilibili.com/video/BV1tS4n6CEoJ"
         },
-        "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/750222c346c7aae4.jpg",
+        "poster_url_fallback": "/img/750222c346c7aae4.jpg",
         "poster_url_local": "img/750222c346c7aae4.jpg"
       },
       {
@@ -5246,13 +5265,13 @@
         "duration": "01:26",
         "url": "https://www.bilibili.com/video/BV1Qq4z6eEyS",
         "player_url": "https://player.bilibili.com/player.html?bvid=BV1Qq4z6eEyS",
-        "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/102b224afe5f63a9.jpg",
+        "poster_url": "/img/102b224afe5f63a9.jpg",
         "source": {
           "platform": "bilibili",
           "official_mid": "1955897084",
           "dynamic_url": "https://www.bilibili.com/video/BV1Qq4z6eEyS"
         },
-        "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/102b224afe5f63a9.jpg",
+        "poster_url_fallback": "/img/102b224afe5f63a9.jpg",
         "poster_url_local": "img/102b224afe5f63a9.jpg"
       },
       {
@@ -5269,13 +5288,13 @@
         "duration": "24:22",
         "url": "https://www.bilibili.com/video/BV1L44q6eEyt",
         "player_url": "https://player.bilibili.com/player.html?bvid=BV1L44q6eEyt",
-        "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/06d2e32a967534f4.jpg",
+        "poster_url": "/img/06d2e32a967534f4.jpg",
         "source": {
           "platform": "bilibili",
           "official_mid": "1955897084",
           "dynamic_url": "https://www.bilibili.com/video/BV1L44q6eEyt"
         },
-        "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/06d2e32a967534f4.jpg",
+        "poster_url_fallback": "/img/06d2e32a967534f4.jpg",
         "poster_url_local": "img/06d2e32a967534f4.jpg"
       },
       {
@@ -5292,13 +5311,13 @@
         "duration": "45:55",
         "url": "https://www.bilibili.com/video/BV1Di4q64EfC",
         "player_url": "https://player.bilibili.com/player.html?bvid=BV1Di4q64EfC",
-        "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/ed0971ade0bd28e6.jpg",
+        "poster_url": "/img/ed0971ade0bd28e6.jpg",
         "source": {
           "platform": "bilibili",
           "official_mid": "1955897084",
           "dynamic_url": "https://www.bilibili.com/video/BV1Di4q64EfC"
         },
-        "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/ed0971ade0bd28e6.jpg",
+        "poster_url_fallback": "/img/ed0971ade0bd28e6.jpg",
         "poster_url_local": "img/ed0971ade0bd28e6.jpg"
       },
       {
@@ -5315,13 +5334,13 @@
         "duration": "11:40",
         "url": "https://www.bilibili.com/video/BV1Zk4i6eEEQ",
         "player_url": "https://player.bilibili.com/player.html?bvid=BV1Zk4i6eEEQ",
-        "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/164adbe5649307b2.jpg",
+        "poster_url": "/img/164adbe5649307b2.jpg",
         "source": {
           "platform": "bilibili",
           "official_mid": "1636034895",
           "dynamic_url": "https://www.bilibili.com/video/BV1Zk4i6eEEQ"
         },
-        "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/164adbe5649307b2.jpg",
+        "poster_url_fallback": "/img/164adbe5649307b2.jpg",
         "poster_url_local": "img/164adbe5649307b2.jpg"
       },
       {
@@ -5338,13 +5357,13 @@
         "duration": "15:47",
         "url": "https://www.bilibili.com/video/BV1PWxT6cE4E",
         "player_url": "https://player.bilibili.com/player.html?bvid=BV1PWxT6cE4E",
-        "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/bc3562787933c4b5.jpg",
+        "poster_url": "/img/bc3562787933c4b5.jpg",
         "source": {
           "platform": "bilibili",
           "official_mid": "3546636978489848",
           "dynamic_url": "https://www.bilibili.com/video/BV1PWxT6cE4E"
         },
-        "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/bc3562787933c4b5.jpg",
+        "poster_url_fallback": "/img/bc3562787933c4b5.jpg",
         "poster_url_local": "img/bc3562787933c4b5.jpg"
       },
       {
@@ -5361,13 +5380,13 @@
         "duration": "05:46",
         "url": "https://www.bilibili.com/video/BV1nm4g6NE71",
         "player_url": "https://player.bilibili.com/player.html?bvid=BV1nm4g6NE71",
-        "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/f9b35be1723e0a22.jpg",
+        "poster_url": "/img/f9b35be1723e0a22.jpg",
         "source": {
           "platform": "bilibili",
           "official_mid": "3546886017387331",
           "dynamic_url": "https://www.bilibili.com/video/BV1nm4g6NE71"
         },
-        "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/f9b35be1723e0a22.jpg",
+        "poster_url_fallback": "/img/f9b35be1723e0a22.jpg",
         "poster_url_local": "img/f9b35be1723e0a22.jpg"
       },
       {
@@ -5384,13 +5403,13 @@
         "duration": "17:46",
         "url": "https://www.bilibili.com/video/BV1XJ4g6WEyL",
         "player_url": "https://player.bilibili.com/player.html?bvid=BV1XJ4g6WEyL",
-        "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/b62a97b905724dcf.jpg",
+        "poster_url": "/img/b62a97b905724dcf.jpg",
         "source": {
           "platform": "bilibili",
           "official_mid": "1340190821",
           "dynamic_url": "https://www.bilibili.com/video/BV1XJ4g6WEyL"
         },
-        "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/b62a97b905724dcf.jpg",
+        "poster_url_fallback": "/img/b62a97b905724dcf.jpg",
         "poster_url_local": "img/b62a97b905724dcf.jpg"
       },
       {
@@ -5407,13 +5426,13 @@
         "duration": "13:45",
         "url": "https://www.bilibili.com/video/BV1NWxT6cEWk",
         "player_url": "https://player.bilibili.com/player.html?bvid=BV1NWxT6cEWk",
-        "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/6f9e686493c60bcd.jpg",
+        "poster_url": "/img/6f9e686493c60bcd.jpg",
         "source": {
           "platform": "bilibili",
           "official_mid": "3546636978489848",
           "dynamic_url": "https://www.bilibili.com/video/BV1NWxT6cEWk"
         },
-        "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/6f9e686493c60bcd.jpg",
+        "poster_url_fallback": "/img/6f9e686493c60bcd.jpg",
         "poster_url_local": "img/6f9e686493c60bcd.jpg"
       },
       {
@@ -5430,13 +5449,13 @@
         "duration": "11:21",
         "url": "https://www.bilibili.com/video/BV19b4A6PECX",
         "player_url": "https://player.bilibili.com/player.html?bvid=BV19b4A6PECX",
-        "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/fced758ac0202cb2.jpg",
+        "poster_url": "/img/fced758ac0202cb2.jpg",
         "source": {
           "platform": "bilibili",
           "official_mid": "401742377",
           "dynamic_url": "https://www.bilibili.com/video/BV19b4A6PECX"
         },
-        "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/fced758ac0202cb2.jpg",
+        "poster_url_fallback": "/img/fced758ac0202cb2.jpg",
         "poster_url_local": "img/fced758ac0202cb2.jpg"
       },
       {
@@ -5453,13 +5472,13 @@
         "duration": "01:28",
         "url": "https://www.bilibili.com/video/BV19H4c6cEXi",
         "player_url": "https://player.bilibili.com/player.html?bvid=BV19H4c6cEXi",
-        "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/2d1cd70313f0882e.jpg",
+        "poster_url": "/img/2d1cd70313f0882e.jpg",
         "source": {
           "platform": "bilibili",
           "official_mid": "161775300",
           "dynamic_url": "https://www.bilibili.com/video/BV19H4c6cEXi"
         },
-        "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/2d1cd70313f0882e.jpg",
+        "poster_url_fallback": "/img/2d1cd70313f0882e.jpg",
         "poster_url_local": "img/2d1cd70313f0882e.jpg"
       },
       {
@@ -5476,13 +5495,13 @@
         "duration": "06:13",
         "url": "https://www.bilibili.com/video/BV1LBxx6YEqJ",
         "player_url": "https://player.bilibili.com/player.html?bvid=BV1LBxx6YEqJ",
-        "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/f12e38d7a8f07454.jpg",
+        "poster_url": "/img/f12e38d7a8f07454.jpg",
         "source": {
           "platform": "bilibili",
           "official_mid": "401742377",
           "dynamic_url": "https://www.bilibili.com/video/BV1LBxx6YEqJ"
         },
-        "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/f12e38d7a8f07454.jpg",
+        "poster_url_fallback": "/img/f12e38d7a8f07454.jpg",
         "poster_url_local": "img/f12e38d7a8f07454.jpg"
       },
       {
@@ -5499,13 +5518,13 @@
         "duration": "03:43",
         "url": "https://www.bilibili.com/video/BV1Znxh6JEFw",
         "player_url": "https://player.bilibili.com/player.html?bvid=BV1Znxh6JEFw",
-        "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/b2d2bf81583cab47.jpg",
+        "poster_url": "/img/b2d2bf81583cab47.jpg",
         "source": {
           "platform": "bilibili",
           "official_mid": "161775300",
           "dynamic_url": "https://www.bilibili.com/video/BV1Znxh6JEFw"
         },
-        "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/b2d2bf81583cab47.jpg",
+        "poster_url_fallback": "/img/b2d2bf81583cab47.jpg",
         "poster_url_local": "img/b2d2bf81583cab47.jpg"
       },
       {
@@ -5545,13 +5564,13 @@
         "duration": "12:15",
         "url": "https://www.bilibili.com/video/BV1BJnR66Eij",
         "player_url": "https://player.bilibili.com/player.html?bvid=BV1BJnR66Eij",
-        "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/74aef4a9c66e810c.jpg",
+        "poster_url": "/img/74aef4a9c66e810c.jpg",
         "source": {
           "platform": "bilibili",
           "official_mid": "3546879304403742",
           "dynamic_url": "https://www.bilibili.com/video/BV1BJnR66Eij"
         },
-        "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/74aef4a9c66e810c.jpg",
+        "poster_url_fallback": "/img/74aef4a9c66e810c.jpg",
         "poster_url_local": "img/74aef4a9c66e810c.jpg"
       },
       {
@@ -5568,13 +5587,13 @@
         "duration": "44:09",
         "url": "https://www.bilibili.com/video/BV1wpxq6VEX5",
         "player_url": "https://player.bilibili.com/player.html?bvid=BV1wpxq6VEX5",
-        "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/4bc4f3f0c134b35f.jpg",
+        "poster_url": "/img/4bc4f3f0c134b35f.jpg",
         "source": {
           "platform": "bilibili",
           "official_mid": "1340190821",
           "dynamic_url": "https://www.bilibili.com/video/BV1wpxq6VEX5"
         },
-        "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/4bc4f3f0c134b35f.jpg",
+        "poster_url_fallback": "/img/4bc4f3f0c134b35f.jpg",
         "poster_url_local": "img/4bc4f3f0c134b35f.jpg"
       },
       {
@@ -5591,13 +5610,13 @@
         "duration": "20:16",
         "url": "https://www.bilibili.com/video/BV1XBxv6WExn",
         "player_url": "https://player.bilibili.com/player.html?bvid=BV1XBxv6WExn",
-        "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/32714ce68cfa0a47.jpg",
+        "poster_url": "/img/32714ce68cfa0a47.jpg",
         "source": {
           "platform": "bilibili",
           "official_mid": "1340190821",
           "dynamic_url": "https://www.bilibili.com/video/BV1XBxv6WExn"
         },
-        "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/32714ce68cfa0a47.jpg",
+        "poster_url_fallback": "/img/32714ce68cfa0a47.jpg",
         "poster_url_local": "img/32714ce68cfa0a47.jpg"
       },
       {
@@ -5614,13 +5633,13 @@
         "duration": "01:16",
         "url": "https://www.bilibili.com/video/BV1Dpxe61ELe",
         "player_url": "https://player.bilibili.com/player.html?bvid=BV1Dpxe61ELe",
-        "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/69d2be80740eb7a5.jpg",
+        "poster_url": "/img/69d2be80740eb7a5.jpg",
         "source": {
           "platform": "bilibili",
           "official_mid": "1955897084",
           "dynamic_url": "https://www.bilibili.com/video/BV1Dpxe61ELe"
         },
-        "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/69d2be80740eb7a5.jpg",
+        "poster_url_fallback": "/img/69d2be80740eb7a5.jpg",
         "poster_url_local": "img/69d2be80740eb7a5.jpg"
       },
       {
@@ -5660,13 +5679,13 @@
         "duration": "14:34",
         "url": "https://www.bilibili.com/video/BV1JYsd6sE4k",
         "player_url": "https://player.bilibili.com/player.html?bvid=BV1JYsd6sE4k",
-        "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/0e9d7290c9f01fe6.jpg",
+        "poster_url": "/img/0e9d7290c9f01fe6.jpg",
         "source": {
           "platform": "bilibili",
           "official_mid": "1340190821",
           "dynamic_url": "https://www.bilibili.com/video/BV1JYsd6sE4k"
         },
-        "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/0e9d7290c9f01fe6.jpg",
+        "poster_url_fallback": "/img/0e9d7290c9f01fe6.jpg",
         "poster_url_local": "img/0e9d7290c9f01fe6.jpg"
       },
       {
@@ -5683,13 +5702,13 @@
         "duration": "11:17",
         "url": "https://www.bilibili.com/video/BV1dAxE6VErW",
         "player_url": "https://player.bilibili.com/player.html?bvid=BV1dAxE6VErW",
-        "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/041b6e88d46ce4d9.jpg",
+        "poster_url": "/img/041b6e88d46ce4d9.jpg",
         "source": {
           "platform": "bilibili",
           "official_mid": "401742377",
           "dynamic_url": "https://www.bilibili.com/video/BV1dAxE6VErW"
         },
-        "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/041b6e88d46ce4d9.jpg",
+        "poster_url_fallback": "/img/041b6e88d46ce4d9.jpg",
         "poster_url_local": "img/041b6e88d46ce4d9.jpg"
       },
       {
@@ -5706,13 +5725,13 @@
         "duration": "03:44",
         "url": "https://www.bilibili.com/video/BV1eZsX66EfW",
         "player_url": "https://player.bilibili.com/player.html?bvid=BV1eZsX66EfW",
-        "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/9cec8a9ec1de8fed.jpg",
+        "poster_url": "/img/9cec8a9ec1de8fed.jpg",
         "source": {
           "platform": "bilibili",
           "official_mid": "161775300",
           "dynamic_url": "https://www.bilibili.com/video/BV1eZsX66EfW"
         },
-        "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/9cec8a9ec1de8fed.jpg",
+        "poster_url_fallback": "/img/9cec8a9ec1de8fed.jpg",
         "poster_url_local": "img/9cec8a9ec1de8fed.jpg"
       },
       {
@@ -5729,13 +5748,13 @@
         "duration": "05:30",
         "url": "https://www.bilibili.com/video/BV1TExT6eEsF",
         "player_url": "https://player.bilibili.com/player.html?bvid=BV1TExT6eEsF",
-        "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/190bbb517ed1b9b6.jpg",
+        "poster_url": "/img/190bbb517ed1b9b6.jpg",
         "source": {
           "platform": "bilibili",
           "official_mid": "3546636978489848",
           "dynamic_url": "https://www.bilibili.com/video/BV1TExT6eEsF"
         },
-        "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/190bbb517ed1b9b6.jpg",
+        "poster_url_fallback": "/img/190bbb517ed1b9b6.jpg",
         "poster_url_local": "img/190bbb517ed1b9b6.jpg"
       },
       {
@@ -5752,13 +5771,13 @@
         "duration": "38:09",
         "url": "https://www.bilibili.com/video/BV1AtxT6tETW",
         "player_url": "https://player.bilibili.com/player.html?bvid=BV1AtxT6tETW",
-        "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/9dcffaa31bb48599.jpg",
+        "poster_url": "/img/9dcffaa31bb48599.jpg",
         "source": {
           "platform": "bilibili",
           "official_mid": "3546636978489848",
           "dynamic_url": "https://www.bilibili.com/video/BV1AtxT6tETW"
         },
-        "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/9dcffaa31bb48599.jpg",
+        "poster_url_fallback": "/img/9dcffaa31bb48599.jpg",
         "poster_url_local": "img/9dcffaa31bb48599.jpg"
       },
       {
@@ -5775,13 +5794,13 @@
         "duration": "03:00",
         "url": "https://www.bilibili.com/video/BV1uExu6GEFs",
         "player_url": "https://player.bilibili.com/player.html?bvid=BV1uExu6GEFs",
-        "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/23c80c42acf66f7d.jpg",
+        "poster_url": "/img/23c80c42acf66f7d.jpg",
         "source": {
           "platform": "bilibili",
           "official_mid": "1265652806",
           "dynamic_url": "https://www.bilibili.com/video/BV1uExu6GEFs"
         },
-        "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/23c80c42acf66f7d.jpg",
+        "poster_url_fallback": "/img/23c80c42acf66f7d.jpg",
         "poster_url_local": "img/23c80c42acf66f7d.jpg"
       },
       {
@@ -5798,13 +5817,13 @@
         "duration": "01:15:23",
         "url": "https://www.bilibili.com/video/BV1Y8xg6XESs",
         "player_url": "https://player.bilibili.com/player.html?bvid=BV1Y8xg6XESs",
-        "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/8b191be7dc095629.jpg",
+        "poster_url": "/img/8b191be7dc095629.jpg",
         "source": {
           "platform": "bilibili",
           "official_mid": "161775300",
           "dynamic_url": "https://www.bilibili.com/video/BV1Y8xg6XESs"
         },
-        "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/8b191be7dc095629.jpg",
+        "poster_url_fallback": "/img/8b191be7dc095629.jpg",
         "poster_url_local": "img/8b191be7dc095629.jpg"
       },
       {
@@ -5821,13 +5840,13 @@
         "duration": "13:42",
         "url": "https://www.bilibili.com/video/BV1p8nh61Efm",
         "player_url": "https://player.bilibili.com/player.html?bvid=BV1p8nh61Efm",
-        "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/5d8ba4dcce94382a.jpg",
+        "poster_url": "/img/5d8ba4dcce94382a.jpg",
         "source": {
           "platform": "bilibili",
           "official_mid": "1955897084",
           "dynamic_url": "https://www.bilibili.com/video/BV1p8nh61Efm"
         },
-        "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/5d8ba4dcce94382a.jpg",
+        "poster_url_fallback": "/img/5d8ba4dcce94382a.jpg",
         "poster_url_local": "img/5d8ba4dcce94382a.jpg"
       },
       {
@@ -5844,13 +5863,13 @@
         "duration": "02:50",
         "url": "https://www.bilibili.com/video/BV1RbHK6AEei",
         "player_url": "https://player.bilibili.com/player.html?bvid=BV1RbHK6AEei",
-        "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/3b16b992a8bbe331.jpg",
+        "poster_url": "/img/3b16b992a8bbe331.jpg",
         "source": {
           "platform": "bilibili",
           "official_mid": "161775300",
           "dynamic_url": "https://www.bilibili.com/video/BV1RbHK6AEei"
         },
-        "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/3b16b992a8bbe331.jpg",
+        "poster_url_fallback": "/img/3b16b992a8bbe331.jpg",
         "poster_url_local": "img/3b16b992a8bbe331.jpg"
       },
       {
@@ -5867,13 +5886,13 @@
         "duration": "01:11",
         "url": "https://www.bilibili.com/video/BV16QHP6zEDa",
         "player_url": "https://player.bilibili.com/player.html?bvid=BV16QHP6zEDa",
-        "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/8358cd2b2b819ead.jpg",
+        "poster_url": "/img/8358cd2b2b819ead.jpg",
         "source": {
           "platform": "bilibili",
           "official_mid": "161775300",
           "dynamic_url": "https://www.bilibili.com/video/BV16QHP6zEDa"
         },
-        "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/8358cd2b2b819ead.jpg",
+        "poster_url_fallback": "/img/8358cd2b2b819ead.jpg",
         "poster_url_local": "img/8358cd2b2b819ead.jpg"
       },
       {
@@ -5890,13 +5909,13 @@
         "duration": "13:12",
         "url": "https://www.bilibili.com/video/BV1fjHP6eECY",
         "player_url": "https://player.bilibili.com/player.html?bvid=BV1fjHP6eECY",
-        "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/ff3bbb45f459af7e.jpg",
+        "poster_url": "/img/ff3bbb45f459af7e.jpg",
         "source": {
           "platform": "bilibili",
           "official_mid": "161775300",
           "dynamic_url": "https://www.bilibili.com/video/BV1fjHP6eECY"
         },
-        "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/ff3bbb45f459af7e.jpg",
+        "poster_url_fallback": "/img/ff3bbb45f459af7e.jpg",
         "poster_url_local": "img/ff3bbb45f459af7e.jpg"
       },
       {
@@ -5913,13 +5932,13 @@
         "duration": "03:23",
         "url": "https://www.bilibili.com/video/BV1PmHP6VEcv",
         "player_url": "https://player.bilibili.com/player.html?bvid=BV1PmHP6VEcv",
-        "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/d20680ea6acdaac5.jpg",
+        "poster_url": "/img/d20680ea6acdaac5.jpg",
         "source": {
           "platform": "bilibili",
           "official_mid": "161775300",
           "dynamic_url": "https://www.bilibili.com/video/BV1PmHP6VEcv"
         },
-        "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/d20680ea6acdaac5.jpg",
+        "poster_url_fallback": "/img/d20680ea6acdaac5.jpg",
         "poster_url_local": "img/d20680ea6acdaac5.jpg"
       },
       {
@@ -5936,13 +5955,13 @@
         "duration": "01:07",
         "url": "https://www.bilibili.com/video/BV1ngn866EQ8",
         "player_url": "https://player.bilibili.com/player.html?bvid=BV1ngn866EQ8",
-        "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/2e1893107fc1b2c4.jpg",
+        "poster_url": "/img/2e1893107fc1b2c4.jpg",
         "source": {
           "platform": "bilibili",
           "official_mid": "1265652806",
           "dynamic_url": "https://www.bilibili.com/video/BV1ngn866EQ8"
         },
-        "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/2e1893107fc1b2c4.jpg",
+        "poster_url_fallback": "/img/2e1893107fc1b2c4.jpg",
         "poster_url_local": "img/2e1893107fc1b2c4.jpg"
       },
       {
@@ -5959,13 +5978,13 @@
         "duration": "39:08",
         "url": "https://www.bilibili.com/video/BV14Enb6LEBX",
         "player_url": "https://player.bilibili.com/player.html?bvid=BV14Enb6LEBX",
-        "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/f42d402100f2e69e.jpg",
+        "poster_url": "/img/f42d402100f2e69e.jpg",
         "source": {
           "platform": "bilibili",
           "official_mid": "401742377",
           "dynamic_url": "https://www.bilibili.com/video/BV14Enb6LEBX"
         },
-        "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/f42d402100f2e69e.jpg",
+        "poster_url_fallback": "/img/f42d402100f2e69e.jpg",
         "poster_url_local": "img/f42d402100f2e69e.jpg"
       },
       {
@@ -5982,13 +6001,13 @@
         "duration": "01:05",
         "url": "https://www.bilibili.com/video/BV1dan166EHf",
         "player_url": "https://player.bilibili.com/player.html?bvid=BV1dan166EHf",
-        "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/6187aa74476cd326.jpg",
+        "poster_url": "/img/6187aa74476cd326.jpg",
         "source": {
           "platform": "bilibili",
           "official_mid": "401742377",
           "dynamic_url": "https://www.bilibili.com/video/BV1dan166EHf"
         },
-        "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/6187aa74476cd326.jpg",
+        "poster_url_fallback": "/img/6187aa74476cd326.jpg",
         "poster_url_local": "img/6187aa74476cd326.jpg"
       },
       {
@@ -6005,13 +6024,13 @@
         "duration": "16:49",
         "url": "https://www.bilibili.com/video/BV1z9nt6aE5H",
         "player_url": "https://player.bilibili.com/player.html?bvid=BV1z9nt6aE5H",
-        "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/3c2f73ad7a24e4a1.jpg",
+        "poster_url": "/img/3c2f73ad7a24e4a1.jpg",
         "source": {
           "platform": "bilibili",
           "official_mid": "401742377",
           "dynamic_url": "https://www.bilibili.com/video/BV1z9nt6aE5H"
         },
-        "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/3c2f73ad7a24e4a1.jpg",
+        "poster_url_fallback": "/img/3c2f73ad7a24e4a1.jpg",
         "poster_url_local": "img/3c2f73ad7a24e4a1.jpg"
       },
       {
@@ -6028,13 +6047,13 @@
         "duration": "02:16",
         "url": "https://www.bilibili.com/video/BV1vAnJ6vEqm",
         "player_url": "https://player.bilibili.com/player.html?bvid=BV1vAnJ6vEqm",
-        "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/77e274bfd702d4a4.jpg",
+        "poster_url": "/img/77e274bfd702d4a4.jpg",
         "source": {
           "platform": "bilibili",
           "official_mid": "3493265644980448",
           "dynamic_url": "https://www.bilibili.com/video/BV1vAnJ6vEqm"
         },
-        "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/77e274bfd702d4a4.jpg",
+        "poster_url_fallback": "/img/77e274bfd702d4a4.jpg",
         "poster_url_local": "img/77e274bfd702d4a4.jpg"
       },
       {
@@ -6051,13 +6070,13 @@
         "duration": "01:52",
         "url": "https://www.bilibili.com/video/BV14Bnz6GExo",
         "player_url": "https://player.bilibili.com/player.html?bvid=BV14Bnz6GExo",
-        "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/52cfe311f83ea757.jpg",
+        "poster_url": "/img/52cfe311f83ea757.jpg",
         "source": {
           "platform": "bilibili",
           "official_mid": "233114659",
           "dynamic_url": "https://www.bilibili.com/video/BV14Bnz6GExo"
         },
-        "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/52cfe311f83ea757.jpg",
+        "poster_url_fallback": "/img/52cfe311f83ea757.jpg",
         "poster_url_local": "img/52cfe311f83ea757.jpg"
       },
       {
@@ -6074,13 +6093,13 @@
         "duration": "06:26",
         "url": "https://www.bilibili.com/video/BV1gHp46pER8",
         "player_url": "https://player.bilibili.com/player.html?bvid=BV1gHp46pER8",
-        "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/7ae674c41d8bf882.jpg",
+        "poster_url": "/img/7ae674c41d8bf882.jpg",
         "source": {
           "platform": "bilibili",
           "official_mid": "3546636978489848",
           "dynamic_url": "https://www.bilibili.com/video/BV1gHp46pER8"
         },
-        "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/7ae674c41d8bf882.jpg",
+        "poster_url_fallback": "/img/7ae674c41d8bf882.jpg",
         "poster_url_local": "img/7ae674c41d8bf882.jpg"
       },
       {
@@ -6097,13 +6116,13 @@
         "duration": "05:46",
         "url": "https://www.bilibili.com/video/BV1hJp469Eo4",
         "player_url": "https://player.bilibili.com/player.html?bvid=BV1hJp469Eo4",
-        "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/9eaeaadcc30e61fa.jpg",
+        "poster_url": "/img/9eaeaadcc30e61fa.jpg",
         "source": {
           "platform": "bilibili",
           "official_mid": "3546636978489848",
           "dynamic_url": "https://www.bilibili.com/video/BV1hJp469Eo4"
         },
-        "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/9eaeaadcc30e61fa.jpg",
+        "poster_url_fallback": "/img/9eaeaadcc30e61fa.jpg",
         "poster_url_local": "img/9eaeaadcc30e61fa.jpg"
       }
     ]
@@ -6982,9 +7001,9 @@
       "title": "变装像呼吸一样简单",
       "summary": "当我用色卡变装的方式打开星布谷地，所有人严肃感受(`・ω・´)\n\n⚝──✧─冬日得闲时─✧──⚝\n➤「沐雪季」现已开启，bilibili搜索《星布谷地》>>立即下载，共度暖冬~",
       "bvid": "BV11ZUSz4ES8",
-      "cover": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/ef22b68175d05c62.jpg",
+      "cover": "/img/ef22b68175d05c62.jpg",
       "duration": "00:16",
-      "cover_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/ef22b68175d05c62.jpg",
+      "cover_fallback": "/img/ef22b68175d05c62.jpg",
       "cover_local": "img/ef22b68175d05c62.jpg"
     },
     {
@@ -18295,18 +18314,17 @@
       "source_mid": "3546886017387331",
       "source_name": "崩坏因缘精灵",
       "images": [
-        "https://i0.hdslb.com/bfs/new_dyn/b764e6a20517f1b3a31279c721f6d2ed3546886017387331.png"
+        "/img/089e6b67ab25d716.png"
       ],
       "type": "dynamic",
       "title": "#崩坏因缘精灵# #幸福测试# 「幸福测试」正式开启！",
       "summary": "#崩坏因缘精灵# #幸福测试#\n「幸福测试」正式开启！ \n\n首金不歪！5星心象、精灵免费送！多项福利同步开启，并将长期有效，助力因缘师开启冒险之旅！\n《崩坏：因缘精灵》「幸福测试」现已正式开启！全新任务内容、测试活动与多种玩法，等待因缘师前往体验。\n\n测试开启后，如在体验中遇到问题，或有任何意见与建议想与我们分享，欢迎通过游戏内【幸福测试小助手】告诉我们。\n\n感谢因缘师的参与和支持，期待与您一同开启冒险之旅。\n以邂逅，赴归途。编织因缘，锚定可能。",
       "images_fallback": [
-        "https://i0.hdslb.com/bfs/new_dyn/b764e6a20517f1b3a31279c721f6d2ed3546886017387331.png"
+        "/img/089e6b67ab25d716.png"
       ],
       "images_local": [
-        "https://i0.hdslb.com/bfs/new_dyn/b764e6a20517f1b3a31279c721f6d2ed3546886017387331.png"
-      ],
-      "image_status": "external"
+        "img/089e6b67ab25d716.png"
+      ]
     },
     {
       "id": "1273718939472363542",
@@ -18317,18 +18335,17 @@
       "source_mid": "3546886017387331",
       "source_name": "崩坏因缘精灵",
       "images": [
-        "https://i0.hdslb.com/bfs/new_dyn/19d19d1a7728aef7c020cb3d5651b9053546886017387331.jpg"
+        "/img/f55892c108c9931f.jpg"
       ],
       "type": "dynamic",
       "title": "#崩坏因缘精灵# #幸福测试# 「幸福测试」资格发放及预下载开启",
       "summary": "#崩坏因缘精灵# #幸福测试#\n「幸福测试」资格发放及预下载开启 \n\n亲爱的因缘师：\n「幸福测试」bilibili资格已在陆续发放中，预下载已开启。\n>>前往游戏详情页查询：https://www.biligame.com/detail/?id=114674\n\n▌测试时间\n2026/11/25 10:00 - 2027/01/06 18:00\n\n▌bilibili资格查询方式\n•请查看bilibili消息-站内私信和短信是否收到相关通知。\n•通过bilibili安卓端App或网页端，进入游戏中心《崩坏：因缘精灵》游戏详情页面查询。如您获得资格，可在页面上下载测试包体。\n※若在游戏详情页面查询到自己拥有资格却未收到站内信，请联系bilibili游戏中心客服（联系电话：400-178-2233）。\n\n▌预下载\n预下载现已开启，因缘师可参考前往游戏详情页下载对应平台包体。",
       "images_fallback": [
-        "https://i0.hdslb.com/bfs/new_dyn/19d19d1a7728aef7c020cb3d5651b9053546886017387331.jpg"
+        "/img/f55892c108c9931f.jpg"
       ],
       "images_local": [
-        "https://i0.hdslb.com/bfs/new_dyn/19d19d1a7728aef7c020cb3d5651b9053546886017387331.jpg"
-      ],
-      "image_status": "external"
+        "img/f55892c108c9931f.jpg"
+      ]
     },
     {
       "id": "1272636607669731348",

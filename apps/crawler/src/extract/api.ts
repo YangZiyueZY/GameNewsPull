@@ -4,14 +4,16 @@
 // 2) writeApiBundle() 只负责落盘，rootDir 由调用方给（通常是 docs/api/v1），模块不关心部署位置；
 // 3) 所有列表端点共用同一信封（api_version/generated_at/cdn/count/items），index.json 自描述，
 //    列出每个端点的地址、条数与更新时刻，嵌入方只需认识一个入口；
-// 4) 新闻图片对象化为 { url, fallback, local }：三地址由上游 cdnize 阶段写好，这里只做投影，
-//    不再改写地址（缺 *_fallback / *_local 时置 null，绝不猜测）；
-// 5) 游戏/影像的图片字段若还是站内相对路径，这里补成 CDN 绝对地址（对已 cdnize 的远程地址无副作用），
-//    保证第三方嵌入方拿到的地址一定可以直接用。
+// 4) 站点托管于 Cloudflare Workers，API 与图片跟站点同源：所有地址字段输出站点基址
+//    （默认根相对 /api/v1、/img；设置 SITE_BASE_URL 时为站点绝对地址），绝不输出第三方 CDN / GitHub 直链；
+// 5) 新闻图片对象化为 { url, fallback, local }：*_fallback 兼容保留且与 url 相同，*_local 相对 docs 根；
+//    缺 *_fallback / *_local 时保持 null，绝不猜测；
+// 6) 游戏/影像的图片字段若还是站内相对路径（或旧版 GitHub/CDN 地址），这里补成站点地址，
+//    保证第三方嵌入方拿到的地址不指向 GitHub。
 import fs from 'node:fs';
 import path from 'node:path';
 import { SITE } from '../../config/site.ts';
-import { assetRel, isLocalAsset } from '../utils/cdn.ts';
+import { docsRel, repoRel, siteUrl } from '../utils/cdn.ts';
 
 export const API_VERSION = 'v1';
 // 与 feed 的 schema_version 对齐：v4 引入 generated_at_utc / 卡池 confidence / 图片三地址
@@ -20,8 +22,10 @@ export const API_SCHEMA_VERSION = 4;
 export const LATEST_NEWS_LIMIT = 50;
 
 const TZ_OFFSET = 8 * 3_600_000;   // Asia/Shanghai，无夏令时
-/** docs 目录（相对仓库根）：SITE.apiDir 形如 docs/api/v1，首段即站点发布根 */
-const DOCS_DIR = SITE.apiDir.split('/')[0] || 'docs';
+/** API 在站点上的公开路径：docs/api/v1 → api/v1（docs 是站点根） */
+const API_PUBLIC_DIR = docsRel(SITE.apiDir).replace(/\/+$/, '');
+/** 站内图片在站点上的公开路径（docs/img → img） */
+const IMAGE_PUBLIC_DIR = 'img';
 
 export interface ApiImageRef {
   url: string;
@@ -30,9 +34,9 @@ export interface ApiImageRef {
 }
 
 export interface ApiCdn {
-  /** 站内图片的 jsDelivr 根地址 */
+  /** 站内图片根：站点同源 /img（设置 SITE_BASE_URL 时为站点绝对地址） */
   images: string;
-  /** 本 API 目录的 jsDelivr 根地址 */
+  /** 本 API 目录的站点根：/api/v1（设置 SITE_BASE_URL 时为站点绝对地址） */
   api: string;
 }
 
@@ -60,9 +64,9 @@ export interface ApiImageUsage {
 
 /** images.json 的一条：站点渲染用到的静态图片 + 三地址 + 使用位置 */
 export interface ApiImageRecord {
-  /** 主地址（优先 jsDelivr；未本地化时为原始外链） */
+  /** 主地址（站点地址 /img/... 或站点绝对地址；未本地化时为原始外链） */
   url: string;
-  /** 回退地址（Pages 站内绝对地址），无则为 null */
+  /** 兼容保留的回退地址：与主地址相同；旧版数据里如果存在会同步归一化；无则为 null */
   fallback: string | null;
   /** 站内相对路径（img/xxx.jpg），未本地化则为 null */
   local: string | null;
@@ -95,9 +99,9 @@ export interface ApiEnvelope<T> {
 export interface ApiEndpointMeta {
   /** API 目录内的相对路径，如 news/latest.json */
   path: string;
-  /** 主入口（jsDelivr，自带 CORS） */
+  /** 端点地址：站点基址 + 路径（/api/v1/... 或 SITE_BASE_URL 绝对地址） */
   url: string;
-  /** 回退地址（raw.githubusercontent，同样直读、无 CORS 限制） */
+  /** 兼容保留的旧字段名：与 url 相同（不再指向 raw.githubusercontent 等 GitHub 地址） */
   raw_url: string;
   description: string;
   /** 端点条数；不适用的端点（index / feed 镜像）为 null */
@@ -159,28 +163,21 @@ function toCstIso(ms: number): string {
     `${pad2(d.getUTCHours())}:${pad2(d.getUTCMinutes())}:${pad2(d.getUTCSeconds())}+08:00`;
 }
 
-/** 仓库内路径 → jsDelivr 绝对地址（与 utils/cdn.ts 的 cdnUrl 同一模板）。
- *  这里不复用 cdnUrl()/apiCdnUrl()：它们的 assetRel() 会剥掉 "docs/" 前缀，
- *  而 SITE.apiDir 与图片目录都在 docs/ 下，直接调用会生成缺 docs/ 的错误地址。
- *  待 cdn.ts 的 assetRel 修正后，可换回 apiCdnUrl()/apiRawUrl()。 */
-function repoCdnUrl(repoRelPath: string): string {
-  const rel = repoRelPath.replace(/^\.?\//, '').replace(/\/+$/, '');
-  return `${SITE.cdnBase}/${SITE.owner}/${SITE.repo}@${SITE.branch}/${rel}`;
-}
-
-/** 仓库内路径 → raw.githubusercontent 回退地址（与 utils/cdn.ts 的 rawUrl 同模板） */
-function repoRawUrl(repoRelPath: string): string {
-  const rel = repoRelPath.replace(/^\.?\//, '').replace(/\/+$/, '');
-  return `https://raw.githubusercontent.com/${SITE.owner}/${SITE.repo}/${SITE.branch}/${rel}`;
-}
-
-/** 站内相对资源（img/xxx.jpg、icons/x.svg）→ jsDelivr 绝对地址；远程/data: 地址原样返回。
- *  上游 cdnize 已把大部分字段改成远程地址，这里兜住还没 cdnize 的构建：
- *  否则第三方嵌入方会拿到站内相对路径，指向它自己的静态目录。 */
-function absAsset(url: unknown): string | null {
+/** 站内资源 → 站点地址（根相对 /img/... 或 SITE_BASE_URL 绝对地址）；
+ *  旧版 GitHub/CDN 地址归一到站点地址；外部链接（B 站等）与 data:/blob: 原样返回。 */
+function siteAsset(url: unknown): string | null {
   const v = str(url);
   if (!v) return null;
-  return isLocalAsset(v) ? repoCdnUrl(`${DOCS_DIR}/${assetRel(v)}`) : v;
+  if (/^(data|blob):/i.test(v)) return v;
+  const rel = repoRel(v);
+  return rel ? siteUrl(rel) : v;
+}
+
+/** 站内资源 → 相对 docs 根的路径（img/xxx.jpg）；外部链接 / data: 返回 null */
+function localAsset(url: unknown): string | null {
+  const v = str(url);
+  if (!v || /^(data|blob):/i.test(v)) return null;
+  return repoRel(v);
 }
 
 function envelopeHead(meta: GeneratedMeta, count: number): Omit<ApiEnvelope<never>, 'items'> {
@@ -199,8 +196,9 @@ function envelope<T>(items: T[], meta: GeneratedMeta): ApiEnvelope<T> {
 }
 
 function endpointMeta(p: string, description: string, count: number | null, updatedAt: string): ApiEndpointMeta {
-  const repoPath = `${SITE.apiDir}/${p}`;
-  return { path: p, url: repoCdnUrl(repoPath), raw_url: repoRawUrl(repoPath), description, count, updated_at: updatedAt };
+  const publicPath = `${API_PUBLIC_DIR}/${p.replace(/^\//, '')}`;
+  const url = siteUrl(publicPath);
+  return { path: p, url, raw_url: url, description, count, updated_at: updatedAt };
 }
 
 // ——————————————————————————— 投影 ———————————————————————————
@@ -213,20 +211,21 @@ function imageRefs(item: any): ApiImageRef[] {
   const total = Math.max(main.length, fallback.length, local.length);
   const out: ApiImageRef[] = [];
   for (let i = 0; i < total; i++) {
-    const fb = str(fallback[i]);
-    const lc = str(local[i]);
-    const url = str(main[i]) ?? fb ?? lc;   // 缺主串时退到回退/本地串，仍不编造地址
+    const rawFb = str(fallback[i]);
+    const rawLc = str(local[i]);
+    // 缺主串时退到回退/本地串，统一成站点地址；仍不编造地址
+    const url = siteAsset(main[i]) ?? siteAsset(rawFb) ?? siteAsset(rawLc);
     if (!url) continue;
-    out.push({ url, fallback: fb, local: lc });
+    out.push({ url, fallback: siteAsset(rawFb), local: localAsset(rawLc) });
   }
   return out;
 }
 
 /** 封面：与 images 同结构（单个对象），无封面时为 null（前端按空处理，不塞占位图） */
 function coverRef(item: any): ApiImageRef | null {
-  const url = str(item?.cover);
+  const url = siteAsset(item?.cover);
   if (!url) return null;
-  return { url, fallback: str(item?.cover_fallback), local: str(item?.cover_local) };
+  return { url, fallback: siteAsset(item?.cover_fallback), local: localAsset(item?.cover_local) };
 }
 
 function toNewsItem(item: any): ApiNewsItem {
@@ -249,19 +248,31 @@ function byPublishedDesc(a: ApiNewsItem, b: ApiNewsItem): number {
   return (parseMs(b.published_at) ?? 0) - (parseMs(a.published_at) ?? 0);
 }
 
-/** 游戏对象：图片字段补成绝对地址，其余（含 up_banners 的 confidence/sources）原样透出 */
+/** 游戏对象：图片三件套统一成站点地址 / 本地相对路径，其余（含 up_banners 的 confidence/sources）原样透出 */
 function projectGame(game: any): any {
   const preview = Array.isArray(game?.preview_images) ? game.preview_images : [];
-  return {
+  const out: any = {
     ...game,
-    icon_url: absAsset(game?.icon_url),
-    preview_images: preview.map(absAsset).filter((u: string | null): u is string => !!u),
+    icon_url: siteAsset(game?.icon_url),
+    preview_images: preview.map(siteAsset).filter((u: string | null): u is string => !!u),
   };
+  if (game && 'icon_url_fallback' in game) out.icon_url_fallback = siteAsset(game.icon_url_fallback);
+  if (game && 'icon_url_local' in game) out.icon_url_local = localAsset(game.icon_url_local);
+  if (Array.isArray(game?.preview_images_fallback)) {
+    out.preview_images_fallback = game.preview_images_fallback.map(siteAsset);
+  }
+  if (Array.isArray(game?.preview_images_local)) {
+    out.preview_images_local = game.preview_images_local.map(localAsset);
+  }
+  return out;
 }
 
-/** 影像条目：封面同样补成绝对地址，其它字段不动 */
+/** 影像条目：封面三件套同样归一到站点地址 / 本地相对路径，其它字段不动 */
 function projectMediaItem(item: any): any {
-  return { ...item, poster_url: absAsset(item?.poster_url) };
+  const out: any = { ...item, poster_url: siteAsset(item?.poster_url) };
+  if (item && 'poster_url_fallback' in item) out.poster_url_fallback = siteAsset(item.poster_url_fallback);
+  if (item && 'poster_url_local' in item) out.poster_url_local = localAsset(item.poster_url_local);
+  return out;
 }
 
 const IMAGE_KIND_ORDER: Record<ApiImageRecord['kind'], number> = {
@@ -380,8 +391,8 @@ export function buildApiBundle(feed: any, opts: BuildApiOptions = {}): ApiBundle
     generated_at: toCstIso(genMs),
     generated_at_utc: new Date(genMs).toISOString(),
     cdn: {
-      images: repoCdnUrl(`${DOCS_DIR}/img`),
-      api: repoCdnUrl(SITE.apiDir),
+      images: siteUrl(IMAGE_PUBLIC_DIR),
+      api: siteUrl(API_PUBLIC_DIR),
     },
   };
 
@@ -415,7 +426,7 @@ export function buildApiBundle(feed: any, opts: BuildApiOptions = {}): ApiBundle
     dataEndpoints.push(endpointMeta(p, description, count, meta.generated_at));
   };
 
-  add('news.json', envelope(news, meta), '全量资讯（按 published_at 倒序，图片含 CDN/回退/本地三地址）', news.length);
+  add('news.json', envelope(news, meta), '全量资讯（按 published_at 倒序，图片含站点地址 / 兼容回退 / 本地相对路径）', news.length);
   const latest = news.slice(0, LATEST_NEWS_LIMIT);
   add(`news/latest.json`, envelope(latest, meta), `最新 ${LATEST_NEWS_LIMIT} 条资讯（嵌入方通常只读这个）`, latest.length);
   add('games.json', envelope(games, meta), '全部游戏状态（含 up_banners 的 confidence/sources）', games.length);
@@ -445,7 +456,7 @@ export function buildApiBundle(feed: any, opts: BuildApiOptions = {}): ApiBundle
     );
   }
   add('media.json', envelope(media, meta), '版本 PV / 角色 PV 等影像条目', media.length);
-  add('images.json', envelope(images, meta), '静态图片索引：游戏图标 / 前瞻图 / 影像封面 / 资讯图，含三地址与使用位置', images.length);
+  add('images.json', envelope(images, meta), '静态图片索引：游戏图标 / 前瞻图 / 影像封面 / 资讯图，含站点地址、兼容回退、本地路径与使用位置', images.length);
   add('birthdays.json', envelope(birthdays, meta), '角色生日（按游戏聚合，只含有生日的游戏）', birthdays.length);
   // feed.json 是「全量镜像」：刻意不加信封，保持与站点 docs/feed.json 完全同构，便于同构校验/替换
   add('feed.json', feed, '全量镜像：与站点 docs/feed.json 同构（需要 ui/data 全量字段时用它）', null);
@@ -461,8 +472,8 @@ export function buildApiBundle(feed: any, opts: BuildApiOptions = {}): ApiBundle
       ...dataEndpoints,
     ],
     cdn: meta.cdn,
-    note: '静态只读 API：全部为纯 JSON 文件，无鉴权、无频控；主入口走 jsDelivr（响应自带 ACAO: *，可直接在浏览器 fetch），raw_url 为回退地址。时间字段为东八区 ISO（+08:00），generated_at_utc 为同一时刻的 UTC 表示。',
-    rate_limit_note: 'GitHub/jsDelivr 侧的缓存策略决定刷新延迟（通常数分钟）；建议客户端本地缓存 30 分钟以上。',
+    note: '静态只读 API：全部为纯 JSON 文件，无鉴权、无频控。本站托管于 Cloudflare Workers，API、图片与站点同源：cdn 字段为站点基址（默认根相对 /api/v1、/img，配置 SITE_BASE_URL 后为站点绝对地址）；endpoints[].raw_url 为兼容保留字段，与 url 相同。响应带 Access-Control-Allow-Origin: *，可直接跨站 fetch。时间字段为东八区 ISO（+08:00），generated_at_utc 为同一时刻的 UTC 表示。',
+    rate_limit_note: '数据由 GitHub Actions 每天北京时间 09:30 刷新一次；Cloudflare 边缘按 _headers 规则缓存 /api/v1/* 与 /feed.json 5 分钟（Cache-Control: public, max-age=300）。建议客户端本地缓存 30 分钟以上，并以 generated_at 判断新旧。',
   };
 
   return {

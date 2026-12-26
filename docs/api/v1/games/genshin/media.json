@@ -1,12 +1,12 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-26T15:38:37+08:00",
-  "generated_at_utc": "2026-12-26T07:38:37.000Z",
+  "generated_at": "2026-12-27T04:14:35+08:00",
+  "generated_at_utc": "2026-12-26T20:14:35.000Z",
   "count": 19,
   "cdn": {
-    "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
-    "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
+    "images": "/img",
+    "api": "/api/v1"
   },
   "items": [
     {
@@ -30,7 +30,7 @@
         "dynamic_url": "https://www.bilibili.com/video/BV1WBUAz9ERF"
       },
       "poster_url_fallback": "https://i2.hdslb.com/bfs/archive/0985a742f5f46bf61a8ae92713df44b3e0ae862c.jpg",
-      "poster_url_local": "https://i2.hdslb.com/bfs/archive/0985a742f5f46bf61a8ae92713df44b3e0ae862c.jpg"
+      "poster_url_local": null
     },
     {
       "id": "genshin:BV1JGCQzMECs",
@@ -53,7 +53,7 @@
         "dynamic_url": "https://www.bilibili.com/video/BV1JGCQzMECs"
       },
       "poster_url_fallback": "https://i0.hdslb.com/bfs/archive/aa4ddb4348489af7043fc479d2dd55ac2539d062.jpg",
-      "poster_url_local": "https://i0.hdslb.com/bfs/archive/aa4ddb4348489af7043fc479d2dd55ac2539d062.jpg"
+      "poster_url_local": null
     },
     {
       "id": "genshin:BV15dCizXEmN",
@@ -76,7 +76,7 @@
         "dynamic_url": "https://www.bilibili.com/video/BV15dCizXEmN"
       },
       "poster_url_fallback": "https://i0.hdslb.com/bfs/archive/3dce24b7e6ec5c1f3538a73aae01a71d12774f48.jpg",
-      "poster_url_local": "https://i0.hdslb.com/bfs/archive/3dce24b7e6ec5c1f3538a73aae01a71d12774f48.jpg"
+      "poster_url_local": null
     },
     {
       "id": "genshin:BV1sgCczqEZx",
@@ -99,7 +99,7 @@
         "dynamic_url": "https://www.bilibili.com/video/BV1sgCczqEZx"
       },
       "poster_url_fallback": "https://i1.hdslb.com/bfs/archive/032eebf9bfb5b051de1522b6e1c4a7299988ccbb.jpg",
-      "poster_url_local": "https://i1.hdslb.com/bfs/archive/032eebf9bfb5b051de1522b6e1c4a7299988ccbb.jpg"
+      "poster_url_local": null
     },
     {
       "id": "genshin:BV1vjkXzhEKC",
@@ -122,7 +122,7 @@
         "dynamic_url": "https://www.bilibili.com/video/BV1vjkXzhEKC"
       },
       "poster_url_fallback": "https://i2.hdslb.com/bfs/archive/4bb03e8a4c2f947fef8dd49d7e2f03c2a1bad2ff.jpg",
-      "poster_url_local": "https://i2.hdslb.com/bfs/archive/4bb03e8a4c2f947fef8dd49d7e2f03c2a1bad2ff.jpg"
+      "poster_url_local": null
     },
     {
       "id": "genshin:BV1X4kpz3EHV",
@@ -145,7 +145,7 @@
         "dynamic_url": "https://www.bilibili.com/video/BV1X4kpz3EHV"
       },
       "poster_url_fallback": "https://i0.hdslb.com/bfs/archive/0e665924b732fd0f709589c03fbd2b1f8f445627.jpg",
-      "poster_url_local": "https://i0.hdslb.com/bfs/archive/0e665924b732fd0f709589c03fbd2b1f8f445627.jpg"
+      "poster_url_local": null
     },
     {
       "id": "genshin:BV1Dwk6zHEJP",
@@ -168,7 +168,7 @@
         "dynamic_url": "https://www.bilibili.com/video/BV1Dwk6zHEJP"
       },
       "poster_url_fallback": "https://i2.hdslb.com/bfs/archive/935f1d93aba7f711743e2a7a443fb41a44585656.jpg",
-      "poster_url_local": "https://i2.hdslb.com/bfs/archive/935f1d93aba7f711743e2a7a443fb41a44585656.jpg"
+      "poster_url_local": null
     },
     {
       "id": "genshin:BV1eTkxzQEo7",
@@ -191,7 +191,7 @@
         "dynamic_url": "https://www.bilibili.com/video/BV1eTkxzQEo7"
       },
       "poster_url_fallback": "https://i0.hdslb.com/bfs/archive/a5c087d747aca5de5a059408d50d00aceee0dc5e.jpg",
-      "poster_url_local": "https://i0.hdslb.com/bfs/archive/a5c087d747aca5de5a059408d50d00aceee0dc5e.jpg"
+      "poster_url_local": null
     },
     {
       "id": "genshin:BV1bLkWzBExi",
@@ -214,7 +214,7 @@
         "dynamic_url": "https://www.bilibili.com/video/BV1bLkWzBExi"
       },
       "poster_url_fallback": "https://i1.hdslb.com/bfs/archive/7bd1b635439a7e9596a88405b9e30894e4c9ca12.jpg",
-      "poster_url_local": "https://i1.hdslb.com/bfs/archive/7bd1b635439a7e9596a88405b9e30894e4c9ca12.jpg"
+      "poster_url_local": null
     },
     {
       "id": "genshin:BV1oiWi6oEqR",
@@ -230,13 +230,13 @@
       "duration": "00:52",
       "url": "https://www.bilibili.com/video/BV1oiWi6oEqR",
       "player_url": "https://player.bilibili.com/player.html?bvid=BV1oiWi6oEqR",
-      "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/f086f1a9f2ff53d8.jpg",
+      "poster_url": "/img/f086f1a9f2ff53d8.jpg",
       "source": {
         "platform": "bilibili",
         "official_mid": "401742377",
         "dynamic_url": "https://www.bilibili.com/video/BV1oiWi6oEqR"
       },
-      "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/f086f1a9f2ff53d8.jpg",
+      "poster_url_fallback": "/img/f086f1a9f2ff53d8.jpg",
       "poster_url_local": "img/f086f1a9f2ff53d8.jpg"
     },
     {
@@ -253,13 +253,13 @@
       "duration": "08:38",
       "url": "https://www.bilibili.com/video/BV1jiWi6dEQg",
       "player_url": "https://player.bilibili.com/player.html?bvid=BV1jiWi6dEQg",
-      "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/5fedaa60c8127d89.jpg",
+      "poster_url": "/img/5fedaa60c8127d89.jpg",
       "source": {
         "platform": "bilibili",
         "official_mid": "401742377",
         "dynamic_url": "https://www.bilibili.com/video/BV1jiWi6dEQg"
       },
-      "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/5fedaa60c8127d89.jpg",
+      "poster_url_fallback": "/img/5fedaa60c8127d89.jpg",
       "poster_url_local": "img/5fedaa60c8127d89.jpg"
     },
     {
@@ -276,13 +276,13 @@
       "duration": "05:45",
       "url": "https://www.bilibili.com/video/BV1zTWd6EE6o",
       "player_url": "https://player.bilibili.com/player.html?bvid=BV1zTWd6EE6o",
-      "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/e3eebea8c5d4918a.jpg",
+      "poster_url": "/img/e3eebea8c5d4918a.jpg",
       "source": {
         "platform": "bilibili",
         "official_mid": "401742377",
         "dynamic_url": "https://www.bilibili.com/video/BV1zTWd6EE6o"
       },
-      "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/e3eebea8c5d4918a.jpg",
+      "poster_url_fallback": "/img/e3eebea8c5d4918a.jpg",
       "poster_url_local": "img/e3eebea8c5d4918a.jpg"
     },
     {
@@ -299,13 +299,13 @@
       "duration": "06:05",
       "url": "https://www.bilibili.com/video/BV1aTWm6jEL8",
       "player_url": "https://player.bilibili.com/player.html?bvid=BV1aTWm6jEL8",
-      "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/4823a669677791df.jpg",
+      "poster_url": "/img/4823a669677791df.jpg",
       "source": {
         "platform": "bilibili",
         "official_mid": "401742377",
         "dynamic_url": "https://www.bilibili.com/video/BV1aTWm6jEL8"
       },
-      "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/4823a669677791df.jpg",
+      "poster_url_fallback": "/img/4823a669677791df.jpg",
       "poster_url_local": "img/4823a669677791df.jpg"
     },
     {
@@ -322,13 +322,13 @@
       "duration": "11:21",
       "url": "https://www.bilibili.com/video/BV19b4A6PECX",
       "player_url": "https://player.bilibili.com/player.html?bvid=BV19b4A6PECX",
-      "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/fced758ac0202cb2.jpg",
+      "poster_url": "/img/fced758ac0202cb2.jpg",
       "source": {
         "platform": "bilibili",
         "official_mid": "401742377",
         "dynamic_url": "https://www.bilibili.com/video/BV19b4A6PECX"
       },
-      "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/fced758ac0202cb2.jpg",
+      "poster_url_fallback": "/img/fced758ac0202cb2.jpg",
       "poster_url_local": "img/fced758ac0202cb2.jpg"
     },
     {
@@ -345,13 +345,13 @@
       "duration": "06:13",
       "url": "https://www.bilibili.com/video/BV1LBxx6YEqJ",
       "player_url": "https://player.bilibili.com/player.html?bvid=BV1LBxx6YEqJ",
-      "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/f12e38d7a8f07454.jpg",
+      "poster_url": "/img/f12e38d7a8f07454.jpg",
       "source": {
         "platform": "bilibili",
         "official_mid": "401742377",
         "dynamic_url": "https://www.bilibili.com/video/BV1LBxx6YEqJ"
       },
-      "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/f12e38d7a8f07454.jpg",
+      "poster_url_fallback": "/img/f12e38d7a8f07454.jpg",
       "poster_url_local": "img/f12e38d7a8f07454.jpg"
     },
     {
@@ -368,13 +368,13 @@
       "duration": "11:17",
       "url": "https://www.bilibili.com/video/BV1dAxE6VErW",
       "player_url": "https://player.bilibili.com/player.html?bvid=BV1dAxE6VErW",
-      "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/041b6e88d46ce4d9.jpg",
+      "poster_url": "/img/041b6e88d46ce4d9.jpg",
       "source": {
         "platform": "bilibili",
         "official_mid": "401742377",
         "dynamic_url": "https://www.bilibili.com/video/BV1dAxE6VErW"
       },
-      "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/041b6e88d46ce4d9.jpg",
+      "poster_url_fallback": "/img/041b6e88d46ce4d9.jpg",
       "poster_url_local": "img/041b6e88d46ce4d9.jpg"
     },
     {
@@ -391,13 +391,13 @@
       "duration": "39:08",
       "url": "https://www.bilibili.com/video/BV14Enb6LEBX",
       "player_url": "https://player.bilibili.com/player.html?bvid=BV14Enb6LEBX",
-      "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/f42d402100f2e69e.jpg",
+      "poster_url": "/img/f42d402100f2e69e.jpg",
       "source": {
         "platform": "bilibili",
         "official_mid": "401742377",
         "dynamic_url": "https://www.bilibili.com/video/BV14Enb6LEBX"
       },
-      "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/f42d402100f2e69e.jpg",
+      "poster_url_fallback": "/img/f42d402100f2e69e.jpg",
       "poster_url_local": "img/f42d402100f2e69e.jpg"
     },
     {
@@ -414,13 +414,13 @@
       "duration": "01:05",
       "url": "https://www.bilibili.com/video/BV1dan166EHf",
       "player_url": "https://player.bilibili.com/player.html?bvid=BV1dan166EHf",
-      "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/6187aa74476cd326.jpg",
+      "poster_url": "/img/6187aa74476cd326.jpg",
       "source": {
         "platform": "bilibili",
         "official_mid": "401742377",
         "dynamic_url": "https://www.bilibili.com/video/BV1dan166EHf"
       },
-      "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/6187aa74476cd326.jpg",
+      "poster_url_fallback": "/img/6187aa74476cd326.jpg",
       "poster_url_local": "img/6187aa74476cd326.jpg"
     },
     {
@@ -437,13 +437,13 @@
       "duration": "16:49",
       "url": "https://www.bilibili.com/video/BV1z9nt6aE5H",
       "player_url": "https://player.bilibili.com/player.html?bvid=BV1z9nt6aE5H",
-      "poster_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/3c2f73ad7a24e4a1.jpg",
+      "poster_url": "/img/3c2f73ad7a24e4a1.jpg",
       "source": {
         "platform": "bilibili",
         "official_mid": "401742377",
         "dynamic_url": "https://www.bilibili.com/video/BV1z9nt6aE5H"
       },
-      "poster_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/3c2f73ad7a24e4a1.jpg",
+      "poster_url_fallback": "/img/3c2f73ad7a24e4a1.jpg",
       "poster_url_local": "img/3c2f73ad7a24e4a1.jpg"
     }
   ]

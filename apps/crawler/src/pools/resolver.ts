@@ -934,7 +934,15 @@ export function applyPoolsToFeed(feed: FeedLike, resolved: ResolvedPool[], opts:
     // 下个节点：版本日期拿不到时，用卡池排期兜底（版本前瞻公布前也能给出具体日期）
     const node = nextNodeFromPools(pools, now);
     const nodeDays = node ? Math.max(0, cstDayDiff(now, Date.parse(node.at))) : null;
-    const hasVersionDays = typeof (game as any).days_to_next_version === 'number';
+    // days_to_next_version 只描述「下个版本/期次」：必须同时有 next_version_at。
+    // 旧实现把卡池节点的天数写进 days_to_next_version，导致「暂未公布」仍显示「距离更新 37 天」。
+    const nextVersionAt = (game as any).next_version_at;
+    const nextVersionMs = typeof nextVersionAt === 'string' ? Date.parse(nextVersionAt) : NaN;
+    const hasVersionDate = Number.isFinite(nextVersionMs);
+    const prevVersionDays = (game as any).days_to_next_version;
+    const versionDays = hasVersionDate
+      ? (typeof prevVersionDays === 'number' ? prevVersionDays : Math.max(0, cstDayDiff(now, nextVersionMs)))
+      : null;
 
     return {
       ...game,
@@ -945,8 +953,9 @@ export function applyPoolsToFeed(feed: FeedLike, resolved: ResolvedPool[], opts:
       next_node_label: node?.label ?? null,
       next_node_kind: node?.kind ?? null,
       next_node_source: node ? (node.pool.sources[0]?.id ?? node.pool.source) : null,
-      // 只有版本日期缺失时才用卡池日期兜底，避免把「版本更新」误写成「卡池结束」
-      days_to_next_version: hasVersionDays ? (game as any).days_to_next_version : nodeDays,
+      // 卡池节点自己的天数单独成字段，前端据此显示「距卡池结束 / 距卡池开启」
+      days_to_next_node: nodeDays,
+      days_to_next_version: versionDays,
     };
   });
 

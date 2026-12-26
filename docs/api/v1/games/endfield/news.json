@@ -1,12 +1,12 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-26T15:38:37+08:00",
-  "generated_at_utc": "2026-12-26T07:38:37.000Z",
+  "generated_at": "2026-12-27T04:14:35+08:00",
+  "generated_at_utc": "2026-12-26T20:14:35.000Z",
   "count": 24,
   "cdn": {
-    "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
-    "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
+    "images": "/img",
+    "api": "/api/v1"
   },
   "items": [
     {
@@ -22,27 +22,27 @@
         {
           "url": "https://i0.hdslb.com/bfs/new_dyn/0c157b14b2239ebd161f26c12f9ffe381265652806.jpg",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/0c157b14b2239ebd161f26c12f9ffe381265652806.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/0c157b14b2239ebd161f26c12f9ffe381265652806.jpg"
+          "local": null
         },
         {
           "url": "https://i0.hdslb.com/bfs/new_dyn/b019cd7a9aa395dc165a97a2a912eebd1265652806.jpg",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/b019cd7a9aa395dc165a97a2a912eebd1265652806.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/b019cd7a9aa395dc165a97a2a912eebd1265652806.jpg"
+          "local": null
         },
         {
           "url": "https://i0.hdslb.com/bfs/new_dyn/9cfb1a0f46f38dc12fd81f9fc0f81ee71265652806.jpg",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/9cfb1a0f46f38dc12fd81f9fc0f81ee71265652806.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/9cfb1a0f46f38dc12fd81f9fc0f81ee71265652806.jpg"
+          "local": null
         },
         {
           "url": "https://i0.hdslb.com/bfs/new_dyn/d523be7a4250cc823473a85ba81dfe051265652806.jpg",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/d523be7a4250cc823473a85ba81dfe051265652806.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/d523be7a4250cc823473a85ba81dfe051265652806.jpg"
+          "local": null
         },
         {
           "url": "https://i0.hdslb.com/bfs/new_dyn/77fd9bf4ca2721bd8814a1bcf2d32fe71265652806.jpg",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/77fd9bf4ca2721bd8814a1bcf2d32fe71265652806.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/77fd9bf4ca2721bd8814a1bcf2d32fe71265652806.jpg"
+          "local": null
         }
       ],
       "cover": null
@@ -60,7 +60,7 @@
         {
           "url": "https://i0.hdslb.com/bfs/new_dyn/21b3fda25473987c3142f6f1144ef6621265652806.png",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/21b3fda25473987c3142f6f1144ef6621265652806.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/21b3fda25473987c3142f6f1144ef6621265652806.png"
+          "local": null
         }
       ],
       "cover": null
@@ -78,7 +78,7 @@
         {
           "url": "https://i0.hdslb.com/bfs/new_dyn/f3616176906759390a59a846df5810201265652806.jpg",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/f3616176906759390a59a846df5810201265652806.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/f3616176906759390a59a846df5810201265652806.jpg"
+          "local": null
         }
       ],
       "cover": null
@@ -96,7 +96,7 @@
         {
           "url": "https://i0.hdslb.com/bfs/new_dyn/295c98738c24c3827d838e0d9a18c26b1265652806.jpg",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/295c98738c24c3827d838e0d9a18c26b1265652806.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/295c98738c24c3827d838e0d9a18c26b1265652806.jpg"
+          "local": null
         }
       ],
       "cover": null
@@ -114,7 +114,7 @@
         {
           "url": "https://i0.hdslb.com/bfs/new_dyn/c7b98cc2ce68d6edc3f5e658f95205c71265652806.jpg",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/c7b98cc2ce68d6edc3f5e658f95205c71265652806.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/c7b98cc2ce68d6edc3f5e658f95205c71265652806.jpg"
+          "local": null
         }
       ],
       "cover": null
@@ -132,12 +132,12 @@
         {
           "url": "https://i0.hdslb.com/bfs/new_dyn/f85282632dd239c436b4206572ae13cf1265652806.png",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/f85282632dd239c436b4206572ae13cf1265652806.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/f85282632dd239c436b4206572ae13cf1265652806.png"
+          "local": null
         },
         {
           "url": "https://i0.hdslb.com/bfs/new_dyn/ceff767e191a2b608236a28bb0932da11265652806.png",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/ceff767e191a2b608236a28bb0932da11265652806.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/ceff767e191a2b608236a28bb0932da11265652806.png"
+          "local": null
         }
       ],
       "cover": null
@@ -155,7 +155,7 @@
         {
           "url": "https://i0.hdslb.com/bfs/new_dyn/f115e123b3b9067ee751055160548cf21265652806.jpg",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/f115e123b3b9067ee751055160548cf21265652806.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/f115e123b3b9067ee751055160548cf21265652806.jpg"
+          "local": null
         }
       ],
       "cover": null
@@ -173,22 +173,22 @@
         {
           "url": "https://i0.hdslb.com/bfs/new_dyn/62af071162cdc2e8021caa6b9ec533311265652806.png",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/62af071162cdc2e8021caa6b9ec533311265652806.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/62af071162cdc2e8021caa6b9ec533311265652806.png"
+          "local": null
         },
         {
           "url": "https://i0.hdslb.com/bfs/new_dyn/b23930770f61eee7499bca56f0f37d2b1265652806.png",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/b23930770f61eee7499bca56f0f37d2b1265652806.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/b23930770f61eee7499bca56f0f37d2b1265652806.png"
+          "local": null
         },
         {
           "url": "https://i0.hdslb.com/bfs/new_dyn/cf604ee23b817df9418ffbbfdb9edd161265652806.png",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/cf604ee23b817df9418ffbbfdb9edd161265652806.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/cf604ee23b817df9418ffbbfdb9edd161265652806.png"
+          "local": null
         },
         {
           "url": "https://i0.hdslb.com/bfs/new_dyn/e15aadeaf015d2afbbe264bad9ba8b221265652806.png",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/e15aadeaf015d2afbbe264bad9ba8b221265652806.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/e15aadeaf015d2afbbe264bad9ba8b221265652806.png"
+          "local": null
         }
       ],
       "cover": null
@@ -206,12 +206,12 @@
         {
           "url": "https://i0.hdslb.com/bfs/new_dyn/288decb9e0c8992872031b0f8ea8ced11265652806.png",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/288decb9e0c8992872031b0f8ea8ced11265652806.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/288decb9e0c8992872031b0f8ea8ced11265652806.png"
+          "local": null
         },
         {
           "url": "https://i0.hdslb.com/bfs/new_dyn/f3f9e14ff68474da738222050cccd4801265652806.png",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/f3f9e14ff68474da738222050cccd4801265652806.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/f3f9e14ff68474da738222050cccd4801265652806.png"
+          "local": null
         }
       ],
       "cover": null
@@ -229,12 +229,12 @@
         {
           "url": "https://i0.hdslb.com/bfs/new_dyn/288decb9e0c8992872031b0f8ea8ced11265652806.png",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/288decb9e0c8992872031b0f8ea8ced11265652806.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/288decb9e0c8992872031b0f8ea8ced11265652806.png"
+          "local": null
         },
         {
           "url": "https://i0.hdslb.com/bfs/new_dyn/f3f9e14ff68474da738222050cccd4801265652806.png",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/f3f9e14ff68474da738222050cccd4801265652806.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/f3f9e14ff68474da738222050cccd4801265652806.png"
+          "local": null
         }
       ],
       "cover": null
@@ -252,7 +252,7 @@
         {
           "url": "https://i0.hdslb.com/bfs/new_dyn/2583666301d6da022600ac4ef5ca2abc1265652806.jpg",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/2583666301d6da022600ac4ef5ca2abc1265652806.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/2583666301d6da022600ac4ef5ca2abc1265652806.jpg"
+          "local": null
         }
       ],
       "cover": null
@@ -270,12 +270,12 @@
         {
           "url": "https://i0.hdslb.com/bfs/new_dyn/288decb9e0c8992872031b0f8ea8ced11265652806.png",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/288decb9e0c8992872031b0f8ea8ced11265652806.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/288decb9e0c8992872031b0f8ea8ced11265652806.png"
+          "local": null
         },
         {
           "url": "https://i0.hdslb.com/bfs/new_dyn/f3f9e14ff68474da738222050cccd4801265652806.png",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/f3f9e14ff68474da738222050cccd4801265652806.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/f3f9e14ff68474da738222050cccd4801265652806.png"
+          "local": null
         }
       ],
       "cover": null
@@ -293,7 +293,7 @@
         {
           "url": "https://i0.hdslb.com/bfs/new_dyn/9c6ea44ebd98133d7cd7acee82409f251265652806.jpg",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/9c6ea44ebd98133d7cd7acee82409f251265652806.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/9c6ea44ebd98133d7cd7acee82409f251265652806.jpg"
+          "local": null
         }
       ],
       "cover": null
@@ -311,7 +311,7 @@
         {
           "url": "https://i0.hdslb.com/bfs/new_dyn/c2e4423c152b4ed8f6b101a9f52ae3c71265652806.png",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/c2e4423c152b4ed8f6b101a9f52ae3c71265652806.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/c2e4423c152b4ed8f6b101a9f52ae3c71265652806.png"
+          "local": null
         }
       ],
       "cover": null
@@ -329,17 +329,17 @@
         {
           "url": "https://i0.hdslb.com/bfs/new_dyn/3dcef8728abef829e4cd2d20b24d9f831265652806.jpg",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/3dcef8728abef829e4cd2d20b24d9f831265652806.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/3dcef8728abef829e4cd2d20b24d9f831265652806.jpg"
+          "local": null
         },
         {
           "url": "https://i0.hdslb.com/bfs/new_dyn/aa80d260e152107fe8e9750c8b0d2d1c1265652806.jpg",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/aa80d260e152107fe8e9750c8b0d2d1c1265652806.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/aa80d260e152107fe8e9750c8b0d2d1c1265652806.jpg"
+          "local": null
         },
         {
           "url": "https://i0.hdslb.com/bfs/new_dyn/d7d309c7b7da3686ae8967ec69e98e5a1265652806.jpg",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/d7d309c7b7da3686ae8967ec69e98e5a1265652806.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/d7d309c7b7da3686ae8967ec69e98e5a1265652806.jpg"
+          "local": null
         }
       ],
       "cover": null
@@ -357,7 +357,7 @@
         {
           "url": "https://i0.hdslb.com/bfs/new_dyn/34f5bea2c136b513cc6021f5ffdbfe201265652806.png",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/34f5bea2c136b513cc6021f5ffdbfe201265652806.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/34f5bea2c136b513cc6021f5ffdbfe201265652806.png"
+          "local": null
         }
       ],
       "cover": null
@@ -375,12 +375,12 @@
         {
           "url": "https://i0.hdslb.com/bfs/new_dyn/288decb9e0c8992872031b0f8ea8ced11265652806.png",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/288decb9e0c8992872031b0f8ea8ced11265652806.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/288decb9e0c8992872031b0f8ea8ced11265652806.png"
+          "local": null
         },
         {
           "url": "https://i0.hdslb.com/bfs/new_dyn/f3f9e14ff68474da738222050cccd4801265652806.png",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/f3f9e14ff68474da738222050cccd4801265652806.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/f3f9e14ff68474da738222050cccd4801265652806.png"
+          "local": null
         }
       ],
       "cover": null
@@ -398,17 +398,17 @@
         {
           "url": "https://i0.hdslb.com/bfs/new_dyn/2e5371c11395b9d01073c6844e31cce41265652806.jpg",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/2e5371c11395b9d01073c6844e31cce41265652806.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/2e5371c11395b9d01073c6844e31cce41265652806.jpg"
+          "local": null
         },
         {
           "url": "https://i0.hdslb.com/bfs/new_dyn/d06da56cb2ca696ec657adb02acd88bb1265652806.jpg",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/d06da56cb2ca696ec657adb02acd88bb1265652806.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/d06da56cb2ca696ec657adb02acd88bb1265652806.jpg"
+          "local": null
         },
         {
           "url": "https://i0.hdslb.com/bfs/new_dyn/487a41bede721c1ec158067d50e538ce1265652806.jpg",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/487a41bede721c1ec158067d50e538ce1265652806.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/487a41bede721c1ec158067d50e538ce1265652806.jpg"
+          "local": null
         }
       ],
       "cover": null
@@ -426,7 +426,7 @@
       "cover": {
         "url": "https://i1.hdslb.com/bfs/archive/773d01488fe20260ecd76645758aa4b96c3df8f1.jpg",
         "fallback": "https://i1.hdslb.com/bfs/archive/773d01488fe20260ecd76645758aa4b96c3df8f1.jpg",
-        "local": "https://i1.hdslb.com/bfs/archive/773d01488fe20260ecd76645758aa4b96c3df8f1.jpg"
+        "local": null
       }
     },
     {
@@ -442,27 +442,27 @@
         {
           "url": "https://i0.hdslb.com/bfs/new_dyn/d6a577ecc535c2d45c18e875a2a673721265652806.jpg",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/d6a577ecc535c2d45c18e875a2a673721265652806.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/d6a577ecc535c2d45c18e875a2a673721265652806.jpg"
+          "local": null
         },
         {
           "url": "https://i0.hdslb.com/bfs/new_dyn/6cc12724533923ed411f819e4da8cecf1265652806.jpg",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/6cc12724533923ed411f819e4da8cecf1265652806.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/6cc12724533923ed411f819e4da8cecf1265652806.jpg"
+          "local": null
         },
         {
           "url": "https://i0.hdslb.com/bfs/new_dyn/5cb1786ee2b577b68f32c1da00037e641265652806.jpg",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/5cb1786ee2b577b68f32c1da00037e641265652806.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/5cb1786ee2b577b68f32c1da00037e641265652806.jpg"
+          "local": null
         },
         {
           "url": "https://i0.hdslb.com/bfs/new_dyn/febf97916a01b3d251f33842b067f02a1265652806.jpg",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/febf97916a01b3d251f33842b067f02a1265652806.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/febf97916a01b3d251f33842b067f02a1265652806.jpg"
+          "local": null
         },
         {
           "url": "https://i0.hdslb.com/bfs/new_dyn/f0dbff3aad4b5b8a2b07d8db53197ca31265652806.jpg",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/f0dbff3aad4b5b8a2b07d8db53197ca31265652806.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/f0dbff3aad4b5b8a2b07d8db53197ca31265652806.jpg"
+          "local": null
         }
       ],
       "cover": null
@@ -480,7 +480,7 @@
       "cover": {
         "url": "https://i0.hdslb.com/bfs/archive/a911ae6d4cc4d4850c23c75f8225f1c5bf7590c0.jpg",
         "fallback": "https://i0.hdslb.com/bfs/archive/a911ae6d4cc4d4850c23c75f8225f1c5bf7590c0.jpg",
-        "local": "https://i0.hdslb.com/bfs/archive/a911ae6d4cc4d4850c23c75f8225f1c5bf7590c0.jpg"
+        "local": null
       }
     },
     {
@@ -496,7 +496,7 @@
         {
           "url": "https://i0.hdslb.com/bfs/new_dyn/d7e98135fe1d0692a35ddfdcff004fef1265652806.jpg",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/d7e98135fe1d0692a35ddfdcff004fef1265652806.jpg",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/d7e98135fe1d0692a35ddfdcff004fef1265652806.jpg"
+          "local": null
         }
       ],
       "cover": null
@@ -514,7 +514,7 @@
       "cover": {
         "url": "https://i0.hdslb.com/bfs/archive/00495342a58a3439ea16125423bd0bbcb909a25e.jpg",
         "fallback": "https://i0.hdslb.com/bfs/archive/00495342a58a3439ea16125423bd0bbcb909a25e.jpg",
-        "local": "https://i0.hdslb.com/bfs/archive/00495342a58a3439ea16125423bd0bbcb909a25e.jpg"
+        "local": null
       }
     },
     {
@@ -530,7 +530,7 @@
         {
           "url": "https://i0.hdslb.com/bfs/new_dyn/ae16af0151aac49225aceb58aae2145f1265652806.png",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/ae16af0151aac49225aceb58aae2145f1265652806.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/ae16af0151aac49225aceb58aae2145f1265652806.png"
+          "local": null
         }
       ],
       "cover": null

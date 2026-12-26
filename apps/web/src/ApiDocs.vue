@@ -2,6 +2,8 @@
 // 本项目「游戏资讯 / 图片 API」完整文档页。
 // 数据优先读线上自描述的 index.json + games.json；取不到就退回内置清单并明确提示，
 // 保证离线也能查字段。文档覆盖 WebUI 上出现的全部游戏信息与静态图片。
+// 站点托管于 Cloudflare Workers，API 与图片跟站点同源：基址与示例地址在浏览器内用
+// location.origin 动态拼出，不写死任何 GitHub / workers 子域。
 import { computed, onMounted, ref } from 'vue';
 import { fmtDate } from './lib/format';
 
@@ -45,6 +47,7 @@ interface GameLite {
   next_node_label?: string | null;
   next_node_at?: string | null;
   days_to_next_version?: number | null;
+  days_to_next_node?: number | null;
   up_banners?: BannerLite[];
   pact_banners?: BannerLite[];
 }
@@ -68,7 +71,7 @@ const FALLBACK_ENDPOINTS: Endpoint[] = [
   { path: 'games/<key>/news.json', description: '该游戏的全部资讯' },
   { path: 'games/<key>/media.json', description: '该游戏的官方影像' },
   { path: 'media.json', description: '官方影像（PV / 前瞻 / 短片）' },
-  { path: 'images.json', description: '静态图片索引（三地址 + 使用位置）' },
+  { path: 'images.json', description: '静态图片索引（站点地址 + 兼容回退 + 本地路径 + 使用位置）' },
   { path: 'birthdays.json', description: '角色生日（按游戏聚合）' },
   { path: 'feed.json', description: '全量 feed 镜像（与站点同构）' },
 ];
@@ -78,10 +81,32 @@ const endpoints = computed<Endpoint[]>(() => {
   return list.length ? list : FALLBACK_ENDPOINTS;
 });
 
-const cdnBase = computed(() => index.value?.cdn?.api || 'https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1');
-const imageBase = computed(() => index.value?.cdn?.images || 'https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img');
-const rawBase = 'https://raw.githubusercontent.com/YangZiyueZY/GameNewsPull/main/docs/api/v1';
-const pageBase = 'https://yangziyuezy.github.io/GameNewsPull/';
+// 站点 API 基址 = 当前访问源（Cloudflare Workers 的 workers.dev 或自定义域）。
+// index.json 的 cdn 可能是根相对 /api/v1 或构建时 SITE_BASE_URL 拼出的绝对地址；
+// 展示统一按当前 location.origin 重拼，保证换域名后文档里的地址仍然指向访客正在访问的站点。
+const siteOrigin = typeof location !== 'undefined' ? location.origin : '';
+function sameOriginPath(value: string | undefined, fallbackPath: string): string {
+  let path = fallbackPath;
+  if (value) {
+    if (/^https?:\/\//i.test(value)) {
+      try { path = new URL(value).pathname; } catch { path = fallbackPath; }
+    } else {
+      path = value;
+    }
+  }
+  if (!path.startsWith('/')) path = '/' + path;
+  return siteOrigin + path.replace(/\/+$/, '');
+}
+// 兼容过渡期：index.json 若仍是旧版地址（路径里不含 /api/v1、/img），一律回退到当前站点源的同源路径
+const cdnBase = computed(() => {
+  const base = sameOriginPath(index.value?.cdn?.api, '/api/v1');
+  return /\/api\/v1$/.test(base) ? base : sameOriginPath(undefined, '/api/v1');
+});
+const imageBase = computed(() => {
+  const base = sameOriginPath(index.value?.cdn?.images, '/img');
+  return /\/img$/.test(base) ? base : sameOriginPath(undefined, '/img');
+});
+const siteBase = siteOrigin + '/';
 const generated = computed(() => index.value?.generated_at || '（读取中）');
 
 const counts = computed(() => index.value?.counts || {});
@@ -93,7 +118,11 @@ function countOf(path: string): number | null {
 
 function endpointUrl(path: string): string {
   const ep = endpoints.value.find((e) => e.path === path);
-  return ep?.url || cdnBase.value + '/' + path;
+  if (ep?.url) {
+    const url = sameOriginPath(ep.url, '/api/v1/' + path);
+    if (url.includes('/api/v1/')) return url;
+  }
+  return cdnBase.value + '/' + path;
 }
 
 const coverage = computed(() => games.value.map((g) => {
@@ -110,7 +139,7 @@ const coverage = computed(() => games.value.map((g) => {
     versionDays: g.current_version_days,
     next: versionUsable ? g.next_version : (g.next_node_label || g.next_version || '—'),
     nextAt: versionUsable ? g.next_version_at : (g.next_node_at || g.next_version_at),
-    daysToNext: g.days_to_next_version,
+    daysToNext: g.days_to_next_version ?? g.days_to_next_node ?? null,
     bannerCount: banners.length,
     liveChars: chars,
     newsCount: countOf('games/' + g.key + '/news.json'),
@@ -188,7 +217,7 @@ const nav = [
 const identityFields: Array<[string, string, string]> = [
   ['key', 'string', '稳定 slug，所有子路径都用它'],
   ['game_name', 'string', '中文名'],
-  ['icon_url / icon_url_fallback / icon_url_local', 'string|null', '图标三地址（CDN / Pages / 站内相对）'],
+  ['icon_url / icon_url_fallback / icon_url_local', 'string|null', '图标主地址（站点同源）/ 兼容回退（同主地址）/ 站内相对路径'],
   ['publisher_key / publisher_name / publisher_color', 'string', '厂商 key、名称、强调色'],
   ['stage', 'live|prelaunch', '已上线 / 预约中；预约游戏不输出正式卡池'],
   ['official_account', 'object|null', '{ mid, name, url } B 站官方账号'],
@@ -205,10 +234,11 @@ const versionFields: Array<[string, string, string]> = [
   ['next_version_at', 'string|null', '下个版本/期次的预计时间'],
   ['next_version_kind', 'version|phase|null', '新版本 / 同版本下一期'],
   ['next_content', 'string[]', '下版本已公布内容（最多 3 条）'],
-  ['days_to_next_version', 'number|null', '距下个版本的天数'],
-  ['next_node_at / next_node_label / next_node_kind / next_node_source', 'mixed', '版本号未公布时用卡池排期兜底的下个节点'],
+  ['days_to_next_version', 'number|null', '距下个版本的天数（仅与 next_version_at 同源时输出，不再用卡池天数回填）'],
+  ['days_to_next_node', 'number|null', '距下个卡池排期节点的天数（与 next_node_at 同源）'],
+  ['next_node_at / next_node_label / next_node_kind / next_node_source', 'mixed', '版本号未公布时的真实下个节点（卡池开始 / 结束）；next_node_kind 为 pool_start | pool_end'],
   ['preview_status / preview_title / preview_start_at / preview_replay_url', 'mixed', '前瞻状态、标题、时间、回放'],
-  ['preview_images（+ _fallback / _local）', 'string[]', '前瞻封面三地址，按下标对齐'],
+  ['preview_images（+ _fallback / _local）', 'string[]', '前瞻封面地址：站点主地址 / 兼容回退 / 本地相对路径，按下标对齐'],
 ];
 
 const bannerFields: Array<[string, string, string]> = [
@@ -256,7 +286,7 @@ const mappingRows: Array<[string, string, string]> = [
   ['游戏名 / 图标 / 厂商 / 上线徽标', 'games/<key>.json', 'game_name / icon_* / publisher_* / stage'],
   ['「当前版本」', 'games/<key>.json', 'current_version'],
   ['「版本更新于」', 'games/<key>.json', 'current_version_started_at / current_version_days'],
-  ['「下个节点 / 距离更新」', 'games/<key>.json', 'next_version / next_node_* / days_to_next_version'],
+  ['「下个节点 / 距离更新」', 'games/<key>.json', '已公布日期：next_version / next_version_at / days_to_next_version；版本未公布：next_node_* / days_to_next_node'],
   ['「版本内容」标签', 'games/<key>.json', 'current_content[]'],
   ['「前瞻」', 'games/<key>.json', 'preview_*'],
   ['「官方影像」', 'games/<key>/media.json', 'items[]'],
@@ -281,15 +311,18 @@ const envelopeSample = computed(() => JSON.stringify({
   items: [],
 }, null, 2));
 
-const imageSample = computed(() => JSON.stringify({
-  url: imageBase.value + '/7b9eaa62e6d43d44.jpg',
-  fallback: pageBase + 'img/7b9eaa62e6d43d44.jpg',
-  local: 'img/7b9eaa62e6d43d44.jpg',
-  kind: 'game_icon',
-  game_key: 'arknights',
-  game_name: '明日方舟',
-  usages: [{ type: 'game', id: 'arknights', title: '明日方舟' }],
-}, null, 2));
+const imageSample = computed(() => {
+  const url = imageBase.value + '/7b9eaa62e6d43d44.jpg';
+  return JSON.stringify({
+    url,
+    fallback: url,
+    local: 'img/7b9eaa62e6d43d44.jpg',
+    kind: 'game_icon',
+    game_key: 'arknights',
+    game_name: '明日方舟',
+    usages: [{ type: 'game', id: 'arknights', title: '明日方舟' }],
+  }, null, 2);
+});
 
 const quickStart = computed(() => [
   "const BASE = '" + cdnBase.value + "';",
@@ -300,7 +333,7 @@ const quickStart = computed(() => [
   '// ③ 这款游戏的资讯与影像（卡片上的「最新动态 / 官方影像」）',
   "const news  = await fetch(BASE + '/games/endfield/news.json').then(r => r.json());",
   "const media = await fetch(BASE + '/games/endfield/media.json').then(r => r.json());",
-  '// ④ 页面用到的全部图片（CDN / 回退 / 站内本地三地址）',
+  '// ④ 页面用到的全部图片（站点地址 / 兼容回退 / 本地相对路径）',
   "const images = await fetch(BASE + '/images.json').then(r => r.json());",
 ].join('\n'));
 
@@ -310,12 +343,15 @@ const versionSample = computed(() => {
     '{',
     '  "key": "' + (ex?.key ?? 'endfield') + '",',
     '  "game_name": "' + (ex?.name ?? '明日方舟：终末地') + '",',
-    '  "current_version": "' + (ex?.version ?? '「2027终末回响-镌宇留声」版本') + '",',
-    '  "current_version_started_at": "' + (ex?.startedAt ?? '2026-11-29T12:00:00+08:00') + '",',
+    '  "current_version": "' + (ex?.version ?? '「穿越甚大蘑境与你相逢」版本') + '",',
+    '  "current_version_started_at": "' + (ex?.startedAt ?? '2026-11-25T12:00:00+08:00') + '",',
     '  "current_version_days": ' + (ex?.days ?? 0) + ',',
-    '  "next_version": "暂未公布",',
+    '  "next_version": "2.0版本",',
     '  "next_version_at": null,',
-    '  "days_to_next_version": 24',
+    '  "days_to_next_version": null,',
+    '  "next_node_at": null,',
+    '  "next_node_label": null,',
+    '  "days_to_next_node": null',
     '}',
   ].join('\n');
 });
@@ -400,29 +436,28 @@ onMounted(async () => {
         <section id="api-overview" class="doc-section">
           <h3>概览与基址</h3>
           <p class="doc-p">
-            全部端点是构建时生成的静态 JSON，主入口走 jsDelivr（响应自带
-            <code>Access-Control-Allow-Origin: *</code>），回退 raw.githubusercontent；
-            页面自身则从同源 <code>./api/v1/</code> 读取，三处内容一致。
+            全部端点是构建时生成的静态 JSON，本站托管于 <strong>Cloudflare Workers</strong>：
+            API、图片与站点<strong>同源</strong>，统一走当前访问源 <code>{{ siteBase }}</code>。
+            页面自身从同源 <code>api/v1/</code> 读取；<code>_headers</code> 为 <code>/api/v1/*</code> 与
+            <code>/feed.json</code> 设置 <code>Access-Control-Allow-Origin: *</code> 与 5 分钟边缘缓存，
+            第三方站点可直接 fetch，不经过任何 GitHub 直连或第三方 CDN 代理。
+            构建时未配置 <code>SITE_BASE_URL</code> 时，数据里的地址是根相对路径（<code>/api/v1</code>、<code>/img</code>）；
+            配置后为站点绝对地址。下方基址与示例按当前页面的 <code>location.origin</code> 动态拼接。
           </p>
           <ul class="base-list">
             <li>
-              <span class="base-tag">CDN（推荐）</span>
+              <span class="base-tag">API 基址（同源）</span>
               <code>{{ cdnBase }}/</code>
               <button type="button" @click="copy(cdnBase + '/', 'cdn')">{{ copied === 'cdn' ? '已复制' : '复制' }}</button>
             </li>
             <li>
-              <span class="base-tag">原始回退</span>
-              <code>{{ rawBase }}/</code>
-              <button type="button" @click="copy(rawBase + '/', 'raw')">{{ copied === 'raw' ? '已复制' : '复制' }}</button>
-            </li>
-            <li>
-              <span class="base-tag">图片 CDN</span>
+              <span class="base-tag">图片基址（同源）</span>
               <code>{{ imageBase }}/</code>
               <button type="button" @click="copy(imageBase + '/', 'img')">{{ copied === 'img' ? '已复制' : '复制' }}</button>
             </li>
             <li>
               <span class="base-tag">站点</span>
-              <code>{{ pageBase }}</code>
+              <code>{{ siteBase }}</code>
             </li>
           </ul>
           <div class="stat-row" v-if="index">
@@ -456,7 +491,7 @@ onMounted(async () => {
                   <td>{{ ep.description || '—' }}</td>
                   <td class="is-num">{{ ep.count ?? '—' }}</td>
                   <td class="is-url">
-                    <code>{{ ep.url || cdnBase + '/' + ep.path }}</code>
+                    <code>{{ endpointUrl(ep.path) }}</code>
                     <button type="button" @click="copy(endpointUrl(ep.path), 'ep:' + ep.path)">{{ copied === 'ep:' + ep.path ? '已复制' : '复制' }}</button>
                   </td>
                 </tr>
@@ -535,13 +570,15 @@ onMounted(async () => {
           <h3>版本更新时间</h3>
           <p class="doc-p">
             版本「更新于什么时候」由 <code>current_version_started_at</code> 给出：
-            依次取 ① 官方「X 版本将于 … 上线」公告时刻 ② 同期卡池开池时间 ③ 版本话题首次出现时间，
-            再用东八区日历日差算出 <code>current_version_days</code>。它是<strong>最佳可得锚点</strong>，不是官方秒级开服时刻。
+            依次取 ① 官方「X 版本将于 … 上线 / 更新」公告时刻 ② 同期卡池开池时间（新游首个版本用游戏上线日），
+            再用东八区日历日差算出 <code>current_version_days</code>。它是<strong>最佳可得锚点</strong>，不是官方秒级开服时刻；
+            前瞻 / PV / 话题首发日期不会当作版本更新日。活动、快闪、演出、装扮等非版本名也不会被当成版本。
           </p>
           <pre class="doc-code">{{ versionSample }}</pre>
           <p class="doc-note">
-            下个版本/期次用 <code>next_version_at</code> 与 <code>days_to_next_version</code>；
-            版本号还没公布时，用 <code>next_node_at</code> / <code>next_node_label</code>（卡池开始或结束）兜底。
+            下个版本用 <code>next_version_at</code> 与 <code>days_to_next_version</code>（仅两者同源时才输出天数，日期未公布则为 null）；
+            版本未公布时，读真实下个节点 <code>next_node_at</code> / <code>next_node_label</code>（卡池开始或结束）与 <code>days_to_next_node</code>；
+            页面第三格会按节点类型显示「距离更新 / 距卡池开启 / 距卡池结束」。
             需要官方精确维护时间时，读 <code>up_banners[].sources[]</code> 里的官方公告链接。
           </p>
         </section>
@@ -566,8 +603,11 @@ onMounted(async () => {
         <section id="api-images" class="doc-section">
           <h3>静态图片</h3>
           <p class="doc-p">
-            所有图片都遵循三地址降级：<code>url</code> → <code>fallback</code> → <code>local</code>。
-            <code>local</code> 未本地化时为 <code>null</code>（长尾图仍是 B 站原始外链）。
+            图片跟站点同源，字段是「站点主地址 → 兼容 fallback → local」三件套：
+            <code>url</code> 为站点地址（<code>/img/xxx.jpg</code>，配置 <code>SITE_BASE_URL</code> 时为站点绝对地址），
+            <code>fallback</code> 为兼容保留字段、与 <code>url</code> 相同（不再有第二个托管点），
+            <code>local</code> 是相对 docs 根的路径（<code>img/xxx.jpg</code>）。
+            未本地化的长尾图保留 B 站原始外链，<code>local</code> 为 <code>null</code>。
           </p>
           <pre class="doc-code">{{ imageSample }}</pre>
           <h4>各实体的图片字段</h4>
@@ -580,11 +620,11 @@ onMounted(async () => {
             每条记录给出 <code>kind</code>（<code>game_icon</code> / <code>game_preview</code> / <code>media_poster</code> /
             <code>news_image</code> / <code>news_cover</code>）、所属游戏与 <code>usages[]</code>；
             按 <code>url</code> 去重，多处引用会合并。想预加载静态图：筛 <code>local !== null</code>，
-            拼 <code>{{ imageBase }}/</code> 加 <code>local</code>（去掉 <code>img/</code> 前缀）。
+            直接用 <code>url</code>，或用 <code>{{ imageBase }}/</code> 加 <code>local</code>（去掉 <code>img/</code> 前缀）。
           </p>
           <div class="inline-actions">
             <button type="button" class="doc-copy" @click="copy(cdnBase + '/images.json', 'images-url')">{{ copied === 'images-url' ? '已复制' : '复制 images.json 地址' }}</button>
-            <span class="doc-note">图片文件本身也是公开静态资源，可直接按 <code>local</code> 路径取。</span>
+            <span class="doc-note">图片文件本身也是同源公开静态资源，可直接按 <code>/img/…</code> 路径取。</span>
           </div>
         </section>
 
@@ -614,7 +654,8 @@ for (const n of items) console.log(n.published_at, n.game_name, n.title);</pre>
         <section id="api-cache" class="doc-section">
           <h3>缓存、体积与限制</h3>
           <ul class="doc-list">
-            <li><strong>刷新频率</strong>：GitHub Actions 每天北京时间 09:30 构建一次；jsDelivr 对 <code>@main</code> 最长缓存 12 小时。需要立即最新时把 <code>@main</code> 换成 <code>@&lt;commit-sha&gt;</code>。</li>
+            <li><strong>刷新频率</strong>：GitHub Actions 每天北京时间 09:30 抓取并生成数据，Cloudflare Workers Builds 构建部署；静态文件本身没有服务端逻辑。</li>
+            <li><strong>边缘缓存</strong>：<code>_headers</code> 给 <code>/api/v1/*</code> 与 <code>/feed.json</code> 设 <code>Cache-Control: public, max-age=300</code>（5 分钟）与 <code>Access-Control-Allow-Origin: *</code>，<code>/assets/*</code> 一年 immutable；并附带 <code>X-Content-Type-Options: nosniff</code> 等安全头。<code>feed.rss</code> 同为 5 分钟缓存。</li>
             <li><strong>建议缓存</strong>：客户端缓存 30 分钟以上；先读 <code>index.json</code> 的 <code>generated_at</code> 判断是否需要更新。</li>
             <li><strong>体积参考</strong>：<code>news.json</code> ≈ 0.8 MB，<code>images.json</code> ≈ 0.6 MB，<code>games.json</code> ≈ 0.1 MB，
               <code>media.json</code> ≈ 0.1 MB；单款游戏 <code>games/&lt;key&gt;.json</code> ≈ 10 KB，<code>games/&lt;key&gt;/news.json</code> ≈ 30–120 KB。
@@ -629,9 +670,10 @@ for (const n of items) console.log(n.published_at, n.game_name, n.title);</pre>
             <tbody>
               <tr><td>2026-11-26</td><td>API v1 上线：index / news / games / media / birthdays / feed，schema 4</td></tr>
               <tr><td>2026-11-29</td><td>新增 <code>current_version_started_at</code>、<code>next_version_at</code>；新增分游戏 <code>news</code> / <code>media</code> 端点；新增 <code>images.json</code>；<code>index.counts</code> 增加 <code>images</code></td></tr>
+              <tr><td>2026-12-27</td><td>资源地址迁到站点同源（Cloudflare Workers）：<code>cdn</code> 改为站点基址 <code>/api/v1</code>、<code>/img</code>（或 <code>SITE_BASE_URL</code> 绝对地址）；所有图片 URL 字段改为站点地址，<code>*_fallback</code> 与主地址相同；不再使用第三方 CDN 或 GitHub 直链</td></tr>
             </tbody>
           </table>
-          <p class="doc-foot">完整 Markdown 版：仓库 <code>plans/api-v1-embedding.md</code>（构建时复制到 <code>docs/api/README.md</code> 与 <code>apps/web/public/api/README.md</code>）。</p>
+          <p class="doc-foot">完整 Markdown 版：<code>{{ siteBase }}api/README.md</code>（仓库源文件 <code>plans/api-v1-embedding.md</code>，构建时复制到 <code>docs/api/README.md</code> 与 <code>apps/web/public/api/README.md</code>）。</p>
         </section>
       </main>
     </div>

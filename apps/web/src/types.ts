@@ -203,6 +203,8 @@ export interface Game {
   next_node_source?: string | null;
   next_content?: string[];
   days_to_next_version?: number | null;
+  /** 距下个卡池排期节点（next_node_at）的天数；与 next_node_at 同源 */
+  days_to_next_node?: number | null;
   preview_status?: string | null;
   preview_title?: string | null;
   preview_start_at?: string | null;

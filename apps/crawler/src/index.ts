@@ -460,7 +460,8 @@ async function runOnce() {
     for (const g of (feed?.data?.games ?? []) as any[]) {
       if (g?.stage === 'prelaunch') continue;
       if (g?.next_node_at) continue;
-      if (typeof g?.days_to_next_version === 'number') continue;
+      // 已公布下个版本号/日期（即使日期还没公布）也算有明确目标，不告警
+      if (g?.next_version_at) continue;
       const v = String(g?.next_version ?? '').trim();
       if (v && v !== '暂未公布' && v !== '待定档') continue;
       nextNodeMissing.push(String(g?.key ?? g?.game_name ?? '?'));

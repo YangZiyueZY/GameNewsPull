@@ -1,12 +1,12 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-26T15:38:37+08:00",
-  "generated_at_utc": "2026-12-26T07:38:37.000Z",
+  "generated_at": "2026-12-27T04:14:35+08:00",
+  "generated_at_utc": "2026-12-26T20:14:35.000Z",
   "count": 1,
   "cdn": {
-    "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
-    "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
+    "images": "/img",
+    "api": "/api/v1"
   },
   "game": {
     "game_name": "鸣潮",
@@ -70,26 +70,30 @@
       }
     ],
     "birthdays": [],
-    "current_version": "4.0版本",
+    "current_version": "4.0版本「归于暮乡的旧痂」",
     "current_content": [
       "啪嗒♪啪嗒♪啪嗒啪嗒啪嗒♪",
       "先约电台傍晚频道 | 锁暝",
       "#鸣潮# 朝月良辰",
       "世界观PV | 超验TRANSCENDO"
     ],
-    "current_version_days": 4,
+    "current_version_days": 5,
     "current_version_started_at": "2026-12-22T12:00:00+08:00",
     "next_version": "暂未公布",
     "next_version_at": null,
     "next_version_kind": null,
+    "next_node_at": "2027-02-01T11:59:00+08:00",
+    "next_node_label": "本期卡池结束（怒 烬中重燃）",
+    "next_node_kind": "pool_end",
+    "days_to_next_node": 36,
     "next_content": [],
-    "days_to_next_version": 37,
+    "days_to_next_version": null,
     "preview_status": "已发布",
     "preview_title": "《鸣潮》3.8版本前瞻通讯 | 回顾影像",
     "preview_start_at": "2026-11-06T19:40:01+08:00",
     "preview_replay_url": "https://www.bilibili.com/video/BV1Di4q64EfC",
     "preview_images": [
-      "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/ed0971ade0bd28e6.jpg"
+      "/img/ed0971ade0bd28e6.jpg"
     ],
     "up_banners": [
       {
@@ -111,7 +115,7 @@
             "id": "kuro-site",
             "tier": "L0",
             "url": "https://media-cdn-mingchao.kurogame.com/akiwebsite/website2.0/json/G152/zh/article/5569.json",
-            "fetched_at": "2026-12-26T15:38:28+08:00"
+            "fetched_at": "2026-12-27T04:14:35+08:00"
           }
         ],
         "version": "3.7",
@@ -137,7 +141,7 @@
             "id": "kuro-site",
             "tier": "L0",
             "url": "https://media-cdn-mingchao.kurogame.com/akiwebsite/website2.0/json/G152/zh/article/5779.json",
-            "fetched_at": "2026-12-26T15:38:28+08:00"
+            "fetched_at": "2026-12-27T04:14:35+08:00"
           }
         ],
         "version": "3.8",
@@ -156,20 +160,20 @@
         "start_at": "2026-12-22T11:00:00+08:00",
         "end_at": "2027-01-14T09:59:00+08:00",
         "status": "进行中",
-        "days_remaining": 19,
+        "days_remaining": 18,
         "confidence": "high",
         "sources": [
           {
             "id": "kuro-site",
             "tier": "L0",
             "url": "https://media-cdn-mingchao.kurogame.com/akiwebsite/website2.0/json/G152/zh/article/6045.json",
-            "fetched_at": "2026-12-26T15:38:28+08:00"
+            "fetched_at": "2026-12-27T04:14:35+08:00"
           },
           {
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1284128651716067332",
-            "fetched_at": "2026-12-26T15:38:28+08:00"
+            "fetched_at": "2026-12-27T04:14:35+08:00"
           }
         ],
         "version": "4.0",
@@ -195,7 +199,7 @@
             "id": "kuro-site",
             "tier": "L0",
             "url": "https://media-cdn-mingchao.kurogame.com/akiwebsite/website2.0/json/G152/zh/article/6045.json",
-            "fetched_at": "2026-12-26T15:38:28+08:00"
+            "fetched_at": "2026-12-27T04:14:35+08:00"
           }
         ],
         "version": "4.0",
@@ -214,14 +218,14 @@
         "start_at": null,
         "end_at": "2027-02-01T11:59:00+08:00",
         "status": "进行中",
-        "days_remaining": 37,
+        "days_remaining": 36,
         "confidence": "high",
         "sources": [
           {
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1284132517143642133",
-            "fetched_at": "2026-12-26T15:38:28+08:00"
+            "fetched_at": "2026-12-27T04:14:35+08:00"
           }
         ],
         "version": "4.0",
@@ -240,14 +244,14 @@
         "start_at": null,
         "end_at": "2027-02-01T11:59:00+08:00",
         "status": "进行中",
-        "days_remaining": 37,
+        "days_remaining": 36,
         "confidence": "high",
         "sources": [
           {
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1284129940209401877",
-            "fetched_at": "2026-12-26T15:38:28+08:00"
+            "fetched_at": "2026-12-27T04:14:35+08:00"
           }
         ],
         "version": "4.0",
@@ -266,54 +270,51 @@
         "url": "https://www.bilibili.com/opus/1262370036001013827",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-26T15:38:37+08:00"
+        "checked_at": "2026-12-27T04:14:35+08:00"
       },
       {
         "title": "啪嗒♪啪嗒♪啪嗒啪嗒啪嗒♪",
         "url": "https://www.bilibili.com/video/BV1w5na61EAx",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-26T15:38:37+08:00"
+        "checked_at": "2026-12-27T04:14:35+08:00"
       },
       {
         "title": "先约电台傍晚频道 | 锁暝",
         "url": "https://www.bilibili.com/video/BV1Arnt6rEvX",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-26T15:38:37+08:00"
+        "checked_at": "2026-12-27T04:14:35+08:00"
       },
       {
         "title": "#鸣潮# 朝月良辰",
         "url": "https://www.bilibili.com/opus/1262721136687317000",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-26T15:38:37+08:00"
+        "checked_at": "2026-12-27T04:14:35+08:00"
       },
       {
         "title": "《鸣潮》世界观PV | 超验TRANSCENDO",
         "url": "https://www.bilibili.com/video/BV1p8nh61Efm",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-26T15:38:37+08:00"
+        "checked_at": "2026-12-27T04:14:35+08:00"
       },
       {
         "title": "#鸣潮# #鸣潮3.7版本# 登录累计领取10连唤取赠礼！",
         "url": "https://www.bilibili.com/opus/1262988393168502807",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-26T15:38:37+08:00"
+        "checked_at": "2026-12-27T04:14:35+08:00"
       }
     ],
-    "facts_checked_at": "2026-12-26T15:38:37+08:00",
+    "facts_checked_at": "2026-12-27T04:14:35+08:00",
     "pact_banners": [],
-    "next_node_at": "2027-02-01T11:59:00+08:00",
-    "next_node_label": "本期卡池结束（怒 烬中重燃）",
-    "next_node_kind": "pool_end",
     "next_node_source": "bili-dynamics",
     "icon_url_fallback": "https://i2.hdslb.com/bfs/face/fcd9d7e3160d552562987e8ae0094254c548d107.jpg",
-    "icon_url_local": "https://i2.hdslb.com/bfs/face/fcd9d7e3160d552562987e8ae0094254c548d107.jpg",
+    "icon_url_local": null,
     "preview_images_fallback": [
-      "https://yangziyuezy.github.io/GameNewsPull/img/ed0971ade0bd28e6.jpg"
+      "/img/ed0971ade0bd28e6.jpg"
     ],
     "preview_images_local": [
       "img/ed0971ade0bd28e6.jpg"

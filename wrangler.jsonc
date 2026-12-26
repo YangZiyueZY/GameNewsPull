@@ -1,15 +1,26 @@
-// Cloudflare Workers（静态资源）部署配置。
+// Cloudflare Workers 部署配置：静态资源（docs/）+ /api/bili/* 视频解析/流代理 Worker 入口。
 // 本站是纯静态构建，产物在 docs/（vite outDir = ../../docs），不是 Cloudflare 自动检测的 dist/。
 // Workers Builds 设置：构建命令 `npm run build`，部署命令 `npx wrangler deploy`（输出目录由本文件决定，不用填）。
 // 此前没有本文件时，wrangler 会自动 setup（按 Vite 猜输出 dist/）并写出缺少 assets.directory 的配置，
 // 部署报错：The `assets` property in your configuration is missing the required `directory` property.
+//
+// 2026-12-27 起：main 指向 Worker 入口（apps/worker/src/index.ts，B 站视频解析/流代理）；
+// assets.run_worker_first 只把 /api/bili/* 路由给 Worker；/api/v1/*、/feed.json、/img/* 等
+// 仍由静态资源直接服务（_headers 的缓存/CORS 规则不变），不要改成全站 run_worker_first。
+// Worker 接口、Secret（BILIBILI_COOKIE）与安全说明见 apps/worker/README.md。
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "gamenewspull",
+  "main": "apps/worker/src/index.ts",
   "compatibility_date": "2026-12-17",
-  "observability": { "enabled": true },
+  // 观测：保留 enabled；redact_query_string 去掉请求 URL 的查询串，避免 /api/bili/stream 的签名参数进入日志
+  "observability": { "enabled": true, "redact_query_string": true },
   "assets": {
     "directory": "./docs",
+    // 静态资源绑定：Worker 用 env.ASSETS.fetch(request) 兜底转发非 /api/bili/* 请求（wrangler dev 本地预览也用它）
+    "binding": "ASSETS",
+    // 仅 /api/bili/* 先经 Worker（/api/bili/play、/api/bili/stream）；其余路径保持「静态资源直接服务」的既有行为
+    "run_worker_first": ["/api/bili/*"],
     // 站点只有根页面 + 静态 JSON/图片，路由用 #hash，不需要 SPA 回退；缺失资源保持 404 更利于排查
     "not_found_handling": "none"
   }

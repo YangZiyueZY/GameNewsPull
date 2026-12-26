@@ -1,8 +1,8 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-26T15:38:37+08:00",
-  "generated_at_utc": "2026-12-26T07:38:37.000Z",
+  "generated_at": "2026-12-27T04:14:35+08:00",
+  "generated_at_utc": "2026-12-26T20:14:35.000Z",
   "counts": {
     "games": 13,
     "news": 500,
@@ -12,385 +12,385 @@
   "endpoints": [
     {
       "path": "index.json",
-      "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1/index.json",
-      "raw_url": "https://raw.githubusercontent.com/YangZiyueZY/GameNewsPull/main/docs/api/v1/index.json",
+      "url": "/api/v1/index.json",
+      "raw_url": "/api/v1/index.json",
       "description": "端点总览（自描述：地址、条数、更新时刻）",
       "count": null,
-      "updated_at": "2026-12-26T15:38:37+08:00"
+      "updated_at": "2026-12-27T04:14:35+08:00"
     },
     {
       "path": "news.json",
-      "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1/news.json",
-      "raw_url": "https://raw.githubusercontent.com/YangZiyueZY/GameNewsPull/main/docs/api/v1/news.json",
-      "description": "全量资讯（按 published_at 倒序，图片含 CDN/回退/本地三地址）",
+      "url": "/api/v1/news.json",
+      "raw_url": "/api/v1/news.json",
+      "description": "全量资讯（按 published_at 倒序，图片含站点地址 / 兼容回退 / 本地相对路径）",
       "count": 500,
-      "updated_at": "2026-12-26T15:38:37+08:00"
+      "updated_at": "2026-12-27T04:14:35+08:00"
     },
     {
       "path": "news/latest.json",
-      "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1/news/latest.json",
-      "raw_url": "https://raw.githubusercontent.com/YangZiyueZY/GameNewsPull/main/docs/api/v1/news/latest.json",
+      "url": "/api/v1/news/latest.json",
+      "raw_url": "/api/v1/news/latest.json",
       "description": "最新 50 条资讯（嵌入方通常只读这个）",
       "count": 50,
-      "updated_at": "2026-12-26T15:38:37+08:00"
+      "updated_at": "2026-12-27T04:14:35+08:00"
     },
     {
       "path": "games.json",
-      "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1/games.json",
-      "raw_url": "https://raw.githubusercontent.com/YangZiyueZY/GameNewsPull/main/docs/api/v1/games.json",
+      "url": "/api/v1/games.json",
+      "raw_url": "/api/v1/games.json",
       "description": "全部游戏状态（含 up_banners 的 confidence/sources）",
       "count": 13,
-      "updated_at": "2026-12-26T15:38:37+08:00"
+      "updated_at": "2026-12-27T04:14:35+08:00"
     },
     {
       "path": "games/genshin.json",
-      "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1/games/genshin.json",
-      "raw_url": "https://raw.githubusercontent.com/YangZiyueZY/GameNewsPull/main/docs/api/v1/games/genshin.json",
+      "url": "/api/v1/games/genshin.json",
+      "raw_url": "/api/v1/games/genshin.json",
       "description": "单款游戏状态：原神",
       "count": 1,
-      "updated_at": "2026-12-26T15:38:37+08:00"
+      "updated_at": "2026-12-27T04:14:35+08:00"
     },
     {
       "path": "games/genshin/news.json",
-      "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1/games/genshin/news.json",
-      "raw_url": "https://raw.githubusercontent.com/YangZiyueZY/GameNewsPull/main/docs/api/v1/games/genshin/news.json",
+      "url": "/api/v1/games/genshin/news.json",
+      "raw_url": "/api/v1/games/genshin/news.json",
       "description": "原神 的全部资讯（按 published_at 倒序）",
       "count": 52,
-      "updated_at": "2026-12-26T15:38:37+08:00"
+      "updated_at": "2026-12-27T04:14:35+08:00"
     },
     {
       "path": "games/genshin/media.json",
-      "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1/games/genshin/media.json",
-      "raw_url": "https://raw.githubusercontent.com/YangZiyueZY/GameNewsPull/main/docs/api/v1/games/genshin/media.json",
+      "url": "/api/v1/games/genshin/media.json",
+      "raw_url": "/api/v1/games/genshin/media.json",
       "description": "原神 的官方影像（PV / 前瞻 / 短片）",
       "count": 19,
-      "updated_at": "2026-12-26T15:38:37+08:00"
+      "updated_at": "2026-12-27T04:14:35+08:00"
     },
     {
       "path": "games/zzz.json",
-      "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1/games/zzz.json",
-      "raw_url": "https://raw.githubusercontent.com/YangZiyueZY/GameNewsPull/main/docs/api/v1/games/zzz.json",
+      "url": "/api/v1/games/zzz.json",
+      "raw_url": "/api/v1/games/zzz.json",
       "description": "单款游戏状态：绝区零",
       "count": 1,
-      "updated_at": "2026-12-26T15:38:37+08:00"
+      "updated_at": "2026-12-27T04:14:35+08:00"
     },
     {
       "path": "games/zzz/news.json",
-      "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1/games/zzz/news.json",
-      "raw_url": "https://raw.githubusercontent.com/YangZiyueZY/GameNewsPull/main/docs/api/v1/games/zzz/news.json",
+      "url": "/api/v1/games/zzz/news.json",
+      "raw_url": "/api/v1/games/zzz/news.json",
       "description": "绝区零 的全部资讯（按 published_at 倒序）",
       "count": 17,
-      "updated_at": "2026-12-26T15:38:37+08:00"
+      "updated_at": "2026-12-27T04:14:35+08:00"
     },
     {
       "path": "games/zzz/media.json",
-      "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1/games/zzz/media.json",
-      "raw_url": "https://raw.githubusercontent.com/YangZiyueZY/GameNewsPull/main/docs/api/v1/games/zzz/media.json",
+      "url": "/api/v1/games/zzz/media.json",
+      "raw_url": "/api/v1/games/zzz/media.json",
       "description": "绝区零 的官方影像（PV / 前瞻 / 短片）",
       "count": 7,
-      "updated_at": "2026-12-26T15:38:37+08:00"
+      "updated_at": "2026-12-27T04:14:35+08:00"
     },
     {
       "path": "games/hsr.json",
-      "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1/games/hsr.json",
-      "raw_url": "https://raw.githubusercontent.com/YangZiyueZY/GameNewsPull/main/docs/api/v1/games/hsr.json",
+      "url": "/api/v1/games/hsr.json",
+      "raw_url": "/api/v1/games/hsr.json",
       "description": "单款游戏状态：崩坏：星穹铁道",
       "count": 1,
-      "updated_at": "2026-12-26T15:38:37+08:00"
+      "updated_at": "2026-12-27T04:14:35+08:00"
     },
     {
       "path": "games/hsr/news.json",
-      "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1/games/hsr/news.json",
-      "raw_url": "https://raw.githubusercontent.com/YangZiyueZY/GameNewsPull/main/docs/api/v1/games/hsr/news.json",
+      "url": "/api/v1/games/hsr/news.json",
+      "raw_url": "/api/v1/games/hsr/news.json",
       "description": "崩坏：星穹铁道 的全部资讯（按 published_at 倒序）",
       "count": 32,
-      "updated_at": "2026-12-26T15:38:37+08:00"
+      "updated_at": "2026-12-27T04:14:35+08:00"
     },
     {
       "path": "games/hsr/media.json",
-      "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1/games/hsr/media.json",
-      "raw_url": "https://raw.githubusercontent.com/YangZiyueZY/GameNewsPull/main/docs/api/v1/games/hsr/media.json",
+      "url": "/api/v1/games/hsr/media.json",
+      "raw_url": "/api/v1/games/hsr/media.json",
       "description": "崩坏：星穹铁道 的官方影像（PV / 前瞻 / 短片）",
       "count": 11,
-      "updated_at": "2026-12-26T15:38:37+08:00"
+      "updated_at": "2026-12-27T04:14:35+08:00"
     },
     {
       "path": "games/petitplanet.json",
-      "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1/games/petitplanet.json",
-      "raw_url": "https://raw.githubusercontent.com/YangZiyueZY/GameNewsPull/main/docs/api/v1/games/petitplanet.json",
+      "url": "/api/v1/games/petitplanet.json",
+      "raw_url": "/api/v1/games/petitplanet.json",
       "description": "单款游戏状态：星布谷地",
       "count": 1,
-      "updated_at": "2026-12-26T15:38:37+08:00"
+      "updated_at": "2026-12-27T04:14:35+08:00"
     },
     {
       "path": "games/petitplanet/news.json",
-      "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1/games/petitplanet/news.json",
-      "raw_url": "https://raw.githubusercontent.com/YangZiyueZY/GameNewsPull/main/docs/api/v1/games/petitplanet/news.json",
+      "url": "/api/v1/games/petitplanet/news.json",
+      "raw_url": "/api/v1/games/petitplanet/news.json",
       "description": "星布谷地 的全部资讯（按 published_at 倒序）",
       "count": 53,
-      "updated_at": "2026-12-26T15:38:37+08:00"
+      "updated_at": "2026-12-27T04:14:35+08:00"
     },
     {
       "path": "games/petitplanet/media.json",
-      "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1/games/petitplanet/media.json",
-      "raw_url": "https://raw.githubusercontent.com/YangZiyueZY/GameNewsPull/main/docs/api/v1/games/petitplanet/media.json",
+      "url": "/api/v1/games/petitplanet/media.json",
+      "raw_url": "/api/v1/games/petitplanet/media.json",
       "description": "星布谷地 的官方影像（PV / 前瞻 / 短片）",
       "count": 8,
-      "updated_at": "2026-12-26T15:38:37+08:00"
+      "updated_at": "2026-12-27T04:14:35+08:00"
     },
     {
       "path": "games/nexusanima.json",
-      "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1/games/nexusanima.json",
-      "raw_url": "https://raw.githubusercontent.com/YangZiyueZY/GameNewsPull/main/docs/api/v1/games/nexusanima.json",
+      "url": "/api/v1/games/nexusanima.json",
+      "raw_url": "/api/v1/games/nexusanima.json",
       "description": "单款游戏状态：崩坏：因缘精灵",
       "count": 1,
-      "updated_at": "2026-12-26T15:38:37+08:00"
+      "updated_at": "2026-12-27T04:14:35+08:00"
     },
     {
       "path": "games/nexusanima/news.json",
-      "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1/games/nexusanima/news.json",
-      "raw_url": "https://raw.githubusercontent.com/YangZiyueZY/GameNewsPull/main/docs/api/v1/games/nexusanima/news.json",
+      "url": "/api/v1/games/nexusanima/news.json",
+      "raw_url": "/api/v1/games/nexusanima/news.json",
       "description": "崩坏：因缘精灵 的全部资讯（按 published_at 倒序）",
       "count": 5,
-      "updated_at": "2026-12-26T15:38:37+08:00"
+      "updated_at": "2026-12-27T04:14:35+08:00"
     },
     {
       "path": "games/nexusanima/media.json",
-      "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1/games/nexusanima/media.json",
-      "raw_url": "https://raw.githubusercontent.com/YangZiyueZY/GameNewsPull/main/docs/api/v1/games/nexusanima/media.json",
+      "url": "/api/v1/games/nexusanima/media.json",
+      "raw_url": "/api/v1/games/nexusanima/media.json",
       "description": "崩坏：因缘精灵 的官方影像（PV / 前瞻 / 短片）",
       "count": 1,
-      "updated_at": "2026-12-26T15:38:37+08:00"
+      "updated_at": "2026-12-27T04:14:35+08:00"
     },
     {
       "path": "games/arknights.json",
-      "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1/games/arknights.json",
-      "raw_url": "https://raw.githubusercontent.com/YangZiyueZY/GameNewsPull/main/docs/api/v1/games/arknights.json",
+      "url": "/api/v1/games/arknights.json",
+      "raw_url": "/api/v1/games/arknights.json",
       "description": "单款游戏状态：明日方舟",
       "count": 1,
-      "updated_at": "2026-12-26T15:38:37+08:00"
+      "updated_at": "2026-12-27T04:14:35+08:00"
     },
     {
       "path": "games/arknights/news.json",
-      "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1/games/arknights/news.json",
-      "raw_url": "https://raw.githubusercontent.com/YangZiyueZY/GameNewsPull/main/docs/api/v1/games/arknights/news.json",
+      "url": "/api/v1/games/arknights/news.json",
+      "raw_url": "/api/v1/games/arknights/news.json",
       "description": "明日方舟 的全部资讯（按 published_at 倒序）",
       "count": 33,
-      "updated_at": "2026-12-26T15:38:37+08:00"
+      "updated_at": "2026-12-27T04:14:35+08:00"
     },
     {
       "path": "games/arknights/media.json",
-      "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1/games/arknights/media.json",
-      "raw_url": "https://raw.githubusercontent.com/YangZiyueZY/GameNewsPull/main/docs/api/v1/games/arknights/media.json",
+      "url": "/api/v1/games/arknights/media.json",
+      "raw_url": "/api/v1/games/arknights/media.json",
       "description": "明日方舟 的官方影像（PV / 前瞻 / 短片）",
       "count": 11,
-      "updated_at": "2026-12-26T15:38:37+08:00"
+      "updated_at": "2026-12-27T04:14:35+08:00"
     },
     {
       "path": "games/endfield.json",
-      "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1/games/endfield.json",
-      "raw_url": "https://raw.githubusercontent.com/YangZiyueZY/GameNewsPull/main/docs/api/v1/games/endfield.json",
+      "url": "/api/v1/games/endfield.json",
+      "raw_url": "/api/v1/games/endfield.json",
       "description": "单款游戏状态：明日方舟：终末地",
       "count": 1,
-      "updated_at": "2026-12-26T15:38:37+08:00"
+      "updated_at": "2026-12-27T04:14:35+08:00"
     },
     {
       "path": "games/endfield/news.json",
-      "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1/games/endfield/news.json",
-      "raw_url": "https://raw.githubusercontent.com/YangZiyueZY/GameNewsPull/main/docs/api/v1/games/endfield/news.json",
+      "url": "/api/v1/games/endfield/news.json",
+      "raw_url": "/api/v1/games/endfield/news.json",
       "description": "明日方舟：终末地 的全部资讯（按 published_at 倒序）",
       "count": 24,
-      "updated_at": "2026-12-26T15:38:37+08:00"
+      "updated_at": "2026-12-27T04:14:35+08:00"
     },
     {
       "path": "games/endfield/media.json",
-      "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1/games/endfield/media.json",
-      "raw_url": "https://raw.githubusercontent.com/YangZiyueZY/GameNewsPull/main/docs/api/v1/games/endfield/media.json",
+      "url": "/api/v1/games/endfield/media.json",
+      "raw_url": "/api/v1/games/endfield/media.json",
       "description": "明日方舟：终末地 的官方影像（PV / 前瞻 / 短片）",
       "count": 11,
-      "updated_at": "2026-12-26T15:38:37+08:00"
+      "updated_at": "2026-12-27T04:14:35+08:00"
     },
     {
       "path": "games/wutheringwaves.json",
-      "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1/games/wutheringwaves.json",
-      "raw_url": "https://raw.githubusercontent.com/YangZiyueZY/GameNewsPull/main/docs/api/v1/games/wutheringwaves.json",
+      "url": "/api/v1/games/wutheringwaves.json",
+      "raw_url": "/api/v1/games/wutheringwaves.json",
       "description": "单款游戏状态：鸣潮",
       "count": 1,
-      "updated_at": "2026-12-26T15:38:37+08:00"
+      "updated_at": "2026-12-27T04:14:35+08:00"
     },
     {
       "path": "games/wutheringwaves/news.json",
-      "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1/games/wutheringwaves/news.json",
-      "raw_url": "https://raw.githubusercontent.com/YangZiyueZY/GameNewsPull/main/docs/api/v1/games/wutheringwaves/news.json",
+      "url": "/api/v1/games/wutheringwaves/news.json",
+      "raw_url": "/api/v1/games/wutheringwaves/news.json",
       "description": "鸣潮 的全部资讯（按 published_at 倒序）",
       "count": 85,
-      "updated_at": "2026-12-26T15:38:37+08:00"
+      "updated_at": "2026-12-27T04:14:35+08:00"
     },
     {
       "path": "games/wutheringwaves/media.json",
-      "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1/games/wutheringwaves/media.json",
-      "raw_url": "https://raw.githubusercontent.com/YangZiyueZY/GameNewsPull/main/docs/api/v1/games/wutheringwaves/media.json",
+      "url": "/api/v1/games/wutheringwaves/media.json",
+      "raw_url": "/api/v1/games/wutheringwaves/media.json",
       "description": "鸣潮 的官方影像（PV / 前瞻 / 短片）",
       "count": 18,
-      "updated_at": "2026-12-26T15:38:37+08:00"
+      "updated_at": "2026-12-27T04:14:35+08:00"
     },
     {
       "path": "games/bluearchive.json",
-      "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1/games/bluearchive.json",
-      "raw_url": "https://raw.githubusercontent.com/YangZiyueZY/GameNewsPull/main/docs/api/v1/games/bluearchive.json",
+      "url": "/api/v1/games/bluearchive.json",
+      "raw_url": "/api/v1/games/bluearchive.json",
       "description": "单款游戏状态：蔚蓝档案",
       "count": 1,
-      "updated_at": "2026-12-26T15:38:37+08:00"
+      "updated_at": "2026-12-27T04:14:35+08:00"
     },
     {
       "path": "games/bluearchive/news.json",
-      "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1/games/bluearchive/news.json",
-      "raw_url": "https://raw.githubusercontent.com/YangZiyueZY/GameNewsPull/main/docs/api/v1/games/bluearchive/news.json",
+      "url": "/api/v1/games/bluearchive/news.json",
+      "raw_url": "/api/v1/games/bluearchive/news.json",
       "description": "蔚蓝档案 的全部资讯（按 published_at 倒序）",
       "count": 26,
-      "updated_at": "2026-12-26T15:38:37+08:00"
+      "updated_at": "2026-12-27T04:14:35+08:00"
     },
     {
       "path": "games/bluearchive/media.json",
-      "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1/games/bluearchive/media.json",
-      "raw_url": "https://raw.githubusercontent.com/YangZiyueZY/GameNewsPull/main/docs/api/v1/games/bluearchive/media.json",
+      "url": "/api/v1/games/bluearchive/media.json",
+      "raw_url": "/api/v1/games/bluearchive/media.json",
       "description": "蔚蓝档案 的官方影像（PV / 前瞻 / 短片）",
       "count": 3,
-      "updated_at": "2026-12-26T15:38:37+08:00"
+      "updated_at": "2026-12-27T04:14:35+08:00"
     },
     {
       "path": "games/azurpromilia.json",
-      "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1/games/azurpromilia.json",
-      "raw_url": "https://raw.githubusercontent.com/YangZiyueZY/GameNewsPull/main/docs/api/v1/games/azurpromilia.json",
+      "url": "/api/v1/games/azurpromilia.json",
+      "raw_url": "/api/v1/games/azurpromilia.json",
       "description": "单款游戏状态：蓝色星原：旅谣",
       "count": 1,
-      "updated_at": "2026-12-26T15:38:37+08:00"
+      "updated_at": "2026-12-27T04:14:35+08:00"
     },
     {
       "path": "games/azurpromilia/news.json",
-      "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1/games/azurpromilia/news.json",
-      "raw_url": "https://raw.githubusercontent.com/YangZiyueZY/GameNewsPull/main/docs/api/v1/games/azurpromilia/news.json",
+      "url": "/api/v1/games/azurpromilia/news.json",
+      "raw_url": "/api/v1/games/azurpromilia/news.json",
       "description": "蓝色星原：旅谣 的全部资讯（按 published_at 倒序）",
       "count": 31,
-      "updated_at": "2026-12-26T15:38:37+08:00"
+      "updated_at": "2026-12-27T04:14:35+08:00"
     },
     {
       "path": "games/azurpromilia/media.json",
-      "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1/games/azurpromilia/media.json",
-      "raw_url": "https://raw.githubusercontent.com/YangZiyueZY/GameNewsPull/main/docs/api/v1/games/azurpromilia/media.json",
+      "url": "/api/v1/games/azurpromilia/media.json",
+      "raw_url": "/api/v1/games/azurpromilia/media.json",
       "description": "蓝色星原：旅谣 的官方影像（PV / 前瞻 / 短片）",
       "count": 8,
-      "updated_at": "2026-12-26T15:38:37+08:00"
+      "updated_at": "2026-12-27T04:14:35+08:00"
     },
     {
       "path": "games/silverpalace.json",
-      "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1/games/silverpalace.json",
-      "raw_url": "https://raw.githubusercontent.com/YangZiyueZY/GameNewsPull/main/docs/api/v1/games/silverpalace.json",
+      "url": "/api/v1/games/silverpalace.json",
+      "raw_url": "/api/v1/games/silverpalace.json",
       "description": "单款游戏状态：白银之城",
       "count": 1,
-      "updated_at": "2026-12-26T15:38:37+08:00"
+      "updated_at": "2026-12-27T04:14:35+08:00"
     },
     {
       "path": "games/silverpalace/news.json",
-      "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1/games/silverpalace/news.json",
-      "raw_url": "https://raw.githubusercontent.com/YangZiyueZY/GameNewsPull/main/docs/api/v1/games/silverpalace/news.json",
+      "url": "/api/v1/games/silverpalace/news.json",
+      "raw_url": "/api/v1/games/silverpalace/news.json",
       "description": "白银之城 的全部资讯（按 published_at 倒序）",
       "count": 47,
-      "updated_at": "2026-12-26T15:38:37+08:00"
+      "updated_at": "2026-12-27T04:14:35+08:00"
     },
     {
       "path": "games/silverpalace/media.json",
-      "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1/games/silverpalace/media.json",
-      "raw_url": "https://raw.githubusercontent.com/YangZiyueZY/GameNewsPull/main/docs/api/v1/games/silverpalace/media.json",
+      "url": "/api/v1/games/silverpalace/media.json",
+      "raw_url": "/api/v1/games/silverpalace/media.json",
       "description": "白银之城 的官方影像（PV / 前瞻 / 短片）",
       "count": 10,
-      "updated_at": "2026-12-26T15:38:37+08:00"
+      "updated_at": "2026-12-27T04:14:35+08:00"
     },
     {
       "path": "games/azurlane.json",
-      "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1/games/azurlane.json",
-      "raw_url": "https://raw.githubusercontent.com/YangZiyueZY/GameNewsPull/main/docs/api/v1/games/azurlane.json",
+      "url": "/api/v1/games/azurlane.json",
+      "raw_url": "/api/v1/games/azurlane.json",
       "description": "单款游戏状态：碧蓝航线",
       "count": 1,
-      "updated_at": "2026-12-26T15:38:37+08:00"
+      "updated_at": "2026-12-27T04:14:35+08:00"
     },
     {
       "path": "games/azurlane/news.json",
-      "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1/games/azurlane/news.json",
-      "raw_url": "https://raw.githubusercontent.com/YangZiyueZY/GameNewsPull/main/docs/api/v1/games/azurlane/news.json",
+      "url": "/api/v1/games/azurlane/news.json",
+      "raw_url": "/api/v1/games/azurlane/news.json",
       "description": "碧蓝航线 的全部资讯（按 published_at 倒序）",
       "count": 63,
-      "updated_at": "2026-12-26T15:38:37+08:00"
+      "updated_at": "2026-12-27T04:14:35+08:00"
     },
     {
       "path": "games/azurlane/media.json",
-      "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1/games/azurlane/media.json",
-      "raw_url": "https://raw.githubusercontent.com/YangZiyueZY/GameNewsPull/main/docs/api/v1/games/azurlane/media.json",
+      "url": "/api/v1/games/azurlane/media.json",
+      "raw_url": "/api/v1/games/azurlane/media.json",
       "description": "碧蓝航线 的官方影像（PV / 前瞻 / 短片）",
       "count": 6,
-      "updated_at": "2026-12-26T15:38:37+08:00"
+      "updated_at": "2026-12-27T04:14:35+08:00"
     },
     {
       "path": "games/yh.json",
-      "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1/games/yh.json",
-      "raw_url": "https://raw.githubusercontent.com/YangZiyueZY/GameNewsPull/main/docs/api/v1/games/yh.json",
+      "url": "/api/v1/games/yh.json",
+      "raw_url": "/api/v1/games/yh.json",
       "description": "单款游戏状态：异环",
       "count": 1,
-      "updated_at": "2026-12-26T15:38:37+08:00"
+      "updated_at": "2026-12-27T04:14:35+08:00"
     },
     {
       "path": "games/yh/news.json",
-      "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1/games/yh/news.json",
-      "raw_url": "https://raw.githubusercontent.com/YangZiyueZY/GameNewsPull/main/docs/api/v1/games/yh/news.json",
+      "url": "/api/v1/games/yh/news.json",
+      "raw_url": "/api/v1/games/yh/news.json",
       "description": "异环 的全部资讯（按 published_at 倒序）",
       "count": 32,
-      "updated_at": "2026-12-26T15:38:37+08:00"
+      "updated_at": "2026-12-27T04:14:35+08:00"
     },
     {
       "path": "games/yh/media.json",
-      "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1/games/yh/media.json",
-      "raw_url": "https://raw.githubusercontent.com/YangZiyueZY/GameNewsPull/main/docs/api/v1/games/yh/media.json",
+      "url": "/api/v1/games/yh/media.json",
+      "raw_url": "/api/v1/games/yh/media.json",
       "description": "异环 的官方影像（PV / 前瞻 / 短片）",
       "count": 11,
-      "updated_at": "2026-12-26T15:38:37+08:00"
+      "updated_at": "2026-12-27T04:14:35+08:00"
     },
     {
       "path": "media.json",
-      "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1/media.json",
-      "raw_url": "https://raw.githubusercontent.com/YangZiyueZY/GameNewsPull/main/docs/api/v1/media.json",
+      "url": "/api/v1/media.json",
+      "raw_url": "/api/v1/media.json",
       "description": "版本 PV / 角色 PV 等影像条目",
       "count": 124,
-      "updated_at": "2026-12-26T15:38:37+08:00"
+      "updated_at": "2026-12-27T04:14:35+08:00"
     },
     {
       "path": "images.json",
-      "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1/images.json",
-      "raw_url": "https://raw.githubusercontent.com/YangZiyueZY/GameNewsPull/main/docs/api/v1/images.json",
-      "description": "静态图片索引：游戏图标 / 前瞻图 / 影像封面 / 资讯图，含三地址与使用位置",
+      "url": "/api/v1/images.json",
+      "raw_url": "/api/v1/images.json",
+      "description": "静态图片索引：游戏图标 / 前瞻图 / 影像封面 / 资讯图，含站点地址、兼容回退、本地路径与使用位置",
       "count": 1144,
-      "updated_at": "2026-12-26T15:38:37+08:00"
+      "updated_at": "2026-12-27T04:14:35+08:00"
     },
     {
       "path": "birthdays.json",
-      "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1/birthdays.json",
-      "raw_url": "https://raw.githubusercontent.com/YangZiyueZY/GameNewsPull/main/docs/api/v1/birthdays.json",
+      "url": "/api/v1/birthdays.json",
+      "raw_url": "/api/v1/birthdays.json",
       "description": "角色生日（按游戏聚合，只含有生日的游戏）",
       "count": 1,
-      "updated_at": "2026-12-26T15:38:37+08:00"
+      "updated_at": "2026-12-27T04:14:35+08:00"
     },
     {
       "path": "feed.json",
-      "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1/feed.json",
-      "raw_url": "https://raw.githubusercontent.com/YangZiyueZY/GameNewsPull/main/docs/api/v1/feed.json",
+      "url": "/api/v1/feed.json",
+      "raw_url": "/api/v1/feed.json",
       "description": "全量镜像：与站点 docs/feed.json 同构（需要 ui/data 全量字段时用它）",
       "count": null,
-      "updated_at": "2026-12-26T15:38:37+08:00"
+      "updated_at": "2026-12-27T04:14:35+08:00"
     }
   ],
   "cdn": {
-    "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
-    "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
+    "images": "/img",
+    "api": "/api/v1"
   },
-  "note": "静态只读 API：全部为纯 JSON 文件，无鉴权、无频控；主入口走 jsDelivr（响应自带 ACAO: *，可直接在浏览器 fetch），raw_url 为回退地址。时间字段为东八区 ISO（+08:00），generated_at_utc 为同一时刻的 UTC 表示。",
-  "rate_limit_note": "GitHub/jsDelivr 侧的缓存策略决定刷新延迟（通常数分钟）；建议客户端本地缓存 30 分钟以上。"
+  "note": "静态只读 API：全部为纯 JSON 文件，无鉴权、无频控。本站托管于 Cloudflare Workers，API、图片与站点同源：cdn 字段为站点基址（默认根相对 /api/v1、/img，配置 SITE_BASE_URL 后为站点绝对地址）；endpoints[].raw_url 为兼容保留字段，与 url 相同。响应带 Access-Control-Allow-Origin: *，可直接跨站 fetch。时间字段为东八区 ISO（+08:00），generated_at_utc 为同一时刻的 UTC 表示。",
+  "rate_limit_note": "数据由 GitHub Actions 每天北京时间 09:30 刷新一次；Cloudflare 边缘按 _headers 规则缓存 /api/v1/* 与 /feed.json 5 分钟（Cache-Control: public, max-age=300）。建议客户端本地缓存 30 分钟以上，并以 generated_at 判断新旧。"
 }

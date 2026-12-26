@@ -4,8 +4,9 @@
 官方影像、最新动态，以及页面用到的全部静态图片，都可以通过下面的只读 JSON 端点取到。
 
 - **无需鉴权、无需 Key**：全部是构建时生成的静态 JSON。
-- **主入口 jsDelivr**（响应自带 `Access-Control-Allow-Origin: *`），**回退** raw.githubusercontent；
-  页面自身则从同源相对路径读取，三个基址内容一致。
+- **本站托管于 Cloudflare Workers**：API、图片与站点**同源**，统一从当前站点源（`https://<worker>.<subdomain>.workers.dev` 或自定义域）的 `/api/v1/`、`/img/` 读取；
+  不直连 GitHub，也不经过任何第三方 CDN / GitHub 代理。
+- **CORS 与缓存**：`_headers` 给 `/api/v1/*`、`/feed.json` 设置 `Access-Control-Allow-Origin: *` 与 `Cache-Control: public, max-age=300`，第三方可直接 fetch。
 - 服务端接口、写接口、鉴权：**本期不提供**（决策 q11=A / q12=A）。
 
 > 本文档由构建流程复制到 `docs/api/README.md` 与 `apps/web/public/api/README.md`。
@@ -16,7 +17,8 @@
 ## 0. 一分钟接入
 
 ```js
-const BASE = 'https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1';
+// 站点 API 与页面同源：用当前站点源 + /api/v1 拼出基址
+const BASE = new URL('/api/v1', location.origin).href;
 
 // ① 先看有哪些游戏、多少个端点
 const index = await fetch(BASE + '/index.json').then(r => r.json());
@@ -28,7 +30,7 @@ const { game } = await fetch(BASE + '/games/endfield.json').then(r => r.json());
 const news  = await fetch(BASE + '/games/endfield/news.json').then(r => r.json());
 const media = await fetch(BASE + '/games/endfield/media.json').then(r => r.json());
 
-// ④ 页面用到的全部图片（含 CDN / 回退 / 站内本地三地址）
+// ④ 页面用到的全部图片（站点地址 / 兼容回退 / 本地相对路径）
 const images = await fetch(BASE + '/images.json').then(r => r.json());
 ```
 
@@ -36,13 +38,18 @@ const images = await fetch(BASE + '/images.json').then(r => r.json());
 
 | 用途 | 地址 |
 |---|---|
-| CDN（推荐，带 CORS） | `https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1/` |
-| 原始回退 | `https://raw.githubusercontent.com/YangZiyueZY/GameNewsPull/main/docs/api/v1/` |
-| 人类可读站点 | `https://yangziyuezy.github.io/GameNewsPull/` |
-| 图片 CDN 根 | `https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/` |
-| 图片回退根 | `https://yangziyuezy.github.io/GameNewsPull/img/` |
+| API 基址 | 当前站点源 + `/api/v1/`（如 `https://<worker>.<subdomain>.workers.dev/api/v1/`，或自定义域） |
+| 图片基址 | 当前站点源 + `/img/` |
+| 人类可读站点 | 当前站点源 `/` |
+| 数据与图片托管 | Cloudflare Workers 静态资源（`wrangler.jsonc` 的 `assets.directory = ./docs`） |
 
-站内自托管（Pages / 自建静态托管）时，把以上基址换成自己的 `/api/v1/` 与 `/img/` 即可。
+**基址来源与优先级**：
+
+1. 未设置 `SITE_BASE_URL`（默认）：生成物里的地址是**根相对路径**（`/api/v1/...`、`/img/...`），跟随实际访问源（workers.dev 或自定义域），换域名无需重建。
+2. 设置 `SITE_BASE_URL=https://<worker>.<subdomain>.workers.dev`（或自定义域，构建环境变量）：输出该站点下的**绝对地址**（`https://…/api/v1/...`、`https://…/img/...`）。
+   `index.json` 的 `cdn.api` / `cdn.images` 与所有 URL 字段同步切换；`*_local` 始终是相对 docs 根的 `img/xxx.jpg`。
+
+第三方嵌入方在浏览器里请使用**当前站点源**拼基址（如 `new URL('/api/v1', location.origin).href`），或直接使用 `index.json` 的 `cdn` 字段。
 
 ## 2. 响应信封
 
@@ -56,8 +63,8 @@ const images = await fetch(BASE + '/images.json').then(r => r.json());
   "generated_at_utc": "2026-11-29T14:08:13.000Z",
   "count": 50,
   "cdn": {
-    "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
-    "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
+    "images": "/img",
+    "api": "/api/v1"
   },
   "items": []
 }
@@ -70,7 +77,7 @@ const images = await fetch(BASE + '/images.json').then(r => r.json());
 | `generated_at` | string | 构建时刻，东八区 ISO（`+08:00`） |
 | `generated_at_utc` | string | 同一时刻的 UTC（`Z`）表示，供只认 UTC 的消费方对齐 |
 | `count` | number | `items` 条数；`index.json` 与 `feed.json` 为 `null` |
-| `cdn` | object | 图片与本 API 的 CDN 根地址 |
+| `cdn` | object | 图片与本 API 的站点根：默认根相对 `/img`、`/api/v1`；配置 `SITE_BASE_URL` 后为站点绝对地址 |
 | `items` | array | 数据数组 |
 
 `games/<key>.json` 是唯一例外：用 `game` 单对象代替 `items`（`count: 1`），
@@ -88,13 +95,16 @@ const images = await fetch(BASE + '/images.json').then(r => r.json());
 | `games/<key>/news.json` | 该游戏的全部资讯 | 卡片「最新动态」 |
 | `games/<key>/media.json` | 该游戏的官方影像 | 卡片「官方影像」 |
 | `media.json` | 全站官方影像（PV / 前瞻 / 短片） | 影像聚合页 |
-| `images.json` | **静态图片索引**：每张图的用途、三地址、使用位置 | 预加载、图片代理、离线校验 |
+| `images.json` | **静态图片索引**：每张图的用途、站点地址、兼容回退、本地路径、使用位置 | 预加载、图片代理、离线校验 |
 | `birthdays.json` | 角色生日（按游戏聚合，只含有生日的游戏） | 生日日历 |
 | `feed.json` | 全量 feed 镜像（与站点 `docs/feed.json` 同构，无信封） | 需要 `ui` / `publishers` 全量字段 |
 
 `<key>` 取值见 `games.json` 的 `items[].key`，例如 `genshin` / `hsr` / `zzz` / `endfield` /
 `arknights` / `wutheringwaves` / `bluearchive` / `azurpromilia` / `azurlane` / `yh` /
 `nexusanima` / `silverpalace` / `petitplanet`。
+
+`index.json` 的 `endpoints[]` 每项含 `path` / `url` / `raw_url` / `description` / `count` / `updated_at`：
+`url` 是站点基址 + 路径；`raw_url` 仅为**向后兼容**保留，始终与 `url` 相同（不再指向任何 GitHub 原始地址）。
 
 ## 4. 时间与空值约定
 
@@ -116,8 +126,8 @@ const images = await fetch(BASE + '/images.json').then(r => r.json());
 |---|---|---|
 | `key` | string | 稳定 slug，用于所有子路径 |
 | `game_name` | string | 中文名 |
-| `icon_url` | string\|null | 游戏图标（CDN 绝对地址；未本地化时可能是原始外链） |
-| `icon_url_fallback` | string\|null | 图标回退地址（Pages） |
+| `icon_url` | string\|null | 游戏图标主地址（站点同源 `/img/...` 或 `SITE_BASE_URL` 绝对地址；未本地化时可能是原始外链） |
+| `icon_url_fallback` | string\|null | 兼容保留的回退地址：与主地址相同（不再有第二个托管点） |
 | `icon_url_local` | string\|null | 图标站内相对路径（`img/xxx.jpg`） |
 | `publisher_key` | string | 厂商 key（与 `feed.publishers[]` 对应） |
 | `publisher_name` | string | 厂商名 |
@@ -157,8 +167,8 @@ const images = await fetch(BASE + '/images.json').then(r => r.json());
 | `preview_title` | string\|null | 前瞻节目标题 |
 | `preview_start_at` | string\|null | 前瞻首播/发布时间 |
 | `preview_replay_url` | string\|null | 回放地址（B 站视频） |
-| `preview_images` | string[] | 前瞻封面（CDN 绝对地址） |
-| `preview_images_fallback` | string[] | 对应的 Pages 回退地址，按下标对齐 |
+| `preview_images` | string[] | 前瞻封面主地址（站点同源 `/img/...` 或站点绝对地址） |
+| `preview_images_fallback` | string[] | 兼容保留的回退地址（与主地址相同），按下标对齐 |
 | `preview_images_local` | string[] | 对应的站内相对路径，按下标对齐 |
 
 ### 5.4 卡池与 UP 角色
@@ -266,7 +276,7 @@ const images = await fetch(BASE + '/images.json').then(r => r.json());
 | `url` | string | B 站原帖 / 视频 |
 | `published_at` | string | 发布时间（东八区 ISO） |
 | `type` | string | `video` / `forward` / `dynamic` |
-| `images` | `ApiImageRef[]` | 资讯图，三地址对象（见 §8） |
+| `images` | `ApiImageRef[]` | 资讯图，`{ url, fallback, local }` 对象（见 §8） |
 | `cover` | `ApiImageRef`\|null | 封面，无封面为 null |
 
 ## 7. 影像对象（media）
@@ -286,28 +296,28 @@ const images = await fetch(BASE + '/images.json').then(r => r.json());
 | `duration` | string\|null | `mm:ss` |
 | `url` | string | 视频页地址 |
 | `player_url` | string | 可直接 iframe 的播放器地址 |
-| `poster_url` | string\|null | 封面（CDN 绝对地址） |
-| `poster_url_fallback` | string\|null | 封面回退地址 |
+| `poster_url` | string\|null | 封面主地址（站点同源 `/img/...` 或站点绝对地址） |
+| `poster_url_fallback` | string\|null | 兼容保留的回退地址（与主地址相同） |
 | `poster_url_local` | string\|null | 封面站内相对路径 |
 | `source` | object\|null | `{ platform, official_mid, dynamic_url }` |
 
 ## 8. 图片资源（静态图片怎么取）
 
-页面里的所有图片都遵循**三地址降级**：`url` → `fallback` → `local`。
+图片与站点同源。每条图片引用是「站点主地址 → 兼容 fallback → local」三件套：
 
 ```json
 {
-  "url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/ab12.jpg",
-  "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/ab12.jpg",
+  "url": "/img/ab12.jpg",
+  "fallback": "/img/ab12.jpg",
   "local": "img/ab12.jpg"
 }
 ```
 
 | 字段 | 说明 |
 |---|---|
-| `url` | 首选地址。已本地化的图走 jsDelivr；未本地化的长尾图是**原始外链**（如 B 站） |
-| `fallback` | jsDelivr 不可用时回退到 Pages 站内绝对地址 |
-| `local` | 站内相对路径（`img/xxx.jpg`），自托管时拼自己的根即可；未本地化为 null |
+| `url` | 主地址。已本地化的图是站点地址（默认 `/img/xxx.jpg`，设置 `SITE_BASE_URL` 后为 `https://<站点>/img/xxx.jpg`）；未本地化的长尾图是**原始外链**（如 B 站） |
+| `fallback` | 兼容保留字段：与 `url` 相同。同源部署只有一个托管点，不再回退到 GitHub 或第三方 CDN |
+| `local` | 相对 docs 根的站内路径（`img/xxx.jpg`），与站点同源拼接即可；未本地化为 null |
 
 ### 8.1 各实体的图片字段
 
@@ -323,8 +333,8 @@ const images = await fetch(BASE + '/images.json').then(r => r.json());
 
 ```json
 {
-  "url": "https://cdn.jsdelivr.net/gh/.../docs/img/7b9eaa62e6d43d44.jpg",
-  "fallback": "https://yangziyuezy.github.io/GameNewsPull/img/7b9eaa62e6d43d44.jpg",
+  "url": "/img/7b9eaa62e6d43d44.jpg",
+  "fallback": "/img/7b9eaa62e6d43d44.jpg",
   "local": "img/7b9eaa62e6d43d44.jpg",
   "kind": "game_icon",
   "game_key": "arknights",
@@ -336,18 +346,18 @@ const images = await fetch(BASE + '/images.json').then(r => r.json());
 - `kind`：`game_icon` / `game_preview` / `media_poster` / `news_image` / `news_cover`。
 - `usages[]`：这张图在站点中出现的位置；`type` 为 `game` / `media` / `news`，`id` 对应游戏 key、影像 id、资讯 id。
 - 按 `url` 去重；同一张图被多处引用时合并 `usages`。
-- 想「预下载所有静态图」：取 `images.json`，筛 `local !== null`，按 `cdn.images + '/' + local.replace(/^img\//, '')` 拼地址。
+- 想「预下载所有静态图」：取 `images.json`，筛 `local !== null`，直接用 `url`；或按 `cdn.images + '/' + local.replace(/^img\//, '')` 拼地址（`cdn.images` 为 `/img` 或站点绝对地址）。
 
 ### 8.3 直接按路径取图
 
-图片文件本身也是公开静态资源，不经过 API：
+图片文件本身也是同源公开静态资源，不经过 API：
 
 ```
-https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/<sha1>.<ext>
-https://yangziyuezy.github.io/GameNewsPull/img/<sha1>.<ext>
+/img/<sha1>.<ext>                                  （相对当前站点源）
+https://<your-site>/img/<sha1>.<ext>               （站点绝对地址）
 ```
 
-`local` 字段就是 `img/<sha1>.<ext>` 这一相对路径。
+`local` 字段就是 `img/<sha1>.<ext>` 这一相对 docs 根的路径；`url` 字段是可直接引用的站点地址。
 
 ## 9. WebUI 区块 ↔ API 对照
 
@@ -378,7 +388,7 @@ https://yangziyuezy.github.io/GameNewsPull/img/<sha1>.<ext>
 ### 10.1 渲染一张游戏卡片
 
 ```js
-const BASE = 'https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1';
+const BASE = new URL('/api/v1', location.origin).href; // 或 index.json 的 cdn.api（绝对地址）
 const key = 'endfield';
 
 const [{ game }, news, media] = await Promise.all([
@@ -418,6 +428,9 @@ const locals = items.filter(i => i.local);
 const src = img => img.url || img.fallback || img.local;
 ```
 
+> 浏览器里 `BASE` 用 `new URL('/api/v1', location.origin).href`；服务端脚本请把站点源换成你的实际域名
+> （如 `https://<worker>.<subdomain>.workers.dev`），或先读 `index.json` 的 `cdn.api`。
+
 ### 10.4 全站最新资讯
 
 ```js
@@ -429,8 +442,10 @@ for (const n of items) {
 
 ## 11. 缓存、体积与限制
 
-- **刷新频率**：GitHub Actions 每天北京时间 09:30 构建一次；jsDelivr 对 `@main` 最长缓存 12 小时。
-  需要「立即最新」请把基址里的 `@main` 换成 `@<commit-sha>`。
+- **刷新频率**：GitHub Actions 每天北京时间 09:30 抓取并生成数据，Cloudflare Workers Builds 构建部署；静态文件本身没有服务端逻辑。
+- **边缘缓存**：`apps/web/public/_headers` 随构建复制到 `docs/_headers`，Cloudflare Workers 静态资源据此给
+  `/api/v1/*` 与 `/feed.json` 设 `Cache-Control: public, max-age=300`（5 分钟）与 `Access-Control-Allow-Origin: *`，
+  `/assets/*` 一年 `immutable`；并附带 `X-Content-Type-Options: nosniff` 等安全头。
 - **建议缓存**：客户端本地缓存 30 分钟以上；先读 `index.json` 的 `generated_at` 判断是否需要更新。
 - **体积参考**：`news.json` ≈ 0.8 MB，`images.json` ≈ 0.6 MB，`games.json` ≈ 0.1 MB，
   `media.json` ≈ 0.1 MB，单款游戏 `games/<key>.json` ≈ 10 KB，`games/<key>/news.json` ≈ 30–120 KB。
@@ -445,3 +460,16 @@ for (const n of items) {
 |---|---|
 | 2026-11-26 | API v1 上线：`index` / `news` / `news/latest` / `games` / `games/<key>` / `media` / `birthdays` / `feed`，schema 4 |
 | 2026-11-29 | 新增 `current_version_started_at` / `next_version_at`（版本更新时间可直接取用）；新增 `games/<key>/news.json` / `games/<key>/media.json`（按游戏切片）；新增 `images.json`（全站静态图片三地址索引）；`index.counts` 增加 `images` |
+| 2026-12-27 | 资源地址迁到站点同源（Cloudflare Workers）：`cdn` 改为站点基址 `/api/v1`、`/img`（或 `SITE_BASE_URL` 绝对地址）；所有图片 URL 字段改为站点地址，`*_fallback` 与主地址相同；`endpoints[].raw_url` 仅作兼容保留；不再使用第三方 CDN 或 GitHub 直链 |
+| 2026-12-27 | 版本行纠错：新增 `days_to_next_node`（与 `next_node_at` 同源）；`days_to_next_version` 仅与 `next_version_at` 同源时输出、不再用卡池天数回填；活动/演出/装扮不再被当成版本；`current_version_started_at` 不再取前瞻/PV/话题日期 |
+| 2026-12-27 | 新增视频播放 Worker 接口 `/api/bili/play`、`/api/bili/stream`（非静态 API，见 §13） |
+
+## 13. 视频播放（Worker 动态接口，不是静态 JSON）
+
+静态 API（`/api/v1/*`）之外，站点还有一个 Cloudflare Worker 入口（`apps/worker/src/index.ts`，详见 `apps/worker/README.md`），用于「官方影像」在站内播放：
+
+- `GET /api/bili/play?bvid=BV...`：Worker 用环境变量 Secret **`BILIBILI_COOKIE`**（站点所有者的 B 站账号 Cookie，仅存在 Worker 端、不会下发给浏览器）调用 B 站 `view` + `playurl` 解析视频（MP4 720p），返回 `{ ok:true, bvid, cid, aid, title, duration, quality, format, stream, expires_at }`；`stream` 是本站同源 `/api/bili/stream?...` 短时签名链接（HMAC，2 小时有效）。错误统一 `{ ok:false, error:{ code, message } }`。
+- `GET / HEAD /api/bili/stream?...`：校验签名与过期时间后，带 `Referer: https://www.bilibili.com/` 与浏览器 UA 代理转发 B 站视频流（支持 Range / 206），不携带 Cookie 访问 CDN；上游主地址失败时依次尝试备用地址；响应带 `Cache-Control: public, max-age=3600` 与 `Access-Control-Allow-Origin: *`。
+- 路由：`wrangler.jsonc` 的 `assets.run_worker_first: ["/api/bili/*"]` 只把这两个端点交给 Worker；`/api/v1/*`、`/feed.json`、`/img/*` 仍由静态资源直接服务（行为与缓存规则不变）。
+- 前端「官方影像」优先调用 `/api/bili/play` 用 `<video>` 内嵌播放；Worker 不可用（本地静态预览 / GitHub Pages / 接口失败）时自动回退到 B 站官方 iframe 播放器；`/api/v1` 的静态数据与字段不受影响。
+- Cookie 配置：Cloudflare Dashboard → Workers & Pages → `gamenewspull` → Settings → Variables and Secrets → Secret `BILIBILI_COOKIE`；或 `node scripts/set-cf-secret.mjs` / `npx wrangler secret put`。没有 Cookie 时 Worker 会尝试匿名解析（公开视频可用；需要登录/会员/充电的视频可能失败）。

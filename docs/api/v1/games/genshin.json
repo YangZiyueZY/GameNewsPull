@@ -1,17 +1,17 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-26T15:38:37+08:00",
-  "generated_at_utc": "2026-12-26T07:38:37.000Z",
+  "generated_at": "2026-12-27T04:14:35+08:00",
+  "generated_at_utc": "2026-12-26T20:14:35.000Z",
   "count": 1,
   "cdn": {
-    "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
-    "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
+    "images": "/img",
+    "api": "/api/v1"
   },
   "game": {
     "game_name": "原神",
     "key": "genshin",
-    "icon_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/a98c83cc3d922f29.jpg",
+    "icon_url": "/img/a98c83cc3d922f29.jpg",
     "publisher_key": "mihoyo",
     "publisher_name": "米哈游",
     "publisher_color": "#7cc7ff",
@@ -74,8 +74,8 @@
         "character": "叶洛亚",
         "month_day": "12-23",
         "next_at": "2027-12-23T00:00:00+08:00",
-        "days_until": 362,
-        "days_since": 3,
+        "days_until": 361,
+        "days_since": 4,
         "state": "recent",
         "url": "https://www.bilibili.com/opus/1284882418495389703",
         "source": "official"
@@ -84,8 +84,8 @@
         "character": "嘉明",
         "month_day": "12-22",
         "next_at": "2027-12-22T00:00:00+08:00",
-        "days_until": 361,
-        "days_since": 4,
+        "days_until": 360,
+        "days_since": 5,
         "state": "recent",
         "url": "https://www.bilibili.com/opus/1284511333278023686",
         "source": "official"
@@ -94,8 +94,8 @@
         "character": "安娜丝塔夏",
         "month_day": "12-22",
         "next_at": "2027-12-22T00:00:00+08:00",
-        "days_until": 361,
-        "days_since": 4,
+        "days_until": 360,
+        "days_since": 5,
         "state": "recent",
         "url": "https://www.bilibili.com/opus/1284511333251809286",
         "source": "official"
@@ -104,33 +104,37 @@
         "character": "多莉",
         "month_day": "12-21",
         "next_at": "2027-12-21T00:00:00+08:00",
-        "days_until": 360,
-        "days_since": 5,
+        "days_until": 359,
+        "days_since": 6,
         "state": "recent",
         "url": "https://www.bilibili.com/opus/1284140248072192006",
         "source": "official"
       }
     ],
-    "current_version": "7.3版本",
+    "current_version": "7.3版本「她所眷爱的世界」",
     "current_content": [
       "#原神# #判测胜券本征# 亲爱的旅行者，「判测胜券本征」活动即将开启～",
       "#原神# #丝柯克# 旅行者好呀！",
       "#原神# #原神表情包# ‌",
       "#原神# #爱可菲# 旅行者好呀！"
     ],
-    "current_version_days": 22,
-    "current_version_started_at": "2026-12-04T12:00:00+08:00",
-    "next_version": "「暖冬欢趣乐园游」版本",
-    "next_version_at": "2026-12-28T12:00:00+08:00",
-    "next_version_kind": "version",
+    "current_version_days": 11,
+    "current_version_started_at": "2026-12-16T12:00:00+08:00",
+    "next_version": "暂未公布",
+    "next_version_at": null,
+    "next_version_kind": null,
+    "next_node_at": "2027-01-05T17:59:00+08:00",
+    "next_node_label": "本期卡池结束（活动祈愿）",
+    "next_node_kind": "pool_end",
+    "days_to_next_node": 9,
     "next_content": [],
-    "days_to_next_version": 2,
+    "days_to_next_version": null,
     "preview_status": "已发布",
     "preview_title": "《原神》7.2版本「坏灭肇始之时」前瞻特别节目",
     "preview_start_at": "2026-10-23T20:50:01+08:00",
     "preview_replay_url": "https://www.bilibili.com/video/BV14Enb6LEBX",
     "preview_images": [
-      "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/f42d402100f2e69e.jpg"
+      "/img/f42d402100f2e69e.jpg"
     ],
     "up_banners": [
       {
@@ -153,7 +157,7 @@
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1273842634488545282",
-            "fetched_at": "2026-12-26T15:38:28+08:00"
+            "fetched_at": "2026-12-27T04:14:35+08:00"
           }
         ],
         "version": "7.2",
@@ -179,13 +183,13 @@
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1273378778045743106",
-            "fetched_at": "2026-12-26T15:38:28+08:00"
+            "fetched_at": "2026-12-27T04:14:35+08:00"
           },
           {
             "id": "akasha",
             "tier": "L2",
             "url": "https://www.miyoushe.com/ys/article/79660850",
-            "fetched_at": "2026-12-26T15:38:28+08:00"
+            "fetched_at": "2026-12-27T04:14:35+08:00"
           }
         ],
         "version": "7.2",
@@ -205,14 +209,14 @@
         "start_at": null,
         "end_at": "2027-01-05T17:59:00+08:00",
         "status": "进行中",
-        "days_remaining": 10,
+        "days_remaining": 9,
         "confidence": "high",
         "sources": [
           {
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1282006508365676544",
-            "fetched_at": "2026-12-26T15:38:28+08:00"
+            "fetched_at": "2026-12-27T04:14:35+08:00"
           }
         ],
         "version": "7.3",
@@ -231,54 +235,51 @@
         "url": "https://www.bilibili.com/opus/1257422373227855878",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-26T15:38:37+08:00"
+        "checked_at": "2026-12-27T04:14:35+08:00"
       },
       {
         "title": "#原神# #丝柯克# 旅行者好呀！",
         "url": "https://www.bilibili.com/opus/1257423404049367043",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-26T15:38:37+08:00"
+        "checked_at": "2026-12-27T04:14:35+08:00"
       },
       {
         "title": "#原神# #原神表情包# ‌",
         "url": "https://www.bilibili.com/opus/1257793200720969750",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-26T15:38:37+08:00"
+        "checked_at": "2026-12-27T04:14:35+08:00"
       },
       {
         "title": "#原神# #爱可菲# 旅行者好呀！",
         "url": "https://www.bilibili.com/opus/1257794489195429889",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-26T15:38:37+08:00"
+        "checked_at": "2026-12-27T04:14:35+08:00"
       },
       {
         "title": "互动抽奖 #原神# #死之执政#",
         "url": "https://www.bilibili.com/opus/1257824135229210673",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-26T15:38:37+08:00"
+        "checked_at": "2026-12-27T04:14:35+08:00"
       },
       {
         "title": "#原神# #判测胜券本征# 旅行者好呀~听说在纳塔正在举办用「预测沙盘」模拟战局的活动，这里有一份赛事传单，一起看看吧。",
         "url": "https://www.bilibili.com/opus/1258164285882761255",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-26T15:38:37+08:00"
+        "checked_at": "2026-12-27T04:14:35+08:00"
       }
     ],
-    "facts_checked_at": "2026-12-26T15:38:37+08:00",
+    "facts_checked_at": "2026-12-27T04:14:35+08:00",
     "pact_banners": [],
-    "next_node_at": "2027-01-05T17:59:00+08:00",
-    "next_node_label": "本期卡池结束（活动祈愿）",
-    "next_node_kind": "pool_end",
     "next_node_source": "bili-dynamics",
-    "icon_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/a98c83cc3d922f29.jpg",
+    "icon_url_fallback": "/img/a98c83cc3d922f29.jpg",
     "icon_url_local": "img/a98c83cc3d922f29.jpg",
     "preview_images_fallback": [
-      "https://yangziyuezy.github.io/GameNewsPull/img/f42d402100f2e69e.jpg"
+      "/img/f42d402100f2e69e.jpg"
     ],
     "preview_images_local": [
       "img/f42d402100f2e69e.jpg"

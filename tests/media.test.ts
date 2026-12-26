@@ -10,12 +10,12 @@ import path from 'node:path';
 import { localizeImages, selectImagesToLocalize } from '../apps/crawler/src/utils/media.ts';
 import type { FetchLike, LocalizeQuota } from '../apps/crawler/src/utils/media.ts';
 import { applyCdn, applyCdnWithStats, repoRel } from '../apps/crawler/src/utils/cdnize.ts';
-import { cdnUrl, pagesUrl } from '../apps/crawler/src/utils/cdn.ts';
+import { cdnUrl } from '../apps/crawler/src/utils/cdn.ts';
 import { SITE } from '../apps/crawler/config/site.ts';
 
-// 期望值直接复用 cdn.ts，保证「feed 相对 docs 根 / CDN 含 docs 前缀 / Pages 去掉 docs 前缀」口径一致
+// 期望值直接复用 cdn.ts：站点同源托管后主字段与 fallback 都是站点地址（默认根相对 /img/…）
 const CDN = (rel: string) => cdnUrl(rel);
-const PAGES = (rel: string) => pagesUrl(rel);
+const PAGES = CDN; // 兼容保留的 fallback 字段与主地址相同（不再指向 GitHub Pages）
 
 const QUOTA: LocalizeQuota = { newsMaxItems: 150, imagesPerItem: 2, maxBytes: 200 * 1024 * 1024, maxFiles: 4000 };
 
@@ -266,19 +266,16 @@ test('localizeImages：同一目录重跑命中持久缓存，不再重复下载
 
 // ——————————————————————— applyCdn：三地址映射 ———————————————————————
 
-test('applyCdn：单字段产出 CDN 主字段 + Pages fallback + 相对路径 local', () => {
+test('applyCdn：单字段产出站点主字段 + 同源 fallback + 相对路径 local', () => {
   const feed = makeFeed({ news: [news('n1', '2026-11-24T10:00:00+08:00', [], 'img/cover-n1.jpg')] });
   applyCdn(feed);
 
   assert.equal(feed.data.games[0].icon_url, CDN('img/icon-endfield.png'));
   assert.equal(feed.data.games[0].icon_url_fallback, PAGES('img/icon-endfield.png'));
   assert.equal(feed.data.games[0].icon_url_local, 'img/icon-endfield.png');
-  // 口径钉死：jsDelivr 走仓库内真实路径 docs/img/…，Pages 的站点根就是 docs
-  assert.equal(
-    feed.data.games[0].icon_url,
-    `https://cdn.jsdelivr.net/gh/${SITE.owner}/${SITE.repo}@${SITE.branch}/docs/img/icon-endfield.png`,
-  );
-  assert.equal(feed.data.games[0].icon_url_fallback, `${SITE.pagesBase}/img/icon-endfield.png`);
+  // 口径钉死：默认（未设置 SITE_BASE_URL）输出站点根相对路径；fallback 与主地址一致，不再有 GitHub 回退
+  assert.equal(feed.data.games[0].icon_url, '/img/icon-endfield.png');
+  assert.equal(feed.data.games[0].icon_url_fallback, '/img/icon-endfield.png');
 
   assert.equal(feed.media.items[0].poster_url, CDN('img/poster-m1.jpg'));
   assert.equal(feed.media.items[0].poster_url_fallback, PAGES('img/poster-m1.jpg'));
@@ -331,7 +328,7 @@ test('applyCdn：外链（B 站原图）主字段保持原样，资讯标 image_
   assert.equal(stats.external_news, 1);
 });
 
-test('applyCdn：幂等，且能识别已是 CDN / Pages / raw 的地址', () => {
+test('applyCdn：幂等，且能识别站内地址与旧版 CDN / Pages / raw 地址', () => {
   const feed = makeFeed({ news: [news('n1', '2026-11-24T10:00:00+08:00', ['img/a.jpg'])] });
   applyCdn(feed);
   const snapshot = JSON.stringify(feed.news[0]);
@@ -340,8 +337,11 @@ test('applyCdn：幂等，且能识别已是 CDN / Pages / raw 的地址', () =>
 
   assert.equal(repoRel(CDN('img/a.jpg')), 'img/a.jpg');
   assert.equal(repoRel(PAGES('img/a.jpg')), 'img/a.jpg');
-  // raw 与 CDN 都指向仓库内真实路径（docs/img/…），归一化后要回到「相对 docs 根」
-  assert.equal(repoRel(`https://raw.githubusercontent.com/${SITE.owner}/${SITE.repo}/${SITE.branch}/docs/img/a.jpg`), 'img/a.jpg');
+  // 旧版数据里的 GitHub / CDN 地址仍能归一成「相对 docs 根」，迁移后重新构建不会把 GitHub 地址带进新产物
+  assert.equal(repoRel(`https://raw.githubusercontent.com/${SITE.owner}/${SITE.repo}/main/docs/img/a.jpg`), 'img/a.jpg');
+  assert.equal(repoRel(`https://cdn.jsdelivr.net/gh/${SITE.owner}/${SITE.repo}@main/docs/img/a.jpg`), 'img/a.jpg');
+  assert.equal(repoRel(`https://${SITE.owner.toLowerCase()}.github.io/${SITE.repo}/img/a.jpg`), 'img/a.jpg');
+  assert.equal(repoRel('/img/a.jpg'), 'img/a.jpg');
   assert.equal(repoRel('https://i0.hdslb.com/x.jpg'), null);
   assert.equal(repoRel('img/a.jpg'), 'img/a.jpg');
   // 已经是 docs 前缀的输入不会叠成 docs/docs

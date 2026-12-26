@@ -1,11 +1,22 @@
-# Cloudflare Workers Static Assets / Pages 的响应头规则（Netlify 兼容写法）。
-# GitHub Pages 会忽略本文件；netlify.toml 里另有同样的 Netlify 规则。
+# Cloudflare Workers Static Assets 的响应头规则（Netlify 兼容写法）。
+# 本站默认线上托管：Cloudflare Workers 静态资源（wrangler.jsonc 的 assets.directory=./docs）。
+# API 与图片跟站点同源：/api/v1/*、/feed.json 带 CORS 与 5 分钟边缘缓存，/assets/* 一年不可变缓存。
+# GitHub Pages 仅作备用/历史，会忽略本文件；netlify.toml 里保留同样的 Netlify 规则（备用平台）。
+
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: SAMEORIGIN
+  Permissions-Policy: geolocation=(), microphone=(), camera=()
+
 /assets/*
   Cache-Control: public, max-age=31536000, immutable
 /feed.json
+  Content-Type: application/json; charset=utf-8
   Cache-Control: public, max-age=300
   Access-Control-Allow-Origin: *
 /api/v1/*
+  Content-Type: application/json; charset=utf-8
   Cache-Control: public, max-age=300
   Access-Control-Allow-Origin: *
 /feed.rss

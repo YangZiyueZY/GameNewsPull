@@ -187,14 +187,14 @@ test('buildRss 有图条目带 enclosure + media:content + description 内 <img>
   const rss = buildRss(rssItems, GAMES, TS);
   const enclosures = rss.match(/<enclosure /g) ?? [];
   assert.equal(enclosures.length, 2, '两张有图条目各一条 enclosure');
-  // 站内相对路径 → CDN 绝对地址
-  assert.match(rss, /<enclosure url="https:\/\/cdn\.jsdelivr\.net\/gh\/[^"]+\/img\/2026\/a\.jpg" type="image\/jpeg" length="0"\/>/);
+  // 站内相对路径 → 站点地址（默认根相对 /img/...；设置 SITE_BASE_URL 时为站点绝对地址）
+  assert.match(rss, /<enclosure url="\/img\/2026\/a\.jpg" type="image\/jpeg" length="0"\/>/);
   // 远程封面原样使用
   assert.ok(rss.includes('<enclosure url="https://i0.hdslb.com/bfs/x.jpg" type="image/jpeg" length="0"/>'));
   assert.equal((rss.match(/<media:content /g) ?? []).length, 2);
   assert.ok(rss.includes('<media:content url="https://i0.hdslb.com/bfs/x.jpg" medium="image"/>'));
   // 图在 description 的 CDATA 里
-  assert.match(rss, /<description><!\[CDATA\[<p>第一段<\/p><img src="https:\/\/cdn\.jsdelivr\.net\/gh\/[^"]+" alt="有图动态 A &amp; B &lt;C&gt; &quot;D&quot;"\/>\]\]><\/description>/);
+  assert.match(rss, /<description><!\[CDATA\[<p>第一段<\/p><img src="\/img\/2026\/a\.jpg" alt="有图动态 A &amp; B &lt;C&gt; &quot;D&quot;"\/>\]\]><\/description>/);
   // 无图条目：只有纯文本 description，没有 img
   assert.ok(rss.includes('<description>第三段</description>'));
   assert.ok(!/第三段<\/p>/.test(rss));
@@ -247,7 +247,7 @@ test('buildRss 兼容图片对象形态与坏发布时间', () => {
   (objectImage as unknown as { images: unknown[] }).images = [{ local: 'img/obj.jpg' }];
   const brokenTime = news({ id: 'o2', title: '坏时间', published_at: '不是时间', images: ['img/b.jpg'] });
   const rss = buildRss([objectImage, brokenTime], GAMES, TS);
-  assert.ok(rss.includes('<enclosure url="https://cdn.jsdelivr.net/gh/'), '对象形态首图也要出 enclosure');
+  assert.ok(rss.includes('<enclosure url="/img/obj.jpg"'), '对象形态首图也要出 enclosure');
   assert.ok(!rss.includes('Invalid Date'), '坏时间不要输出 Invalid Date');
   assert.equal((rss.match(/<pubDate>/g) ?? []).length, 1, '只有能解析的那条有 pubDate');
 });

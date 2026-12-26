@@ -36,9 +36,11 @@ const newsList = computed(() =>
 const events = computed(() => props.game.events || []);
 const birthdays = computed(() => props.game.birthdays || []);
 
-// —— 官方影像：左播放器 + 右竖排队列 ——
+// —— 官方影像：左播放器 + 右竖排队列（视频优先走本站 Worker /api/bili/*，失败回退 B 站官方 iframe） ——
+type PlayerMode = 'poster' | 'loading' | 'video' | 'iframe';
 const currentIndex = ref(0);
-const playing = ref(false);
+const playerMode = ref<PlayerMode>('poster');
+const streamUrl = ref('');
 const currentMedia = computed<MediaItem | null>(() => mediaList.value[currentIndex.value] || mediaList.value[0] || null);
 const playerSrc = computed(() => {
   const m = currentMedia.value;
@@ -46,22 +48,68 @@ const playerSrc = computed(() => {
   return m.player_url.indexOf('?') >= 0 ? m.player_url + '&autoplay=1' : m.player_url + '?autoplay=1';
 });
 const currentDescription = computed(() => String(currentMedia.value?.description || '').replace(/\s+/g, ' ').trim());
+/** 视频 poster：只用站内相对路径（外链图会被 B 站 Referer 拦成 403），没有就不设 */
+const posterUrl = computed(() => {
+  const m = currentMedia.value;
+  if (!m) return '';
+  for (const raw of [m.poster_url_local, m.poster_url, m.poster_url_fallback]) {
+    const u = String(raw || '').trim();
+    if (u && !/^https?:/i.test(u) && !u.startsWith('//')) return u;
+  }
+  return '';
+});
+
+let playSeq = 0;
+/**
+ * 播放当前视频：先调本站 Worker `/api/bili/play?bvid=...`（Worker 用 Secret 里的 B 站账号 Cookie 解析，
+ * 返回带短时签名的同源视频流 → 左侧 <video> 内嵌播放）；Worker 不可用（本地预览 / GitHub Pages /
+ * 接口失败）时回退 B 站官方 iframe 播放器，保证任何托管环境都能看。
+ */
+async function loadPlayback() {
+  const m = currentMedia.value;
+  if (!m) return;
+  const seq = ++playSeq;
+  const bvid = String(m.bvid || '').trim();
+  streamUrl.value = '';
+  if (!bvid) {
+    playerMode.value = playerSrc.value ? 'iframe' : 'poster';
+    return;
+  }
+  playerMode.value = 'loading';
+  try {
+    const res = await fetch('./api/bili/play?bvid=' + encodeURIComponent(bvid), {
+      headers: { Accept: 'application/json' },
+      cache: 'no-store',
+    });
+    if (!res.ok) throw new Error('HTTP ' + res.status);
+    const data = await res.json();
+    if (seq !== playSeq) return;
+    if (!data || data.ok !== true || typeof data.stream !== 'string' || !data.stream) throw new Error('no stream');
+    streamUrl.value = data.stream;
+    playerMode.value = 'video';
+  } catch {
+    if (seq !== playSeq) return;
+    playerMode.value = playerSrc.value ? 'iframe' : 'poster';
+  }
+}
 /** 点右侧队列：切到该视频并立即在左侧播放 */
 function selectMedia(i: number) {
   if (i < 0 || i >= mediaList.value.length) return;
   currentIndex.value = i;
-  playing.value = true;
+  void loadPlayback();
 }
 /** 点左侧封面：播放当前视频（默认是第一条） */
 function playCurrent() {
-  if (currentMedia.value) playing.value = true;
+  void loadPlayback();
 }
 function pad2(n: number): string {
   return n < 10 ? '0' + n : String(n);
 }
 function resetGallery() {
+  playSeq += 1;
   currentIndex.value = 0;
-  playing.value = false;
+  playerMode.value = 'poster';
+  streamUrl.value = '';
 }
 watch(() => props.game.key, resetGallery);
 watch(mediaList, () => {
@@ -91,23 +139,46 @@ const official = computed(() => props.game.official_account || null);
 const releaseLabel = computed(() => props.game.release?.label || '上线时间待官方公布');
 
 /**
- * 「下个节点」文案：优先官方版本号；版本还没公布时用卡池排期推导的节点
- * （如「本期卡池结束（xxx）」「xxx 开启」），避免整块显示「暂未公布」。
+ * 「下个节点」与第三格必须指向同一个目标：
+ * - 已公布版本且日期已公布 → 第二格=版本，第三格=距离更新（days 来自 days_to_next_version，与 next_version_at 同源）
+ * - 已公布版本但日期未公布（如「5.0版本」）→ 第二格=版本，第三格=时间待公布，不借用卡池天数
+ * - 同版本下一期（next_version_kind=phase）→ 第三格=距下期卡池
+ * - 版本未公布 → 第二格=卡池排期节点，第三格按节点类型显示「距卡池开启 / 距卡池结束」，天数取 days_to_next_node
  */
-const nextNodeText = computed(() => {
-  const version = (props.game.next_version || '').trim();
-  const usable = version && version !== '暂未公布' && version !== '待定档' && version !== '—';
-  if (usable) return version;
-  return props.game.next_node_label || version || '—';
+const nextTarget = computed(() => {
+  const game = props.game as any;
+  const rawVersion = String(game.next_version || '').trim();
+  const versionUsable = !!rawVersion && rawVersion !== '暂未公布' && rawVersion !== '待定档' && rawVersion !== '—';
+  const kind = game.next_version_kind || null;
+  const versionAt = game.next_version_at || null;
+  const nodeAt = game.next_node_at || null;
+  if (versionUsable && versionAt) {
+    return {
+      text: rawVersion,
+      at: versionAt as string,
+      days: game.days_to_next_version ?? null,
+      daysLabel: kind === 'phase' ? '距下期卡池' : '距离更新',
+    };
+  }
+  if (versionUsable) {
+    return {
+      text: rawVersion,
+      at: '',
+      days: null,
+      daysLabel: kind === 'phase' ? '距下期卡池' : '距离更新',
+    };
+  }
+  if (nodeAt) {
+    return {
+      text: game.next_node_label || rawVersion || '—',
+      at: nodeAt as string,
+      days: game.days_to_next_node ?? null,
+      daysLabel: game.next_node_kind === 'pool_start' ? '距卡池开启' : '距卡池结束',
+    };
+  }
+  return { text: rawVersion || '暂未公布', at: '', days: null, daysLabel: '距离更新' };
 });
-const nextNodeDate = computed(() => {
-  const version = (props.game.next_version || '').trim();
-  const usable = version && version !== '暂未公布' && version !== '待定档' && version !== '—';
-  const at = usable
-    ? (props.game.next_version_at || props.game.next_node_at)
-    : props.game.next_node_at;
-  return at ? fmtDate(at) : '';
-});
+const nextNodeDate = computed(() => (nextTarget.value.at ? fmtDate(nextTarget.value.at) : ''));
 const releaseDays = computed(() => props.game.release?.days_until ?? null);
 
 function sourceCount() {
@@ -171,13 +242,13 @@ function bannerSourcesTitle(b: { sources?: Array<{ id?: string; title?: string; 
           <div class="stat-label">当前版本</div>
           <div class="stat-value">{{ game.current_version || '—' }}</div>
         </div>
-        <div class="stat">
+        <div class="stat" :title="nextNodeDate ? '预计 ' + nextNodeDate : ''">
           <div class="stat-label">下个节点</div>
-          <div class="stat-value" :title="nextNodeDate ? '预计 ' + nextNodeDate : ''">{{ nextNodeText }}</div>
+          <div class="stat-value">{{ nextTarget.text }}</div>
         </div>
-        <div class="stat" :class="{ 'is-accent': game.days_to_next_version != null }">
-          <div class="stat-label">距离更新</div>
-          <div class="stat-value">{{ daysText(game.days_to_next_version) }}</div>
+        <div class="stat" :class="{ 'is-accent': nextTarget.days != null }">
+          <div class="stat-label">{{ nextTarget.daysLabel }}</div>
+          <div class="stat-value">{{ daysText(nextTarget.days) }}</div>
         </div>
       </div>
 
@@ -235,8 +306,21 @@ function bannerSourcesTitle(b: { sources?: Array<{ id?: string; title?: string; 
         <div class="media-split">
           <div class="media-main">
             <div class="media-stage">
+              <!-- 站内播放：Worker 用账号 Cookie 解析出 B 站视频流，<video> 直接播放（支持进度条/续播） -->
+              <video
+                v-if="playerMode === 'video' && streamUrl"
+                :key="currentMedia.id"
+                class="media-video"
+                :src="streamUrl"
+                :poster="posterUrl || undefined"
+                controls
+                autoplay
+                playsinline
+                :aria-label="'播放：' + currentMedia.title"
+              ></video>
+              <!-- 回退：Worker 不可用时仍用 B 站官方 iframe 播放器 -->
               <iframe
-                v-if="playing && playerSrc"
+                v-else-if="playerMode === 'iframe' && playerSrc"
                 :key="currentMedia.id"
                 :src="playerSrc"
                 class="media-iframe"
@@ -246,6 +330,10 @@ function bannerSourcesTitle(b: { sources?: Array<{ id?: string; title?: string; 
                 frameborder="0"
                 :title="'播放：' + currentMedia.title"
               ></iframe>
+              <div v-else-if="playerMode === 'loading'" class="media-loading" role="status" aria-live="polite">
+                <span class="spinner" aria-hidden="true"></span>
+                <span>正在解析视频…</span>
+              </div>
               <button
                 v-else
                 type="button"

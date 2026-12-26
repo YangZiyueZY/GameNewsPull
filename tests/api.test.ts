@@ -14,11 +14,16 @@ import {
 } from '../apps/crawler/src/extract/api.ts';
 import type { ApiBundle } from '../apps/crawler/src/extract/api.ts';
 import { SITE } from '../apps/crawler/config/site.ts';
+import { applyCdn } from '../apps/crawler/src/utils/cdnize.ts';
 
 // 北京时间 2026-11-26 14:05:20（同一时刻的 UTC 写成 ...06:05:20Z，用于跨时区断言）
 const GEN_UTC = '2026-11-26T06:05:20.000Z';
 const GEN_CST = '2026-11-26T14:05:20+08:00';
-const CDN_ROOT = `${SITE.cdnBase}/${SITE.owner}/${SITE.repo}@${SITE.branch}`;
+// 站点同源基址：默认（SITE_BASE_URL 未设置）为根相对 /img、/api/v1；设置 SITE_BASE_URL 后为绝对站点地址
+const sitePath = (p: string) => (SITE.baseUrl ? SITE.baseUrl + '/' : '/') + p;
+const API_ROOT = sitePath('api/v1');
+const IMG_ROOT = sitePath('img');
+const LEGACY_REF_RE = /jsdelivr|raw\.githubusercontent|github\.io|github\.com\/YangZiyueZY/i;
 
 const file = (bundle: ApiBundle, p: string) => {
   const hit = bundle.files.find((f) => f.path === p);
@@ -49,13 +54,13 @@ function syntheticFeed() {
       type: 'dynamic',
       published_at: '2026-11-26T05:00:00.000Z',
       images: [
-        'https://cdn.jsdelivr.net/gh/o/r@main/docs/img/a.jpg',
-        'https://cdn.jsdelivr.net/gh/o/r@main/docs/img/b.jpg',
+        '/img/a.jpg',
+        '/img/b.jpg',
       ],
-      images_fallback: ['https://yangziyuezy.github.io/GameNewsPull/img/a.jpg'],
+      images_fallback: ['/img/a.jpg'],
       images_local: ['img/a.jpg', 'img/b.jpg'],
-      cover: 'https://cdn.jsdelivr.net/gh/o/r@main/docs/img/c.jpg',
-      cover_fallback: 'https://yangziyuezy.github.io/GameNewsPull/img/c.jpg',
+      cover: '/img/c.jpg',
+      cover_fallback: '/img/c.jpg',
       cover_local: 'img/c.jpg',
     }),
     // ② 未 cdnize / 无回退：url 取原串，fallback/local 为 null；无封面
@@ -68,7 +73,7 @@ function syntheticFeed() {
     newsItem(103, {
       type: 'dynamic',
       published_at: '2026-11-26T03:00:00.000Z',
-      cover: 'https://cdn.jsdelivr.net/gh/o/r@main/docs/img/e.jpg',
+      cover: '/img/e.jpg',
     }),
     // ④ 其余长尾：用于验证 latest 的 50 条上限
     ...Array.from({ length: 57 }, (_, i) => newsItem(i + 1)),
@@ -78,7 +83,9 @@ function syntheticFeed() {
     {
       game_name: '明日方舟：终末地',
       key: 'endfield',
-      icon_url: 'https://cdn.jsdelivr.net/gh/o/r@main/docs/img/icon-endfield.png',
+      icon_url: '/img/icon-endfield.png',
+      icon_url_fallback: '/img/icon-endfield.png',
+      icon_url_local: 'img/icon-endfield.png',
       stage: 'live',
       current_up_characters: ['小刻'],
       up_banners: [{
@@ -118,7 +125,7 @@ function syntheticFeed() {
     {
       game_name: '原神',
       key: 'genshin',
-      // 故意保留未 cdnize 的站内相对图标：API 层要兜成绝对地址
+      // 故意保留未 cdnize 的站内相对图标：API 层要兜成站点地址
       icon_url: 'img/icon-genshin.png',
       stage: 'live',
       current_up_characters: [],
@@ -139,7 +146,9 @@ function syntheticFeed() {
         category_label: '版本 PV',
         title: '《明日方舟：终末地》版本 PV',
         published_at: '2026-11-25T04:00:00.000Z',
-        poster_url: 'https://cdn.jsdelivr.net/gh/o/r@main/docs/img/p.jpg',
+        poster_url: '/img/p.jpg',
+        poster_url_fallback: '/img/p.jpg',
+        poster_url_local: 'img/p.jpg',
         url: 'https://www.bilibili.com/video/BV1xx',
         player_url: 'https://player.bilibili.com/player.html?bvid=BV1xx',
         bvid: 'BV1xx',
@@ -154,7 +163,7 @@ function syntheticFeed() {
         category_label: '角色 PV',
         title: '《原神》角色 PV',
         published_at: '2026-11-20T04:00:00.000Z',
-        poster_url: 'img/q.jpg',   // 未 cdnize：应被兜成 CDN 绝对地址
+        poster_url: 'img/q.jpg',   // 未 cdnize：应被兜成站点地址
         url: 'https://www.bilibili.com/video/BV1yy',
         player_url: 'https://player.bilibili.com/player.html?bvid=BV1yy',
         bvid: 'BV1yy',
@@ -178,7 +187,7 @@ function syntheticFeed() {
 const feed = syntheticFeed();
 const bundle = buildApiBundle(feed);
 
-test('index.json 自描述完整：版本号、双时间、条数、端点清单、CDN 根、说明', () => {
+test('index.json 自描述完整：版本号、双时间、条数、端点清单、站点基址、说明', () => {
   const index = json(bundle, 'index.json');
   assert.equal(index.api_version, API_VERSION);
   assert.equal(index.api_version, 'v1');
@@ -194,9 +203,9 @@ test('index.json 自描述完整：版本号、双时间、条数、端点清单
   assert.deepEqual(index.counts, { games: 2, news: 60, media: 2, images: 9 });
   assert.ok(index.note.length > 0 && index.rate_limit_note.length > 0);
 
-  // cdn 由 config/site.ts 生成，不硬编码域名
-  assert.equal(index.cdn.api, `${CDN_ROOT}/${SITE.apiDir}`);
-  assert.equal(index.cdn.images, `${CDN_ROOT}/docs/img`);
+  // cdn 是站点基址：默认根相对 /api/v1、/img；不再硬编码任何 GitHub / CDN 域名
+  assert.equal(index.cdn.api, '/api/v1');
+  assert.equal(index.cdn.images, '/img');
 
   // endpoints 必须与产出的文件一一对应（自描述不许漏项、不许写不存在的端点）
   const paths = index.endpoints.map((e: any) => e.path);
@@ -205,8 +214,9 @@ test('index.json 自描述完整：版本号、双时间、条数、端点清单
 
   for (const ep of index.endpoints) {
     assert.ok(ep.description.length > 0, ep.path + ' 缺少说明');
-    assert.equal(ep.url, `${CDN_ROOT}/${SITE.apiDir}/${ep.path}`);
-    assert.equal(ep.raw_url, `https://raw.githubusercontent.com/${SITE.owner}/${SITE.repo}/${SITE.branch}/${SITE.apiDir}/${ep.path}`);
+    assert.equal(ep.url, `${API_ROOT}/${ep.path}`);
+    // raw_url 兼容保留：与 url 相同，不再指向 GitHub
+    assert.equal(ep.raw_url, ep.url);
     assert.equal(ep.updated_at, index.generated_at);
   }
 
@@ -257,19 +267,19 @@ test('新闻图片对象化：images / cover 为 { url, fallback, local }，缺�
   const a = byId('news-101');
   assert.deepEqual(a.images, [
     {
-      url: 'https://cdn.jsdelivr.net/gh/o/r@main/docs/img/a.jpg',
-      fallback: 'https://yangziyuezy.github.io/GameNewsPull/img/a.jpg',
+      url: '/img/a.jpg',
+      fallback: '/img/a.jpg',
       local: 'img/a.jpg',
     },
     {
-      url: 'https://cdn.jsdelivr.net/gh/o/r@main/docs/img/b.jpg',
+      url: '/img/b.jpg',
       fallback: null,
       local: 'img/b.jpg',
     },
   ]);
   assert.deepEqual(a.cover, {
-    url: 'https://cdn.jsdelivr.net/gh/o/r@main/docs/img/c.jpg',
-    fallback: 'https://yangziyuezy.github.io/GameNewsPull/img/c.jpg',
+    url: '/img/c.jpg',
+    fallback: '/img/c.jpg',
     local: 'img/c.jpg',
   });
 
@@ -281,7 +291,7 @@ test('新闻图片对象化：images / cover 为 { url, fallback, local }，缺�
   // ③ 无图、只有封面：images 为空数组而不是 undefined
   const c = byId('news-103');
   assert.deepEqual(c.images, []);
-  assert.deepEqual(c.cover, { url: 'https://cdn.jsdelivr.net/gh/o/r@main/docs/img/e.jpg', fallback: null, local: null });
+  assert.deepEqual(c.cover, { url: '/img/e.jpg', fallback: null, local: null });
 
   // 投影后的字段集合固定，且图片对象键名稳定（嵌入方可以按结构写类型）
   assert.deepEqual(Object.keys(a), [
@@ -318,9 +328,11 @@ test('games.json / games/<key>.json：路径、game 单对象键、up_banners �
   assert.equal(single.game.key, 'endfield');
   assert.deepEqual(single.game, games.items.find((g: any) => g.key === 'endfield'));
 
-  // 图片字段：已 cdnize 的远程地址原样保留，未 cdnize 的站内相对路径补成 CDN 绝对地址
-  assert.equal(single.game.icon_url, 'https://cdn.jsdelivr.net/gh/o/r@main/docs/img/icon-endfield.png');
-  assert.equal(games.items.find((g: any) => g.key === 'genshin').icon_url, `${CDN_ROOT}/docs/img/icon-genshin.png`);
+  // 图片字段：站点地址保持原样，未 cdnize 的站内相对路径补成站点地址；fallback/local 同步归一
+  assert.equal(single.game.icon_url, '/img/icon-endfield.png');
+  assert.equal(single.game.icon_url_fallback, '/img/icon-endfield.png');
+  assert.equal(single.game.icon_url_local, 'img/icon-endfield.png');
+  assert.equal(games.items.find((g: any) => g.key === 'genshin').icon_url, '/img/icon-genshin.png');
 
   // 卡池的多源字段必须原样透出（契约 §3：confidence + sources[] 是嵌入方的核心诉求）
   const banner = single.game.up_banners[0];
@@ -334,8 +346,10 @@ test('media.json / birthdays.json：影像条目与按游戏聚合的生日', ()
   const media = json(bundle, 'media.json');
   assert.equal(media.count, 2);
   assert.equal(media.items.length, 2);
-  assert.equal(media.items[0].poster_url, 'https://cdn.jsdelivr.net/gh/o/r@main/docs/img/p.jpg');
-  assert.equal(media.items[1].poster_url, `${CDN_ROOT}/docs/img/q.jpg`);
+  assert.equal(media.items[0].poster_url, '/img/p.jpg');
+  assert.equal(media.items[0].poster_url_fallback, '/img/p.jpg');
+  assert.equal(media.items[0].poster_url_local, 'img/p.jpg');
+  assert.equal(media.items[1].poster_url, '/img/q.jpg');
 
   const birthdays = json(bundle, 'birthdays.json');
   assert.equal(birthdays.count, 1, '没有生日的游戏不应占条目');
@@ -382,15 +396,15 @@ test('images.json：站点图片三地址索引，按用途去重并带使用位
   }
 
   const icon = images.items.find((i: any) => i.kind === 'game_icon' && i.game_key === 'endfield');
-  assert.equal(icon.url, 'https://cdn.jsdelivr.net/gh/o/r@main/docs/img/icon-endfield.png');
+  assert.equal(icon.url, '/img/icon-endfield.png');
   assert.deepEqual(icon.usages, [{ type: 'game', id: 'endfield', title: '明日方舟：终末地' }]);
 
   const poster = images.items.find((i: any) => i.kind === 'media_poster' && i.game_key === 'genshin');
-  assert.equal(poster.url, `${CDN_ROOT}/docs/img/q.jpg`, '未 cdnize 的封面也要补成绝对地址');
+  assert.equal(poster.url, '/img/q.jpg', '未 cdnize 的封面也要补成站点地址');
   assert.deepEqual(poster.usages, [{ type: 'media', id: 'genshin:BV1yy', title: '《原神》角色 PV' }]);
 
   const newsImg = images.items.find((i: any) => i.kind === 'news_image');
-  assert.equal(newsImg.fallback, 'https://yangziyuezy.github.io/GameNewsPull/img/a.jpg');
+  assert.equal(newsImg.fallback, '/img/a.jpg');
   assert.equal(newsImg.local, 'img/a.jpg');
 
   // 排序稳定：先按 kind（图标 → 前瞻 → 封面 → 资讯图 → 资讯封面），再按游戏与 url
@@ -468,4 +482,118 @@ test('writeApiBundle 落盘到指定 rootDir，并拒绝越界路径', () => {
   } finally {
     fs.rmSync(dir, { recursive: true, force: true });
   }
+});
+
+test('生成物（feed.json / api/v1/*.json）不含第三方 CDN / GitHub 直链', () => {
+  for (const f of bundle.files) {
+    assert.doesNotMatch(f.body, LEGACY_REF_RE, f.path + ' 不应含 jsDelivr / raw.githubusercontent / github.io / 作者仓库直链');
+  }
+  // 站点地址要么是根相对 /img/…、/api/v1/...，要么（配置 SITE_BASE_URL 后）是站点绝对地址
+  for (const f of bundle.files) {
+    const parsed = JSON.parse(f.body);
+    const text = JSON.stringify(parsed);
+    assert.doesNotMatch(text, /@main\b/, f.path + ' 不应再出现 @main 缓存引用');
+  }
+});
+
+test('旧版 GitHub / CDN 地址经 applyCdn 迁移后，API 与 feed 镜像全部输出站点同源地址', () => {
+  const ghPages = `https://${SITE.owner.toLowerCase()}.github.io/${SITE.repo}`;
+  const jsdelivr = `https://cdn.jsdelivr.net/gh/${SITE.owner}/${SITE.repo}@main`;
+  const raw = `https://raw.githubusercontent.com/${SITE.owner}/${SITE.repo}/main`;
+  const legacyFeed: any = {
+    generated_at: GEN_UTC,
+    data: {
+      games: [{
+        key: 'g', game_name: 'G',
+        icon_url: `${jsdelivr}/docs/img/i.jpg`,
+        icon_url_fallback: `${ghPages}/img/i.jpg`,
+        icon_url_local: 'img/i.jpg',
+        preview_images: ['img/p.jpg'],
+        preview_images_fallback: [`${ghPages}/img/p.jpg`],
+        preview_images_local: ['img/p.jpg'],
+      }],
+    },
+    media: { items: [{ id: 'g:m', poster_url: `${raw}/docs/img/m.jpg` }] },
+    news: [{
+      id: 'n1', game_key: 'g', game_name: 'G', title: 't', summary: 's',
+      url: 'https://www.bilibili.com/opus/1', published_at: GEN_UTC, type: 'dynamic',
+      images: [`${jsdelivr}/docs/img/a.jpg`, 'https://i0.hdslb.com/bfs/x.jpg'],
+      images_fallback: [`${ghPages}/img/a.jpg`],
+      images_local: ['img/a.jpg'],
+      cover: `${raw}/docs/img/c.jpg`,
+      cover_fallback: `${ghPages}/img/c.jpg`,
+      cover_local: 'img/c.jpg',
+    }],
+  };
+
+  applyCdn(legacyFeed);
+  assert.equal(legacyFeed.data.games[0].icon_url, '/img/i.jpg');
+  assert.equal(legacyFeed.data.games[0].icon_url_fallback, '/img/i.jpg');
+  assert.equal(legacyFeed.data.games[0].icon_url_local, 'img/i.jpg');
+  assert.equal(legacyFeed.media.items[0].poster_url, '/img/m.jpg');
+  assert.equal(legacyFeed.news[0].images[0], '/img/a.jpg');
+  assert.equal(legacyFeed.news[0].images[1], 'https://i0.hdslb.com/bfs/x.jpg', '外链长尾保持原样');
+  assert.equal(legacyFeed.news[0].cover_local, 'img/c.jpg');
+
+  const b = buildApiBundle(legacyFeed);
+  for (const f of b.files) assert.doesNotMatch(f.body, LEGACY_REF_RE, f.path + ' 迁移后仍含 GitHub/CDN 直链');
+
+  const news = json(b, 'news.json');
+  assert.deepEqual(news.items[0].images[0], { url: '/img/a.jpg', fallback: '/img/a.jpg', local: 'img/a.jpg' });
+  assert.equal(news.items[0].images[1].url, 'https://i0.hdslb.com/bfs/x.jpg');
+  assert.deepEqual(news.items[0].cover, { url: '/img/c.jpg', fallback: '/img/c.jpg', local: 'img/c.jpg' });
+  const games = json(b, 'games.json');
+  assert.equal(games.items[0].icon_url, '/img/i.jpg');
+  assert.equal(games.items[0].icon_url_fallback, '/img/i.jpg');
+  assert.deepEqual(games.items[0].preview_images, ['/img/p.jpg']);
+  assert.deepEqual(games.items[0].preview_images_fallback, ['/img/p.jpg']);
+  assert.deepEqual(games.items[0].preview_images_local, ['img/p.jpg']);
+  const media = json(b, 'media.json');
+  assert.equal(media.items[0].poster_url, '/img/m.jpg');
+  assert.equal(media.items[0].poster_url_fallback, '/img/m.jpg');
+  assert.equal(media.items[0].poster_url_local, 'img/m.jpg');
+});
+
+test('SITE_BASE_URL：设置后所有站点地址输出绝对地址（优先级高于同源根相对）', () => {
+  const prev = SITE.baseUrl;
+  SITE.baseUrl = 'https://gamenewspull.example.workers.dev';
+  try {
+    const b = buildApiBundle(feed);
+    const index = json(b, 'index.json');
+    assert.equal(index.cdn.api, 'https://gamenewspull.example.workers.dev/api/v1');
+    assert.equal(index.cdn.images, 'https://gamenewspull.example.workers.dev/img');
+    for (const ep of index.endpoints) {
+      assert.equal(ep.url, `https://gamenewspull.example.workers.dev/api/v1/${ep.path}`);
+      assert.equal(ep.raw_url, ep.url);
+    }
+    const news = json(b, 'news.json');
+    const a = news.items.find((i: any) => i.id === 'news-101');
+    assert.equal(a.images[0].url, 'https://gamenewspull.example.workers.dev/img/a.jpg');
+    assert.equal(a.images[0].fallback, 'https://gamenewspull.example.workers.dev/img/a.jpg');
+    assert.equal(a.images[0].local, 'img/a.jpg', 'local 始终是 docs 根相对路径');
+    const games = json(b, 'games.json');
+    assert.equal(games.items.find((g: any) => g.key === 'genshin').icon_url, 'https://gamenewspull.example.workers.dev/img/icon-genshin.png');
+    for (const f of b.files) assert.doesNotMatch(f.body, LEGACY_REF_RE, f.path + ' 不应含 GitHub/CDN 直链');
+  } finally {
+    SITE.baseUrl = prev;
+  }
+});
+
+test('API 文档（ApiDocs.vue / docs/api/README.md / plans 源文件）与 Cloudflare 同源模型一致', () => {
+  const readDoc = (rel: string) => fs.readFileSync(new URL(rel, import.meta.url), 'utf8');
+  const docs = [
+    ['../apps/web/src/ApiDocs.vue', readDoc('../apps/web/src/ApiDocs.vue')],
+    ['../docs/api/README.md', readDoc('../docs/api/README.md')],
+    ['../plans/api-v1-embedding.md', readDoc('../plans/api-v1-embedding.md')],
+  ] as const;
+  for (const [name, text] of docs) {
+    assert.doesNotMatch(text, LEGACY_REF_RE, name + ' 不应再出现 jsDelivr / raw.githubusercontent / github.io / 作者仓库直链');
+    assert.doesNotMatch(text, /@main\b/, name + ' 不应再出现 @main 缓存说法');
+    assert.match(text, /Cloudflare Workers/, name + ' 应说明站点托管于 Cloudflare Workers');
+  }
+  // docs/api/README.md 是 plans/api-v1-embedding.md 的构建副本，两处必须一致
+  assert.equal(docs[1][1], docs[2][1], 'docs/api/README.md 与 plans/api-v1-embedding.md 必须一致');
+  // 站内 API 文档用 location.origin 动态拼当前站点源，不写死任何子域
+  assert.match(docs[0][1], /location\.origin/, 'ApiDocs.vue 应使用 location.origin');
+  assert.match(docs[0][1], /\/api\/v1/, 'ApiDocs.vue 应使用 /api/v1 默认基址');
 });

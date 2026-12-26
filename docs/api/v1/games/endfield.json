@@ -1,17 +1,17 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-26T15:38:37+08:00",
-  "generated_at_utc": "2026-12-26T07:38:37.000Z",
+  "generated_at": "2026-12-27T04:14:35+08:00",
+  "generated_at_utc": "2026-12-26T20:14:35.000Z",
   "count": 1,
   "cdn": {
-    "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
-    "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
+    "images": "/img",
+    "api": "/api/v1"
   },
   "game": {
     "game_name": "明日方舟：终末地",
     "key": "endfield",
-    "icon_url": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/21014115f43d4219.jpg",
+    "icon_url": "/img/21014115f43d4219.jpg",
     "publisher_key": "hypergryph",
     "publisher_name": "鹰角网络",
     "publisher_color": "#e8e8e8",
@@ -70,26 +70,30 @@
       }
     ],
     "birthdays": [],
-    "current_version": "「2027明日方舟：终末地终末回响专场演出-镌宇留声」版本",
+    "current_version": "「穿越甚大蘑境与你相逢」版本",
     "current_content": [
       "「丹青渡」 幕后创作分享",
       "#明日方舟终末地##丹青渡# //塔卫二畅游指南//特别篇7//",
       "× 八达岭长城「关塞万里，环带一系」合作宣传PV",
       "#明日方舟终末地# #终末地长城联动# #关塞万里环带一系# 联动定制拍照贴纸道具"
     ],
-    "current_version_days": 11,
-    "current_version_started_at": "2026-12-15T12:00:00+08:00",
-    "next_version": "「1周年庆典」版本",
-    "next_version_at": "2027-01-01T12:00:00+08:00",
+    "current_version_days": 32,
+    "current_version_started_at": "2026-11-25T12:00:00+08:00",
+    "next_version": "2.0版本",
+    "next_version_at": null,
     "next_version_kind": "version",
+    "next_node_at": null,
+    "next_node_label": null,
+    "next_node_kind": null,
+    "days_to_next_node": null,
     "next_content": [],
-    "days_to_next_version": 6,
+    "days_to_next_version": null,
     "preview_status": "已发布",
     "preview_title": "时间于此停滞，蘑境悄然生长。《明日方舟：终末地》全新版本&2.0揭幕前瞻特别节目即将于11月21日19:30播出。",
     "preview_start_at": "2026-11-18T12:02:20+08:00",
     "preview_replay_url": "https://www.bilibili.com/video/BV1Uis16kEnY",
     "preview_images": [
-      "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/b05bfbac05f4ad96.jpg"
+      "/img/b05bfbac05f4ad96.jpg"
     ],
     "up_banners": [
       {
@@ -111,7 +115,7 @@
             "id": "hypergryph-cms",
             "tier": "L0",
             "url": "https://endfield.hypergryph.com/news/8535",
-            "fetched_at": "2026-12-26T15:38:28+08:00"
+            "fetched_at": "2026-12-27T04:14:35+08:00"
           }
         ],
         "version": null,
@@ -137,7 +141,7 @@
             "id": "hypergryph-cms",
             "tier": "L0",
             "url": "https://endfield.hypergryph.com/news/7201",
-            "fetched_at": "2026-12-26T15:38:28+08:00"
+            "fetched_at": "2026-12-27T04:14:35+08:00"
           }
         ],
         "version": null,
@@ -163,7 +167,7 @@
             "id": "hypergryph-cms",
             "tier": "L0",
             "url": "https://endfield.hypergryph.com/news/7200",
-            "fetched_at": "2026-12-26T15:38:28+08:00"
+            "fetched_at": "2026-12-27T04:14:35+08:00"
           }
         ],
         "version": null,
@@ -181,54 +185,51 @@
         "url": "https://www.bilibili.com/opus/1262253964517179463",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-26T15:38:37+08:00"
+        "checked_at": "2026-12-27T04:14:35+08:00"
       },
       {
         "title": "互动抽奖 #明日方舟终末地##雪凇幽梦#",
         "url": "https://www.bilibili.com/opus/1262253968805855235",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-26T15:38:37+08:00"
+        "checked_at": "2026-12-27T04:14:35+08:00"
       },
       {
         "title": "互动抽奖 #明日方舟终末地# #奈雪终末地联名# #奈雪的茶#  #奈雪饮料#",
         "url": "https://www.bilibili.com/opus/1262253968768106594",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-26T15:38:37+08:00"
+        "checked_at": "2026-12-27T04:14:35+08:00"
       },
       {
         "title": "《明日方舟：终末地》「丹青渡」 幕后创作分享",
         "url": "https://www.bilibili.com/video/BV1psnb63Epe",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-26T15:38:37+08:00"
+        "checked_at": "2026-12-27T04:14:35+08:00"
       },
       {
         "title": "#明日方舟终末地##丹青渡# //塔卫二畅游指南//特别篇7//",
         "url": "https://www.bilibili.com/opus/1262601846105571345",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-26T15:38:37+08:00"
+        "checked_at": "2026-12-27T04:14:35+08:00"
       },
       {
         "title": "《明日方舟：终末地》× 八达岭长城「关塞万里，环带一系」合作宣传PV",
         "url": "https://www.bilibili.com/video/BV1ngn866EQ8",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-26T15:38:37+08:00"
+        "checked_at": "2026-12-27T04:14:35+08:00"
       }
     ],
-    "facts_checked_at": "2026-12-26T15:38:37+08:00",
+    "facts_checked_at": "2026-12-27T04:14:35+08:00",
     "pact_banners": [],
-    "next_node_at": null,
-    "next_node_label": null,
-    "next_node_kind": null,
     "next_node_source": null,
-    "icon_url_fallback": "https://yangziyuezy.github.io/GameNewsPull/img/21014115f43d4219.jpg",
+    "icon_url_fallback": "/img/21014115f43d4219.jpg",
     "icon_url_local": "img/21014115f43d4219.jpg",
     "preview_images_fallback": [
-      "https://yangziyuezy.github.io/GameNewsPull/img/b05bfbac05f4ad96.jpg"
+      "/img/b05bfbac05f4ad96.jpg"
     ],
     "preview_images_local": [
       "img/b05bfbac05f4ad96.jpg"

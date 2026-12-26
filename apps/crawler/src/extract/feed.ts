@@ -27,6 +27,49 @@ const NOISE_RE = /抽奖|中奖|恭喜@|已私信|开奖|兑换码|转发抽/;
 const UPCOMING_RE = /即将|将于|预约|前瞻|揭幕|敬请期待|上线预告|开启预告/;
 const LIVE_RE = /现已|已开启|已上线|更新说明|更新公告|正式上线|版本内容说明|维护更新/;
 
+// 非版本内容（活动 / 快闪 / 演出 / 装扮 / 卡池…）的词：出现在「某内容将于某日上线」的整句里时，
+// 这句就不是「版本上线」语句。旧实现只测了名字本身，把「暖冬欢趣乐园游」活动、「玲珑心愿」快闪、
+// 终末回响演出、星云伊欧装扮都当成了版本。
+const NON_VERSION_CONTEXT_RE = /活动|关卡|合约|测试|联动|预售|周边|手办|音乐会|展览|问卷|兑换码|福利|签到|抽奖|直播|特别节目|前瞻|嘉年华|巡礼|预约|节日|声优|访谈|短片|表情包|演出|快闪|庆典|纪念|装扮|时装|皮肤|外观|主题|卡池|祈愿|寻访|跃迁|唤取|招募|礼包|礼盒|上架|在售|开售|返场|复刻|篇章|年度|专场|回响|家具|盲盒|特卖|礼遇|网页/;
+const NON_VERSION_NAME_RE = /活动|关卡|合约|测试|联动|预售|周边|手办|音乐会|展览|问卷|兑换码|福利|签到|抽奖|直播|节目|前瞻|嘉年华|巡礼|预约|节日|声优|访谈|短片|表情包|演出|快闪|庆典|纪念|装扮|时装|皮肤|外观|主题|卡池|祈愿|寻访|跃迁|唤取|招募|礼包|礼盒|复刻|篇章|年度|专场|回响|家具|盲盒|特卖|礼遇/;
+
+function escapeRe(s: string): string {
+  return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+}
+
+interface VersionNames {
+  /** 数字版本号 → 官方版本名（如 7.3 → 她所眷爱的世界） */
+  byNum: Map<string, string>;
+  /** 官方以「X」版本相称的非数字版本名（如 穿越甚大蘑境与你相逢 / 星跃始动） */
+  names: Set<string>;
+}
+
+/** 从全部动态里收集官方版本名，用于补全「7.3版本「她所眷爱的世界」」这类展示名。 */
+function collectVersionNames(items: NewsItem[]): VersionNames {
+  const byNum = new Map<string, string>();
+  const names = new Set<string>();
+  for (const it of items) {
+    const text = `${it.title}\n${it.summary}`;
+    for (const m of text.matchAll(/(\d+\.\d+)\s*版本\s*(?:PV)?\s*[:：]?\s*[「『]([^」』]{2,30})[」』]/g)) {
+      if (!NON_VERSION_NAME_RE.test(m[2])) byNum.set(m[1], m[2]);
+    }
+    // 视频标题写法：「1.0版本PV | 焚尽灰姑娘」
+    for (const m of text.matchAll(/(\d+\.\d+)\s*版本(?:PV)?\s*[|｜]\s*([^\s|｜:：，。,;；]{1,24})/g)) {
+      if (!NON_VERSION_NAME_RE.test(m[2]) && !byNum.has(m[1])) byNum.set(m[1], m[2]);
+    }
+    for (const m of text.matchAll(/[「『]([^」』]{2,30})[」』]\s*(\d+\.\d+)\s*版本/g)) {
+      if (!NON_VERSION_NAME_RE.test(m[1]) && !byNum.has(m[2])) byNum.set(m[2], m[1]);
+    }
+    for (const m of text.matchAll(/[「『]([^」』]{2,24})[」』]\s*版本/g)) {
+      if (!NON_VERSION_NAME_RE.test(m[1])) names.add(m[1]);
+    }
+    for (const m of text.matchAll(/版本\s*[「『]([^」』]{2,24})[」』]/g)) {
+      if (!NON_VERSION_NAME_RE.test(m[1])) names.add(m[1]);
+    }
+  }
+  return { byNum, names };
+}
+
 interface VersionCandidate { key: string; label: string; posts: NewsItem[]; live: number; upcoming: number; firstAt: number }
 
 export function collectVersions(items: NewsItem[]): VersionCandidate[] {
@@ -58,8 +101,6 @@ export function collectVersions(items: NewsItem[]): VersionCandidate[] {
 interface ReleaseStatement { name: string; label: string; at: number; numeric: boolean }
 
 // 从「「X」版本将于 M月D日上线」这类句子直接解析版本与上线时间
-const ACTIVITY_RE = /活动|关卡|合约|测试|联动|预售|周边|手办|音乐会|展览|问卷|兑换码|福利|签到|抽奖|直播预约|特别节目|千星|嘉年华|巡礼|预约|前瞻|节日|声优|访谈|短片|表情包/;
-
 // 卡池/祈愿公告不是「版本上线」
 const GACHA_STATEMENT_RE = /祈愿|卡池|寻访|跃迁|调频|招募|集录/;
 
@@ -87,12 +128,9 @@ function collectTopicVersions(items: NewsItem[]): TopicVersion[] {
 }
 
 export function findReleaseStatements(items: NewsItem[]): ReleaseStatement[] {
+  const { byNum, names } = collectVersionNames(items);
   const versionNum = new Map<string, string>();
-  for (const it of items) {
-    const text = `${it.title}\n${it.summary}`;
-    for (const m of text.matchAll(/(\d+\.\d+)\s*版本[^。\n]{0,10}?[「『]([^」』]{2,30})[」』]/g)) versionNum.set(m[2], m[1]);
-    for (const m of text.matchAll(/[「『]([^」』]{2,30})[」』][^。\n]{0,6}?(\d+\.\d+)\s*版本/g)) if (!versionNum.has(m[1])) versionNum.set(m[1], m[2]);
-  }
+  for (const [num, name] of byNum) versionNum.set(name, num);
 
   const out: ReleaseStatement[] = [];
   const seen = new Set<string>();
@@ -103,9 +141,17 @@ export function findReleaseStatements(items: NewsItem[]): ReleaseStatement[] {
     for (const m of text.matchAll(RE)) {
       const name = m[1];
       const num = versionNum.get(name);
-      if (!num && ACTIVITY_RE.test(name)) continue;      // 活动/联动类不算版本
+      // 活动 / 快闪 / 演出 / 装扮 / 卡池等：名字或整句上下文命中即忽略
+      if (NON_VERSION_NAME_RE.test(name)) continue;
+      if (NON_VERSION_CONTEXT_RE.test(m[0])) continue;
       // 祈愿/卡池公告里的「华黍由仪」「呀吼吼博物志」是卡池名，不是版本名
       if (!num && GACHA_STATEMENT_RE.test(m[0])) continue;
+      // 非数字版本名：官方必须以「版本」相称（「X」版本 / X版本PV / 版本「X」），
+      // 或全库出现过「X」版本的正式叫法；否则只是活动/演出名。
+      if (!num && !names.has(name) && !/版本/.test(m[0])) {
+        const framed = new RegExp(escapeRe(name) + '\\s*(?:PV|版本)').test(text);
+        if (!framed) continue;
+      }
       const ym = m[2].match(/(?:(\d{4})年)?(\d{1,2})月(\d{1,2})日/);
       if (!ym) continue;
       // 用 +08:00 显式构造：旧实现走 Date(y,m,d) 本地时区，TZ 不同会得到不同的 UTC 时刻
@@ -146,21 +192,68 @@ const FUTURE_CONTEXT_RE = /即将|将于|预计|更新后|敬请期待|后续版
  * 返回原始字符串以保留小数位（5.0 不能变成 5）。
  */
 function findNextVersionMention(items: NewsItem[], curNum: number, now: number): string | null {
-  if (!Number.isFinite(curNum)) return null;
   const cutoff = now - 45 * 86400000;
   let bestNum = Number.POSITIVE_INFINITY;
   let bestVersion: string | null = null;
   for (const item of items) {
-    if (new Date(item.published_at).getTime() < cutoff) continue;
+    const at = new Date(item.published_at).getTime();
+    if (!Number.isFinite(at) || at < cutoff) continue;
     const text = `${item.title}\n${item.summary}`;
     if (!FUTURE_CONTEXT_RE.test(text)) continue;
     for (const m of text.matchAll(/(\d+\.\d+)\s*版本/g)) {
       const version = Number(m[1]);
-      if (!Number.isFinite(version) || version <= curNum) continue;
+      if (!Number.isFinite(version)) continue;
+      // 当前版本号未知（非数字版本名，如「穿越甚大蘑境与你相逢」）时，不比较大小，只认官方明说的未来版本号
+      if (Number.isFinite(curNum) && version <= curNum) continue;
       if (version < bestNum) { bestNum = version; bestVersion = m[1]; }
     }
   }
   return bestVersion;
+}
+
+/**
+ * 没有话题标签、也没有「X版本将于…上线」语句时的当前版本兜底：
+ * 只在官方近 60 天的动态里找「X.Y版本」/「X」版本的正式称呼（排除前瞻/即将语境）。
+ * 不返回开始时间（firstAt=Infinity），由 buildFeed 用游戏上线日等更强锚点补，避免把 PV 日期当版本更新日。
+ */
+function currentFromMentions(items: NewsItem[], now: number, versionNames: VersionNames): VersionCandidate | null {
+  const cutoff = now - 60 * 86400000;
+  const nums = new Map<string, number>();
+  const names = new Map<string, number>();
+  for (const it of items) {
+    const at = new Date(it.published_at).getTime();
+    if (!Number.isFinite(at) || at < cutoff || at > now) continue;
+    const text = `${it.title}\n${it.summary}`;
+    // 前瞻/即将类动态里的版本号不算「当前版本」
+    if (UPCOMING_RE.test(text) && !LIVE_RE.test(text)) continue;
+    // 「4.8版本更新后到5.0版本结束前」这类未来语境里的更高版本号也不能当当前版本
+    if (FUTURE_CONTEXT_RE.test(text) && !LIVE_RE.test(text)) continue;
+    for (const m of text.matchAll(/(\d+\.\d+)\s*版本/g)) {
+      const prev = nums.get(m[1]);
+      nums.set(m[1], prev === undefined ? at : Math.min(prev, at));
+    }
+    for (const m of text.matchAll(/[「『]([^」』]{2,24})[」』]\s*版本/g)) {
+      if (NON_VERSION_NAME_RE.test(m[1])) continue;
+      const prev = names.get(m[1]);
+      names.set(m[1], prev === undefined ? at : Math.max(prev, at));
+    }
+  }
+  const bestNum = [...nums.entries()]
+    .filter(([v]) => Number.isFinite(Number(v)))
+    .sort((a, b) => Number(b[0]) - Number(a[0]))[0];
+  if (bestNum) {
+    const name = versionNames.byNum.get(bestNum[0]);
+    return {
+      key: bestNum[0],
+      label: name ? `${bestNum[0]}版本「${name}」` : `${bestNum[0]}版本`,
+      posts: [], live: 1, upcoming: 0, firstAt: Number.POSITIVE_INFINITY,
+    };
+  }
+  const bestName = [...names.entries()].sort((a, b) => b[1] - a[1])[0];
+  if (bestName) {
+    return { key: bestName[0], label: `「${bestName[0]}」版本`, posts: [], live: 1, upcoming: 0, firstAt: Number.POSITIVE_INFINITY };
+  }
+  return null;
 }
 
 export function extractVersion(items: NewsItem[], gameKey?: string, nowMs: number = Date.now()): VersionState {
@@ -168,6 +261,11 @@ export function extractVersion(items: NewsItem[], gameKey?: string, nowMs: numbe
   const statements = findReleaseStatements(items);
   const topics = collectTopicVersions(items);
   const officialBanners = parseBannerAnnouncements(items);
+  const versionNames = collectVersionNames(items);
+  const versionLabel = (version: string): string => {
+    const name = versionNames.byNum.get(version);
+    return name ? `${version}版本「${name}」` : `${version}版本`;
+  };
 
   const msOf = (iso: string | null): number | null => {
     if (!iso) return null;
@@ -192,26 +290,34 @@ export function extractVersion(items: NewsItem[], gameKey?: string, nowMs: numbe
   let nextKind: NextVersionKind = null;
 
   if (liveTopic) {
-    // 版本开始时间锚点：官方「X版本将于…上线」语句 → 卡池公告开池时间 → 话题首次出现
+    // 版本开始时间锚点：官方「X版本将于…上线」语句 → 卡池公告开池时间。
+    // 不再用话题首发时间兜底：话题往往在版本前瞻/PV 当天就出现，比真实更新日早一两周。
     const stmt = statements.filter(s => s.numeric && s.name === liveTopic.version).sort((a, b) => a.at - b.at)[0];
-    const firstMention = topics
-      .filter(t => t.version === liveTopic.version && !t.upcoming)
-      .reduce((min, t) => Math.min(min, t.at), Number.POSITIVE_INFINITY);
     const poolStart = poolStarts(liveTopic.version)[0];
     current = {
       key: liveTopic.version,
-      label: `${liveTopic.version}版本`,
+      label: versionLabel(liveTopic.version),
       posts: [],
       live: 1,
       upcoming: 0,
-      firstAt: stmt ? stmt.at : Math.min(poolStart ?? Number.POSITIVE_INFINITY, firstMention),
+      firstAt: stmt ? stmt.at : (poolStart ?? Number.POSITIVE_INFINITY),
     };
   }
 
   if (!current) {
     // 没有话题标签时回退到「X版本将于…上线」语句
-    const past = statements.filter(s => s.at <= now).sort((a, b) => Number(b.numeric) - Number(a.numeric) || b.at - a.at);
+    const past = statements.filter(s => s.at <= now).sort((a, b) => {
+      const an = a.numeric ? Number(a.name) : NaN;
+      const bn = b.numeric ? Number(b.name) : NaN;
+      if (Number.isFinite(an) && Number.isFinite(bn) && an !== bn) return bn - an;
+      return b.at - a.at;
+    });
     if (past[0]) current = { key: past[0].name, label: past[0].label, posts: [], live: 1, upcoming: 0, firstAt: past[0].at };
+  }
+
+  if (!current) {
+    // 既无话题标签也无上线语句（新游/不报版本号的游戏）：只认官方动态里明确写出的「X版本」「X」版本
+    current = currentFromMentions(items, now, versionNames);
   }
 
   const curNum = current ? Number(String(current.label).match(/(\d+\.\d+)/)?.[1] ?? NaN) : NaN;
@@ -224,7 +330,7 @@ export function extractVersion(items: NewsItem[], gameKey?: string, nowMs: numbe
     const poolStart = poolStarts(upcomingTopic.version)[0];
     next = {
       key: upcomingTopic.version,
-      label: `${upcomingTopic.version}版本`,
+      label: versionLabel(upcomingTopic.version),
       posts: [],
       live: 0,
       upcoming: 1,
@@ -233,16 +339,17 @@ export function extractVersion(items: NewsItem[], gameKey?: string, nowMs: numbe
     nextRelease = stmt?.at ?? poolStart ?? null;
     nextKind = 'version';
   } else {
-    const future = statements.filter(s => s.at > now).sort((a, b) => Number(b.numeric) - Number(a.numeric) || a.at - b.at);
+    const future = statements.filter(s => s.at > now).sort((a, b) => a.at - b.at);
     const guess = future.find(s => s.label !== current?.label) ?? null;
     if (guess) {
       next = { key: guess.name, label: guess.label, posts: [], live: 0, upcoming: 1, firstAt: guess.at };
       nextRelease = guess.at;
       nextKind = 'version';
     } else {
-      const higher = findNextVersionMention(items, curNum, now);
+      // 没有当前版本名时不猜下个版本号（避免把活动/旧版本里的数字当版本）
+      const higher = current ? findNextVersionMention(items, curNum, now) : null;
       if (higher) {
-        next = { key: higher, label: `${higher}版本`, posts: [], live: 0, upcoming: 1, firstAt: Number.POSITIVE_INFINITY };
+        next = { key: higher, label: versionLabel(higher), posts: [], live: 0, upcoming: 1, firstAt: Number.POSITIVE_INFINITY };
         nextKind = 'version';
       }
     }
@@ -274,7 +381,8 @@ export function extractVersion(items: NewsItem[], gameKey?: string, nowMs: numbe
   // ④ 版本开始时间锚点：官方卡池公告的开池时间（仅当已判定是「版本」，避免把同版本上下半当成新版本）
   if (next && nextKind === 'version' && nextRelease === null) {
     const candidates = officialBanners
-      .filter(b => b.start && (b.version === next!.key || (!b.version || Number(b.version) > curNum)))
+      // 只认卡池公告里明确标注为「下个版本号」的期次；没有版本号的卡池可能仍是当前版本上下半，不能当时锚
+      .filter(b => b.start && (b.version === next!.key || (Number.isFinite(curNum) && !!b.version && Number(b.version) > curNum)))
       .map(b => msOf(b.start))
       .filter((ms): ms is number => ms !== null && ms > now - 86400000)
       .sort((a, b) => a - b);
@@ -329,6 +437,10 @@ function buildFallbackGame(game: GameConfig, icons: Record<string, string>, gene
     next_version: prelaunch ? '待定档' : '暂未公布',
     next_version_at: null,
     next_version_kind: null,
+    next_node_at: null,
+    next_node_label: null,
+    next_node_kind: null,
+    days_to_next_node: null,
     next_content: [],
     days_to_next_version: null,
     preview_status: '尚未发布',
@@ -411,7 +523,13 @@ export function buildFeed(
     const contentItems = items.filter(i => !NOISE_RE.test(i.title) && !NOISE_RE.test(i.summary)
       && !BIRTHDAY_POST_RE.test(i.title + i.summary));
     const preview = videos.find(v => classifyMedia(v) === 'preview_program');
-    const versionStart = current && Number.isFinite(current.firstAt) ? current.firstAt : null;
+    // 版本开始时间：官方上线语句/卡池开池时间；都没有时（新游首个版本）才退回游戏上线日。
+    // 不猜 PV / 前瞻 / 话题首发日期。
+    let versionStart = current && Number.isFinite(current.firstAt) ? current.firstAt : null;
+    if (versionStart === null && current && game.release?.date) {
+      const rm = new Date(game.release.date).getTime();
+      if (Number.isFinite(rm) && rm <= now) versionStart = rm;
+    }
     const nextStart = nextRelease ?? null;
     const publisher = PUBLISHER_BY_KEY.get(game.publisher);
     const events = buildEvents(game, items, now);
@@ -451,14 +569,20 @@ export function buildFeed(
       current_version: prelaunch ? '尚未上线' : (current ? current.label : '版本资讯更新中'),
       current_content: contentItems.slice(0, 4).map(i => (i.title.replace(/^《[^》]+》/, '').trim() || i.title)),
       current_version_days: prelaunch ? 0 : (versionStart ? Math.max(0, cstDayDiff(versionStart, now)) : 0),
-      // 版本更新时间：优先官方「X 版本将于…上线」公告时刻，其次同期卡池开池时间，最后版本话题首次出现；
+      // 版本更新时间：优先官方「X 版本将于…上线」公告时刻，其次卡池公告开池时间，新游首个版本退回上线日；
       // 这是「本版本开始」的最佳可得锚点，非官方精确开服秒级时刻。
       current_version_started_at: prelaunch || versionStart === null ? null : toCstIso(versionStart),
       next_version: prelaunch ? '待定档' : (next ? next.label : '暂未公布'),
       next_version_at: prelaunch || nextStart === null ? null : toCstIso(nextStart),
       next_version_kind: prelaunch ? null : nextKind,
+      // 卡池排期节点（由 pools/resolver.ts 写入）；days_to_next_node 与 next_node_at 同源
+      next_node_at: null,
+      next_node_label: null,
+      next_node_kind: null,
+      days_to_next_node: null,
       next_content: prelaunch ? [] : (next ? next.posts.slice(0, 3).map(p => p.title) : []),
-      days_to_next_version: prelaunch ? null : (nextStart ? Math.max(0, cstDayDiff(now, nextStart)) : null),
+      // 只在「下个版本/期次确实有官方日期」时给天数；版本未公布时不借卡池日期充数
+      days_to_next_version: prelaunch || nextStart === null || nextKind === null ? null : Math.max(0, cstDayDiff(now, nextStart)),
       preview_status: preview ? '已发布' : '尚未发布',
       preview_title: preview?.title || null,
       preview_start_at: preview?.published_at || null,

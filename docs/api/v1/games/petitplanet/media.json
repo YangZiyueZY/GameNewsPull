@@ -1,12 +1,12 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-26T15:38:37+08:00",
-  "generated_at_utc": "2026-12-26T07:38:37.000Z",
+  "generated_at": "2026-12-27T04:14:35+08:00",
+  "generated_at_utc": "2026-12-26T20:14:35.000Z",
   "count": 8,
   "cdn": {
-    "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
-    "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
+    "images": "/img",
+    "api": "/api/v1"
   },
   "items": [
     {
@@ -30,7 +30,7 @@
         "dynamic_url": "https://www.bilibili.com/video/BV1vpC9zuEmK"
       },
       "poster_url_fallback": "https://i0.hdslb.com/bfs/archive/9f9656bec7a49e78d89d7451c13407ec581180d3.jpg",
-      "poster_url_local": "https://i0.hdslb.com/bfs/archive/9f9656bec7a49e78d89d7451c13407ec581180d3.jpg"
+      "poster_url_local": null
     },
     {
       "id": "petitplanet:BV1E2CizfEsy",
@@ -53,7 +53,7 @@
         "dynamic_url": "https://www.bilibili.com/video/BV1E2CizfEsy"
       },
       "poster_url_fallback": "https://i1.hdslb.com/bfs/archive/088d64c9f01341d4e54486196d27ac5f44e6b088.jpg",
-      "poster_url_local": "https://i1.hdslb.com/bfs/archive/088d64c9f01341d4e54486196d27ac5f44e6b088.jpg"
+      "poster_url_local": null
     },
     {
       "id": "petitplanet:BV11AkizNEpy",
@@ -76,7 +76,7 @@
         "dynamic_url": "https://www.bilibili.com/video/BV11AkizNEpy"
       },
       "poster_url_fallback": "https://i1.hdslb.com/bfs/archive/745a26d27993f80672ec5e74ddcf57b32edb5dcc.jpg",
-      "poster_url_local": "https://i1.hdslb.com/bfs/archive/745a26d27993f80672ec5e74ddcf57b32edb5dcc.jpg"
+      "poster_url_local": null
     },
     {
       "id": "petitplanet:BV1xE1kzFEQu",
@@ -99,7 +99,7 @@
         "dynamic_url": "https://www.bilibili.com/video/BV1xE1kzFEQu"
       },
       "poster_url_fallback": "https://i0.hdslb.com/bfs/archive/811f5e649b6eeba2799f4c17d15f1689664960e3.jpg",
-      "poster_url_local": "https://i0.hdslb.com/bfs/archive/811f5e649b6eeba2799f4c17d15f1689664960e3.jpg"
+      "poster_url_local": null
     },
     {
       "id": "petitplanet:BV1Uj1YzzE4S",
@@ -122,7 +122,7 @@
         "dynamic_url": "https://www.bilibili.com/video/BV1Uj1YzzE4S"
       },
       "poster_url_fallback": "https://i0.hdslb.com/bfs/archive/edb29e41b9e99e1fbb5781ccc33c7557f06e2c2e.jpg",
-      "poster_url_local": "https://i0.hdslb.com/bfs/archive/edb29e41b9e99e1fbb5781ccc33c7557f06e2c2e.jpg"
+      "poster_url_local": null
     },
     {
       "id": "petitplanet:BV1zi1YzdE84",
@@ -145,7 +145,7 @@
         "dynamic_url": "https://www.bilibili.com/video/BV1zi1YzdE84"
       },
       "poster_url_fallback": "https://i0.hdslb.com/bfs/archive/4a9b62f45db59bb2bfc57b327a668f90ff321c5c.jpg",
-      "poster_url_local": "https://i0.hdslb.com/bfs/archive/4a9b62f45db59bb2bfc57b327a668f90ff321c5c.jpg"
+      "poster_url_local": null
     },
     {
       "id": "petitplanet:BV1KDxW62EJH",
@@ -168,7 +168,7 @@
         "dynamic_url": "https://www.bilibili.com/video/BV1KDxW62EJH"
       },
       "poster_url_fallback": "https://i2.hdslb.com/bfs/archive/0529c2f11c2c1460540210fb83153fd497560895.jpg",
-      "poster_url_local": "https://i2.hdslb.com/bfs/archive/0529c2f11c2c1460540210fb83153fd497560895.jpg"
+      "poster_url_local": null
     },
     {
       "id": "petitplanet:BV1Xasf6QEFF",
@@ -191,7 +191,7 @@
         "dynamic_url": "https://www.bilibili.com/video/BV1Xasf6QEFF"
       },
       "poster_url_fallback": "https://i1.hdslb.com/bfs/archive/04a50709a30cc4ae74c8a8698eb36d1c62768849.jpg",
-      "poster_url_local": "https://i1.hdslb.com/bfs/archive/04a50709a30cc4ae74c8a8698eb36d1c62768849.jpg"
+      "poster_url_local": null
     }
   ]
 }

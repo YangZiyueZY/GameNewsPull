@@ -4,7 +4,7 @@
 
 > 详细变更契约见 `plans/multi-source-banner-contract.md`。
 
-**定位：纯静态项目。** 数据由 GitHub Actions 定时抓取并提交到仓库，站点托管在 GitHub Pages，无需服务器、无需数据库、无需代理。
+**定位：纯静态项目。** 数据由 GitHub Actions 定时抓取并提交到仓库，站点托管在 **Cloudflare Workers**（静态资源 Worker，`wrangler.jsonc` 的 `assets.directory=./docs`；GitHub Pages 仅作备用/历史）。无需服务器、无需数据库、无需代理。
 
 ## 工作原理
 
@@ -16,19 +16,19 @@ GitHub Actions (定时)  →  抓取B站官方API + 官方/社区信源  →  �
                        →  写 data/health.json（抓取 + 卡池告警）
                        →  git commit & push
                                               ↓
-                                   GitHub Pages 托管 docs/
+                                   Cloudflare Workers 托管 docs/（GitHub Pages 仅备用）
 ```
 
 - **存储**：`data/store.json`（随 git 提交持久化，替代数据库；raw 字段压缩存储，约 10x 体积缩减）
-- **图片**：抓取时按配额下载到 `apps/web/public/img/` 并同步到 `docs/img/`（jsDelivr 主源）；前端 `SmartImage.vue` 按「jsDelivr CDN → GitHub Pages 回退 → 站内相对路径」三级降级，外链长尾标 `image_status: external`
-- **部署源**：`docs/` 目录（在仓库 Settings → Pages 中选择 "main / docs"）
+- **图片**：抓取时按配额下载到 `apps/web/public/img/` 并同步到 `docs/img/`（与站点同源，Cloudflare Workers 托管）；前端 `SmartImage.vue` 按「站内相对路径 → 站点主地址 → 兼容 fallback」降级，外链长尾标 `image_status: external`
+- **部署源**：`docs/` 目录；默认由 Cloudflare Workers Builds 构建部署（`wrangler.jsonc`），GitHub Pages（Settings → Pages → "main / docs"）仅作备用/历史
 - **健康状态**：`data/health.json` 记录每次抓取的 `ok / degraded / stale` 状态与原因，以及 `banner_warnings` / `banner_sources` 等卡池信源告警，供 CI 与排障使用
-- **嵌入 API**：`docs/api/v1/` 是公开只读的静态 JSON，主入口 jsDelivr（自带 CORS），回退 raw.githubusercontent；无服务端、无鉴权（详见下方「嵌入 API」一节）
+- **嵌入 API**：`docs/api/v1/` 是公开只读的静态 JSON，与站点同源（Cloudflare Workers 托管，`_headers` 带 CORS 与 5 分钟缓存）；不直连 GitHub、不走第三方 CDN 代理；无服务端、无鉴权（详见下方「嵌入 API」一节）
 - **时间**：`apps/crawler/src/utils/datetime.ts` 统一生成 `+08:00` 时间戳；天数按东八区日历日计算，RSS 用 `+0800`，前端用 `Intl` 固定 `Asia/Shanghai`
 
 ### 图片地址与配额
 
-每张图输出三类地址：主字段为 `https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/xxx.jpg`，`<字段>_fallback` 为 GitHub Pages，`<字段>_local` 为站内相对路径；覆盖 `icon_url`、`preview_images[]`、`media.items[].poster_url`、`news[].images[]`、`news[].cover`。配额（`apps/crawler/config/site.ts` 的 `IMAGE_QUOTA`）默认最新 150 条资讯、每条 ≤2 张、全局 ≤200MB；超配额长尾保留 B 站原链并标 `image_status: external`，不下载。下载记录写入 `data/image-manifest.json`（URL → local / sha1 / bytes / first_seen），RSS 有图条目附 `<enclosure>` / `<media:content>`。
+每张图输出三件套：主字段为**站点同源地址**（默认根相对 `/img/xxx.jpg`；数据生成端设置 `SITE_BASE_URL=https://<worker>.<subdomain>.workers.dev` 时输出 `https://…/img/xxx.jpg`），`<字段>_fallback` 兼容保留且**与主地址相同**（不再指向 GitHub），`<字段>_local` 为相对 docs 根的 `img/xxx.jpg`；覆盖 `icon_url`、`preview_images[]`、`media.items[].poster_url`、`news[].images[]`、`news[].cover`。配额（`apps/crawler/config/site.ts` 的 `IMAGE_QUOTA`）默认最新 150 条资讯、每条 ≤2 张、全局 ≤200MB；超配额长尾保留 B 站原链并标 `image_status: external`，不下载。下载记录写入 `data/image-manifest.json`（URL → local / sha1 / bytes / first_seen），RSS 有图条目附 `<enclosure>` / `<media:content>`。
 
 ## 数据抓取管线
 
@@ -40,7 +40,7 @@ GitHub Actions (定时)  →  抓取B站官方API + 官方/社区信源  →  �
 4. **多信源卡池解析**：`src/pools/`（types / roster / resolver）+ `src/sources/`（hypergryph CMS、PRTS、Akasha、鸣潮官网、碧蓝航线日服/国际服、蔚蓝档案 Cargo、异环 nteguide、B 站正文等适配器）+ `src/pipeline/banners.ts` 组成卡池引擎。按 L0–L4 信源分级做字段级裁决，角色名经 `data/char-names.json` 与 roster 校验，并有人数上限 / 时长 / 噪声守卫；`source: 'config+bilibili'` 等旧标记保留用于兼容。`apps/crawler/config/banners.ts` 只保留**期次时段骨架**（label/start/end），不再写角色名。解析不到时 `up_banners: []`、前端隐藏卡池块，并写 `data/health.json` 的 `banner_warnings` / `banner_sources`，不回填人工角色名。旧版 B 站祈愿公告解析（`src/extract/banners.ts`）仍保留作公告文本兼容。
 5. **版本识别与「下个节点」**（`src/extract/feed.ts`）：优先取话题标签 `#原神7.2版本#` 作为当前版本，前瞻/即将类话题不算当前版本；活动词表（联动、特别节目、千星、音乐会、嘉年华、版本前瞻等）避免把活动名误判成版本名。当没有更高版本号时，`next_version_kind` 为 `phase`，「下个节点」退化为**未开始的卡池期次**（如 `7.2 第 2 期`，开池时间 11-24 18:00），而不是空白或错误的高版本；`data.store` 与 feed 中保留 `next_version_kind` 字段（`version` / `phase` / `null`），前端统计块标题据此显示为「下个节点」。
 6. **raw 压缩与入库**：`compactRaw()`（`src/store/json.ts`）在入库与历史行迁移时把每条原始 JSON 压缩到解析必需字段（发布者、desc、opus、draw、archive、orig 的正文/图片/视频字段），实测单条从约 10KB 降到 0.7KB（**约 10x**），且保证 `normalizeDynamic(JSON.parse(compactRaw(raw)))` 与原对象的 title/summary/images/type/url 完全一致、压缩幂等。`data/store.json` 每游戏保留最近 400 条 / 150 天内的动态。
-7. **输出与本地化**：`src/utils/media.ts` 将配额内图片按 URL SHA1 缓存并下载到本地（清单 `data/image-manifest.json`），`src/utils/cdn.ts` / `cdnize.ts` 生成 CDN / Pages 回退 / 本地三地址；`src/extract/feed.ts` 与 `src/extract/rss.ts` 写出 `apps/web/public/feed.json`、`docs/feed.json`、`docs/feed.rss` 及 `docs/api/v1/`，最后写 `data/health.json`。
+7. **输出与本地化**：`src/utils/media.ts` 将配额内图片按 URL SHA1 缓存并下载到本地（清单 `data/image-manifest.json`），`src/utils/cdn.ts` / `cdnize.ts` 生成站点同源三件套（主地址 / 兼容 fallback / 本地相对路径）；`src/extract/feed.ts` 与 `src/extract/rss.ts` 写出 `apps/web/public/feed.json`、`docs/feed.json`、`docs/feed.rss` 及 `docs/api/v1/`，最后写 `data/health.json`。
 
 ### 兜底与陈旧保护（data/health.json）
 
@@ -73,7 +73,7 @@ npm run fixtures        # 重新抓取 5 款游戏首屏，生成/覆盖 data/fi
 npm test                # 离线运行 tests/*.test.ts（node:test + node:assert，通过 tsx）
 ```
 
-`npm test`（当前 273 个用例）断言：原神 12 条 opus-only 动态 normalize 后文本与图片均非空；祈愿公告解析出 `['兹白', '莉奈娅']`、开池时间 `2026-11-24T18:00:00+08:00`；视频与转发条目不回归；5 个游戏 fixture 全部可解析；HSR 深度快照解析出 4.7 期（`2026-11-11T00:00:00+08:00` ~ `2026-12-22T15:00:00+08:00`，含星神★阿哈/银狼LV.999/火花/爻光）且已结束期次不显示；`compactRaw` 压缩后解析结果等价且幂等；原神下个节点语义（`next_version_kind='phase'`、label 含「第 2 期」）；另覆盖多信源裁决（`tests/pools.test.ts` / `sources-*.test.ts`）、三地址图片（`media.test.ts`）、静态 API（`api.test.ts`）与跨时区时间（`time.test.ts`）、多信源交叉验证的解析与裁决（`crosscheck.test.ts`）、官网资讯源与去重（`sources-news.test.ts`）、B 站 Cookie 失效判定（`bili-client.test.ts`）、feed.news 保底选取（`feed-news.test.ts`）。测试无需联网与 Cookie。
+`npm test`（当前 278 个用例）断言：原神 12 条 opus-only 动态 normalize 后文本与图片均非空；祈愿公告解析出 `['兹白', '莉奈娅']`、开池时间 `2026-11-24T18:00:00+08:00`；视频与转发条目不回归；5 个游戏 fixture 全部可解析；HSR 深度快照解析出 4.7 期（`2026-11-11T00:00:00+08:00` ~ `2026-12-22T15:00:00+08:00`，含星神★阿哈/银狼LV.999/火花/爻光）且已结束期次不显示；`compactRaw` 压缩后解析结果等价且幂等；原神下个节点语义（`next_version_kind='phase'`、label 含「第 2 期」）；另覆盖多信源裁决（`tests/pools.test.ts` / `sources-*.test.ts`）、站点同源图片三件套（`media.test.ts`）、静态 API 与 Cloudflare 同源地址模型（`api.test.ts`）与跨时区时间（`time.test.ts`）、多信源交叉验证的解析与裁决（`crosscheck.test.ts`）、官网资讯源与去重（`sources-news.test.ts`）、B 站 Cookie 失效判定（`bili-client.test.ts`）、feed.news 保底选取（`feed-news.test.ts`）。测试无需联网与 Cookie。
 
 > **回归测试禁止依赖真实时钟**：对时间敏感的断言（`buildBanners` / `buildFeed` / `extractVersion` / `eventStatus` 等）必须传固定 `now`。2026-12-22 就是因为 `tests/regression.test.ts` 的 HSR 卡池用例没传 `now`，4.7 期在 12-22 15:00 到期后用例断言失败，导致 Actions 连续两天在「离线回归测试」步骤红灯、整条管线不产出数据。
 
@@ -83,7 +83,7 @@ npm test                # 离线运行 tests/*.test.ts（node:test + node:assert
 2. 仓库 Settings → Secrets and variables → Actions，新建 Secret：
    - 名称：`BILIBILI_COOKIE`
    - 值：你的 B 站完整 Cookie 字符串（含 SESSDATA 等）
-3. Settings → Pages，Source 选择 **main 分支 / docs 目录**
+3. **（可选，备用）** Settings → Pages，Source 选择 **main 分支 / docs 目录**；默认线上是 Cloudflare Workers（见「Cloudflare Workers（静态资源）」），不需要开 Pages
 4. 在 Actions 页手动运行一次「刷新二游资讯」工作流（workflow_dispatch），即可看到数据
 5. 之后定时任务每天 **UTC 01:30 = 北京时间 09:30** 自动刷新（`.github/workflows/refresh.yml` 的 cron 用 UTC，不要按北京时间改；工作流 `env.TZ: Asia/Shanghai`，commit message 形如 `chore: 定时刷新资讯 2026-11-26 09:30 (CST)`）
 
@@ -145,10 +145,10 @@ npm run web:dev             # http://localhost:5173 （dev 有图片代理）
 npm run web:build           # 构建到 docs/（纯静态，无代理）
 npm run verify:facts        # 多信源交叉验证（官网 CMS / App Store / bwiki / 垂媒 对照 feed）
 npm run fixtures            # 更新首屏 fixture 快照
-npm test                    # 离线回归测试（当前 273 个用例）
+npm test                    # 离线回归测试（当前 278 个用例）
 ```
 
-本地 dev 模式保留 Vite 图片代理便于调试；构建后的 `docs/` 是纯静态：配额内图片走本地文件并由 jsDelivr `docs/img/` 提供主地址，配额外图片保留官方 B 站原链并标 `external`。前端所有日期用 `Intl.DateTimeFormat('zh-CN', { timeZone: 'Asia/Shanghai', ... })` 固定北京时间，不跟随浏览器时区。
+本地 dev 模式保留 Vite 图片代理便于调试；构建后的 `docs/` 是纯静态：配额内图片走本地文件、由站点同源 `/img/` 提供，配额外图片保留官方 B 站原链并标 `external`。前端所有日期用 `Intl.DateTimeFormat('zh-CN', { timeZone: 'Asia/Shanghai', ... })` 固定北京时间，不跟随浏览器时区。
 
 ## 数据来源（全部蓝 V 核验）
 
@@ -180,8 +180,8 @@ npm test                    # 离线回归测试（当前 273 个用例）
 - `feed.news` 总计 500 条（按发布时间倒序）；**每款游戏保底最近 5 条**再按时间补齐（`extract/feed.ts` 的 `selectFeedNews`），否则大补抓后安静期游戏（如因缘精灵）会被整块挤掉；
 - `data/store.json` 每游戏保留最近 400 条 / 150 天内的动态；raw 字段压缩存储（约 10x），控制仓库体积
 - 图片按 URL 的 SHA1 命名并缓存，重复图片不重复下载；新闻图只下沉**最新 150 条 × 每条 ≤2 张**，全局 ≤**200MB**（`apps/crawler/config/site.ts` 的 `IMAGE_QUOTA`，可用 `IMAGE_NEWS_MAX_ITEMS` / `IMAGE_PER_ITEM` / `IMAGE_MAX_BYTES` 覆盖），超配额长尾保留 B 站原链并标 `external`
-- jsDelivr 对 `@main` 资源有约 **12 小时缓存**：需要立即可见时把 `CDN_REF` 切到具体 commit sha；主字段为 `https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img/xxx.jpg`，回退 GitHub Pages，站内相对路径兜底
-- 站点全相对路径（`base: './'`），支持 `https://<user>.github.io/<repo>/` 子路径部署
+- 站点同源托管：默认输出根相对地址（`/img/…`），跟随 workers.dev 或自定义域；`_headers` 给 `/api/v1/*`、`/feed.json` 5 分钟边缘缓存（`/assets/*` 一年 immutable），不再有第三方 CDN 12 小时缓存问题
+- 站点全相对路径（`base: './'`），支持 workers.dev、自定义域与子路径部署；如需数据里的绝对地址，在数据生成端设置 `SITE_BASE_URL`
 
 ## 厂商标签页 / 当前活动 / 角色生日
 
@@ -212,7 +212,7 @@ npm test                    # 离线回归测试（当前 273 个用例）
 
 ### 嵌入 API（给第三方站点/脚本用）
 
-`docs/api/v1/` 提供公开**只读**静态 JSON：`index`（端点总览）、`news` / `news/latest`（资讯）、`games` / `games/<key>`（游戏状态与卡池）、`games/<key>/news` / `games/<key>/media`（按游戏切片的资讯与影像）、`media`、`images`（全站图片三地址索引）、`birthdays`、`feed`（全量镜像）。游戏对象新增 `current_version_started_at` / `next_version_at`，**版本更新时间可以直接取用**，不必自己按天数反推。主入口是 jsDelivr（自带 `Access-Control-Allow-Origin: *`），回退 raw.githubusercontent；Pages 上是人类可读入口。**不提供服务端 API、不设鉴权**；统一响应信封（含 `api_version` / `schema_version` / `generated_at` / `generated_at_utc` / `count` / `cdn` / `items`）、完整字段表、UI 区块 ↔ API 对照与图片对象结构详见 [docs/api/README.md](docs/api/README.md)，这里不重复。镜像同步写在 `apps/web/public/api/v1/`。
+`docs/api/v1/` 提供公开**只读**静态 JSON：`index`（端点总览）、`news` / `news/latest`（资讯）、`games` / `games/<key>`（游戏状态与卡池）、`games/<key>/news` / `games/<key>/media`（按游戏切片的资讯与影像）、`media`、`images`（全站图片索引：站点地址 / 兼容回退 / 本地相对路径）、`birthdays`、`feed`（全量镜像）。游戏对象新增 `current_version_started_at` / `next_version_at`，**版本更新时间可以直接取用**，不必自己按天数反推。站点托管于 Cloudflare Workers，API 与图片跟站点同源（`/api/v1/`、`/img/`；数据生成端设置 `SITE_BASE_URL` 时输出站点绝对地址）；`_headers` 已给 `/api/v1/*` 与 `/feed.json` 设置 `Access-Control-Allow-Origin: *` 与 5 分钟缓存，第三方可直接 fetch，不直连 GitHub、不走第三方 CDN 代理。静态 API **无服务端逻辑、不设鉴权**（唯一的动态端点是视频播放用的 `/api/bili/*`，见「视频播放」一节）；统一响应信封（含 `api_version` / `schema_version` / `generated_at` / `generated_at_utc` / `count` / `cdn` / `items`）、完整字段表、UI 区块 ↔ API 对照与图片对象结构详见 [docs/api/README.md](docs/api/README.md)，这里不重复。镜像同步写在 `apps/web/public/api/v1/`。
 
 ## 目录
 
@@ -221,7 +221,7 @@ npm test                    # 离线回归测试（当前 273 个用例）
 apps/crawler/
   config/
     games.ts / publishers.ts    游戏 UID / 厂商（含碧蓝航线 bili:false）
-    site.ts                     仓库/CDN/Pages 地址与 IMAGE_QUOTA 图片配额
+    site.ts                     站点基址（SITE_BASE_URL）/ 旧地址识别用仓库标识与 IMAGE_QUOTA 图片配额
     banners.ts                  卡池期次时段骨架（不再写角色名）
     curation.ts                 当前活动人工种子
     crosscheck.ts               交叉验证信源登记（分级 / 入口 / 验什么 / 离线快照）
@@ -248,10 +248,10 @@ apps/crawler/
   src/utils/
     datetime.ts                 东八区时间源（toCstIso / cstDayKey / rfc822Cst）
     media.ts                    配额内图片本地化
-    cdn.ts / cdnize.ts          CDN / Pages 回退 / 本地三地址生成
+    cdn.ts / cdnize.ts          站点同源地址（主地址 / 兼容 fallback / 本地相对路径）生成
     wbi.ts                      B 站签名
 apps/web/                       Vue 3 + Vite 前端（厂商标签页 / 活动 / 生日卡片）
-  src/components/SmartImage.vue 图片三级降级（CDN → fallback → local）
+  src/components/SmartImage.vue 图片三级降级（站内 local → 站点主地址 → 兼容 fallback）
   src/lib/format.ts             日期格式化固定 Asia/Shanghai
 data/store.json                 持久状态（随 git 提交，raw 压缩）
 data/health.json                抓取与卡池健康状态（ok / degraded / stale）
@@ -266,18 +266,18 @@ data/audit-news.json            资讯体检报告（npm run audit:news 生成�
 scripts/snapshot-fixtures.ts    fixture 抓取脚本（--pages / --game / --out）
 scripts/audit-news.mjs          全站资讯体检（重复 / 错挂 / 坏数据 / 状态与时间不符）
 tests/                          opus / banners / 池裁决 / 图片 / API / 时间离线回归测试
-docs/                           构建产物（Pages 托管源）
+docs/                           构建产物（Cloudflare Workers 托管源；Pages 仅备用）
   feed.json / feed.rss          资讯 feed（schema_version 4）
-  img/                          本地化图片（jsDelivr 主源）
-  api/v1/                       静态嵌入 API（index/news/games/media/birthdays/feed）
+  img/                          本地化图片（站点同源 /img/）
+  api/v1/                       静态嵌入 API（index/news/games/media/images/birthdays/feed）
 ```
 
 ## 注意
 
 - `BILIBILI_COOKIE` 存于 GitHub Secrets，不要提交到仓库；Cookie 过期需更新 Secret（碧蓝航线无 B 站 mid，不走该路径）
 - 抽取为规则实现，官方文案格式变化时需调整正则或信源适配器；角色/卡池解析不到时宁可隐藏，不猜测、不回填人工角色名
-- 图片下载有硬配额（最新 150 条 × ≤2 张、全局 ≤200MB），超出的长尾保留外链并标 `external`；jsDelivr `@main` 约 12 小时缓存，需要立即可见时切 `CDN_REF` 到 commit sha
-- 嵌入 API 是**静态 JSON 文件**，没有服务端、没有鉴权、没有写入或查询接口；第三方直接读 `docs/api/v1/`（信封与图片对象见 [docs/api/README.md](docs/api/README.md)）
+- 图片下载有硬配额（最新 150 条 × ≤2 张、全局 ≤200MB），超出的长尾保留外链并标 `external`；站点同源托管，`_headers` 对 `/api/v1/*`、`/feed.json` 设 5 分钟边缘缓存，数据刷新后 5 分钟内可见
+- 嵌入 API 是**静态 JSON 文件**，没有服务端、没有鉴权、没有写入或查询接口；第三方直接读站点同源 `/api/v1/`（或配置 `SITE_BASE_URL` 后的绝对地址；信封与图片对象见 [docs/api/README.md](docs/api/README.md)）
 - 仅供个人学习，内容版权归各游戏官方所有
 
 ## 2026-11-26 增量修复（卡池口径）
@@ -308,16 +308,18 @@ docs/                           构建产物（Pages 托管源）
 3. **口径修正**：`GAME_TAG_RE` 补「星布谷地 / Petit Planet」，避免生日话题标签被当角色名；`curation.ts` 补两条官网来源的里程碑（1.0 版本 12-11、星海唤舟服饰上新；「当前活动」最多 3 条且「进行中」按结束时间排，公测周官号自己的活动先占满，这两条会在 12-06 之后自动上卡）；README 里「12 款游戏 / 8 家厂商 / 8 个标签页」与 `PUBLISHERS.length`（7）对齐为「13 款 / 7 家 / 7 个标签页」。
 4. **验证**：`npm test` 193 用例全绿（新增 `tests/crosscheck.test.ts` 15 条：解析、去重、严格源冲突、feed_behind、新鲜度口径）；`npm run crawl:once` 13 款游戏全成功（`store` 1349 条）、`health.status = ok`；`npm run verify:facts` 输出 `conflicts=0`。
 
-## 部署到 GitHub（Actions 每日定时抓取）
+## 部署（GitHub Actions 定时抓取 + Cloudflare Workers 托管）
 
-> 默认假设：仓库 `YangZiyueZY/GameNewsPull`、默认分支 `main`、Pages 源为 **main / docs**。
-> fork 到别的仓库时无需改代码：工作流会把 `SITE_OWNER` / `SITE_REPO` 设成当前仓库，CDN 地址随之变化。
+> 默认线上：Cloudflare Workers 静态资源（`wrangler.jsonc`，Worker 名 `gamenewspull`，产物 `docs/`）；GitHub Pages 仅作为备用/历史托管。
+> 数据仍由 GitHub Actions 每天抓取并提交回 `main`，Cloudflare Workers Builds 负责构建部署（`npm run build` + `npx wrangler deploy`）。
+> fork 到别的仓库时无需改代码：工作流会把 `SITE_OWNER` / `SITE_REPO` 设成当前仓库（仅用于识别旧版数据里的旧地址并归一化，站点链接不再依赖仓库名）。
+> 可选：在 Actions 的 env / 仓库变量里设置 `SITE_BASE_URL=https://<worker>.<subdomain>.workers.dev`，数据里的地址会输出该站点的绝对地址；不设置则输出同源根相对路径。
 
 ### 一次性配置（5 步）
 
 1. 把仓库推到 GitHub（默认分支 `main`），确认 `data/`（含 `store.json`、`char-names.json`、`source-cache/`）与 `docs/` 都已提交。
 2. **Settings → Secrets and variables → Actions → New repository secret**：新增 `BILIBILI_COOKIE`，值为完整 B 站 Cookie（含 `SESSDATA`，用于官方号动态接口的风控）。
-3. **Settings → Pages → Build and deployment → Source: Deploy from a branch → main / docs**。
+3. **（可选，备用）Settings → Pages → Build and deployment → Source: Deploy from a branch → main / docs**；默认线上用 Cloudflare Workers（见「Cloudflare Workers（静态资源）」），不需要开 Pages。
 4. **Actions → 刷新二游资讯 → Run workflow** 手动跑一次（首次会做深度回填，耗时较长）。
 5. 之后每天 **UTC 01:30 = 北京时间 09:30** 自动运行；也可随时手动触发。
 
@@ -326,7 +328,7 @@ docs/                           构建产物（Pages 托管源）
 | 步骤 | 命令 / 动作 | 说明 |
 |---|---|---|
 | 安装依赖 | `npm ci` | Node 22 + npm 缓存（`cache: npm`） |
-| 回归测试 | `npm test` | 273 个离线用例（时区 / 卡池解析 / 外观奖池 / 官网资讯 / B 站登录态 / news 选取 / API 契约 / 交叉验证），失败则本次不产出 |
+| 回归测试 | `npm test` | 302 个离线用例（时区 / 卡池解析 / 外观奖池 / 官网资讯 / B 站登录态 / news 选取 / API 契约 / 交叉验证），失败则本次不产出 |
 | 抓取与生成 | `npm run crawl:once` | 13 款游戏的 B 站官号 + 各信源 → `data/` 与 `docs/` |
 | 交叉验证 | `npx tsx scripts/crosscheck.ts` | 官网 CMS / 海外官网 / App Store / bwiki / 垂媒 与 feed 逐字段对照 → `data/crosscheck.json`（`continue-on-error`，不阻断发布） |
 | 资讯体检（本地/可选） | `npm run audit:news` | 逐游戏扫描 500 条资讯与卡池/活动字段（重复、错挂、坏链接、跨游戏提及、状态与时间不符…）→ `data/audit-news.json`；`--strict` 时 med 也判失败 |
@@ -338,7 +340,7 @@ docs/                           构建产物（Pages 托管源）
 ### 数据如何提交 / 发布（默认方案）
 
 - **提交回 main**：工作流把 `data/`（库存、健康、生日簿、角色字典、图片清单、信源快照）与 `docs/`（站点 + API JSON）直接 commit 到 `main`，commit message 形如 `chore: 定时刷新资讯 2026-11-26 20:35 (CST)`。
-- **发布**：GitHub Pages 从 `main / docs` 直接托管，无需额外部署步骤；`https://<owner>.github.io/<repo>/`，API 在 `/api/v1/`。
+- **发布**：默认由 Cloudflare Workers 托管 `docs/`（API 与站点同源，`/api/v1/`、`/img/`；workers.dev 或自定义域）。GitHub Pages 仅备用/历史：若启用，从 `main / docs` 直接托管，`https://<owner>.github.io/<repo>/`，API 在 `/api/v1/`。
 - **并发与失败**：`concurrency: refresh`（不取消进行中的运行）；抓取全失败时：库存为空则保留上一版 `feed.json`/`feed.rss` 不覆盖，库存非空则用库存 + 多信源重建；`data/health.json` 记 `stale`，工作流末尾「健康检查（stale 即红灯）」步骤会 `exit 1` 让 Actions 变红（步骤在提交之后，数据仍照常提交）。
 - **体积控制**：`data/image-manifest.json` 记录图片字节数，配额 `最新 150 条资讯 × 每条 ≤2 张 / 全局 ≤200MB`（`config/site.ts` 的 `IMAGE_QUOTA`）。
 
@@ -359,7 +361,7 @@ docs/                           构建产物（Pages 托管源）
 
 ### 站内 API 文档
 
-页面右上角的 **「API 文档」** 按钮会打开完整的 API 文档页：左侧目录 + 右侧长文，覆盖基址、全部端点（读 `api/v1/index.json` 自描述）、**实时数据覆盖表**（逐款核对版本 / 更新时间 / 卡池角色 / 资讯 / 影像是否都有数据）、游戏 / 卡池 / 活动 / 生日字段表、版本更新时间口径、静态图片三地址与 `images.json`、界面区块 ↔ API 对照、可复制示例与缓存限制。
+页面右上角的 **「API 文档」** 按钮会打开完整的 API 文档页：左侧目录 + 右侧长文，覆盖基址（按当前访问源 `location.origin` 动态拼出，不写死子域）、全部端点（读 `api/v1/index.json` 自描述）、**实时数据覆盖表**（逐款核对版本 / 更新时间 / 卡池角色 / 资讯 / 影像是否都有数据）、游戏 / 卡池 / 活动 / 生日字段表、版本更新时间口径、静态图片「站点主地址 / 兼容 fallback / 本地相对路径」与 `images.json`、界面区块 ↔ API 对照、可复制示例与缓存限制。
 信源侧接口（Akasha、鹰角 CMS、PRTS、库洛、悠星、蛮啾、异环等）的端点与字段口径见 [plans/multi-source-banner-contract.md](plans/multi-source-banner-contract.md) 第 4 节「信源适配器」。
 
 ## 每日抓取的信源清单（Actions 实际调用）
@@ -520,6 +522,16 @@ npx tsx scripts/crosscheck.ts --game petitplanet
 
 **2026-12-23 23:10 已用新 Cookie 本地恢复**：`doctor:bili` 显示 `isLogin=true`（账号 山窗稳当）；`crawl:once` 抓取 13 款 532 条动态、入库 319 条（store 1659 → 1978，`bili_login: true`、`status: ok`），各游戏资讯回到 12-23、卡池/活动状态刷新；`verify:facts` 0 冲突 0 落后。恢复时顺带修了 `feed.news` 的全局 500 条截断：一次性补 319 条把只有旧资讯的因缘精灵挤出 feed（卡片无消息），现改为「每游戏保底最近 5 条 + 其余按时间倒序补齐」，`audit:news` 也同步识别「500 条上限截断」不再误报；新增 `tests/feed-news.test.ts`（总用例 267）。
 
+## 2026-12-27 版本行纠错（当前版本 / 下个节点 / 距离更新）
+
+用户反馈部分游戏卡片的第一行信息有误（原神显示「下个节点：「暖冬欢趣乐园游」版本」「距离更新 2 天」）。核实后是 3 组问题：
+
+- **活动/演出/装扮名被当成版本**：`feed.ts` 的 `findReleaseStatements` 只用黑名单测名字、不测整句，于是原神 12-28 活动「暖冬欢趣乐园游」、明日方舟快闪「玲珑心愿」、终末地演出「镌宇留声」、蓝色星原奇波装扮「星云伊欧·宵火巡游」都被当作版本；`collectVersions` 同样缺上下文过滤。**修复**：整句/名称双层黑名单（活动、快闪、演出、庆典、纪念、装扮、时装、卡池、复刻、前瞻节目…），非数字版本名必须被官方以「版本」相称（或被正式版本名收录）。
+- **版本开始时间锚到前瞻/PV 日期**：旧逻辑取「最早带日期的版本语句」并回退话题首发，原神 7.3 被锚成 12-04（实际 12-16 版本更新），绝区零 3.5 把 12-30 前瞻节目当上线日。**修复**：只认 ① 官方「X版本将于…上线/更新」公告 ② 同期卡池开池时间 ③ 新游首个版本用游戏上线日；不再用前瞻/PV/话题日期兜底。
+- **卡池天数回填成「距离更新」**：`resolver.ts` 在版本日期缺失时把 `next_node` 的 `nodeDays` 写进 `days_to_next_version`，导致「暂未公布」仍显示「距离更新 37 天」。**修复**：新增 `days_to_next_node`（与 `next_node_at` 同源）；`days_to_next_version` 只在 `next_version_at` 存在时输出；卡片第三格按目标显示「距离更新 / 距下期卡池 / 距卡池开启 / 距卡池结束」，版本已公布但日期未公布时显示「时间待公布」。
+
+重建后（`docs/feed.json` 2026-12-27）各游戏三格示例：原神 `7.3版本「她所眷爱的世界」` / `本期卡池结束（活动祈愿）` / `距卡池结束 9 天`；星铁 `4.8版本「来自胶卷的旅客」` / `5.0版本` / `距离更新 时间待公布`；明日方舟 `版本资讯更新中` / `本期卡池结束（常驻标准寻访）` / `距卡池结束 4 天`；终末地 `「穿越甚大蘑境与你相逢」版本` / `2.0版本` / `距离更新 时间待公布`。完整 13 款对照与回归用例见 `tests/version-row.test.ts`。
+
 ## 2026-12-24 前端重构：纸 · 墨 · 朱（Paper / Ink / Vermilion）主题
 
 **视觉主题（第一版「夜航星图」被否后，当天改为「纸 · 墨 · 朱」）**：暖纸底 `#f1ece2` + 纸面白卡片 `#fbf8f1` + 墨色文字 `#1c1b18`，只留一个朱砂主强调 `#b7412a`，状态色用松绿 `#2f6a56` / 赭石 `#9a6a1c`。
@@ -542,7 +554,7 @@ npx tsx scripts/crosscheck.ts --game petitplanet
 - 数量从「每款最多 4 条」提到 **10 条**（`App.vue` 的 `mediaFor` 与 `GameCard.vue` 的 `mediaList` 各 `slice(0, 10)`）；
 - 最终版式：**左侧内嵌播放器 + 右侧竖排队列**。左侧默认显示第一个视频的封面（大图 + 居中播放按钮 + 「点击播放」），**点封面直接在左侧用 iframe 播放**；播放后标题下方展示类型 / 日期 / 时长 / 标题与两行简介（`media-desc`）；
 - 右侧队列一竖列（最多 10 条）：每条 = 封面（108px 宽，左上角序号，当前项带播放角标）+ 两行标题 + 类型/日期/时长；**点哪条左侧就切到哪条并自动播放**；队列高度与左侧播放器齐平（左侧撑高、队列内部 `overflow-y:auto` 竖向滚动，约 3.5–5 条可见，可滚到第 10 条）；移动端自动改为上下堆叠（队列 `max-height:340px` 内部滚动）；
-- **修复封面空白**：旧缩略图用 `background-image: url(poster_url)`（B 站 CDN 按 Referer 拦截 → 403），现在每张封面都走 `SmartImage`（`<img referrerpolicy="no-referrer">` + 站内图优先 → CDN → GitHub Pages 回退），实测 10 张封面全部加载；
+- **修复封面空白**：旧缩略图用 `background-image: url(poster_url)`（B 站 CDN 按 Referer 拦截 → 403），现在每张封面都走 `SmartImage`（`<img referrerpolicy="no-referrer">` + 站内图优先 → 站点主地址 → 兼容回退），实测 10 张封面全部加载；
 - 素材区统一给 `media-card` / `queue-item` 等小圆角 + 纸边，与纸墨主题一致；视频弹层仍保留（当前入口已改为左侧内嵌播放）。
 
 ## 2026-12-23 深夜：限定卡池角色纠错（原神 / 星铁 / 鸣潮 / 蔚蓝档案 / 碧蓝航线）
@@ -566,6 +578,9 @@ npx tsx scripts/crosscheck.ts --game petitplanet
 
 本项目是**纯静态站点**：构建产物在 `docs/`，没有 Node 服务、没有运行时环境变量。
 
+> **默认线上是 Cloudflare Workers（见下方「Cloudflare Workers（静态资源）」）；GitHub Pages 仅作备用/历史。**
+> 本节与 `netlify.toml` 仅作备用平台的部署参考：API 与图片跟站点同源（`/api/v1/`、`/img/`），生成物默认是根相对地址，换平台/换域名无需重建。
+
 | 配置项 | 建议值 | 说明 |
 |---|---|---|
 | 根目录 | `/`（仓库根，或留空） | 构建需要根 `package.json` 与 `vite.config.ts` |
@@ -576,10 +591,10 @@ npx tsx scripts/crosscheck.ts --game petitplanet
 | 构建环境变量 | `NODE_VERSION=22`、`NPM_CONFIG_PRODUCTION=false`、`TZ=Asia/Shanghai` | 前两个保证 Node 版本与 devDependencies 安装；`TZ` 保证构建期时间一致 |
 | 运行时环境变量 | 无 | 站点运行时只读取相对路径的 `feed.json` / `api/v1/*` |
 
-> ⚠️ 不要在该平台配置 `BILIBILI_COOKIE`：抓取仍由 GitHub Actions 负责，平台只托管构建产物。
+> ⚠️ 除 Cloudflare Workers 的视频 Worker（`BILIBILI_COOKIE` 仅用于视频解析，见「视频播放」一节）外，其他静态平台不要配置 `BILIBILI_COOKIE`：抓取仍由 GitHub Actions 负责，平台只托管构建产物。
 > 若平台无法安装 devDependencies（如强制 `NODE_ENV=production`），把构建命令改成 `npm ci --include=dev && npm run build`。
 
-### Cloudflare Workers（静态资源）
+### Cloudflare Workers（静态资源，默认线上）
 
 2026-12-27 接入 Cloudflare Workers Builds（Worker 名 `gamenewspull`）时，`npx wrangler deploy` 失败：`The assets property in your configuration is missing the required directory property.`
 根因：仓库里没有 wrangler 配置，wrangler 进入自动 setup，按 Vite 框架猜测输出目录为 `dist/`（实际构建产物在 `docs/`），生成的 `assets` 只有 `not_found_handling` 没有 `directory`。
@@ -589,17 +604,43 @@ npx tsx scripts/crosscheck.ts --game petitplanet
 ```jsonc
 {
   "name": "gamenewspull",
+  "main": "apps/worker/src/index.ts",            // 视频解析/流代理 Worker（/api/bili/*）
   "compatibility_date": "2026-12-17",
-  "observability": { "enabled": true },
-  "assets": { "directory": "./docs", "not_found_handling": "none" }
+  "observability": { "enabled": true, "redact_query_string": true },
+  "assets": {
+    "directory": "./docs",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/bili/*"],         // 只有视频接口走 Worker；/api/v1、/feed.json、/img 仍静态直出
+    "not_found_handling": "none"
+  }
 }
 ```
 
 - Cloudflare 项目设置：构建命令 `npm run build`，部署命令 `npx wrangler deploy`；**不需要**再填输出目录（由 `wrangler.jsonc` 的 `assets.directory` 决定，平台自动探测的 `dist` 会被忽略）。
 - `wrangler` 已固定为 devDependency（`4.177.0`，见 `package.json` / `package-lock.json`），Workers Builds 的 `npm clean-install` 后 `npx wrangler deploy` 直接用它，不再每次现下最新版。
 - 本地校验：`npx wrangler deploy --dry-run`（只读 `docs/` 并打包，不发布）；真正发布用 `npm run deploy:cf`（= `npm run build && wrangler deploy`，需先 `npx wrangler login` 或设置 `CLOUDFLARE_API_TOKEN`）。
-- 缓存与 CORS：`apps/web/public/_headers` 会在构建时复制到 `docs/_headers`，Cloudflare 静态资源按它给 `/assets/*` 长缓存、`feed.json` / `api/v1/*` 短缓存 + `Access-Control-Allow-Origin: *`；GitHub Pages 会忽略该文件，`netlify.toml` 里保留同样的 Netlify 规则。
-- 站点仍是纯静态、全相对路径（`base: './'`），同一份 `docs/` 同时供 GitHub Pages 与 Cloudflare 使用；抓取仍只由 GitHub Actions 负责，Cloudflare 不需要 `BILIBILI_COOKIE`。
+- 缓存、CORS 与安全头：`apps/web/public/_headers` 会在构建时复制到 `docs/_headers`，Cloudflare 静态资源按它给 `/assets/*` 一年 immutable 长缓存、`/api/v1/*` 与 `/feed.json` 5 分钟短缓存 + `Access-Control-Allow-Origin: *` + `Content-Type: application/json; charset=utf-8`，并附带 `X-Content-Type-Options: nosniff` / `Referrer-Policy` / `X-Frame-Options` / `Permissions-Policy` 等安全头；`/feed.rss` 同为 5 分钟缓存。`netlify.toml` 保留同样的 Netlify 规则作为备用平台配置；GitHub Pages 会忽略 `_headers`（仅备用/历史）。
+- 站点纯静态、全相对路径（`base: './'`），同一份 `docs/` 由 Cloudflare Workers 托管（GitHub Pages 仅备用）；API 与图片跟站点同源（`/api/v1/`、`/img/`），默认生成根相对地址，数据生成端设置 `SITE_BASE_URL` 后输出站点绝对地址。抓取仍只由 GitHub Actions 负责；Cloudflare Worker 的 `BILIBILI_COOKIE` Secret 只用于视频解析（见下节「视频播放」）。
+
+### 视频播放（Cloudflare Worker 解析 + 账号 Cookie）
+
+页面「官方影像」左侧播放器改用 **站内 `<video>`** 播放，视频解析与取流由同一个 Cloudflare Worker（`apps/worker/src/index.ts`）完成，不再依赖 B 站 iframe 播放器：
+
+- `GET /api/bili/play?bvid=BV...`：Worker 用 Secret **`BILIBILI_COOKIE`**（站点所有者的 B 站账号 Cookie，**仅存在 Worker 端**，不下发浏览器）调用 B 站 `view` + `playurl`（`fnval=1` → MP4 720p）解析，返回 `{ ok, bvid, cid, aid, title, duration, quality, format, stream, expires_at }`；`stream` 是本站同源 `/api/bili/stream?...` 短时签名链接（HMAC，2 小时有效）。带 Cookie 失败/失效（-101 / -352 / -412 / 无 durl）会自动去掉 Cookie 重试。
+- `GET/HEAD /api/bili/stream?...`：校验签名与过期时间（key 由 `BILIBILI_COOKIE` 派生，不泄露 Cookie），带 `Referer: https://www.bilibili.com/` 与浏览器 UA 代理转发 B 站视频流，支持 `Range` / 206；主地址失败依次尝试备用 CDN；响应带 `Cache-Control: public, max-age=3600` 与 CORS。
+- 路由：`wrangler.jsonc` 的 `assets.run_worker_first: ["/api/bili/*"]` 只把这两个端点交给 Worker；`/api/v1/*`、`/feed.json`、`/img/*` 仍由静态资源直接服务，缓存/CORS 规则不变。
+- 前端：`GameCard.vue` 点封面/右侧队列时先 `fetch('./api/bili/play?bvid=...')` → `<video controls autoplay>`；**Worker 不可用**（本地静态预览 / GitHub Pages / 接口失败）自动回退 B 站官方 iframe 播放器，任何托管环境都能看。
+- **设置 Secret（必需，否则只能匿名解析公开视频）**：Cloudflare Dashboard → Workers & Pages → `gamenewspull` → Settings → Variables and Secrets → Add → Secret，名称 `BILIBILI_COOKIE`，值复制仓库 `.env` 里 `BILIBILI_COOKIE=` 后面整段；或用脚本：
+
+```bash
+# 需要有效 Cloudflare API Token（Account API Token 也可，需 Workers Scripts:Edit 权限）
+export CLOUDFLARE_API_TOKEN=...            # 或写入 ~/.config/cloudflare/api-token
+export CLOUDFLARE_ACCOUNT_ID=...           # 或写入 ~/.config/cloudflare/account-id
+node scripts/set-cf-secret.mjs --dry-run   # 只校验，不发送
+node scripts/set-cf-secret.mjs             # PUT Worker Secret BILIBILI_COOKIE
+```
+
+- 本地联调：在仓库根建 `.dev.vars`（已 gitignore）写 `BILIBILI_COOKIE=...`，`npx wrangler dev` 后访问 `http://127.0.0.1:8787/`；Cookie 写进 Secret 后旧签名流链接会失效（预期）。完整接口/安全说明/排障见 [apps/worker/README.md](apps/worker/README.md)。
 
 ### 如果平台只支持 Dockerfile
 
@@ -619,7 +660,8 @@ COPY --from=build /app/docs /usr/share/nginx/html
 EXPOSE 80
 ```
 
-### 换域名后图片回退地址
+### 换域名 / 设置站点基址
 
-`feed.json` 里图片的 `*_fallback` 目前指向 GitHub Pages。改为自有域名时：
-设置 `PAGES_BASE=https://<新域名>` 后执行 `npm run feed:rebuild` 并提交，或继续依赖 CDN 主地址（`cdn.jsdelivr.net`）即可。
+站点同源托管后，默认地址是根相对路径（`/img/…`、`/api/v1/…`），换 workers.dev 子域或自定义域**无需重建数据**。
+若需要数据里的绝对地址（例如 RSS 图片、被外部系统保存的链接），在数据生成端设置 `SITE_BASE_URL=https://<新域名>`（GitHub Actions env / 本地）后执行 `npm run feed:rebuild` 并提交。
+`*_fallback` 不再是 GitHub Pages 回退：与主地址相同、仅兼容保留；`*_local` 始终是 `img/xxx.jpg`。

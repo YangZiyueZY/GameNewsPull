@@ -523,7 +523,7 @@ test('mergeCharBook：自动扩写只补空字段，不覆盖人工维护的 cn'
   assert.equal(book.games.yh.find((e) => e.cn === '卡厄斯')!.en, 'Chaos');
 });
 
-test('applyPoolsToFeed：版本日期缺失时用卡池排期补「下个节点」', () => {
+test('applyPoolsToFeed：版本未公布时用卡池排期补「下个节点」，天数只记在 days_to_next_node', () => {
   const resolved = resolvePools([
     candidate({ game_key: 'genshin', pool_name: '活动祈愿', characters: ['兹白'], start_at: '2026-11-24T18:00:00+08:00', end_at: '2026-12-15T14:59:00+08:00', source: { id: 'bili-dynamics', tier: 'L0' } }),
   ], { now: NOW, roster: BOOK }).pools;
@@ -532,17 +532,30 @@ test('applyPoolsToFeed：版本日期缺失时用卡池排期补「下个节点�
   assert.equal(game.next_node_at, '2026-12-15T14:59:00+08:00');
   assert.match(game.next_node_label, /本期卡池结束/);
   assert.equal(game.next_node_kind, 'pool_end');
-  assert.equal(game.days_to_next_version, 19, '应补充距离下个节点的天数');
+  assert.equal(game.days_to_next_node, 19, '卡池节点的天数记在 days_to_next_node');
+  assert.equal(game.days_to_next_version, null, '版本未公布时不能借卡池天数充「距离更新」');
 });
 
 test('applyPoolsToFeed：已有版本日期时不覆盖 days_to_next_version', () => {
   const resolved = resolvePools([
     candidate({ game_key: 'zzz', pool_name: '代理人调频', characters: ['赛维里安'], start_at: '2026-11-11T12:00:00+08:00', end_at: '2026-12-01T14:59:00+08:00', source: { id: 'akasha', tier: 'L2' } }),
   ], { now: NOW, roster: BOOK }).pools;
-  const feed = { data: { games: [{ key: 'zzz', stage: 'live', next_version: '3.4版本', days_to_next_version: 6, up_banners: [], current_up_characters: [] }] } };
+  const feed = { data: { games: [{ key: 'zzz', stage: 'live', next_version: '3.4版本', next_version_at: '2026-12-02T12:00:00+08:00', days_to_next_version: 6, up_banners: [], current_up_characters: [] }] } };
   const game = (applyPoolsToFeed(feed, resolved, { now: NOW }).feed.data!.games as any[])[0];
   assert.equal(game.days_to_next_version, 6, '版本日期优先，不被卡池日期覆盖');
+  assert.equal(game.days_to_next_node, 5, '卡池节点天数单独记录');
   assert.equal(game.next_node_at, '2026-12-01T14:59:00+08:00', '仍记录卡池排期节点，供前端 tooltip 使用');
+});
+
+test('applyPoolsToFeed：days_to_next_version 与 next_version_at 不一致时清空', () => {
+  const resolved = resolvePools([
+    candidate({ game_key: 'hsr', pool_name: '角色活动跃迁', characters: ['艾莲'], start_at: '2026-11-26T12:00:00+08:00', end_at: '2026-12-20T15:59:00+08:00', source: { id: 'bili-dynamics', tier: 'L0' } }),
+  ], { now: NOW, roster: BOOK }).pools;
+  // 旧 feed 形态：下个版本日期为 null，却残留 days_to_next_version
+  const feed = { data: { games: [{ key: 'hsr', stage: 'live', next_version: '5.0版本', next_version_at: null, days_to_next_version: 37, up_banners: [], current_up_characters: [] }] } };
+  const game = (applyPoolsToFeed(feed, resolved, { now: NOW }).feed.data!.games as any[])[0];
+  assert.equal(game.days_to_next_version, null, '没有版本日期就不能有「距离更新」天数');
+  assert.equal(game.days_to_next_node, 24, '下个节点（卡池结束）仍有自己的天数');
 });
 
 // ————————————————————————— 复刻期次：同名池角色回溯 —————————————————————————
@@ -589,4 +602,3 @@ test('同名跨年复刻：只有起点/只有终点的两条不能拼成 90 天
   assert.equal(rerun.end_at, '2026-12-03T09:59:00+08:00');
   assert.deepEqual(rerun.characters, ['西格莉卡'], '复刻期次同样按同名池回溯角色');
 });
-
