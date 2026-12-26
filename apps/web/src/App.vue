@@ -99,7 +99,7 @@ const mediaGroups = computed(() => groupBy(media.value));
 const newsGroups = computed(() => groupBy(news.value));
 
 function mediaFor(g: Game): MediaItem[] {
-  return (mediaGroups.value.get('k:' + g.key) || mediaGroups.value.get('n:' + g.game_name) || []).slice(0, 4);
+  return (mediaGroups.value.get('k:' + g.key) || mediaGroups.value.get('n:' + g.game_name) || []).slice(0, 10);
 }
 function newsFor(g: Game): NewsItem[] {
   return (newsGroups.value.get('k:' + g.key) || newsGroups.value.get('n:' + g.game_name) || []).slice(0, 6);

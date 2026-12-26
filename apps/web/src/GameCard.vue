@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { computed, ref, watch } from 'vue';
+import { computed, nextTick, onMounted, onUnmounted, ref, watch } from 'vue';
 import type { Game, MediaItem, NewsItem } from './types';
 import EventList from './EventList.vue';
 import BirthdayList from './BirthdayList.vue';
-import { cleanTitle, fmtDate, img, initials } from './lib/format';
+import { cleanTitle, fmtDate, initials } from './lib/format';
 import { publisherOf } from './lib/publishers';
 import SmartImage from './components/SmartImage.vue';
 
@@ -28,18 +28,42 @@ const isPrelaunch = computed(() => {
 const pub = computed(() => publisherOf(props.game));
 const stageLabel = computed(() => (isPrelaunch.value ? '预约中' : '已上线'));
 
-const mediaList = computed(() => (props.media || []).slice(0, 4));
+// 官方影像最多展示 10 条：默认一行 5 个封面，可横向滑动看第 6–10 条，点封面弹视频
+const mediaList = computed(() => (props.media || []).slice(0, 10));
 const newsList = computed(() =>
   (props.news || []).slice(0, 6).map((n) => ({ ...n, displayTitle: cleanTitle(n.title, props.game.game_name) })),
 );
 const events = computed(() => props.game.events || []);
 const birthdays = computed(() => props.game.birthdays || []);
 
-const activeThumb = ref(0);
-watch(() => props.game.key, () => { activeThumb.value = 0; });
+// —— 官方影像横向滑轨：箭头按「一屏」滚动，两端箭头自动禁用；触屏/触控板也能直接横滑 ——
+const railEl = ref<HTMLElement | null>(null);
+const canPrev = ref(false);
+const canNext = ref(false);
 
-const featuredIndex = computed(() => (activeThumb.value < mediaList.value.length ? activeThumb.value : 0));
-const featured = computed(() => mediaList.value[featuredIndex.value] || null);
+function updateRail() {
+  const el = railEl.value;
+  if (!el) return;
+  canPrev.value = el.scrollLeft > 4;
+  canNext.value = el.scrollLeft + el.clientWidth < el.scrollWidth - 4;
+}
+function scrollRail(dir: number) {
+  const el = railEl.value;
+  if (!el) return;
+  el.scrollBy({ left: dir * Math.max(el.clientWidth * 0.92, 240), behavior: 'smooth' });
+}
+function resetRail() {
+  const el = railEl.value;
+  if (el) el.scrollLeft = 0;
+  nextTick(updateRail);
+}
+watch(() => props.game.key, resetRail);
+watch(mediaList, () => nextTick(updateRail));
+onMounted(() => {
+  updateRail();
+  window.addEventListener('resize', updateRail);
+});
+onUnmounted(() => window.removeEventListener('resize', updateRail));
 
 const versionContent = computed(() => {
   if (isPrelaunch.value) return [];
@@ -196,46 +220,52 @@ function bannerSourcesTitle(b: { sources?: Array<{ id?: string; title?: string; 
         </div>
       </div>
 
-      <!-- 官方影像 -->
-      <div v-if="featured" class="block">
-        <div class="section-title">
-          官方影像
-          <span class="section-count">{{ mediaList.length }}</span>
-        </div>
-        <div class="media-featured">
-          <button class="thumb" type="button" @click="emit('play-media', featured)" :aria-label="'播放 ' + featured.title">
-            <SmartImage
-              v-if="featured.poster_url || featured.poster_url_fallback || featured.poster_url_local"
-              :cdn="featured.poster_url || ''"
-              :fallback="featured.poster_url_fallback || ''"
-              :local="featured.poster_url_local || ''"
-              alt=""
-            />
-            <span class="thumb-play" aria-hidden="true">
-              <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z" /></svg>
-            </span>
-          </button>
-          <div class="media-info">
-            <div class="media-top">
-              <span class="media-badge">{{ featured.category_label }}</span>
-              <span class="media-date">{{ fmtDate(featured.published_at) }}</span>
-              <span v-if="featured.duration" class="media-duration">{{ featured.duration }}</span>
-            </div>
-            <a :href="featured.url" target="_blank" rel="noopener" class="media-title">{{ featured.title }}</a>
-            <div class="media-thumbs">
-              <button
-                v-for="(m, i) in mediaList"
-                :key="m.id"
-                type="button"
-                class="mini-thumb"
-                :class="{ 'is-active': i === featuredIndex }"
-                :style="m.poster_url ? { backgroundImage: `url(${img(m.poster_url)})` } : undefined"
-                :title="m.title"
-                :aria-label="'查看影像 ' + m.title"
-                @click="activeThumb = i"
-              ></button>
-            </div>
+      <!-- 官方影像：最多 10 条；一行 5 个封面，横向滑动看后 5 条；点封面直接预览视频 -->
+      <div v-if="mediaList.length" class="block media-block">
+        <div class="section-head">
+          <div class="section-title">
+            官方影像
+            <span class="section-count">{{ mediaList.length }}</span>
           </div>
+          <div v-if="mediaList.length > 5" class="media-nav">
+            <span class="rail-hint">左右滑动</span>
+            <button type="button" class="rail-btn" :disabled="!canPrev" aria-label="上一组影像" @click="scrollRail(-1)">
+              <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m15 5-7 7 7 7" /></svg>
+            </button>
+            <button type="button" class="rail-btn" :disabled="!canNext" aria-label="下一组影像" @click="scrollRail(1)">
+              <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m9 5 7 7-7 7" /></svg>
+            </button>
+          </div>
+        </div>
+        <div ref="railEl" class="media-rail" @scroll.passive="updateRail">
+          <button
+            v-for="m in mediaList"
+            :key="m.id"
+            type="button"
+            class="media-card"
+            :title="m.title"
+            :aria-label="'播放影像：' + m.title"
+            @click="emit('play-media', m)"
+          >
+            <span class="media-cover">
+              <SmartImage
+                v-if="m.poster_url || m.poster_url_fallback || m.poster_url_local"
+                :cdn="m.poster_url || ''"
+                :fallback="m.poster_url_fallback || ''"
+                :local="m.poster_url_local || ''"
+                alt=""
+              />
+              <span class="media-play" aria-hidden="true">
+                <svg width="9" height="9" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z" /></svg>
+              </span>
+            </span>
+            <span class="media-meta">
+              <span class="media-badge">{{ m.category_label }}</span>
+              <span class="media-date">{{ fmtDate(m.published_at) }}</span>
+              <span v-if="m.duration" class="media-duration">{{ m.duration }}</span>
+            </span>
+            <span class="media-title">{{ m.title }}</span>
+          </button>
         </div>
       </div>
 
