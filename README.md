@@ -576,6 +576,28 @@ npx tsx scripts/crosscheck.ts --game petitplanet
 > ⚠️ 不要在该平台配置 `BILIBILI_COOKIE`：抓取仍由 GitHub Actions 负责，平台只托管构建产物。
 > 若平台无法安装 devDependencies（如强制 `NODE_ENV=production`），把构建命令改成 `npm ci --include=dev && npm run build`。
 
+### Cloudflare Workers（静态资源）
+
+2026-12-27 接入 Cloudflare Workers Builds（Worker 名 `gamenewspull`）时，`npx wrangler deploy` 失败：`The assets property in your configuration is missing the required directory property.`
+根因：仓库里没有 wrangler 配置，wrangler 进入自动 setup，按 Vite 框架猜测输出目录为 `dist/`（实际构建产物在 `docs/`），生成的 `assets` 只有 `not_found_handling` 没有 `directory`。
+
+现在仓库内置 `wrangler.jsonc`（已提交）：
+
+```jsonc
+{
+  "name": "gamenewspull",
+  "compatibility_date": "2026-12-17",
+  "observability": { "enabled": true },
+  "assets": { "directory": "./docs", "not_found_handling": "none" }
+}
+```
+
+- Cloudflare 项目设置：构建命令 `npm run build`，部署命令 `npx wrangler deploy`；**不需要**再填输出目录（由 `wrangler.jsonc` 的 `assets.directory` 决定，平台自动探测的 `dist` 会被忽略）。
+- `wrangler` 已固定为 devDependency（`4.177.0`，见 `package.json` / `package-lock.json`），Workers Builds 的 `npm clean-install` 后 `npx wrangler deploy` 直接用它，不再每次现下最新版。
+- 本地校验：`npx wrangler deploy --dry-run`（只读 `docs/` 并打包，不发布）；真正发布用 `npm run deploy:cf`（= `npm run build && wrangler deploy`，需先 `npx wrangler login` 或设置 `CLOUDFLARE_API_TOKEN`）。
+- 缓存与 CORS：`apps/web/public/_headers` 会在构建时复制到 `docs/_headers`，Cloudflare 静态资源按它给 `/assets/*` 长缓存、`feed.json` / `api/v1/*` 短缓存 + `Access-Control-Allow-Origin: *`；GitHub Pages 会忽略该文件，`netlify.toml` 里保留同样的 Netlify 规则。
+- 站点仍是纯静态、全相对路径（`base: './'`），同一份 `docs/` 同时供 GitHub Pages 与 Cloudflare 使用；抓取仍只由 GitHub Actions 负责，Cloudflare 不需要 `BILIBILI_COOKIE`。
+
 ### 如果平台只支持 Dockerfile
 
 仓库目前没有 Dockerfile。需要时可用多阶段构建（Node 构建 → nginx 托管 `docs/`），

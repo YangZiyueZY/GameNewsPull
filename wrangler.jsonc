@@ -1,0 +1,16 @@
+// Cloudflare Workers（静态资源）部署配置。
+// 本站是纯静态构建，产物在 docs/（vite outDir = ../../docs），不是 Cloudflare 自动检测的 dist/。
+// Workers Builds 设置：构建命令 `npm run build`，部署命令 `npx wrangler deploy`（输出目录由本文件决定，不用填）。
+// 此前没有本文件时，wrangler 会自动 setup（按 Vite 猜输出 dist/）并写出缺少 assets.directory 的配置，
+// 部署报错：The `assets` property in your configuration is missing the required `directory` property.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "gamenewspull",
+  "compatibility_date": "2026-12-17",
+  "observability": { "enabled": true },
+  "assets": {
+    "directory": "./docs",
+    // 站点只有根页面 + 静态 JSON/图片，路由用 #hash，不需要 SPA 回退；缺失资源保持 404 更利于排查
+    "not_found_handling": "none"
+  }
+}

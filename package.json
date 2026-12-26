@@ -15,7 +15,8 @@
     "//build": "clean-clone 安全：先同步 docs/img 与 docs/api 到 public/，再 vite build",
     "build": "npm run sync:public && npm run web:build",
     "audit:news": "node scripts/audit-news.mjs",
-    "doctor:bili": "tsx scripts/doctor-bili.ts"
+    "doctor:bili": "tsx scripts/doctor-bili.ts",
+    "deploy:cf": "npm run build && wrangler deploy"
   },
   "dependencies": {
     "dotenv": "^16.4.7",
@@ -25,6 +26,7 @@
     "@vitejs/plugin-vue": "^5.2.1",
     "tsx": "^4.19.2",
     "typescript": "^5.7.3",
-    "vite": "^6.1.0"
+    "vite": "^6.1.0",
+    "wrangler": "^4.177.0"
   }
 }

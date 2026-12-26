@@ -1,0 +1,13 @@
+# Cloudflare Workers Static Assets / Pages 的响应头规则（Netlify 兼容写法）。
+# GitHub Pages 会忽略本文件；netlify.toml 里另有同样的 Netlify 规则。
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+/feed.json
+  Cache-Control: public, max-age=300
+  Access-Control-Allow-Origin: *
+/api/v1/*
+  Cache-Control: public, max-age=300
+  Access-Control-Allow-Origin: *
+/feed.rss
+  Content-Type: application/rss+xml; charset=utf-8
+  Cache-Control: public, max-age=300
