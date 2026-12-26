@@ -1,14 +1,87 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-25T15:56:19+08:00",
-  "generated_at_utc": "2026-12-25T07:56:19.000Z",
-  "count": 81,
+  "generated_at": "2026-12-26T15:38:37+08:00",
+  "generated_at_utc": "2026-12-26T07:38:37.000Z",
+  "count": 85,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "1285995869420650499",
+      "game_key": "wutheringwaves",
+      "game_name": "鸣潮",
+      "title": "《鸣潮》剧情动画 | 谎言诞生的心脏",
+      "summary": "它本是一块石头，因爱的灌注，而学会了跳动。",
+      "url": "https://www.bilibili.com/video/BV1wQSVzSEwE",
+      "published_at": "2026-12-26T12:00:46+08:00",
+      "type": "video",
+      "images": [],
+      "cover": {
+        "url": "https://i2.hdslb.com/bfs/archive/8564bdd35956b32c08e08372d5f9989914b673d2.jpg",
+        "fallback": "https://i2.hdslb.com/bfs/archive/8564bdd35956b32c08e08372d5f9989914b673d2.jpg",
+        "local": "https://i2.hdslb.com/bfs/archive/8564bdd35956b32c08e08372d5f9989914b673d2.jpg"
+      }
+    },
+    {
+      "id": "1285732821992734726",
+      "game_key": "wutheringwaves",
+      "game_name": "鸣潮",
+      "title": "关于【长迹伴行】伴行积分累计异常问题的修复安排",
+      "summary": "关于【长迹伴行】伴行积分累计异常问题的修复安排 \n亲爱的漂泊者：\n\n4.0版本开服后，我们确认到【长迹伴行】回馈系统中的伴行积分较开服前异常增加，存在积分累计异常的情况。经排查，【长迹伴行】系统中的【获得5星共鸣者或武器】任务错误地将以下两类记录纳入了积分累计的计算：\n\n【情况①】3.4版本至今，每次重复获取「漂泊者」以外的5星共鸣者角色时会被错误计入为200伴行积分。\n【情况②】4.0版本更新后，系统将「漂泊者（衍射/湮灭/气动）」的【回音频段】获取记录错误地计入了伴行积分，此项最多可能被错误计入1800积分。\n\n鉴于该异常问题的影响，我们预计自本公告发布之日起 10 个工作日内完成问题修复，并在修复期间同步核算异常积分。修复完成后，伴行积分将恢复正常累计，受影响的积分将根据核算结果更正。\n对于修复前因积分异常而提前解锁的奖励，将按以下规则处理：\n\n【已领取的奖励】将在修复后保留。后续积分再次达到该奖励的解锁要求时，该奖励将无法重复领取。\n【尚未领取的奖励】更正后的积分若仍达到奖励解锁要求，可正常领取。若更正后的积分未达到要求，奖励将暂时无法领取，待后续积分达到要求后即可领取。\n\n问",
+      "url": "https://www.bilibili.com/opus/1285732821992734726",
+      "published_at": "2026-12-25T19:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/a446c4179133de360c49d68e045fc2271955897084.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/a446c4179133de360c49d68e045fc2271955897084.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/a446c4179133de360c49d68e045fc2271955897084.jpg"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1285717360125149188",
+      "game_key": "wutheringwaves",
+      "game_name": "鸣潮",
+      "title": "#鸣潮# #鸣潮安娜# #鸣潮永明的烬焰# 致安娜·滴滴滴——来自小笨猫的飞讯",
+      "summary": "#鸣潮# #鸣潮安娜# #鸣潮永明的烬焰#\n致安娜·滴滴滴——来自小笨猫的飞讯\n哎呀，突然有点想念安娜姐的书房了，之后再去的话，我一定乖乖坐旁边看书，绝不出声！\n——————————————————\n《鸣潮：永明的烬焰》全新年度篇章现已正式开启，登录即领10连抽！\n下载游戏：https://www.biligame.com/detail/?id=108820",
+      "url": "https://www.bilibili.com/opus/1285717360125149188",
+      "published_at": "2026-12-25T18:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/491e4a886726e99d5fd78ed2abee6fea1955897084.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/491e4a886726e99d5fd78ed2abee6fea1955897084.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/491e4a886726e99d5fd78ed2abee6fea1955897084.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/35b2486e67f8cd1e4f9ed032c48fc0961955897084.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/35b2486e67f8cd1e4f9ed032c48fc0961955897084.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/35b2486e67f8cd1e4f9ed032c48fc0961955897084.jpg"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1285687752735588377",
+      "game_key": "wutheringwaves",
+      "game_name": "鸣潮",
+      "title": "《鸣潮》4.0版本主题地铁站 | 回顾影像",
+      "summary": "《鸣潮》4.0版本主题地铁站 | 回顾影像 已发布，欢迎漂泊者前往观看。\n#鸣潮# #鸣潮年度篇章主题地铁# #鸣潮4.0版本# \n《鸣潮》4.0版本主题地铁站 | 回顾影像\n出发，一起前往新联邦！\n※主题地铁站持续到1月3日，欢迎各位漂泊者前往打卡。\n《鸣潮》4.0版本主题地铁站 | 回顾影像\n出发，一起前往新联邦！\n※主题地铁站持续到1月3日，欢迎各位漂泊者前往打卡。",
+      "url": "https://www.bilibili.com/video/BV1ViSMzsEKn",
+      "published_at": "2026-12-25T16:05:07+08:00",
+      "type": "forward",
+      "images": [],
+      "cover": {
+        "url": "https://i2.hdslb.com/bfs/archive/19c963ddea0a7534780414ef1038a477ddb92dfb.jpg",
+        "fallback": "https://i2.hdslb.com/bfs/archive/19c963ddea0a7534780414ef1038a477ddb92dfb.jpg",
+        "local": "https://i2.hdslb.com/bfs/archive/19c963ddea0a7534780414ef1038a477ddb92dfb.jpg"
+      }
+    },
     {
       "id": "1285624771367665669",
       "game_key": "wutheringwaves",

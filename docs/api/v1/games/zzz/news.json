@@ -1,14 +1,48 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-25T15:56:19+08:00",
-  "generated_at_utc": "2026-12-25T07:56:19.000Z",
-  "count": 15,
+  "generated_at": "2026-12-26T15:38:37+08:00",
+  "generated_at_utc": "2026-12-26T07:38:37.000Z",
+  "count": 17,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "1285995804953149449",
+      "game_key": "zzz",
+      "game_name": "绝区零",
+      "title": "《丽都导览·Vlog版》",
+      "summary": "「欢迎丽都新星——卡芙卡女士与知更鸟小姐，为我们带来精彩的城市漫步短片！」\n「她们的旅行还在继续！如有合作意向，请联系…」\n \n「——奇怪了，那两位…没有留下过任何联系方式吗？」\n\n—— 欢迎来到罗斯凯利法！——\n▼《绝区零》3.4版本「长日终尽」现已上线！\n限定S级全新虚狩、首位结使代理人「挽昼」&「知更鸟」现已加入调频。\n版本期间，登录即领联动限定S级代理人「知更鸟」及其养成材料，参与签到即可领取加密母带×10、菲林×1840、配饰：「帕姆」趴趴等奖励，参与活动还可免费领取邦布「帕姆」。\nbilibi",
+      "url": "https://www.bilibili.com/video/BV1QNSgzWE5p",
+      "published_at": "2026-12-26T12:00:31+08:00",
+      "type": "video",
+      "images": [],
+      "cover": {
+        "url": "https://i2.hdslb.com/bfs/archive/edac4762d9a6a47f8416c755df0ecb67c74a4edb.jpg",
+        "fallback": "https://i2.hdslb.com/bfs/archive/edac4762d9a6a47f8416c755df0ecb67c74a4edb.jpg",
+        "local": "https://i2.hdslb.com/bfs/archive/edac4762d9a6a47f8416c755df0ecb67c74a4edb.jpg"
+      }
+    },
+    {
+      "id": "1285964750242447366",
+      "game_key": "zzz",
+      "game_name": "绝区零",
+      "title": "#绝区零# #长日终尽# #绝区零卡芙卡# 养成指南上新丨卡芙卡养成材料预告",
+      "summary": "#绝区零# #长日终尽# #绝区零卡芙卡#\n养成指南上新丨卡芙卡养成材料预告\n\n想要提前准备卡芙卡养成材料的绳匠们注意啦：\n前往养成指南，使用养成材料计算功能，可以提前了解卡芙卡所需养成材料的类型和总量，以及还需获取的数量。\n\n【养成前瞻材料计算说明】\n养成指南工具提供  [智能计算]  和 [自定义计算] 两种计算方式：\n[智能计算] ：根据游戏内培养建议，为绳匠计算养成所需材料； \n[自定义计算] ：绳匠可以自由设置代理人、音擎、技能的目标等级，计算养成所需材料。\n\n【养成指南入口】\n游戏内：ESC - 更多 - 养成指南\n游戏外：绝区零官方小程序 - 养成指南\n\n—— 欢迎来到罗斯凯利法！——\n▼《绝区零》3.4版本「长日终尽」现已上线！\n限定S级全新虚狩、首位结使代理人「挽昼」&「知更鸟」现已加入调频。\n版本期间，登录即领联动限定S级代理人「知更鸟」及其养成材料，参与签到即可领取加密母带×10、菲林×1840、配饰：「帕姆」趴趴等奖励，参与活动还可免费领取邦布「帕姆」。\nbilibili安卓端下载地址：https://www.biligame.com/detail/?id=10",
+      "url": "https://www.bilibili.com/opus/1285964750242447366",
+      "published_at": "2026-12-26T10:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/c65f5176306fc385836114cdf62c4bd01636034895.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/c65f5176306fc385836114cdf62c4bd01636034895.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/c65f5176306fc385836114cdf62c4bd01636034895.jpg"
+        }
+      ],
+      "cover": null
+    },
     {
       "id": "1285632721337450502",
       "game_key": "zzz",

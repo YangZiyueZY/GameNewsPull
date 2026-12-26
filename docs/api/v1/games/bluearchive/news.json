@@ -1,14 +1,63 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-25T15:56:19+08:00",
-  "generated_at_utc": "2026-12-25T07:56:19.000Z",
-  "count": 24,
+  "generated_at": "2026-12-26T15:38:37+08:00",
+  "generated_at_utc": "2026-12-26T07:38:37.000Z",
+  "count": 26,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "1285980212108984340",
+      "game_key": "bluearchive",
+      "game_name": "蔚蓝档案",
+      "title": "#蔚蓝档案# //////////档案启封//////////",
+      "summary": "#蔚蓝档案# \n//////////档案启封//////////\n■ 昴\n\n领导着阿里乌斯分院剩余学员的少女。\n是所有人眼中值得信赖的好前辈。能以亲切温和的态度，自然而然地获得他人的好感。然而，一旦到了必须要采取行动，特别是当她判定这是为了保护后辈时，她也随时做好了变脸的准备。\n\n“欢迎来到阿里乌斯。”",
+      "url": "https://www.bilibili.com/opus/1285980212108984340",
+      "published_at": "2026-12-26T11:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/03009aa0d310f402e8f86a3c709857043493265644980448.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/03009aa0d310f402e8f86a3c709857043493265644980448.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/03009aa0d310f402e8f86a3c709857043493265644980448.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/855be2dc5f96078f0390bf2f41129b523493265644980448.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/855be2dc5f96078f0390bf2f41129b523493265644980448.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/855be2dc5f96078f0390bf2f41129b523493265644980448.jpg"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/72874e22a6c75bc4dd47fa94effa1f603493265644980448.gif",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/72874e22a6c75bc4dd47fa94effa1f603493265644980448.gif",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/72874e22a6c75bc4dd47fa94effa1f603493265644980448.gif"
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/564e9b874e18ea9e51668eb2a9a5e5d13493265644980448.gif",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/564e9b874e18ea9e51668eb2a9a5e5d13493265644980448.gif",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/564e9b874e18ea9e51668eb2a9a5e5d13493265644980448.gif"
+        }
+      ],
+      "cover": null
+    },
+    {
+      "id": "1285717362276827136",
+      "game_key": "bluearchive",
+      "game_name": "蔚蓝档案",
+      "title": "《蔚蓝档案》【什亭之“响”】又到了白色魔法的季节",
+      "summary": "“明明是我先开始cosplay的，为什么会变成这样呢.......老师你为什么会这么熟练啊！！”\n老师扮演的吉祥物大受欢迎。\n\n点击链接即可前往bilibili游戏中心下载：https://www.biligame.com/detail/?id=109864",
+      "url": "https://www.bilibili.com/video/BV1ptmozTEoR",
+      "published_at": "2026-12-25T18:00:01+08:00",
+      "type": "video",
+      "images": [],
+      "cover": {
+        "url": "https://i0.hdslb.com/bfs/archive/cd7d486b393c8656e2993bd296b105c24ff73a83.jpg",
+        "fallback": "https://i0.hdslb.com/bfs/archive/cd7d486b393c8656e2993bd296b105c24ff73a83.jpg",
+        "local": "https://i0.hdslb.com/bfs/archive/cd7d486b393c8656e2993bd296b105c24ff73a83.jpg"
+      }
+    },
     {
       "id": "1285609126908395520",
       "game_key": "bluearchive",

@@ -1,14 +1,37 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-25T15:56:19+08:00",
-  "generated_at_utc": "2026-12-25T07:56:19.000Z",
-  "count": 17,
+  "generated_at": "2026-12-26T15:38:37+08:00",
+  "generated_at_utc": "2026-12-26T07:38:37.000Z",
+  "count": 18,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "wutheringwaves:BV1wQSVzSEwE",
+      "game_name": "鸣潮",
+      "game_key": "wutheringwaves",
+      "category": "short_film",
+      "category_label": "动画短片",
+      "title": "《鸣潮》剧情动画 | 谎言诞生的心脏",
+      "description": "它本是一块石头，因爱的灌注，而学会了跳动。",
+      "version": null,
+      "bvid": "BV1wQSVzSEwE",
+      "published_at": "2026-12-26T12:00:46+08:00",
+      "duration": "10:10",
+      "url": "https://www.bilibili.com/video/BV1wQSVzSEwE",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV1wQSVzSEwE",
+      "poster_url": "https://i2.hdslb.com/bfs/archive/8564bdd35956b32c08e08372d5f9989914b673d2.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "1955897084",
+        "dynamic_url": "https://www.bilibili.com/video/BV1wQSVzSEwE"
+      },
+      "poster_url_fallback": "https://i2.hdslb.com/bfs/archive/8564bdd35956b32c08e08372d5f9989914b673d2.jpg",
+      "poster_url_local": "https://i2.hdslb.com/bfs/archive/8564bdd35956b32c08e08372d5f9989914b673d2.jpg"
+    },
     {
       "id": "wutheringwaves:BV1hTSYznEx4",
       "game_name": "鸣潮",

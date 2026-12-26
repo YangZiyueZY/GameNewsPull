@@ -1,7 +1,7 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-25T15:57:16+08:00",
-  "checked_at_utc": "2026-12-25T07:57:16.306Z",
+  "checked_at": "2026-12-26T15:39:45+08:00",
+  "checked_at_utc": "2026-12-26T07:39:45.199Z",
   "stale_since": null,
   "reason": null,
   "bili_login": true,
@@ -9,12 +9,12 @@
     {
       "name": "原神",
       "mid": "401742377",
-      "pages": 1,
-      "fetched": 13,
-      "parsed": 13,
-      "inserted": 0,
+      "pages": 2,
+      "fetched": 25,
+      "parsed": 25,
+      "inserted": 1,
       "coverage": 100,
-      "opus": "10/10"
+      "opus": "18/18"
     },
     {
       "name": "绝区零",
@@ -22,9 +22,9 @@
       "pages": 2,
       "fetched": 24,
       "parsed": 24,
-      "inserted": 3,
+      "inserted": 5,
       "coverage": 100,
-      "opus": "14/14"
+      "opus": "15/15"
     },
     {
       "name": "崩坏：星穹铁道",
@@ -32,9 +32,9 @@
       "pages": 2,
       "fetched": 24,
       "parsed": 24,
-      "inserted": 2,
+      "inserted": 1,
       "coverage": 100,
-      "opus": "14/14"
+      "opus": "15/15"
     },
     {
       "name": "星布谷地",
@@ -52,7 +52,7 @@
       "pages": 1,
       "fetched": 13,
       "parsed": 13,
-      "inserted": 1,
+      "inserted": 0,
       "coverage": 100,
       "opus": "10/10"
     },
@@ -62,7 +62,7 @@
       "pages": 2,
       "fetched": 24,
       "parsed": 24,
-      "inserted": 2,
+      "inserted": 3,
       "coverage": 100,
       "opus": "16/16"
     },
@@ -72,9 +72,9 @@
       "pages": 2,
       "fetched": 24,
       "parsed": 24,
-      "inserted": 2,
+      "inserted": 3,
       "coverage": 100,
-      "opus": "10/10"
+      "opus": "11/11"
     },
     {
       "name": "鸣潮",
@@ -82,9 +82,9 @@
       "pages": 2,
       "fetched": 25,
       "parsed": 25,
-      "inserted": 3,
+      "inserted": 5,
       "coverage": 100,
-      "opus": "15/15"
+      "opus": "13/13"
     },
     {
       "name": "蔚蓝档案",
@@ -92,9 +92,9 @@
       "pages": 2,
       "fetched": 24,
       "parsed": 24,
-      "inserted": 3,
+      "inserted": 2,
       "coverage": 100,
-      "opus": "20/20"
+      "opus": "19/19"
     },
     {
       "name": "蓝色星原：旅谣",
@@ -104,7 +104,7 @@
       "parsed": 25,
       "inserted": 4,
       "coverage": 100,
-      "opus": "14/14"
+      "opus": "12/12"
     },
     {
       "name": "白银之城",
@@ -112,9 +112,9 @@
       "pages": 2,
       "fetched": 24,
       "parsed": 24,
-      "inserted": 3,
+      "inserted": 2,
       "coverage": 100,
-      "opus": "11/11"
+      "opus": "10/10"
     },
     {
       "name": "碧蓝航线",
@@ -122,7 +122,7 @@
       "pages": 2,
       "fetched": 24,
       "parsed": 24,
-      "inserted": 6,
+      "inserted": 1,
       "coverage": 100,
       "opus": "18/18"
     },
@@ -132,15 +132,15 @@
       "pages": 2,
       "fetched": 24,
       "parsed": 24,
-      "inserted": 3,
+      "inserted": 1,
       "coverage": 100,
       "opus": "9/9"
     }
   ],
   "failed_games": [],
   "endpoint_check": {},
-  "store_count": 2025,
-  "feed_generated_at": "2026-12-25T15:56:19+08:00",
+  "store_count": 2053,
+  "feed_generated_at": "2026-12-26T15:38:37+08:00",
   "banner_warnings": [
     "[wutheringwaves] 「但愿长圆如此夜」字典未收录（官方源，已保留）: 心",
     "[wutheringwaves] 「余心所向九死未悔」字典未收录（官方源，已保留）: 锁暝",
@@ -302,9 +302,9 @@
   "trigger": {
     "event": "schedule",
     "schedule": "30 1 * * *",
-    "at_utc": "2026-12-25T07:54:48Z",
-    "at_cst": "2026-12-25T15:54:48+08:00",
-    "expected_utc": "2026-12-25T01:30:00Z",
-    "offset_minutes": 385
+    "at_utc": "2026-12-26T07:37:37Z",
+    "at_cst": "2026-12-26T15:37:37+08:00",
+    "expected_utc": "2026-12-26T01:30:00Z",
+    "offset_minutes": 368
   }
 }

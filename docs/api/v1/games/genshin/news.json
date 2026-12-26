@@ -1,14 +1,32 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-25T15:56:19+08:00",
-  "generated_at_utc": "2026-12-25T07:56:19.000Z",
+  "generated_at": "2026-12-26T15:38:37+08:00",
+  "generated_at_utc": "2026-12-26T07:38:37.000Z",
   "count": 52,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "1285995673983909889",
+      "game_key": "genshin",
+      "game_name": "原神",
+      "title": "#原神# 与天理的对局告一段落，与血亲的旅途已进入准备…",
+      "summary": "#原神# \n\n与天理的对局告一段落，与血亲的旅途已进入准备…\n而在启程之前，提瓦特也还有着你未曾踏足的远方，与尚待展开的故事…",
+      "url": "https://www.bilibili.com/opus/1285995673983909889",
+      "published_at": "2026-12-26T12:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/186ae6b9e8b9a5298e4afe2b790b51c2401742377.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/186ae6b9e8b9a5298e4afe2b790b51c2401742377.jpg",
+          "local": "https://i0.hdslb.com/bfs/new_dyn/186ae6b9e8b9a5298e4afe2b790b51c2401742377.jpg"
+        }
+      ],
+      "cover": null
+    },
     {
       "id": "1285253503645646857",
       "game_key": "genshin",
@@ -1189,24 +1207,6 @@
         "fallback": "https://i1.hdslb.com/bfs/archive/7bd1b635439a7e9596a88405b9e30894e4c9ca12.jpg",
         "local": "https://i1.hdslb.com/bfs/archive/7bd1b635439a7e9596a88405b9e30894e4c9ca12.jpg"
       }
-    },
-    {
-      "id": "1277460714995318790",
-      "game_key": "genshin",
-      "game_name": "原神",
-      "title": "#原神# #妮露# #生日快乐# 美味又熟悉的口感…没想到你一直记得我的喜好。",
-      "summary": "#原神# #妮露# #生日快乐# \n\n美味又熟悉的口感…没想到你一直记得我的喜好。\n果然帕蒂沙兰不止是漂亮，做成甜点都如此令人难以抗拒。\n下一次你要采集原料或者制作点心的时候，不如也带上我一起吧。\n能把食材变成美食的精湛手艺，真的让人很想亲眼目睹一番呢。",
-      "url": "https://www.bilibili.com/opus/1277460714995318790",
-      "published_at": "2026-12-03T12:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/2b77e974da5a2611481a2806a8b7a38d401742377.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/2b77e974da5a2611481a2806a8b7a38d401742377.png",
-          "local": "https://i0.hdslb.com/bfs/new_dyn/2b77e974da5a2611481a2806a8b7a38d401742377.png"
-        }
-      ],
-      "cover": null
     }
   ]
 }

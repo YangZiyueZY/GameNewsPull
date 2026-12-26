@@ -1,14 +1,37 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-25T15:56:19+08:00",
-  "generated_at_utc": "2026-12-25T07:56:19.000Z",
-  "count": 7,
+  "generated_at": "2026-12-26T15:38:37+08:00",
+  "generated_at_utc": "2026-12-26T07:38:37.000Z",
+  "count": 8,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "azurpromilia:BV1Y6SYzZEZH",
+      "game_name": "蓝色星原：旅谣",
+      "game_key": "azurpromilia",
+      "category": "short_film",
+      "category_label": "动画短片",
+      "title": "《蓝色星原：旅谣》剧情动画 | 予你星光",
+      "description": "跨越了几个世代，你们的约定最终还是实现了呢。\n那么——请一路安顺。\n在星原之上，也要继续守望着他们！\n\n✦《蓝色星原：旅谣》下载地址：https://www.biligame.com/detail/?id=111392&spm_id_from=333.1369.0.0",
+      "version": null,
+      "bvid": "BV1Y6SYzZEZH",
+      "published_at": "2026-12-25T17:00:20+08:00",
+      "duration": "18:00",
+      "url": "https://www.bilibili.com/video/BV1Y6SYzZEZH",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV1Y6SYzZEZH",
+      "poster_url": "https://i2.hdslb.com/bfs/archive/07c7be59dda515eec3f03d6c7c1bd011cabb9e37.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "3546569016085336",
+        "dynamic_url": "https://www.bilibili.com/video/BV1Y6SYzZEZH"
+      },
+      "poster_url_fallback": "https://i2.hdslb.com/bfs/archive/07c7be59dda515eec3f03d6c7c1bd011cabb9e37.jpg",
+      "poster_url_local": "https://i2.hdslb.com/bfs/archive/07c7be59dda515eec3f03d6c7c1bd011cabb9e37.jpg"
+    },
     {
       "id": "azurpromilia:BV1sBUNzaEJY",
       "game_name": "蓝色星原：旅谣",

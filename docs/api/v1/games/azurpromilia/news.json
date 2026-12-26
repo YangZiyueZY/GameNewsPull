@@ -1,14 +1,46 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-25T15:56:19+08:00",
-  "generated_at_utc": "2026-12-25T07:56:19.000Z",
-  "count": 29,
+  "generated_at": "2026-12-26T15:38:37+08:00",
+  "generated_at_utc": "2026-12-26T07:38:37.000Z",
+  "count": 31,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
     "api": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/api/v1"
   },
   "items": [
+    {
+      "id": "1285717637135859737",
+      "game_key": "azurpromilia",
+      "game_name": "蓝色星原：旅谣",
+      "title": "叮铃——看这边，星临者阁下~",
+      "summary": "再靠近一点嘛……嗯，这样刚刚好。\n星诞节快乐！手给我，给你留了一份礼物，要收下哦。\n今后的旅途，也让我牵着你的手，继续守在你身边吧~\n \n🎁 给你的星诞节礼物\n【幻彩的星结卡】×1、【波力果】×1、【潜能训练补给】×800\n※ 礼物已随游戏内邮件送达，登录游戏即可在邮箱中领取。\n\n✦《蓝色星原：旅谣》下载地址：https://www.biligame.com/detail/?id=111392&spm_id_from=333.1369.0.0",
+      "url": "https://www.bilibili.com/video/BV1x8STzzE4A",
+      "published_at": "2026-12-25T18:01:05+08:00",
+      "type": "video",
+      "images": [],
+      "cover": {
+        "url": "https://i0.hdslb.com/bfs/archive/09fa8bf304c866decb455b232a3c7477126f88fe.jpg",
+        "fallback": "https://i0.hdslb.com/bfs/archive/09fa8bf304c866decb455b232a3c7477126f88fe.jpg",
+        "local": "https://i0.hdslb.com/bfs/archive/09fa8bf304c866decb455b232a3c7477126f88fe.jpg"
+      }
+    },
+    {
+      "id": "1285701981941268535",
+      "game_key": "azurpromilia",
+      "game_name": "蓝色星原：旅谣",
+      "title": "《蓝色星原：旅谣》剧情动画 | 予你星光",
+      "summary": "跨越了几个世代，你们的约定最终还是实现了呢。\n那么——请一路安顺。\n在星原之上，也要继续守望着他们！\n\n✦《蓝色星原：旅谣》下载地址：https://www.biligame.com/detail/?id=111392&spm_id_from=333.1369.0.0",
+      "url": "https://www.bilibili.com/video/BV1Y6SYzZEZH",
+      "published_at": "2026-12-25T17:00:20+08:00",
+      "type": "video",
+      "images": [],
+      "cover": {
+        "url": "https://i2.hdslb.com/bfs/archive/07c7be59dda515eec3f03d6c7c1bd011cabb9e37.jpg",
+        "fallback": "https://i2.hdslb.com/bfs/archive/07c7be59dda515eec3f03d6c7c1bd011cabb9e37.jpg",
+        "local": "https://i2.hdslb.com/bfs/archive/07c7be59dda515eec3f03d6c7c1bd011cabb9e37.jpg"
+      }
+    },
     {
       "id": "1285361769045295105",
       "game_key": "azurpromilia",

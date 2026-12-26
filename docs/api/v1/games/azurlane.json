@@ -1,8 +1,8 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-25T15:56:19+08:00",
-  "generated_at_utc": "2026-12-25T07:56:19.000Z",
+  "generated_at": "2026-12-26T15:38:37+08:00",
+  "generated_at_utc": "2026-12-26T07:38:37.000Z",
   "count": 1,
   "cdn": {
     "images": "https://cdn.jsdelivr.net/gh/YangZiyueZY/GameNewsPull@main/docs/img",
@@ -39,7 +39,7 @@
         "status": "进行中",
         "start_at": "2026-12-01T00:00:00+08:00",
         "end_at": "2027-01-31T23:59:00+08:00",
-        "days_remaining": 38,
+        "days_remaining": 37,
         "note": "官方动态自动识别",
         "url": "https://www.bilibili.com/opus/1276362921292595235",
         "source": "official"
@@ -83,7 +83,7 @@
     "next_version_at": null,
     "next_version_kind": null,
     "next_content": [],
-    "days_to_next_version": 13,
+    "days_to_next_version": 12,
     "preview_status": "已发布",
     "preview_title": "《碧蓝航线》「飓风与雾霭回廊」活动前瞻",
     "preview_start_at": "2026-10-21T18:01:26+08:00",
@@ -106,7 +106,7 @@
         "start_at": "2026-12-16T23:00:00+08:00",
         "end_at": "2027-01-07T14:59:00+08:00",
         "status": "进行中",
-        "days_remaining": 13,
+        "days_remaining": 12,
         "confidence": "high",
         "sources": [
           {
@@ -133,45 +133,45 @@
         "url": "https://www.bilibili.com/opus/1253440743116111894",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-25T15:56:19+08:00"
+        "checked_at": "2026-12-26T15:38:37+08:00"
       },
       {
         "title": "#碧蓝航线# #中秋快乐#互动抽奖",
         "url": "https://www.bilibili.com/opus/1254809076750090244",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-25T15:56:19+08:00"
+        "checked_at": "2026-12-26T15:38:37+08:00"
       },
       {
         "title": "#碧蓝航线# ◆活动时间注意◆",
         "url": "https://www.bilibili.com/opus/1256015084246794305",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-25T15:56:19+08:00"
+        "checked_at": "2026-12-26T15:38:37+08:00"
       },
       {
         "title": "「自选轻量复刻」即将开启！10月8日10:00港区改建",
         "url": "https://www.bilibili.com/opus/1256030552568365078",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-25T15:56:19+08:00"
+        "checked_at": "2026-12-26T15:38:37+08:00"
       },
       {
         "title": "「自选轻量复刻」即将开启！10月8日10:00港区改建",
         "url": "https://www.bilibili.com/opus/1256741820676702233",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-25T15:56:19+08:00"
+        "checked_at": "2026-12-26T15:38:37+08:00"
       },
       {
         "title": "司令部已于20:45进行在线更新，修复了以下问题（不需要停服维护，重新进入游戏后进行更新）：",
         "url": "https://www.bilibili.com/opus/1256819108613193753",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-25T15:56:19+08:00"
+        "checked_at": "2026-12-26T15:38:37+08:00"
       }
     ],
-    "facts_checked_at": "2026-12-25T15:56:19+08:00",
+    "facts_checked_at": "2026-12-26T15:38:37+08:00",
     "pact_banners": [],
     "next_node_at": "2027-01-07T14:59:00+08:00",
     "next_node_label": "本期卡池结束（Event Construction Pool）",
