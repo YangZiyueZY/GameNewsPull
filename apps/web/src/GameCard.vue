@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { computed, nextTick, onMounted, onUnmounted, ref, watch } from 'vue';
+import { computed, ref, watch } from 'vue';
 import type { Game, MediaItem, NewsItem } from './types';
 import EventList from './EventList.vue';
 import BirthdayList from './BirthdayList.vue';
@@ -28,7 +28,7 @@ const isPrelaunch = computed(() => {
 const pub = computed(() => publisherOf(props.game));
 const stageLabel = computed(() => (isPrelaunch.value ? '预约中' : '已上线'));
 
-// 官方影像最多展示 10 条：默认一行 5 个封面，可横向滑动看第 6–10 条，点封面弹视频
+// 官方影像最多展示 10 条：左侧内嵌播放器（默认停在第一个视频封面，点封面即播）+ 右侧竖排队列
 const mediaList = computed(() => (props.media || []).slice(0, 10));
 const newsList = computed(() =>
   (props.news || []).slice(0, 6).map((n) => ({ ...n, displayTitle: cleanTitle(n.title, props.game.game_name) })),
@@ -36,34 +36,37 @@ const newsList = computed(() =>
 const events = computed(() => props.game.events || []);
 const birthdays = computed(() => props.game.birthdays || []);
 
-// —— 官方影像横向滑轨：箭头按「一屏」滚动，两端箭头自动禁用；触屏/触控板也能直接横滑 ——
-const railEl = ref<HTMLElement | null>(null);
-const canPrev = ref(false);
-const canNext = ref(false);
-
-function updateRail() {
-  const el = railEl.value;
-  if (!el) return;
-  canPrev.value = el.scrollLeft > 4;
-  canNext.value = el.scrollLeft + el.clientWidth < el.scrollWidth - 4;
-}
-function scrollRail(dir: number) {
-  const el = railEl.value;
-  if (!el) return;
-  el.scrollBy({ left: dir * Math.max(el.clientWidth * 0.92, 240), behavior: 'smooth' });
-}
-function resetRail() {
-  const el = railEl.value;
-  if (el) el.scrollLeft = 0;
-  nextTick(updateRail);
-}
-watch(() => props.game.key, resetRail);
-watch(mediaList, () => nextTick(updateRail));
-onMounted(() => {
-  updateRail();
-  window.addEventListener('resize', updateRail);
+// —— 官方影像：左播放器 + 右竖排队列 ——
+const currentIndex = ref(0);
+const playing = ref(false);
+const currentMedia = computed<MediaItem | null>(() => mediaList.value[currentIndex.value] || mediaList.value[0] || null);
+const playerSrc = computed(() => {
+  const m = currentMedia.value;
+  if (!m?.player_url) return '';
+  return m.player_url.indexOf('?') >= 0 ? m.player_url + '&autoplay=1' : m.player_url + '?autoplay=1';
 });
-onUnmounted(() => window.removeEventListener('resize', updateRail));
+const currentDescription = computed(() => String(currentMedia.value?.description || '').replace(/\s+/g, ' ').trim());
+/** 点右侧队列：切到该视频并立即在左侧播放 */
+function selectMedia(i: number) {
+  if (i < 0 || i >= mediaList.value.length) return;
+  currentIndex.value = i;
+  playing.value = true;
+}
+/** 点左侧封面：播放当前视频（默认是第一条） */
+function playCurrent() {
+  if (currentMedia.value) playing.value = true;
+}
+function pad2(n: number): string {
+  return n < 10 ? '0' + n : String(n);
+}
+function resetGallery() {
+  currentIndex.value = 0;
+  playing.value = false;
+}
+watch(() => props.game.key, resetGallery);
+watch(mediaList, () => {
+  if (currentIndex.value >= mediaList.value.length) resetGallery();
+});
 
 const versionContent = computed(() => {
   if (isPrelaunch.value) return [];
@@ -220,52 +223,93 @@ function bannerSourcesTitle(b: { sources?: Array<{ id?: string; title?: string; 
         </div>
       </div>
 
-      <!-- 官方影像：最多 10 条；一行 5 个封面，横向滑动看后 5 条；点封面直接预览视频 -->
-      <div v-if="mediaList.length" class="block media-block">
+      <!-- 官方影像：左播放器（默认第一个视频封面，点封面即播）+ 右侧竖排队列；最多 10 条 -->
+      <div v-if="mediaList.length && currentMedia" class="block media-block">
         <div class="section-head">
           <div class="section-title">
             官方影像
             <span class="section-count">{{ mediaList.length }}</span>
           </div>
-          <div v-if="mediaList.length > 5" class="media-nav">
-            <span class="rail-hint">左右滑动</span>
-            <button type="button" class="rail-btn" :disabled="!canPrev" aria-label="上一组影像" @click="scrollRail(-1)">
-              <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m15 5-7 7 7 7" /></svg>
-            </button>
-            <button type="button" class="rail-btn" :disabled="!canNext" aria-label="下一组影像" @click="scrollRail(1)">
-              <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m9 5 7 7-7 7" /></svg>
-            </button>
-          </div>
+          <span class="media-note">点封面播放 · 右侧切换</span>
         </div>
-        <div ref="railEl" class="media-rail" @scroll.passive="updateRail">
-          <button
-            v-for="m in mediaList"
-            :key="m.id"
-            type="button"
-            class="media-card"
-            :title="m.title"
-            :aria-label="'播放影像：' + m.title"
-            @click="emit('play-media', m)"
-          >
-            <span class="media-cover">
-              <SmartImage
-                v-if="m.poster_url || m.poster_url_fallback || m.poster_url_local"
-                :cdn="m.poster_url || ''"
-                :fallback="m.poster_url_fallback || ''"
-                :local="m.poster_url_local || ''"
-                alt=""
-              />
-              <span class="media-play" aria-hidden="true">
-                <svg width="9" height="9" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z" /></svg>
-              </span>
-            </span>
-            <span class="media-meta">
-              <span class="media-badge">{{ m.category_label }}</span>
-              <span class="media-date">{{ fmtDate(m.published_at) }}</span>
-              <span v-if="m.duration" class="media-duration">{{ m.duration }}</span>
-            </span>
-            <span class="media-title">{{ m.title }}</span>
-          </button>
+        <div class="media-split">
+          <div class="media-main">
+            <div class="media-stage">
+              <iframe
+                v-if="playing && playerSrc"
+                :key="currentMedia.id"
+                :src="playerSrc"
+                class="media-iframe"
+                allow="autoplay; fullscreen"
+                allowfullscreen
+                scrolling="no"
+                frameborder="0"
+                :title="'播放：' + currentMedia.title"
+              ></iframe>
+              <button
+                v-else
+                type="button"
+                class="media-poster"
+                :aria-label="'播放影像：' + currentMedia.title"
+                @click="playCurrent"
+              >
+                <SmartImage
+                  v-if="currentMedia.poster_url || currentMedia.poster_url_fallback || currentMedia.poster_url_local"
+                  :cdn="currentMedia.poster_url || ''"
+                  :fallback="currentMedia.poster_url_fallback || ''"
+                  :local="currentMedia.poster_url_local || ''"
+                  alt=""
+                />
+                <span class="media-play-big" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z" /></svg>
+                </span>
+                <span class="media-poster-hint">点击播放</span>
+              </button>
+            </div>
+            <div class="media-caption">
+              <div class="media-meta">
+                <span class="media-index">{{ pad2(currentIndex + 1) }} / {{ pad2(mediaList.length) }}</span>
+                <span class="media-badge">{{ currentMedia.category_label }}</span>
+                <span class="media-date">{{ fmtDate(currentMedia.published_at) }}</span>
+                <span v-if="currentMedia.duration" class="media-duration">{{ currentMedia.duration }}</span>
+              </div>
+              <a :href="currentMedia.url" target="_blank" rel="noopener" class="media-title">{{ currentMedia.title }}</a>
+              <p v-if="currentDescription" class="media-desc">{{ currentDescription }}</p>
+            </div>
+          </div>
+          <div class="media-queue-wrap">
+            <div class="media-queue" role="listbox" aria-label="影像播放队列">
+              <button
+                v-for="(m, i) in mediaList"
+                :key="m.id"
+                type="button"
+                role="option"
+                class="queue-item"
+                :class="{ 'is-active': i === currentIndex }"
+                :aria-selected="i === currentIndex"
+                :title="m.title"
+                @click="selectMedia(i)"
+              >
+                <span class="queue-thumb">
+                  <SmartImage
+                    v-if="m.poster_url || m.poster_url_fallback || m.poster_url_local"
+                    :cdn="m.poster_url || ''"
+                    :fallback="m.poster_url_fallback || ''"
+                    :local="m.poster_url_local || ''"
+                    alt=""
+                  />
+                  <span class="queue-num">{{ pad2(i + 1) }}</span>
+                  <span v-if="i === currentIndex" class="queue-playing" aria-hidden="true">
+                    <svg width="7" height="7" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z" /></svg>
+                  </span>
+                </span>
+                <span class="queue-info">
+                  <span class="queue-title">{{ m.title }}</span>
+                  <span class="queue-meta">{{ m.category_label }} · {{ fmtDate(m.published_at) }}<template v-if="m.duration"> · {{ m.duration }}</template></span>
+                </span>
+              </button>
+            </div>
+          </div>
         </div>
       </div>
 

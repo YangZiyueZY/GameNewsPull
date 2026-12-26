@@ -172,7 +172,7 @@ npm test                    # 离线回归测试（当前 273 个用例）
 
 ### 网站图标与 Manifest
 
-`apps/web/public/` 下的 `favicon.svg`、`favicon-32.png`、`apple-touch-icon.png`、`icon-192.png` 与 `icon-512.png` 是站点图标资源（2026-12-24 更换）；`site.webmanifest` 提供 PWA 元数据，`theme_color` / `background_color` 均为 `#f1ece2`（暖纸底），并声明 192×192 与 512×512 两个 PNG 图标。图标为墨色圆角方块（`#1b1916`）+ 纸白四芒星 + 朱砂轨道环：与「纸 · 墨 · 朱」主题同一套颜色，PNG 由 `favicon.svg` 经 Chromium 渲染生成（32 / 180 / 192 / 512）。
+`apps/web/public/` 下的 `favicon.svg`、`favicon-32.png`、`apple-touch-icon.png`、`icon-192.png` 与 `icon-512.png` 是站点图标资源（2026-12-24 更换）；`site.webmanifest` 提供 PWA 元数据，`theme_color` / `background_color` 均为 `#f1ece2`（暖纸底），并声明 192×192 与 512×512 两个 PNG 图标。图标为**朱砂印章**（`#b7412a` 渐变圆角方块 + 纸白细线边框）+ 居中纸白**八芒罗盘星**（中心朱砂圆点）：像一枚盖在纸刊上的报头印章，与「纸 · 墨 · 朱」主题同一套颜色；PNG 由 `favicon.svg` 经 Chromium 渲染生成（32 / 180 / 192 / 512）。2026-12-27 第二次改版：第一版「墨底星轨」被嫌丑后换成朱印罗盘。
 
 ## 刷新频率与体积控制
 
@@ -538,15 +538,12 @@ npx tsx scripts/crosscheck.ts --game petitplanet
 
 **改动文件**：`apps/web/src/style.css`（整份重写）、`App.vue`（重构模板 + 全部/搜索逻辑）、`GameCard.vue`（新卡片模板，逻辑不变）、`index.html`（标题 / 描述 / theme-color / 图标引用）、`public/site.webmanifest`、`public/favicon.svg` 重绘 + 4 个 PNG 重生成、`ApiDocs.vue` 适配纸墨色；`SmartImage.vue` 改为**站内相对路径优先**（同源秒开，缺图再回退 jsDelivr / GitHub Pages，2026-12-24 顺手修，局域网预览与线上都受益）。
 
-**官方影像区块（2026-12-27 二次重设计）**：
+**官方影像区块（2026-12-27 三次调整：横向滑轨 → 一行 5 封面 → 左播放器 + 右竖排队列）**：
 - 数量从「每款最多 4 条」提到 **10 条**（`App.vue` 的 `mediaFor` 与 `GameCard.vue` 的 `mediaList` 各 `slice(0, 10)`）；
-- 取消原来「1 张大图 + 4 个小缩略图」的版式，改为**一行 5 个封面**的横向滑轨（移动端一屏 2 个）：默认直接看到前 5 条，触屏/触控板横滑或用区块右上角的「‹ ›」按钮翻看第 6–10 条（箭头按一屏滚动，到两端自动禁用；`scroll-snap` 对齐）；
-- **点任意封面直接弹出视频预览**（复用原视频弹层，`emit('play-media', m)`），每张封面下方保留 类型 / 日期 / 时长 / 标题两行；
-- **修复「只有第 1 张封面能显示、后 3 张空白」**：旧缩略图用 `background-image: url(poster_url)`（B 站 CDN 按 Referer 拦截 → 403），现在每张封面都走 `SmartImage`（`<img referrerpolicy="no-referrer">` + 站内图优先 → CDN → GitHub Pages 回退），实测 10 张封面全部加载（`naturalWidth=1920`）。
-
-**顺带修的一个构建隐患**：Actions 的提交步骤原来只 `git add data/ docs/ README.md`，不提交 `apps/web/public/feed.json|rss`（crawl 会写它），导致仓库里 `apps/web/public/feed.*` 长期比 `docs/feed.json` 旧；本地再 `npm run build` 时 Vite 会用旧 public feed 覆盖 docs → 线上 feed 版本回退。现已把 public feed 一起提交并在本地把两者对齐到同一版本；`scripts/sync-public.mjs` 语义不变。
-
-**验证**：Playwright（Chromium）在 1440×1000 与 390×844 下截图检查（纸墨版同样截图复核），无横向溢出；搜索「灰姑娘」→ 1 张卡（白银之城）、「全部」→ 13 张卡、API 文档 / 信源弹层 / `Esc` 关闭、按 `/` 聚焦均正常；`npm test` 全绿（273）。`docs/` 已构建，局域网预览由静态服务托管在 `http://192.168.0.24:4317/`（临时预览，不作为长期部署地址）。
+- 最终版式：**左侧内嵌播放器 + 右侧竖排队列**。左侧默认显示第一个视频的封面（大图 + 居中播放按钮 + 「点击播放」），**点封面直接在左侧用 iframe 播放**；播放后标题下方展示类型 / 日期 / 时长 / 标题与两行简介（`media-desc`）；
+- 右侧队列一竖列（最多 10 条）：每条 = 封面（108px 宽，左上角序号，当前项带播放角标）+ 两行标题 + 类型/日期/时长；**点哪条左侧就切到哪条并自动播放**；队列高度与左侧播放器齐平（左侧撑高、队列内部 `overflow-y:auto` 竖向滚动，约 3.5–5 条可见，可滚到第 10 条）；移动端自动改为上下堆叠（队列 `max-height:340px` 内部滚动）；
+- **修复封面空白**：旧缩略图用 `background-image: url(poster_url)`（B 站 CDN 按 Referer 拦截 → 403），现在每张封面都走 `SmartImage`（`<img referrerpolicy="no-referrer">` + 站内图优先 → CDN → GitHub Pages 回退），实测 10 张封面全部加载；
+- 素材区统一给 `media-card` / `queue-item` 等小圆角 + 纸边，与纸墨主题一致；视频弹层仍保留（当前入口已改为左侧内嵌播放）。
 
 ## 2026-12-23 深夜：限定卡池角色纠错（原神 / 星铁 / 鸣潮 / 蔚蓝档案 / 碧蓝航线）
 
