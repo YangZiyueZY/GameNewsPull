@@ -26,7 +26,7 @@ const showApi = ref(typeof location !== 'undefined'
 const demoMode = new URLSearchParams(location.search).get('demo') === 'v3';
 
 // public/favicon.svg 在运行时按文档地址解析：
-// 构建后为 ./favicon.svg（支持 github.io/<repo>/ 子路径），dev 为 /favicon.svg。
+// 构建后为 ./favicon.svg（相对路径，兼容子路径部署），dev 为 /favicon.svg。
 const logoUrl = typeof document === 'undefined' ? './favicon.svg' : new URL('favicon.svg', document.baseURI).href;
 
 async function load() {

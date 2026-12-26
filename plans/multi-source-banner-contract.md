@@ -32,16 +32,18 @@
 - `cnDateToIso` 必须显式按 +08:00 构造，禁止依赖进程时区。
 - 前端所有日期用 `Intl.DateTimeFormat` + `timeZone: 'Asia/Shanghai'`，并在页脚标注「北京时间」。
 
-## 2. 图片（CDN + 回退 + 配额）
+## 2. 图片（站点同源 + 配额）
+
+> 2026-12-27 更新：站点托管迁到 Cloudflare Workers，图片/API 与站点同源；不再使用 jsDelivr / raw.githubusercontent / GitHub Pages 等 GitHub 直链或代理。
 
 - 地址三件套（`apps/crawler/src/utils/cdn.ts`）：
-  - 主字段 = `cdnUrl()` → `https://cdn.jsdelivr.net/gh/<owner>/<repo>@<ref>/docs/img/xxx.jpg`
-  - `*_fallback` = `pagesUrl()` → `https://yangziyuezy.github.io/GameNewsPull/img/xxx.jpg`
+  - 主字段 = 站点地址：默认根相对 `/img/xxx.jpg`（可选 `SITE_BASE_URL=https://<worker>.<subdomain>.workers.dev` 输出绝对地址）
+  - `*_fallback` = 与主字段相同（仅为兼容保留，不再指 GitHub）
   - `*_local` = 相对路径 `img/xxx.jpg`
 - 覆盖字段：`icon_url`、`preview_images[]`、`media.items[].poster_url`、`news[].images[]`、`news[].cover`。
 - 新闻图纳入本地化：最新 `IMAGE_QUOTA.newsMaxItems` 条、每条 ≤ `imagesPerItem` 张；超配额的长尾保留官方原链并标 `external`。
 - 落地清单 `data/image-manifest.json`：`{ url: { local, sha1, bytes, first_seen } }`。
-- 前端 `SmartImage.vue`：`cdn → fallback → local` 三级 `@error` 降级。
+- 前端 `SmartImage.vue`：`local → 站点地址 → fallback` 三级 `@error` 降级（站内优先，缺图才走外链）。
 - RSS 每条加 `<enclosure>` + `<media:content>`，无图条目不加。
 
 ## 3. 卡池引擎（`apps/crawler/src/pools/`）
@@ -97,7 +99,7 @@ ResolvedPool   = { id, game_key, label, pool_name, pool_type, pool_type_label, c
 - `games.json` / `games/<key>.json`：游戏状态 + `up_banners`（含 confidence/sources）+ `seasonal_curios`（外观池）
 - `media.json`、`birthdays.json`、`feed.json`（全量镜像）
 - 统一信封：`{ api_version: 'v1', schema_version, generated_at, generated_at_utc, count, cdn, items }`
-- 主入口 = jsDelivr（自带 `ACAO: *`），回退 = raw.githubusercontent；Pages 仅人类可读入口。
+- 主入口 = 站点同源 `/api/v1/`（Cloudflare Workers 静态资源，`_headers` 给 `Access-Control-Allow-Origin: *` 与 5 分钟缓存）；数据内图片/API 基址默认根相对，可用 `SITE_BASE_URL` 输出站点绝对地址；不再直连 GitHub、不走第三方 CDN 代理。
 
 ## 6. 验收
 
