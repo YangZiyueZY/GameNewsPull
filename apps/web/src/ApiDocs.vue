@@ -70,7 +70,7 @@ const FALLBACK_ENDPOINTS: Endpoint[] = [
   { path: 'games/<key>.json', description: '单款游戏（如 games/endfield.json）' },
   { path: 'games/<key>/news.json', description: '该游戏的全部资讯' },
   { path: 'games/<key>/media.json', description: '该游戏的官方影像' },
-  { path: 'media.json', description: '官方影像（PV / 前瞻 / 短片）' },
+  { path: 'media.json', description: '官方影像（该官号全部视频：PV / 前瞻 / 短片 / EP / 高光 / 其他，按发布时间倒序，前端每款取最新 10 条）' },
   { path: 'images.json', description: '静态图片索引（站点地址 + 兼容回退 + 本地路径 + 使用位置）' },
   { path: 'birthdays.json', description: '角色生日（按游戏聚合）' },
   { path: 'feed.json', description: '全量 feed 镜像（与站点同构）' },
@@ -368,7 +368,7 @@ const cardSample = computed(() => [
   '',
   'console.log(game.current_version, game.current_version_started_at);',
   "console.log(game.up_banners.map(b => (b.pool_name || b.label) + ': ' + b.characters.join('/')));",
-  'console.log(news.items.slice(0, 6), media.items.slice(0, 4));',
+  'console.log(news.items.slice(0, 6), media.items.slice(0, 10));',
 ].join('\n'));
 
 const bannerSample = computed(() => [

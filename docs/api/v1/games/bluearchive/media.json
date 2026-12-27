@@ -1,14 +1,37 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-27T10:48:14+08:00",
-  "generated_at_utc": "2026-12-27T02:48:14.000Z",
-  "count": 3,
+  "generated_at": "2026-12-27T11:38:40+08:00",
+  "generated_at_utc": "2026-12-27T03:38:40.000Z",
+  "count": 6,
   "cdn": {
     "images": "/img",
     "api": "/api/v1"
   },
   "items": [
+    {
+      "id": "bluearchive:BV1ptmozTEoR",
+      "game_name": "蔚蓝档案",
+      "game_key": "bluearchive",
+      "category": "other",
+      "category_label": "官方视频",
+      "title": "《蔚蓝档案》【什亭之“响”】又到了白色魔法的季节",
+      "description": "“明明是我先开始cosplay的，为什么会变成这样呢.......老师你为什么会这么熟练啊！！”\n老师扮演的吉祥物大受欢迎。\n\n点击链接即可前往bilibili游戏中心下载：https://www.biligame.com/detail/?id=109864",
+      "version": null,
+      "bvid": "BV1ptmozTEoR",
+      "published_at": "2026-12-25T18:00:01+08:00",
+      "duration": "02:05",
+      "url": "https://www.bilibili.com/video/BV1ptmozTEoR",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV1ptmozTEoR",
+      "poster_url": "https://i0.hdslb.com/bfs/archive/cd7d486b393c8656e2993bd296b105c24ff73a83.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "3493265644980448",
+        "dynamic_url": "https://www.bilibili.com/video/BV1ptmozTEoR"
+      },
+      "poster_url_fallback": "https://i0.hdslb.com/bfs/archive/cd7d486b393c8656e2993bd296b105c24ff73a83.jpg",
+      "poster_url_local": null
+    },
     {
       "id": "bluearchive:BV1HhCazWERz",
       "game_name": "蔚蓝档案",
@@ -56,6 +79,29 @@
       "poster_url_local": "img/b0dda776941fd39d.jpg"
     },
     {
+      "id": "bluearchive:BV1exxQ6qEn3",
+      "game_name": "蔚蓝档案",
+      "game_key": "bluearchive",
+      "category": "other",
+      "category_label": "官方视频",
+      "title": "《蔚蓝档案》【今日几分甜】魔卡少女艾利",
+      "description": "已经不能再回头了......\n*“命运”仅供参考，最终解释权归艾利所有。\n\n点击链接即可前往bilibili游戏中心下载：https://www.biligame.com/detail/?id=109864",
+      "version": null,
+      "bvid": "BV1exxQ6qEn3",
+      "published_at": "2026-11-11T17:00:01+08:00",
+      "duration": "02:21",
+      "url": "https://www.bilibili.com/video/BV1exxQ6qEn3",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV1exxQ6qEn3",
+      "poster_url": "https://i1.hdslb.com/bfs/archive/7f07aca02fbc000bb0740da24c0e82387401c5d9.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "3493265644980448",
+        "dynamic_url": "https://www.bilibili.com/video/BV1exxQ6qEn3"
+      },
+      "poster_url_fallback": "https://i1.hdslb.com/bfs/archive/7f07aca02fbc000bb0740da24c0e82387401c5d9.jpg",
+      "poster_url_local": null
+    },
+    {
       "id": "bluearchive:BV1vAnJ6vEqm",
       "game_name": "蔚蓝档案",
       "game_key": "bluearchive",
@@ -77,6 +123,29 @@
       },
       "poster_url_fallback": "/img/77e274bfd702d4a4.jpg",
       "poster_url_local": "img/77e274bfd702d4a4.jpg"
+    },
+    {
+      "id": "bluearchive:BV1qgWc6ZE8N",
+      "game_name": "蔚蓝档案",
+      "game_key": "bluearchive",
+      "category": "other",
+      "category_label": "官方视频",
+      "title": "《蔚蓝档案》EP-彩色画布",
+      "description": "“在无色透明的画布上，勾勒出我们的色彩吧！”\n\n演唱：杏山和纱（CV: 星狸）\n作曲：ミツキヨ\n中文填词：沽辞\n监制：绯川蛋\n录音：jinx\n音频编辑：王飞\n混音：杨皓添",
+      "version": null,
+      "bvid": "BV1qgWc6ZE8N",
+      "published_at": "2026-10-16T12:00:01+08:00",
+      "duration": "02:41",
+      "url": "https://www.bilibili.com/video/BV1qgWc6ZE8N",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV1qgWc6ZE8N",
+      "poster_url": "https://i1.hdslb.com/bfs/archive/add08b864aa4911ab7a7c78b4da356001ec90964.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "3493265644980448",
+        "dynamic_url": "https://www.bilibili.com/video/BV1qgWc6ZE8N"
+      },
+      "poster_url_fallback": "https://i1.hdslb.com/bfs/archive/add08b864aa4911ab7a7c78b4da356001ec90964.jpg",
+      "poster_url_local": null
     }
   ]
 }

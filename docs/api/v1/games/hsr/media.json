@@ -1,9 +1,9 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-27T10:48:14+08:00",
-  "generated_at_utc": "2026-12-27T02:48:14.000Z",
-  "count": 11,
+  "generated_at": "2026-12-27T11:38:40+08:00",
+  "generated_at_utc": "2026-12-27T03:38:40.000Z",
+  "count": 25,
   "cdn": {
     "images": "/img",
     "api": "/api/v1"
@@ -30,6 +30,121 @@
         "dynamic_url": "https://www.bilibili.com/video/BV1WGUpzVEkW"
       },
       "poster_url_fallback": "https://i2.hdslb.com/bfs/archive/1733fd40442cb06f96328b5ee34c0c3a3931a77c.jpg",
+      "poster_url_local": null
+    },
+    {
+      "id": "hsr:BV1XQmmzfEhr",
+      "game_name": "崩坏：星穹铁道",
+      "game_key": "hsr",
+      "category": "other",
+      "category_label": "官方视频",
+      "title": "《崩坏：星穹铁道》走近星穹——「耀嘉音：是嘉音，也是佳音」",
+      "description": "据说神明在创造银河的最后一天说：「要佳音！」于是，耀嘉音就诞生了。\n \n※战斗演示具体数值仅供参考，请开拓者以上线版本为准。\n \n中文CV：\n叽米——刘北辰\n知更鸟——钱琛",
+      "version": null,
+      "bvid": "BV1XQmmzfEhr",
+      "published_at": "2026-12-17T12:00:13+08:00",
+      "duration": "09:07",
+      "url": "https://www.bilibili.com/video/BV1XQmmzfEhr",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV1XQmmzfEhr",
+      "poster_url": "https://i2.hdslb.com/bfs/archive/f7c06aad2ddfe17c5e47fe82dbd92cd06aa2f8bc.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "1340190821",
+        "dynamic_url": "https://www.bilibili.com/video/BV1XQmmzfEhr"
+      },
+      "poster_url_fallback": "https://i2.hdslb.com/bfs/archive/f7c06aad2ddfe17c5e47fe82dbd92cd06aa2f8bc.jpg",
+      "poster_url_local": null
+    },
+    {
+      "id": "hsr:BV16EU3z6EZo",
+      "game_name": "崩坏：星穹铁道",
+      "game_key": "hsr",
+      "category": "other",
+      "category_label": "官方视频",
+      "title": "《崩坏：星穹铁道》走近星穹——「艾莲：鲨鱼家政的得劲魔法」",
+      "description": "走近星穹播出后，观众们对艾莲小姐充满兴趣，星际和平娱乐记者也立即联系艾莲小姐进行了独家专访。\n「艾莲小姐您好，感谢您接受本台采访！」\n艾莲：zzZ。\n「请问艾莲小姐的家乡是哪里？」\n艾莲：zzZ。\n「那个，请问艾莲小姐您是睡着了吗？」\n艾莲：zzZ…\n \n※战斗演示具体数值仅供参考，请开拓者以上线版本为准。\n \n中文CV：\n叽米——刘北辰\n绯英——溯浔",
+      "version": null,
+      "bvid": "BV16EU3z6EZo",
+      "published_at": "2026-12-16T12:00:28+08:00",
+      "duration": "07:12",
+      "url": "https://www.bilibili.com/video/BV16EU3z6EZo",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV16EU3z6EZo",
+      "poster_url": "https://i2.hdslb.com/bfs/archive/df2c50c6362ac3349f8f990dd6733086870c9a5f.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "1340190821",
+        "dynamic_url": "https://www.bilibili.com/video/BV16EU3z6EZo"
+      },
+      "poster_url_fallback": "https://i2.hdslb.com/bfs/archive/df2c50c6362ac3349f8f990dd6733086870c9a5f.jpg",
+      "poster_url_local": null
+    },
+    {
+      "id": "hsr:BV1jvCtzNErj",
+      "game_name": "崩坏：星穹铁道",
+      "game_key": "hsr",
+      "category": "other",
+      "category_label": "官方视频",
+      "title": "《崩坏：星穹铁道》无名太空狂想：「开拓者•终末」",
+      "description": "「是我们选择了命运，而非命运选择了我们。」\n \n无命之人，无名之地，选择将道路分成光与影。\n逆时而行吧！「开拓」与「终末」必将交汇——\n此行终抵群星，抑或末路？",
+      "version": null,
+      "bvid": "BV1jvCtzNErj",
+      "published_at": "2026-12-12T14:00:05+08:00",
+      "duration": "00:21",
+      "url": "https://www.bilibili.com/video/BV1jvCtzNErj",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV1jvCtzNErj",
+      "poster_url": "https://i1.hdslb.com/bfs/archive/08eec058e7f71660f91e3848b9b2c44721176a46.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "1340190821",
+        "dynamic_url": "https://www.bilibili.com/video/BV1jvCtzNErj"
+      },
+      "poster_url_fallback": "https://i1.hdslb.com/bfs/archive/08eec058e7f71660f91e3848b9b2c44721176a46.jpg",
+      "poster_url_local": null
+    },
+    {
+      "id": "hsr:BV1L9CszxEFG",
+      "game_name": "崩坏：星穹铁道",
+      "game_key": "hsr",
+      "category": "other",
+      "category_label": "官方视频",
+      "title": "《崩坏：星穹铁道》无名太空狂想：「失乡客」",
+      "description": "「我的名字下挂着不少头衔：『船长』，『钟表匠』，『启行港总督』…但若要论及我是谁，既然无名域…那片宇宙早已挤满了沦落天涯的旅人，就当我是一介『失乡客』吧。」\n \n罗盘直指新世界，终点是至暗的谎言。\n命运要嘲弄他，他却重燃开拓的篝火，向叛者复仇。\n时间的骇浪，更猛烈些！那失乡之人定会再度启航。\n\n中文CV：林景\n日文CV：坂泰斗\n韩文CV：김병현",
+      "version": null,
+      "bvid": "BV1L9CszxEFG",
+      "published_at": "2026-12-12T13:00:04+08:00",
+      "duration": "00:20",
+      "url": "https://www.bilibili.com/video/BV1L9CszxEFG",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV1L9CszxEFG",
+      "poster_url": "https://i0.hdslb.com/bfs/archive/a9b79cfc653f7b5f1189baa7d3d3cb9b798a8b44.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "1340190821",
+        "dynamic_url": "https://www.bilibili.com/video/BV1L9CszxEFG"
+      },
+      "poster_url_fallback": "https://i0.hdslb.com/bfs/archive/a9b79cfc653f7b5f1189baa7d3d3cb9b798a8b44.jpg",
+      "poster_url_local": null
+    },
+    {
+      "id": "hsr:BV1DACxzEEy1",
+      "game_name": "崩坏：星穹铁道",
+      "game_key": "hsr",
+      "category": "other",
+      "category_label": "官方视频",
+      "title": "《崩坏：星穹铁道》无名太空狂想：「流萤•末光」",
+      "description": "「久别啦。接过无名域的格拉默遗产，我终于能在阳光下，普普通通地和你相见、相识。这一次，不以星核猎手或格拉默女皇的身份，我想自己书写『流萤』的故事。」\n \n飞萤易逝，沉重的宿命依旧如影随形。\n帝国的迷梦付之一炬，万千骑士化为双翼，她向明日支取火焰——\n破茧燃尽之处，即是黎明。\n\n中文CV：宋媛媛\n日文CV：楠木灯\n韩文CV：유혜지",
+      "version": null,
+      "bvid": "BV1DACxzEEy1",
+      "published_at": "2026-12-12T12:00:16+08:00",
+      "duration": "00:19",
+      "url": "https://www.bilibili.com/video/BV1DACxzEEy1",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV1DACxzEEy1",
+      "poster_url": "https://i0.hdslb.com/bfs/archive/17888c4b93b89ffaa5e366acc4ce92f5d213d3d4.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "1340190821",
+        "dynamic_url": "https://www.bilibili.com/video/BV1DACxzEEy1"
+      },
+      "poster_url_fallback": "https://i0.hdslb.com/bfs/archive/17888c4b93b89ffaa5e366acc4ce92f5d213d3d4.jpg",
       "poster_url_local": null
     },
     {
@@ -102,6 +217,52 @@
       "poster_url_local": null
     },
     {
+      "id": "hsr:BV1MyCWzkE84",
+      "game_name": "崩坏：星穹铁道",
+      "game_key": "hsr",
+      "category": "other",
+      "category_label": "官方视频",
+      "title": "《崩坏：星穹铁道》TGA参展视频：「两片星空，一场邂逅」",
+      "description": "哪怕记忆里的风景截然不同，我们却默契地伸出双手，守护心间的宝贵之物。",
+      "version": null,
+      "bvid": "BV1MyCWzkE84",
+      "published_at": "2026-12-11T11:35:01+08:00",
+      "duration": "03:41",
+      "url": "https://www.bilibili.com/video/BV1MyCWzkE84",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV1MyCWzkE84",
+      "poster_url": "https://i0.hdslb.com/bfs/archive/23da0e03bac7adeeeb7f30e1d5857c7665bfe713.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "1340190821",
+        "dynamic_url": "https://www.bilibili.com/video/BV1MyCWzkE84"
+      },
+      "poster_url_fallback": "https://i0.hdslb.com/bfs/archive/23da0e03bac7adeeeb7f30e1d5857c7665bfe713.jpg",
+      "poster_url_local": null
+    },
+    {
+      "id": "hsr:BV1nEWu6xEyq",
+      "game_name": "崩坏：星穹铁道",
+      "game_key": "hsr",
+      "category": "other",
+      "category_label": "官方视频",
+      "title": "《崩坏：星穹铁道》EP：「无中生有」",
+      "description": "当第一声「阿哈」响起，「欢愉」将再度诞生。\n在虚与实的边缘起舞吧，今夜，奇迹将由众生缔造！",
+      "version": null,
+      "bvid": "BV1nEWu6xEyq",
+      "published_at": "2026-11-12T12:00:06+08:00",
+      "duration": "03:40",
+      "url": "https://www.bilibili.com/video/BV1nEWu6xEyq",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV1nEWu6xEyq",
+      "poster_url": "https://i0.hdslb.com/bfs/archive/e846ede98eb27b98a77c8746591e4be4b2a9b993.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "1340190821",
+        "dynamic_url": "https://www.bilibili.com/video/BV1nEWu6xEyq"
+      },
+      "poster_url_fallback": "https://i0.hdslb.com/bfs/archive/e846ede98eb27b98a77c8746591e4be4b2a9b993.jpg",
+      "poster_url_local": null
+    },
+    {
       "id": "hsr:BV1gHWg6GEqj",
       "game_name": "崩坏：星穹铁道",
       "game_key": "hsr",
@@ -171,6 +332,29 @@
       "poster_url_local": "img/750222c346c7aae4.jpg"
     },
     {
+      "id": "hsr:BV1Ly4i6AE5b",
+      "game_name": "崩坏：星穹铁道",
+      "game_key": "hsr",
+      "category": "other",
+      "category_label": "官方视频",
+      "title": "《崩坏：星穹铁道》公益第三卷：「抵达彩色的彼方」",
+      "description": "「齐乐绒绒大冒险」是《崩坏：星穹铁道》发起的一项公益行动。在行动的第三站，项目组以开拓者的名义向北京尚善公益基金会捐赠100万元，持续投入公益心理咨询、心理健康科普等预防性工作；并联合全国10余家民间抗郁组织，开展600场艺术、运动疗愈等心理关爱服务与活动，预计累计服务12000人次，为参与者提供温暖、专业、无压力的疏导与陪伴。\n ‌\n愿所有深陷心灵难关的人都能被看见，重新找回生活里的色彩和欢愉。\n「齐乐绒绒大冒险」的旅程仍在遥远蓝星中继续前行，温暖和善意也将持续传递。",
+      "version": null,
+      "bvid": "BV1Ly4i6AE5b",
+      "published_at": "2026-11-06T12:00:27+08:00",
+      "duration": "05:31",
+      "url": "https://www.bilibili.com/video/BV1Ly4i6AE5b",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV1Ly4i6AE5b",
+      "poster_url": "https://i0.hdslb.com/bfs/archive/1c3af10b6a96352fa8fa3cdee87840b0f66b7ef7.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "1340190821",
+        "dynamic_url": "https://www.bilibili.com/video/BV1Ly4i6AE5b"
+      },
+      "poster_url_fallback": "https://i0.hdslb.com/bfs/archive/1c3af10b6a96352fa8fa3cdee87840b0f66b7ef7.jpg",
+      "poster_url_local": null
+    },
+    {
       "id": "hsr:BV1XJ4g6WEyL",
       "game_name": "崩坏：星穹铁道",
       "game_key": "hsr",
@@ -192,6 +376,29 @@
       },
       "poster_url_fallback": "/img/b62a97b905724dcf.jpg",
       "poster_url_local": "img/b62a97b905724dcf.jpg"
+    },
+    {
+      "id": "hsr:BV1mU4u6yEz5",
+      "game_name": "崩坏：星穹铁道",
+      "game_key": "hsr",
+      "category": "other",
+      "category_label": "官方视频",
+      "title": "《崩坏：星穹铁道》走近星穹——「星神★阿哈：为了拖稿竟说自己是星神？」",
+      "description": "《苍天航路绒绒号•第一部》宣告完结后，我们特别寻访了一些社会知名人士，听听他们对此事的看法。\n「首席催稿官」真小珠：「提问：何时连载第二部？我在二相乐园城郊买了一块田地，种了很多豆橛子，连载重启之日，希望能邀请马老师品尝。」\n「七休日」周天鸽：「你是什么人？偷偷潜入列车有什么目的？」\n「乐园第一吃货」朽叶：「你是怎么找到我的？」\n「仙舟第一杀手」芝麻酥：「你到底怎么进我家的？」\n「寰宇第一黑客」狼尊：「回答我叔的问题，不然我开枪了。」\n「宠物」不死途：「你到底怎么进我家的？」\n「最严厉的旁白」猴：「你为什",
+      "version": null,
+      "bvid": "BV1mU4u6yEz5",
+      "published_at": "2026-11-03T12:00:21+08:00",
+      "duration": "12:13",
+      "url": "https://www.bilibili.com/video/BV1mU4u6yEz5",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV1mU4u6yEz5",
+      "poster_url": "https://i2.hdslb.com/bfs/archive/4215ac500f63db50a8db80ab9bd888d4f38b7639.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "1340190821",
+        "dynamic_url": "https://www.bilibili.com/video/BV1mU4u6yEz5"
+      },
+      "poster_url_fallback": "https://i2.hdslb.com/bfs/archive/4215ac500f63db50a8db80ab9bd888d4f38b7639.jpg",
+      "poster_url_local": null
     },
     {
       "id": "hsr:BV1wpxq6VEX5",
@@ -261,6 +468,121 @@
       },
       "poster_url_fallback": "/img/0e9d7290c9f01fe6.jpg",
       "poster_url_local": "img/0e9d7290c9f01fe6.jpg"
+    },
+    {
+      "id": "hsr:BV1HAxL62Esi",
+      "game_name": "崩坏：星穹铁道",
+      "game_key": "hsr",
+      "category": "other",
+      "category_label": "官方视频",
+      "title": "《崩坏：星穹铁道》天外卫星通信：「耀嘉音」",
+      "description": "「我是耀嘉音，一名来自新艾利都的歌手。如果你喜欢我的音乐，那我们之间一定很合拍；如果你还不是我的歌迷，那…请给我一首歌的时间吧！」\n \n繁星为她落座，灯光为她熄灭，新艾利都最闪耀的歌声划破天际。\n舞台之外，她趁着假期，像云朵一样在乐园的晴空下悠游。\n「不论你是谁，不论你来自哪里——这一曲，献给世上独一无二的你！」\n\n中文CV：小N / 歌：于梓贝\n日文CV：远藤绫/ 歌：于梓贝\n韩文CV：윤아영 / 노래: 于梓贝",
+      "version": null,
+      "bvid": "BV1HAxL62Esi",
+      "published_at": "2026-10-28T12:00:21+08:00",
+      "duration": "00:17",
+      "url": "https://www.bilibili.com/video/BV1HAxL62Esi",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV1HAxL62Esi",
+      "poster_url": "https://i1.hdslb.com/bfs/archive/c4d3b3a0eab9a71a98f5f04e94daa95b9c108183.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "1340190821",
+        "dynamic_url": "https://www.bilibili.com/video/BV1HAxL62Esi"
+      },
+      "poster_url_fallback": "https://i1.hdslb.com/bfs/archive/c4d3b3a0eab9a71a98f5f04e94daa95b9c108183.jpg",
+      "poster_url_local": null
+    },
+    {
+      "id": "hsr:BV13uxT66EUb",
+      "game_name": "崩坏：星穹铁道",
+      "game_key": "hsr",
+      "category": "other",
+      "category_label": "官方视频",
+      "title": "《崩坏：星穹铁道》天外卫星通信：「艾莲」",
+      "description": "「感谢指名，维多利亚家政不优秀员工艾莲•乔为您服务。需要我做份蛋包饭、给咖啡施加美味魔法，还是…清扫碍事的家伙？…你不会真的要点前两项，对吧？」\n \n认真敷衍，准时迟到，今天也是被闹钟击败的打工少女！\n即使在异世界也要写假期作业，身为旅行团的保镖却时常站着睡觉——\n但请千万别惹她，除了慵懒的尾巴，她还有锋利的鲨牙。\n\n中文CV：萧清源\n日文CV：若山诗音\n韩文CV：이지나",
+      "version": null,
+      "bvid": "BV13uxT66EUb",
+      "published_at": "2026-10-27T12:00:26+08:00",
+      "duration": "00:18",
+      "url": "https://www.bilibili.com/video/BV13uxT66EUb",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV13uxT66EUb",
+      "poster_url": "https://i2.hdslb.com/bfs/archive/d90b5186464c332b416fec0941cd57f15cfd9d96.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "1340190821",
+        "dynamic_url": "https://www.bilibili.com/video/BV13uxT66EUb"
+      },
+      "poster_url_fallback": "https://i2.hdslb.com/bfs/archive/d90b5186464c332b416fec0941cd57f15cfd9d96.jpg",
+      "poster_url_local": null
+    },
+    {
+      "id": "hsr:BV1Wxnh6EE1Q",
+      "game_name": "崩坏：星穹铁道",
+      "game_key": "hsr",
+      "category": "other",
+      "category_label": "官方视频",
+      "title": "「乐子神智取米哈游」第六话 | 撤离",
+      "description": "「接下来只要辞职撤退美美抽身，贪饕就输定了！」\n\n欲知后事如何，敬请关注4.7版本前瞻直播。\n\n————————\n▉ 阿哈的赠礼\n\n欢愉嗅觉敏锐的乐子神识别到了独特的风尚——\n\n跨越次元的伴手礼，希望你喜欢！\n\n● 4.7版本登录游戏即可领取开拓穿搭服装「黄紫风尚」。",
+      "version": null,
+      "bvid": "BV1Wxnh6EE1Q",
+      "published_at": "2026-10-26T12:00:05+08:00",
+      "duration": "00:56",
+      "url": "https://www.bilibili.com/video/BV1Wxnh6EE1Q",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV1Wxnh6EE1Q",
+      "poster_url": "https://i0.hdslb.com/bfs/archive/3055305a4c7b01a59ae0cd4eb8621e15bb24a8d8.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "1340190821",
+        "dynamic_url": "https://www.bilibili.com/video/BV1Wxnh6EE1Q"
+      },
+      "poster_url_fallback": "https://i0.hdslb.com/bfs/archive/3055305a4c7b01a59ae0cd4eb8621e15bb24a8d8.jpg",
+      "poster_url_local": null
+    },
+    {
+      "id": "hsr:BV1DmnB6jE7f",
+      "game_name": "崩坏：星穹铁道",
+      "game_key": "hsr",
+      "category": "other",
+      "category_label": "官方视频",
+      "title": "「乐子神智取米哈游」第五话 | 改命",
+      "description": "「可恶，怎么能让这些家伙为所欲为！」\n\n「看我华丽潜入逆天改命。」\n\n————————\n▉ 阿哈的赠礼\n\n寻求改命的乐子神正在努力消化游戏体系——\n\n一点心意请先收下！\n\n● 4.7版本登录游戏即可领取旅伴金灵*1。",
+      "version": null,
+      "bvid": "BV1DmnB6jE7f",
+      "published_at": "2026-10-22T12:00:13+08:00",
+      "duration": "00:47",
+      "url": "https://www.bilibili.com/video/BV1DmnB6jE7f",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV1DmnB6jE7f",
+      "poster_url": "https://i2.hdslb.com/bfs/archive/2db331fc3cd20e8bcc89da44ce8f2512f34e7808.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "1340190821",
+        "dynamic_url": "https://www.bilibili.com/video/BV1DmnB6jE7f"
+      },
+      "poster_url_fallback": "https://i2.hdslb.com/bfs/archive/2db331fc3cd20e8bcc89da44ce8f2512f34e7808.jpg",
+      "poster_url_local": null
+    },
+    {
+      "id": "hsr:BV1bMJX6jE5c",
+      "game_name": "崩坏：星穹铁道",
+      "game_key": "hsr",
+      "category": "other",
+      "category_label": "官方视频",
+      "title": "「乐子神智取米哈游」第四话 | 参会",
+      "description": "「首先我们来同步下4.7版本的故事主题——阿哈之死！」\n\n「我永远怀念阿哈女士！」\n\n————————\n▉ 阿哈的赠礼\n\n被剧本重伤的乐子神未雨绸缪开始挑选代理人——\n\n承受它的试炼吧！\n\n● 4.7版本登录游戏即可领取全新开拓穿搭头饰「 『欢愉』代理人」。",
+      "version": null,
+      "bvid": "BV1bMJX6jE5c",
+      "published_at": "2026-10-17T12:00:13+08:00",
+      "duration": "00:56",
+      "url": "https://www.bilibili.com/video/BV1bMJX6jE5c",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV1bMJX6jE5c",
+      "poster_url": "https://i2.hdslb.com/bfs/archive/4c203fa2d554649edfe664191d7986d7b66cc5b0.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "1340190821",
+        "dynamic_url": "https://www.bilibili.com/video/BV1bMJX6jE5c"
+      },
+      "poster_url_fallback": "https://i2.hdslb.com/bfs/archive/4c203fa2d554649edfe664191d7986d7b66cc5b0.jpg",
+      "poster_url_local": null
     }
   ]
 }

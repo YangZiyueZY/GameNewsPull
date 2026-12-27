@@ -1,14 +1,60 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-27T10:48:14+08:00",
-  "generated_at_utc": "2026-12-27T02:48:14.000Z",
-  "count": 11,
+  "generated_at": "2026-12-27T11:38:40+08:00",
+  "generated_at_utc": "2026-12-27T03:38:40.000Z",
+  "count": 23,
   "cdn": {
     "images": "/img",
     "api": "/api/v1"
   },
   "items": [
+    {
+      "id": "arknights:BV1T6S4zeEfK",
+      "game_name": "明日方舟",
+      "game_key": "arknights",
+      "category": "other",
+      "category_label": "官方视频",
+      "title": "《明日方舟》EP - December Will Shine",
+      "description": "12 月 24 日 December Will Shine 正式上架各音乐平台\n\n【专辑介绍】\n磐蟹系好红丝带，雪人倚着小木墙。\n再添上舞步、欢笑，和窗边摇曳的火光。\n十二月的冬夜，正悄悄披上盛装。\n\n【歌曲列表】\nDecember Will Shine\nDecember Will Shine (Instrumental)",
+      "version": null,
+      "bvid": "BV1T6S4zeEfK",
+      "published_at": "2026-12-24T17:00:25+08:00",
+      "duration": "03:46",
+      "url": "https://www.bilibili.com/video/BV1T6S4zeEfK",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV1T6S4zeEfK",
+      "poster_url": "https://i2.hdslb.com/bfs/archive/224844dbd9016c88813bc8c3d7d1479a78d8b319.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "161775300",
+        "dynamic_url": "https://www.bilibili.com/video/BV1T6S4zeEfK"
+      },
+      "poster_url_fallback": "https://i2.hdslb.com/bfs/archive/224844dbd9016c88813bc8c3d7d1479a78d8b319.jpg",
+      "poster_url_local": null
+    },
+    {
+      "id": "arknights:BV17QUUzkEUS",
+      "game_name": "明日方舟",
+      "game_key": "arknights",
+      "category": "other",
+      "category_label": "官方视频",
+      "title": "「特别的一天」纪念录像2026",
+      "description": "月亮会听到你的每一个小小心愿，将所有祝福洒向你身边。\n阿米娅，生日快乐。",
+      "version": null,
+      "bvid": "BV17QUUzkEUS",
+      "published_at": "2026-12-23T20:30:04+08:00",
+      "duration": "16:58",
+      "url": "https://www.bilibili.com/video/BV17QUUzkEUS",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV17QUUzkEUS",
+      "poster_url": "https://i0.hdslb.com/bfs/archive/16e9384f94afab64b13e83f2128603bca08ea8ee.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "161775300",
+        "dynamic_url": "https://www.bilibili.com/video/BV17QUUzkEUS"
+      },
+      "poster_url_fallback": "https://i0.hdslb.com/bfs/archive/16e9384f94afab64b13e83f2128603bca08ea8ee.jpg",
+      "poster_url_local": null
+    },
     {
       "id": "arknights:BV11fUSzdEDQ",
       "game_name": "明日方舟",
@@ -30,6 +76,29 @@
         "dynamic_url": "https://www.bilibili.com/video/BV11fUSzdEDQ"
       },
       "poster_url_fallback": "https://i2.hdslb.com/bfs/archive/219ec8df2738917bfb3e86a93eb2427c2cdc8b4e.jpg",
+      "poster_url_local": null
+    },
+    {
+      "id": "arknights:BV16f1izBEZq",
+      "game_name": "明日方舟",
+      "game_key": "arknights",
+      "category": "other",
+      "category_label": "官方视频",
+      "title": "《明日方舟》EP - 午夜钟敲十三下",
+      "description": "12 月 2 日 午夜钟敲十三下 正式上架各音乐平台\n\n【专辑介绍】\n钟声敲响邀约的信号，午夜的帷幕缓缓升高。\n仙女举起手中的术杖，轻唱通往奇境的歌谣——\n“来吧，来吧！把烦恼通通丢掉，跟我一起睡个好觉。\n梦里有星星和蛋糕，还有永远新鲜的热闹。\n你说外面麻烦不断、乱七八糟？干嘛自寻烦恼！”\n\n【歌曲列表】\n午夜钟敲十三下\n午夜钟敲十三下 (Instrumental)",
+      "version": null,
+      "bvid": "BV16f1izBEZq",
+      "published_at": "2026-12-02T11:00:05+08:00",
+      "duration": "03:59",
+      "url": "https://www.bilibili.com/video/BV16f1izBEZq",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV16f1izBEZq",
+      "poster_url": "https://i2.hdslb.com/bfs/archive/c14c724b7fd2a59e586e916dd2f4f61260fdbc3e.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "161775300",
+        "dynamic_url": "https://www.bilibili.com/video/BV16f1izBEZq"
+      },
+      "poster_url_fallback": "https://i2.hdslb.com/bfs/archive/c14c724b7fd2a59e586e916dd2f4f61260fdbc3e.jpg",
       "poster_url_local": null
     },
     {
@@ -125,6 +194,52 @@
       "poster_url_local": "img/b2d2bf81583cab47.jpg"
     },
     {
+      "id": "arknights:BV1qJxJ6HEvs",
+      "game_name": "明日方舟",
+      "game_key": "arknights",
+      "category": "other",
+      "category_label": "官方视频",
+      "title": "《明日方舟》EP - Тысячу лет спустя",
+      "description": "11 月 1 日 Тысячу лет спустя 正式上架各音乐平台\n\n【专辑介绍】\n还有谁会记得昨日，记得今夜，记得……你？\n\n【歌曲列表】\nТысячу лет спустя",
+      "version": null,
+      "bvid": "BV1qJxJ6HEvs",
+      "published_at": "2026-11-01T11:00:11+08:00",
+      "duration": "04:24",
+      "url": "https://www.bilibili.com/video/BV1qJxJ6HEvs",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV1qJxJ6HEvs",
+      "poster_url": "https://i1.hdslb.com/bfs/archive/2c91c89530ca8a6df44e156d72ac5c23873d807b.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "161775300",
+        "dynamic_url": "https://www.bilibili.com/video/BV1qJxJ6HEvs"
+      },
+      "poster_url_fallback": "https://i1.hdslb.com/bfs/archive/2c91c89530ca8a6df44e156d72ac5c23873d807b.jpg",
+      "poster_url_local": null
+    },
+    {
+      "id": "arknights:BV16fsf6PEBH",
+      "game_name": "明日方舟",
+      "game_key": "arknights",
+      "category": "other",
+      "category_label": "官方视频",
+      "title": "《明日方舟》EP - A Necessary Message",
+      "description": "10 月 29 日 A Necessary Message 正式上架各音乐平台\n\n【专辑介绍】\n你对我说的话，我没有忘。\n我对自己说的话，不会再改变。\n我带你们去春天。\n\n【歌曲列表】\nA Necessary Message\nA Necessary Message (Instrumental)",
+      "version": null,
+      "bvid": "BV16fsf6PEBH",
+      "published_at": "2026-10-29T18:00:28+08:00",
+      "duration": "03:53",
+      "url": "https://www.bilibili.com/video/BV16fsf6PEBH",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV16fsf6PEBH",
+      "poster_url": "https://i2.hdslb.com/bfs/archive/64475cdff161dd884e788cac8b116438de478d39.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "161775300",
+        "dynamic_url": "https://www.bilibili.com/video/BV16fsf6PEBH"
+      },
+      "poster_url_fallback": "https://i2.hdslb.com/bfs/archive/64475cdff161dd884e788cac8b116438de478d39.jpg",
+      "poster_url_local": null
+    },
+    {
       "id": "arknights:BV1eZsX66EfW",
       "game_name": "明日方舟",
       "game_key": "arknights",
@@ -169,6 +284,167 @@
       },
       "poster_url_fallback": "/img/8b191be7dc095629.jpg",
       "poster_url_local": "img/8b191be7dc095629.jpg"
+    },
+    {
+      "id": "arknights:BV1WWxT6cEfV",
+      "game_name": "明日方舟",
+      "game_key": "arknights",
+      "category": "other",
+      "category_label": "官方视频",
+      "title": "《明日方舟》2026「感谢庆典」声优祝福",
+      "description": "-特别感谢-\n\n（以下排名不分先后）\n皛四白 弦雾妖弦 富贵 包少爷 张桐铭\nSamuele Torrigiani Eva Finkelshtein 丰田萌绘 早见沙织 小西克幸\n\n来自各位老师们为本次《明日方舟》2026「感谢庆典」送上的祝福。\n非常感谢老师们的祝福与认可！",
+      "version": null,
+      "bvid": "BV1WWxT6cEfV",
+      "published_at": "2026-10-27T18:01:14+08:00",
+      "duration": "13:18",
+      "url": "https://www.bilibili.com/video/BV1WWxT6cEfV",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV1WWxT6cEfV",
+      "poster_url": "https://i1.hdslb.com/bfs/archive/59bbf1aaa9f63533c8183ee3899150b2eae98ed4.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "161775300",
+        "dynamic_url": "https://www.bilibili.com/video/BV1WWxT6cEfV"
+      },
+      "poster_url_fallback": "https://i1.hdslb.com/bfs/archive/59bbf1aaa9f63533c8183ee3899150b2eae98ed4.jpg",
+      "poster_url_local": null
+    },
+    {
+      "id": "arknights:BV1mpnd64Ep2",
+      "game_name": "明日方舟",
+      "game_key": "arknights",
+      "category": "other",
+      "category_label": "官方视频",
+      "title": "一分（多）钟看泰拉#5",
+      "description": "一包动物饼干的时间了解一个泰拉知识，关注我的频道，大地的秘密等你来揭开。",
+      "version": null,
+      "bvid": "BV1mpnd64Ep2",
+      "published_at": "2026-10-26T18:00:28+08:00",
+      "duration": "04:09",
+      "url": "https://www.bilibili.com/video/BV1mpnd64Ep2",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV1mpnd64Ep2",
+      "poster_url": "https://i0.hdslb.com/bfs/archive/3ad14573ed11d5e8eece77323ec7e996ea48c78b.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "161775300",
+        "dynamic_url": "https://www.bilibili.com/video/BV1mpnd64Ep2"
+      },
+      "poster_url_fallback": "https://i0.hdslb.com/bfs/archive/3ad14573ed11d5e8eece77323ec7e996ea48c78b.jpg",
+      "poster_url_local": null
+    },
+    {
+      "id": "arknights:BV1TVHG6BENZ",
+      "game_name": "明日方舟",
+      "game_key": "arknights",
+      "category": "other",
+      "category_label": "官方视频",
+      "title": "《明日方舟》特别映像[维多利亚：很久很久以前]",
+      "description": "不过，对于那些即将上演的童话来说，就没必要再用这句话开头了。",
+      "version": null,
+      "bvid": "BV1TVHG6BENZ",
+      "published_at": "2026-10-26T11:00:04+08:00",
+      "duration": "02:50",
+      "url": "https://www.bilibili.com/video/BV1TVHG6BENZ",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV1TVHG6BENZ",
+      "poster_url": "https://i1.hdslb.com/bfs/archive/f6bb6b8e8ffa2803080ede585b915e0992ac8843.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "161775300",
+        "dynamic_url": "https://www.bilibili.com/video/BV1TVHG6BENZ"
+      },
+      "poster_url_fallback": "https://i1.hdslb.com/bfs/archive/f6bb6b8e8ffa2803080ede585b915e0992ac8843.jpg",
+      "poster_url_local": null
+    },
+    {
+      "id": "arknights:BV1m9HG6gE4g",
+      "game_name": "明日方舟",
+      "game_key": "arknights",
+      "category": "other",
+      "category_label": "官方视频",
+      "title": "《罗德岛学院》——早八！",
+      "description": "",
+      "version": null,
+      "bvid": "BV1m9HG6gE4g",
+      "published_at": "2026-10-25T13:30:30+08:00",
+      "duration": "10:04",
+      "url": "https://www.bilibili.com/video/BV1m9HG6gE4g",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV1m9HG6gE4g",
+      "poster_url": "https://i0.hdslb.com/bfs/archive/49cdda2e8a0d4d4365a620a1b69847f1797c6287.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "161775300",
+        "dynamic_url": "https://www.bilibili.com/video/BV1m9HG6gE4g"
+      },
+      "poster_url_fallback": "https://i0.hdslb.com/bfs/archive/49cdda2e8a0d4d4365a620a1b69847f1797c6287.jpg",
+      "poster_url_local": null
+    },
+    {
+      "id": "arknights:BV1gfHT6aEqv",
+      "game_name": "明日方舟",
+      "game_key": "arknights",
+      "category": "other",
+      "category_label": "官方视频",
+      "title": "《明日方舟》特别映像[乌萨斯：制备苦痛]",
+      "description": "“合适的人选，这个国度有千千万万。”",
+      "version": null,
+      "bvid": "BV1gfHT6aEqv",
+      "published_at": "2026-10-25T11:00:11+08:00",
+      "duration": "03:38",
+      "url": "https://www.bilibili.com/video/BV1gfHT6aEqv",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV1gfHT6aEqv",
+      "poster_url": "https://i0.hdslb.com/bfs/archive/13d22709c6ba44a28be352a45764d7690ce67aac.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "161775300",
+        "dynamic_url": "https://www.bilibili.com/video/BV1gfHT6aEqv"
+      },
+      "poster_url_fallback": "https://i0.hdslb.com/bfs/archive/13d22709c6ba44a28be352a45764d7690ce67aac.jpg",
+      "poster_url_local": null
+    },
+    {
+      "id": "arknights:BV17pHK6MEHe",
+      "game_name": "明日方舟",
+      "game_key": "arknights",
+      "category": "other",
+      "category_label": "官方视频",
+      "title": "明日方舟2026感谢庆典印象曲 - Когда душе твоей больно by Ploho",
+      "description": "塞壬唱片-MSR携手@PLOHO乐队   ，打造明日方舟2026感谢庆典印象曲《Когда душе твоей больно》 \n作词/作曲/编曲 Viktor Uzhakov\n\n白雾与火光勾勒出灵魂的轮廓，\n浓烟褪去，大地仍在呼吸。",
+      "version": null,
+      "bvid": "BV17pHK6MEHe",
+      "published_at": "2026-10-24T22:00:04+08:00",
+      "duration": "02:46",
+      "url": "https://www.bilibili.com/video/BV17pHK6MEHe",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV17pHK6MEHe",
+      "poster_url": "https://i2.hdslb.com/bfs/archive/e0f97a58f91c75ba335ecd3b65c1ea13dfa3ac1e.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "161775300",
+        "dynamic_url": "https://www.bilibili.com/video/BV17pHK6MEHe"
+      },
+      "poster_url_fallback": "https://i2.hdslb.com/bfs/archive/e0f97a58f91c75ba335ecd3b65c1ea13dfa3ac1e.jpg",
+      "poster_url_local": null
+    },
+    {
+      "id": "arknights:BV1nGHP6TEsn",
+      "game_name": "明日方舟",
+      "game_key": "arknights",
+      "category": "other",
+      "category_label": "官方视频",
+      "title": "前探泰拉：边际 TERRA IN SIGHT:BOUNDARY",
+      "description": "在过往千万年的历史中，人们也曾无数次认为自己已然触碰到了这片大地的边际。\n就像现在的我们一样。",
+      "version": null,
+      "bvid": "BV1nGHP6TEsn",
+      "published_at": "2026-10-24T21:30:02+08:00",
+      "duration": "06:22",
+      "url": "https://www.bilibili.com/video/BV1nGHP6TEsn",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV1nGHP6TEsn",
+      "poster_url": "https://i1.hdslb.com/bfs/archive/e5be7671e0f878707db12b4668fcde3d137fbbd8.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "161775300",
+        "dynamic_url": "https://www.bilibili.com/video/BV1nGHP6TEsn"
+      },
+      "poster_url_fallback": "https://i1.hdslb.com/bfs/archive/e5be7671e0f878707db12b4668fcde3d137fbbd8.jpg",
+      "poster_url_local": null
     },
     {
       "id": "arknights:BV1RbHK6AEei",

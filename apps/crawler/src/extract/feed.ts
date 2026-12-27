@@ -21,6 +21,9 @@ const MEDIA_CATS: Record<string, string> = {
   preview_program: '版本前瞻',
   short_film: '动画短片',
   promotional_pv: '宣传影像',
+  // 未命中上面几类的官方视频（EP / Vlog / 高光 / 幕后 / 活动视频等）也属于官方影像，
+  // 只作展示标签，不能因为分类不到就整条丢掉。
+  other: '官方视频',
 };
 
 const NOISE_RE = /抽奖|中奖|恭喜@|已私信|开奖|兑换码|转发抽/;
@@ -595,15 +598,17 @@ export function buildFeed(
       facts_checked_at: generatedAt,
     });
 
+    // 官方影像 = 该官号发布的全部视频（按发布时间倒序，前端每款取最新 10 条）。
+    // 旧实现只收 classifyMedia 命中的 5 类，绝区零「丽都导览/EP/高光」、星铁「走近星穹」等最新视频全被丢掉，
+    // 导致「官方影像」不是最新前 10 条；现在未分类统一归 other（官方视频）。
     for (const v of videos) {
-      const category = classifyMedia(v);
-      if (!category) continue;
+      const category = classifyMedia(v) || 'other';
       mediaItems.push({
         id: `${game.key}:${v.bvid || v.id}`,
         game_name: game.name,
         game_key: game.key,
         category,
-        category_label: MEDIA_CATS[category],
+        category_label: MEDIA_CATS[category] || MEDIA_CATS.other,
         title: v.title,
         description: v.summary,
         version: null,
@@ -643,7 +648,7 @@ export function buildFeed(
           show_preview: true, show_up: true, show_sources: true,
           embedded_media: {
             source: 'media.items', position: 'after_preview',
-            categories: Object.keys(MEDIA_CATS), limit_per_game: 4,
+            categories: Object.keys(MEDIA_CATS), limit_per_game: 10,
             layout: 'featured_compact', show_category: true, show_duration: true,
             show_player: true, empty_behavior: 'hide',
           },

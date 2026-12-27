@@ -287,7 +287,7 @@ const images = await fetch(BASE + '/images.json').then(r => r.json());
 |---|---|---|
 | `id` | string | `<game_key>:<bvid\|id>` |
 | `game_key` / `game_name` | string | 归属游戏 |
-| `category` / `category_label` | string | `version_pv` / `character_pv` / `preview_program` / `short_film` / `promotional_pv` 及中文名 |
+| `category` / `category_label` | string | `version_pv`（版本 PV）/ `character_pv`（角色 PV）/ `preview_program`（版本前瞻）/ `short_film`（动画短片）/ `promotional_pv`（宣传影像）/ `other`（其他官方视频：EP、Vlog、高光、幕后等）；`category_label` 为对应中文名。**所有官方视频都会收录**（按 `published_at` 倒序；旧版只收前 5 类会丢掉最新视频），前端每款取最新 10 条 |
 | `title` | string | 视频标题 |
 | `description` | string\|null | 简介 |
 | `version` | string\|null | 归属版本（可空） |
@@ -399,7 +399,7 @@ const [{ game }, news, media] = await Promise.all([
 
 console.log(game.current_version, game.current_version_started_at);
 console.log(game.up_banners.map(b => `${b.pool_name}: ${b.characters.join('/')}`));
-console.log(news.items.slice(0, 6), media.items.slice(0, 4));
+console.log(news.items.slice(0, 6), media.items.slice(0, 10));
 ```
 
 ### 10.2 只要「进行中的卡池 + 角色 + 结束时间」

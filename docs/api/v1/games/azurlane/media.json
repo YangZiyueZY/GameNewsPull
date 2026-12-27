@@ -1,9 +1,9 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-27T10:48:14+08:00",
-  "generated_at_utc": "2026-12-27T02:48:14.000Z",
-  "count": 6,
+  "generated_at": "2026-12-27T11:38:40+08:00",
+  "generated_at_utc": "2026-12-27T03:38:40.000Z",
+  "count": 7,
   "cdn": {
     "images": "/img",
     "api": "/api/v1"
@@ -53,6 +53,29 @@
         "dynamic_url": "https://www.bilibili.com/video/BV1gpUWzxEDo"
       },
       "poster_url_fallback": "https://i2.hdslb.com/bfs/archive/c557eeeeb0f363154b769bf704eda09ac76628fb.jpg",
+      "poster_url_local": null
+    },
+    {
+      "id": "azurlane:BV164ULzSEUL",
+      "game_name": "碧蓝航线",
+      "game_key": "azurlane",
+      "category": "other",
+      "category_label": "官方视频",
+      "title": "碧蓝航线 2026港区冬日快闪·上海站 冬日手记",
+      "description": "◆2026港区冬日快闪·上海站Day2◆\n飘动的发尾在镜头前晃过，手腕轻转，奶泡微旋，少女的每个小动作都值得慢放一遍。\n指挥官，这份心动，明天还可以续杯噢~\n\n▌活动时间：2026年12月18日-12月20日（每日11:00-20:00）\n▌活动地点：上海·五角场万达广场C馆1层&B1层\n▌参与方式：自由参观\n\n※详情请戳：https://game.bilibili.com/blhx/2026ndfyyjqx\n更多情报，请关注后续官方信息！",
+      "version": null,
+      "bvid": "BV164ULzSEUL",
+      "published_at": "2026-12-19T19:00:18+08:00",
+      "duration": "00:30",
+      "url": "https://www.bilibili.com/video/BV164ULzSEUL",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV164ULzSEUL",
+      "poster_url": "https://i0.hdslb.com/bfs/archive/2df001a5c8c7bfaa1f79047bbd3c0692f1020a76.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "233114659",
+        "dynamic_url": "https://www.bilibili.com/video/BV164ULzSEUL"
+      },
+      "poster_url_fallback": "https://i0.hdslb.com/bfs/archive/2df001a5c8c7bfaa1f79047bbd3c0692f1020a76.jpg",
       "poster_url_local": null
     },
     {
