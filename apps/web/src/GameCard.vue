@@ -6,6 +6,7 @@ import BirthdayList from './BirthdayList.vue';
 import { cleanTitle, fmtDate, initials } from './lib/format';
 import { publisherOf } from './lib/publishers';
 import SmartImage from './components/SmartImage.vue';
+import VideoPlayer from './components/VideoPlayer.vue';
 
 const props = withDefaults(defineProps<{
   game: Game;
@@ -101,6 +102,10 @@ function selectMedia(i: number) {
 /** 点左侧封面：播放当前视频（默认是第一条） */
 function playCurrent() {
   void loadPlayback();
+}
+/** 站内自绘播放器解码/取流失败 → 回退 B 站官方 iframe 播放器 */
+function onVideoFallback() {
+  playerMode.value = playerSrc.value ? 'iframe' : 'poster';
 }
 function pad2(n: number): string {
   return n < 10 ? '0' + n : String(n);
@@ -306,18 +311,16 @@ function bannerSourcesTitle(b: { sources?: Array<{ id?: string; title?: string; 
         <div class="media-split">
           <div class="media-main">
             <div class="media-stage">
-              <!-- 站内播放：Worker 用账号 Cookie 解析出 B 站视频流，<video> 直接播放（支持进度条/续播） -->
-              <video
+              <!-- 站内播放：Worker 用账号 Cookie 解析出 B 站视频流，交给自绘播放器（不用浏览器默认 controls） -->
+              <VideoPlayer
                 v-if="playerMode === 'video' && streamUrl"
                 :key="currentMedia.id"
-                class="media-video"
                 :src="streamUrl"
-                :poster="posterUrl || undefined"
-                controls
-                autoplay
-                playsinline
-                :aria-label="'播放：' + currentMedia.title"
-              ></video>
+                :poster="posterUrl"
+                :title="currentMedia.title"
+                :autoplay="true"
+                @fallback="onVideoFallback"
+              />
               <!-- 回退：Worker 不可用时仍用 B 站官方 iframe 播放器 -->
               <iframe
                 v-else-if="playerMode === 'iframe' && playerSrc"
