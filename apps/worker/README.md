@@ -2,7 +2,6 @@
 
 站点（Cloudflare Worker `gamenewspull`）内置的 B 站视频播放后端：用站点所有者的 B 站账号 Cookie 调 B 站接口拿 MP4 直链，再经同源 `/api/bili/stream` 代理转发（支持 Range），供前端把 `iframe player.bilibili.com` 换成 `<video>`。任何失败前端回退 iframe 即可，不影响站点其它功能。
 
-- 线上：`https://gamenewspull.anxueshan2022.workers.dev/`
 - 入口：`apps/worker/src/index.ts`（薄入口：`default { fetch }` + 函数导出）
 - 核心实现：`apps/worker/src/bili.ts`（常量、类型、`handleRequest` / `buildStreamPath`）
 - 路由：`wrangler.jsonc` 的 `assets.run_worker_first = ["/api/bili/*"]`；`/api/v1/*`、`/feed.json`、`/img/*` 等仍由静态资源直接服务（`_headers` 规则不变）
@@ -15,7 +14,7 @@
 
 ### `GET /api/bili/play?bvid=BV...`
 
-校验 `bvid`（`/^BV[0-9A-Za-z]{10}$/`），用 `BILIBILI_COOKIE` 调 B 站 `view` + `playurl`，返回本站同源签名流链接。仅支持 GET（同源调用，该 JSON 响应不带 CORS 头）；响应 `Cache-Control: no-store`。
+校验 `bvid`（`/^BV[0-9A-Za-z]{10}$/`），用 `BILIBILI_COOKIE` 调 B 站 `view` + `playurl`（配置了 `BILI_RELAY_URL`/`BILI_RELAY_SECRET` 时经 relay，失败回退直连），返回本站同源签名流链接。仅支持 GET（同源调用，该 JSON 响应不带 CORS 头）；响应 `Cache-Control: no-store`。
 
 成功 `200`：
 
@@ -99,6 +98,8 @@
 | 名称 | 类型 | 说明 |
 | --- | --- | --- |
 | `BILIBILI_COOKIE` | Secret（推荐） | B 站账号完整 Cookie 字符串（至少含 `SESSDATA`）。缺失或失效时自动匿名重试（可能低清或失败），前端回退 iframe。**绝不提交仓库、不进日志/响应**。 |
+| `BILI_RELAY_URL` | Secret / Var（可选） | B 站 API 中转根地址（relay 需实现 `GET /api/relay`，HMAC 签名见下）。Cloudflare Worker 出口直连 `api.bilibili.com` 可能返回 412 风控时配置；不配置则直连，直连 412 时 `/api/bili/play` 返回 502，前端自动回退 iframe。**不要写进仓库**，用 Worker Secret 配置。 |
+| `BILI_RELAY_SECRET` | Secret（可选） | 与 relay 共享的 HMAC 密钥（普通字符串）；与 `BILI_RELAY_URL` 同时配置才走中转。中转失败（网络 / 非 2xx）自动回退直连一次。 |
 | `ASSETS` | Assets 绑定（`wrangler.jsonc` 已配置） | 指向 `./docs` 静态资源，供兜底路由使用。 |
 
 ## 本地开发
@@ -119,7 +120,16 @@ npx tsx --test tests/worker-bili.test.ts   # 离线回归（mock fetch，不联�
 - 发布前预检：`npx wrangler deploy --dry-run --outdir /tmp/wrangler-dry`（只编译打包并校验配置，不上传、不污染仓库）。
 - 首次上线顺序：先部署带 `main` 的 Worker（`/api/bili/*` 路由生效），再写 `BILIBILI_COOKIE` Secret；Secret 未写入时接口会匿名重试（可能低清或失败），不会 500。`/api/v1/*` 等静态接口不受影响。
 
+## B 站 API 中转（可选）
+
+Cloudflare Worker 出口直连 `api.bilibili.com` 可能被 B 站判为风险请求（HTTP 412）。此时可配置一个 B 站 API 中转（例如部署在 EdgeOne Makers 的 Node 云函数，使用下面的 HMAC 签名协议）：
+
+- 请求：`GET <BILI_RELAY_URL>/api/relay`，头 `x-bili-target`（目标 https 地址，仅 B 站域名）、`x-bili-ts`（毫秒时间戳）、`x-bili-sig`（`hex(HMAC-SHA256(BILI_RELAY_SECRET, ts + "\n" + target))`）、`x-bili-ua`、`x-bili-referer`、`x-bili-cookie` 等；relay 只转发白名单主机并原样返回上游状态/响应体。
+- Worker 端：只要同时配置 `BILI_RELAY_URL` 与 `BILI_RELAY_SECRET`，`view` / `playurl` 就优先走 relay；relay 不可用或返回非 2xx 时回退直连一次。视频流代理（`/api/bili/stream`）仍由 Worker 直连 B 站 CDN（CDN 不要求中转）。
+- 配置方式：Cloudflare 控制台 → Workers & Pages → `gamenewspull` → Settings → Variables and Secrets，分别添加 `BILI_RELAY_URL` 与 `BILI_RELAY_SECRET`（Secret）；或用 `npx wrangler secret put` / Cloudflare API 写入。**这两个值不写进仓库**。
+
 ## 设置 / 轮换 Secret
+
 
 三种方式任选其一（推荐第 1 种，可先 `--dry-run`）：
 

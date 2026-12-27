@@ -2,6 +2,7 @@
 // 全部 fetch / 时间用桩注入（handleRequest 的 deps），不联网、不依赖真实 Cookie、可重复。
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import { createHmac } from 'node:crypto';
 import {
   handleRequest,
   buildStreamPath,
@@ -13,7 +14,7 @@ const COOKIE = 'SESSDATA=secret-sessdata-value; bili_jct=secret-jct-value; DedeU
 const BVID = 'BV1xx411c7mD';
 const NOW_MS = Date.UTC(2026, 11, 27, 0, 0, 0); // 固定时间 2026-12-27T00:00:00Z
 const NOW_SEC = Math.floor(NOW_MS / 1000);
-const SITE = 'https://gamenewspull.anxueshan2022.workers.dev';
+const SITE = 'https://gamenewspull.example.workers.dev';
 const PRIMARY = 'https://upos-sz-mirrorcos.bilivideo.com/upgcxcode/11/22/33-1-192.mp4?deadline=1790000000&token=primary-token';
 const BACKUP = 'https://upos-sz-mirrorali.edge.mountaintoys.cn:4483/upgcxcode/11/22/33-1-192.mp4?deadline=1790000000&token=backup-token';
 const VIEW_OK = { code: 0, message: '0', data: { cid: 223344, aid: 112233, title: '测试视频标题', duration: 159 } };
@@ -461,4 +462,50 @@ test('兜底路由：非 /api/bili 路径交给 env.ASSETS；无 ASSETS 时 404�
   assert.equal(unknown.status, 404);
   assert.equal((await unknown.json()).error.code, 'not_found');
   assert.equal(assetCalls, 1, '未知 /api/bili 路径不应转发给静态资源');
+});
+
+// —— B 站 API 中转（BILI_RELAY_URL + BILI_RELAY_SECRET）：出口直连 B 站 API 受风控时使用 ——
+const RELAY_URL = 'https://bili-relay.example.dev';
+const RELAY_SECRET = 'relay-secret-for-test';
+
+test('配置 relay：经 /api/relay 调 view + playurl（HMAC 签名头、Cookie 透传），响应不含 Cookie', async () => {
+  const mock = mockFetch((call) => {
+    if (call.url === RELAY_URL + '/api/relay') {
+      const target = call.headers.get('x-bili-target') || '';
+      const ts = call.headers.get('x-bili-ts') || '';
+      const sig = call.headers.get('x-bili-sig') || '';
+      assert.match(ts, /^\d{13}$/);
+      const expected = createHmac('sha256', RELAY_SECRET).update(ts + '\n' + target).digest('hex');
+      assert.equal(sig, expected, 'x-bili-sig 必须是 HMAC-SHA256(secret, ts + \\n + target)');
+      assert.equal(call.headers.get('x-bili-cookie'), COOKIE);
+      assert.equal(call.headers.get('x-bili-referer'), BILI_REFERER);
+      assert.equal(call.headers.get('x-bili-ua'), BILI_USER_AGENT);
+      if (target.startsWith(VIEW_PREFIX)) return json(VIEW_OK);
+      if (target.startsWith(PLAYURL_PREFIX)) return json(PLAY_OK);
+    }
+    throw new Error('unexpected fetch: ' + call.url);
+  });
+  const env: Env = { BILIBILI_COOKIE: COOKIE, BILI_RELAY_URL: RELAY_URL, BILI_RELAY_SECRET: RELAY_SECRET };
+  const res = await handleRequest(playReq(), env, depsOf(mock.fetch));
+  const body = await res.json();
+  assert.equal(res.status, 200);
+  assert.equal(body.ok, true);
+  assert.equal(mock.calls.length, 2, 'view + playurl 都经 relay');
+  assert.ok(mock.calls.every((c) => c.url === RELAY_URL + '/api/relay'));
+  assertNoCookie(JSON.stringify(body), 'relay play 响应');
+});
+
+test('relay 失败（401）时回退直连 B 站接口', async () => {
+  const mock = mockFetch((call) => {
+    if (call.url === RELAY_URL + '/api/relay') return json({ error: 'bad signature' }, 401);
+    if (call.url.startsWith(VIEW_PREFIX)) return json(VIEW_OK);
+    if (call.url.startsWith(PLAYURL_PREFIX)) return json(PLAY_OK);
+    throw new Error('unexpected fetch: ' + call.url);
+  });
+  const env: Env = { BILIBILI_COOKIE: COOKIE, BILI_RELAY_URL: RELAY_URL, BILI_RELAY_SECRET: RELAY_SECRET };
+  const res = await handleRequest(playReq(), env, depsOf(mock.fetch));
+  assert.equal(res.status, 200);
+  assert.equal(mock.calls.length, 4, 'relay(view)→direct(view)→relay(playurl)→direct(playurl)');
+  assert.equal(mock.calls[1].url, VIEW_PREFIX + '?bvid=' + BVID);
+  assert.ok(mock.calls[3].url.startsWith(PLAYURL_PREFIX));
 });

@@ -471,5 +471,6 @@ for (const n of items) {
 - `GET /api/bili/play?bvid=BV...`：Worker 用环境变量 Secret **`BILIBILI_COOKIE`**（站点所有者的 B 站账号 Cookie，仅存在 Worker 端、不会下发给浏览器）调用 B 站 `view` + `playurl` 解析视频（MP4 720p），返回 `{ ok:true, bvid, cid, aid, title, duration, quality, format, stream, expires_at }`；`stream` 是本站同源 `/api/bili/stream?...` 短时签名链接（HMAC，2 小时有效）。错误统一 `{ ok:false, error:{ code, message } }`。
 - `GET / HEAD /api/bili/stream?...`：校验签名与过期时间后，带 `Referer: https://www.bilibili.com/` 与浏览器 UA 代理转发 B 站视频流（支持 Range / 206），不携带 Cookie 访问 CDN；上游主地址失败时依次尝试备用地址；响应带 `Cache-Control: public, max-age=3600` 与 `Access-Control-Allow-Origin: *`。
 - 路由：`wrangler.jsonc` 的 `assets.run_worker_first: ["/api/bili/*"]` 只把这两个端点交给 Worker；`/api/v1/*`、`/feed.json`、`/img/*` 仍由静态资源直接服务（行为与缓存规则不变）。
-- 前端「官方影像」优先调用 `/api/bili/play` 用 `<video>` 内嵌播放；Worker 不可用（本地静态预览 / GitHub Pages / 接口失败）时自动回退到 B 站官方 iframe 播放器；`/api/v1` 的静态数据与字段不受影响。
+- 前端「官方影像」优先调用 `/api/bili/play` 用 `<video>` 内嵌播放；Worker 不可用（本地静态预览 / 接口失败）时自动回退到 B 站官方 iframe 播放器；`/api/v1` 的静态数据与字段不受影响。
+- 出口风控：Worker / 中转出口直连 B 站 API 可能返回 412；此时可配置 `BILI_RELAY_URL` + `BILI_RELAY_SECRET`（B 站 API 中转，HMAC 签名协议，见 `apps/worker/README.md`），`view`/`playurl` 优先经中转、失败回退直连；两项都不写进仓库。
 - Cookie 配置：Cloudflare Dashboard → Workers & Pages → `gamenewspull` → Settings → Variables and Secrets → Secret `BILIBILI_COOKIE`；或 `node scripts/set-cf-secret.mjs` / `npx wrangler secret put`。没有 Cookie 时 Worker 会尝试匿名解析（公开视频可用；需要登录/会员/充电的视频可能失败）。

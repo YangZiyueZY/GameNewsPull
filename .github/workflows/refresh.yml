@@ -1,6 +1,6 @@
 name: 刷新二游资讯
 
-# 每天北京时间 09:30 抓取一次，产出 data/ 与 docs/ 并提交回 main；Pages 直接托管 docs/。
+# 每天北京时间 09:30 抓取一次，产出 data/ 与 docs/ 并提交回 main；Cloudflare Workers 从 docs/ 构建部署。
 #
 # ⚠️ 时区（2026-12 排查结论，务必先读完再改 cron）：
 # · GitHub 的 on.schedule.cron 是 POSIX cron，**默认按 UTC 解析**，不是北京时间——

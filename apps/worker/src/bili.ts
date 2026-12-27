@@ -25,6 +25,10 @@ export interface Env {
   BILIBILI_COOKIE?: string;
   /** 静态资源绑定；本地 wrangler dev 与兜底路由使用。 */
   ASSETS?: AssetsFetcher;
+  /** B 站 API 中转地址（如部署在 EdgeOne Makers 的 relay；Cloudflare 出口直连 api.bilibili.com 可能 412 风控） */
+  BILI_RELAY_URL?: string;
+  /** 与 relay 共享的 HMAC 密钥（Worker Secret）；与 BILI_RELAY_URL 同时配置时才走中转 */
+  BILI_RELAY_SECRET?: string;
 }
 
 /** 与平台无关的最小 fetch 签名，便于测试注入。 */
@@ -185,12 +189,61 @@ interface BiliApiResult {
   data?: Record<string, unknown>;
 }
 
-/** 调用 B 站 JSON 接口；任何异常都折叠成结果对象，不向调用方抛出（避免把请求头带进错误信息）。 */
+/** B 站 API 中转（HMAC 签名协议）：把目标 URL 与时间戳签名后交给 relay 代取（relay 代码见 EdgeOne Makers 等）。 */
+const RELAY_PATH = '/api/relay';
+const RELAY_HOSTS = new Set(['api.bilibili.com', 'passport.bilibili.com', 'comment.bilibili.com', 'b23.tv', 'bili2233.cn', 'www.bilibili.com']);
+interface RelayConfig { url: string; secret: string }
+
+function relayConfigOf(env: Env): RelayConfig | null {
+  const url = (env.BILI_RELAY_URL ?? '').trim().replace(/\/+$/, '');
+  const secret = (env.BILI_RELAY_SECRET ?? '').trim();
+  if (!url || !secret) return null;
+  return { url, secret };
+}
+
+function isRelayHost(target: string): boolean {
+  try {
+    const parsed = new URL(target);
+    return parsed.protocol === 'https:' && RELAY_HOSTS.has(parsed.hostname.toLowerCase());
+  } catch {
+    return false;
+  }
+}
+
+/** relay 的共享密钥是普通字符串（hex），按原样作为 HMAC key 签名。 */
+async function hmacSha256HexText(secret: string, payload: string): Promise<string> {
+  const key = await crypto.subtle.importKey('raw', textEncoder.encode(secret), { name: 'HMAC', hash: 'SHA-256' }, false, ['sign']);
+  const signature = await crypto.subtle.sign('HMAC', key, textEncoder.encode(payload));
+  let hex = '';
+  for (const byte of new Uint8Array(signature)) hex += byte.toString(16).padStart(2, '0');
+  return hex;
+}
+
+/** 走 relay 的签名 GET（x-bili-target / x-bili-ts / x-bili-sig + 透传 UA/Referer/Cookie）。 */
+async function fetchViaRelay(fetchFn: FetchLike, relay: RelayConfig, target: string, cookie: string): Promise<Response> {
+  const ts = String(Date.now());
+  const sig = await hmacSha256HexText(relay.secret, ts + '\n' + target);
+  const headers: Record<string, string> = {
+    'x-bili-target': target,
+    'x-bili-ts': ts,
+    'x-bili-sig': sig,
+    'x-bili-ua': BILI_USER_AGENT,
+    'x-bili-referer': BILI_REFERER,
+    'x-bili-accept': 'application/json, text/plain, */*',
+    'x-bili-accept-language': 'zh-CN,zh;q=0.9',
+  };
+  if (cookie.length > 0) headers['x-bili-cookie'] = cookie;
+  return fetchFn(relay.url + RELAY_PATH, { method: 'GET', headers, signal: AbortSignal.timeout(API_TIMEOUT_MS) });
+}
+
+/** 调用 B 站 JSON 接口；任何异常都折叠成结果对象，不向调用方抛出（避免把请求头带进错误信息）。
+ *  配置了 relay 时优先走中转（规避出口 IP 被 B 站 412 风控），中转失败再回退直连。 */
 async function callBiliApi(
   fetchFn: FetchLike,
   endpoint: string,
   params: Record<string, string>,
   cookie: string,
+  relay: RelayConfig | null = null,
 ): Promise<BiliApiResult> {
   const url = new URL(endpoint);
   for (const [name, value] of Object.entries(params)) url.searchParams.set(name, value);
@@ -202,7 +255,15 @@ async function callBiliApi(
   if (cookie.length > 0) headers.Cookie = cookie;
   let response: Response;
   try {
-    response = await fetchFn(url.toString(), { method: 'GET', headers, signal: AbortSignal.timeout(API_TIMEOUT_MS) });
+    if (relay && isRelayHost(url.toString())) {
+      response = await fetchViaRelay(fetchFn, relay, url.toString(), cookie);
+      if (!response.ok) {
+        try { await response.body?.cancel(); } catch { /* ignore */ }
+        response = await fetchFn(url.toString(), { method: 'GET', headers, signal: AbortSignal.timeout(API_TIMEOUT_MS) });
+      }
+    } else {
+      response = await fetchFn(url.toString(), { method: 'GET', headers, signal: AbortSignal.timeout(API_TIMEOUT_MS) });
+    }
   } catch {
     return { gotJson: false, failure: 'network' };
   }
@@ -250,11 +311,11 @@ function classifyViewFailure(result: BiliApiResult | null): Extract<ViewOutcome,
 }
 
 /** 取视频元信息；带 Cookie 失败（非网络错误）时自动去掉 Cookie 再试一次。 */
-async function fetchViewInfo(fetchFn: FetchLike, bvid: string, cookie: string): Promise<ViewOutcome> {
+async function fetchViewInfo(fetchFn: FetchLike, bvid: string, cookie: string, relay: RelayConfig | null = null): Promise<ViewOutcome> {
   const attempts = cookie.length > 0 ? [cookie, ''] : [''];
   let last: BiliApiResult | null = null;
   for (const attemptCookie of attempts) {
-    const result = await callBiliApi(fetchFn, VIEW_API, { bvid }, attemptCookie);
+    const result = await callBiliApi(fetchFn, VIEW_API, { bvid }, attemptCookie, relay);
     last = result;
     if (result.gotJson && result.code === 0 && result.data) {
       const cid = Number(result.data.cid);
@@ -344,12 +405,12 @@ function parsePlayurlResult(result: BiliApiResult): PlayOutcome {
 }
 
 /** 取播放流；带 Cookie 无 durl / 返回登录类或风控类错误 / HTTP 异常时，去掉 Cookie 再试一次（匿名可用的低清流）。 */
-async function fetchPlaySource(fetchFn: FetchLike, bvid: string, cid: number, cookie: string): Promise<PlayOutcome> {
+async function fetchPlaySource(fetchFn: FetchLike, bvid: string, cid: number, cookie: string, relay: RelayConfig | null = null): Promise<PlayOutcome> {
   const params: Record<string, string> = { bvid, cid: String(cid), ...PLAYURL_FIXED_PARAMS };
-  const first = parsePlayurlResult(await callBiliApi(fetchFn, PLAYURL_API, params, cookie));
+  const first = parsePlayurlResult(await callBiliApi(fetchFn, PLAYURL_API, params, cookie, relay));
   if (first.ok) return first;
   if (cookie.length > 0 && first.kind !== 'network') {
-    return parsePlayurlResult(await callBiliApi(fetchFn, PLAYURL_API, params, ''));
+    return parsePlayurlResult(await callBiliApi(fetchFn, PLAYURL_API, params, '', relay));
   }
   return first;
 }
@@ -384,13 +445,14 @@ async function handlePlay(request: Request, url: URL, env: Env, deps: WorkerDeps
     return errorResponse(400, 'invalid_bvid', 'bvid 参数格式不正确（应为 BV + 10 位字母数字）');
   }
   const cookie = (env.BILIBILI_COOKIE ?? '').trim();
+  const relay = relayConfigOf(env);
   const fetchFn: FetchLike = deps.fetch ?? ((input, init) => globalThis.fetch(input, init));
   const nowMs = deps.now ? deps.now() : Date.now();
 
-  const view = await fetchViewInfo(fetchFn, bvid, cookie);
+  const view = await fetchViewInfo(fetchFn, bvid, cookie, relay);
   if (!view.ok) return viewErrorResponse(view);
 
-  const play = await fetchPlaySource(fetchFn, bvid, view.info.cid, cookie);
+  const play = await fetchPlaySource(fetchFn, bvid, view.info.cid, cookie, relay);
   if (!play.ok) return playurlErrorResponse(play);
 
   const exp = Math.floor(nowMs / 1000) + STREAM_TTL_SECONDS;
