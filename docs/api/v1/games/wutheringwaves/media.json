@@ -1,14 +1,37 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-27T11:38:40+08:00",
-  "generated_at_utc": "2026-12-27T03:38:40.000Z",
-  "count": 40,
+  "generated_at": "2026-12-27T15:37:33+08:00",
+  "generated_at_utc": "2026-12-27T07:37:33.000Z",
+  "count": 41,
   "cdn": {
     "images": "/img",
     "api": "/api/v1"
   },
   "items": [
+    {
+      "id": "wutheringwaves:BV1sdSJzgEy1",
+      "game_name": "鸣潮",
+      "game_key": "wutheringwaves",
+      "category": "short_film",
+      "category_label": "动画短片",
+      "title": "《鸣潮》过场动画 | 旧日的黄昏",
+      "description": "“……穷尽一生，我所追求的不过是一缕缥缈的光。”",
+      "version": null,
+      "bvid": "BV1sdSJzgEy1",
+      "published_at": "2026-12-27T12:00:25+08:00",
+      "duration": "23:46",
+      "url": "https://www.bilibili.com/video/BV1sdSJzgEy1",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV1sdSJzgEy1",
+      "poster_url": "https://i1.hdslb.com/bfs/archive/54cb7ef7cfcdb16f60e17c26889decc22c9148c3.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "1955897084",
+        "dynamic_url": "https://www.bilibili.com/video/BV1sdSJzgEy1"
+      },
+      "poster_url_fallback": "https://i1.hdslb.com/bfs/archive/54cb7ef7cfcdb16f60e17c26889decc22c9148c3.jpg",
+      "poster_url_local": null
+    },
     {
       "id": "wutheringwaves:BV1wQSVzSEwE",
       "game_name": "鸣潮",

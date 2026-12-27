@@ -1,14 +1,83 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-27T11:38:40+08:00",
-  "generated_at_utc": "2026-12-27T03:38:40.000Z",
-  "count": 281,
+  "generated_at": "2026-12-27T15:37:33+08:00",
+  "generated_at_utc": "2026-12-27T07:37:33.000Z",
+  "count": 284,
   "cdn": {
     "images": "/img",
     "api": "/api/v1"
   },
   "items": [
+    {
+      "id": "azurpromilia:BV13r2GzdEt8",
+      "game_name": "蓝色星原：旅谣",
+      "game_key": "azurpromilia",
+      "category": "other",
+      "category_label": "官方视频",
+      "title": "星原吟游的图绘 | 丁香",
+      "description": "从小镇一路追着潮流来到镜花洲的少女，如今已是吉逸楼响当当的金牌招待。\n\n✦《蓝色星原：旅谣》下载地址：https://www.biligame.com/detail/?id=111392&spm_id_from=333.1369.0.0",
+      "version": null,
+      "bvid": "BV13r2GzdEt8",
+      "published_at": "2026-12-27T14:00:01+08:00",
+      "duration": "00:21",
+      "url": "https://www.bilibili.com/video/BV13r2GzdEt8",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV13r2GzdEt8",
+      "poster_url": "https://i1.hdslb.com/bfs/archive/9dcb8ffd384b46d8d38c9ab9f5d2b0128552b503.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "3546569016085336",
+        "dynamic_url": "https://www.bilibili.com/video/BV13r2GzdEt8"
+      },
+      "poster_url_fallback": "https://i1.hdslb.com/bfs/archive/9dcb8ffd384b46d8d38c9ab9f5d2b0128552b503.jpg",
+      "poster_url_local": null
+    },
+    {
+      "id": "wutheringwaves:BV1sdSJzgEy1",
+      "game_name": "鸣潮",
+      "game_key": "wutheringwaves",
+      "category": "short_film",
+      "category_label": "动画短片",
+      "title": "《鸣潮》过场动画 | 旧日的黄昏",
+      "description": "“……穷尽一生，我所追求的不过是一缕缥缈的光。”",
+      "version": null,
+      "bvid": "BV1sdSJzgEy1",
+      "published_at": "2026-12-27T12:00:25+08:00",
+      "duration": "23:46",
+      "url": "https://www.bilibili.com/video/BV1sdSJzgEy1",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV1sdSJzgEy1",
+      "poster_url": "https://i1.hdslb.com/bfs/archive/54cb7ef7cfcdb16f60e17c26889decc22c9148c3.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "1955897084",
+        "dynamic_url": "https://www.bilibili.com/video/BV1sdSJzgEy1"
+      },
+      "poster_url_fallback": "https://i1.hdslb.com/bfs/archive/54cb7ef7cfcdb16f60e17c26889decc22c9148c3.jpg",
+      "poster_url_local": null
+    },
+    {
+      "id": "endfield:BV1ARS7zPELX",
+      "game_name": "明日方舟：终末地",
+      "game_key": "endfield",
+      "category": "preview_program",
+      "category_label": "版本前瞻",
+      "title": "构筑，推演，破局。《明日方舟：终末地》周年庆典&2.0版本前瞻特别节目即将于12月29日晚19:30播出。",
+      "description": "构筑，推演，破局。\n\n《明日方舟：终末地》周年庆典&2.0版本前瞻特别节目即将于12月29日晚19:30播出。",
+      "version": null,
+      "bvid": "BV1ARS7zPELX",
+      "published_at": "2026-12-26T18:01:45+08:00",
+      "duration": "00:12",
+      "url": "https://www.bilibili.com/video/BV1ARS7zPELX",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV1ARS7zPELX",
+      "poster_url": "https://i2.hdslb.com/bfs/archive/25978da1379e9104f03898c9e4a8be65fb084b84.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "1265652806",
+        "dynamic_url": "https://www.bilibili.com/video/BV1ARS7zPELX"
+      },
+      "poster_url_fallback": "https://i2.hdslb.com/bfs/archive/25978da1379e9104f03898c9e4a8be65fb084b84.jpg",
+      "poster_url_local": null
+    },
     {
       "id": "wutheringwaves:BV1wQSVzSEwE",
       "game_name": "鸣潮",

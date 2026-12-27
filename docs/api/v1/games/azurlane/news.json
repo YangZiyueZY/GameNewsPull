@@ -1,14 +1,72 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-27T11:38:40+08:00",
-  "generated_at_utc": "2026-12-27T03:38:40.000Z",
+  "generated_at": "2026-12-27T15:37:33+08:00",
+  "generated_at_utc": "2026-12-27T07:37:33.000Z",
   "count": 63,
   "cdn": {
     "images": "/img",
     "api": "/api/v1"
   },
   "items": [
+    {
+      "id": "1286351297257144327",
+      "game_key": "azurlane",
+      "game_name": "碧蓝航线",
+      "title": "#碧蓝航线# #碧蓝航线漫展# #港区冬日快闪# ◆2026港区冬日快闪·广州站Day3◆",
+      "summary": "#碧蓝航线# #碧蓝航线漫展# #港区冬日快闪#\n◆2026港区冬日快闪·广州站Day3◆\n兔耳轻轻一晃，带着祝福的惊喜糖果落入指挥官的掌心，\n攒了许久期待的少女们，终于在此刻与你相见~\n指挥官，记得来赴这场冬日之约噢！\n\n▌活动时间：2026年12月25日-12月27日（每日11:00-20:00）\n▌活动地点：广州·地王广场（较场西路店）B3层中庭\n▌参与方式：自由参观\n\n※详情请戳：https://game.bilibili.com/blhx/2026ndfyyjqx\n更多情报，请关注后续官方信息！",
+      "url": "https://www.bilibili.com/opus/1286351297257144327",
+      "published_at": "2026-12-27T11:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/39e2a6ed6176098a17e18e52e1949ef5233114659.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/39e2a6ed6176098a17e18e52e1949ef5233114659.jpg",
+          "local": null
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/3d07873019a1f3bd3ed9592fcf428392233114659.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/3d07873019a1f3bd3ed9592fcf428392233114659.jpg",
+          "local": null
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/7968d8427ac7a571d8fc084d8e3b951d233114659.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/7968d8427ac7a571d8fc084d8e3b951d233114659.jpg",
+          "local": null
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/2209a36ce8c707f278b4c5c6d1312ab1233114659.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/2209a36ce8c707f278b4c5c6d1312ab1233114659.jpg",
+          "local": null
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/e6d9ef7b8cad621f93f08b7aaff2b880233114659.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/e6d9ef7b8cad621f93f08b7aaff2b880233114659.jpg",
+          "local": null
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/b1f472c55355ee4d15c737945ee5c814233114659.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/b1f472c55355ee4d15c737945ee5c814233114659.jpg",
+          "local": null
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/82a3550bb8601e3cd93a2e4dcf0e7671233114659.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/82a3550bb8601e3cd93a2e4dcf0e7671233114659.jpg",
+          "local": null
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/8dd337bbfbb46a34ef77b7811ad2d65b233114659.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/8dd337bbfbb46a34ef77b7811ad2d65b233114659.jpg",
+          "local": null
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/bad8174d66c34778321c6e36d5954bbd233114659.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/bad8174d66c34778321c6e36d5954bbd233114659.jpg",
+          "local": null
+        }
+      ],
+      "cover": null
+    },
     {
       "id": "1285717360117809177",
       "game_key": "azurlane",
@@ -1277,18 +1335,6 @@
           "local": null
         }
       ],
-      "cover": null
-    },
-    {
-      "id": "1277575770688978944",
-      "game_key": "azurlane",
-      "game_name": "碧蓝航线",
-      "title": "司令部已于19:00进行在线更新，修复了以下问题（不需要停服维护，重新进入游戏后进行更新）：",
-      "summary": "各位亲爱的指挥官：\n       司令部已于19:00进行在线更新，修复了以下问题（不需要停服维护，重新进入游戏后进行更新）：\n\n『涉及港区』\niOS全港区、安卓全港区、HarmonyOS NEXT全港区\n\n『改建内容』\n1.修正了剧情模式领取奖励条件；\n2.优化、修正了部分图片、文字等资源；\n\nFrom 司令部\n在这里联系我们↓↓↓\n在线客服：https://game.bilibili.com/sdk/cs-h5/\n电话：400-178-2233",
-      "url": "https://www.bilibili.com/opus/1277575770688978944",
-      "published_at": "2026-12-03T19:26:29+08:00",
-      "type": "dynamic",
-      "images": [],
       "cover": null
     }
   ]

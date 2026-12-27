@@ -1,14 +1,32 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-27T11:38:40+08:00",
-  "generated_at_utc": "2026-12-27T03:38:40.000Z",
-  "count": 26,
+  "generated_at": "2026-12-27T15:37:33+08:00",
+  "generated_at_utc": "2026-12-27T07:37:33.000Z",
+  "count": 27,
   "cdn": {
     "images": "/img",
     "api": "/api/v1"
   },
   "items": [
+    {
+      "id": "1286351297252950022",
+      "game_key": "bluearchive",
+      "game_name": "蔚蓝档案",
+      "title": "#蔚蓝档案# 全新成员&家具互动动作即将更新！在咖啡厅配置“可互动的家具”后，当特定成员来访时，就会与家具产生交互动作！",
+      "summary": "#蔚蓝档案#\n全新成员&家具互动动作即将更新！在咖啡厅配置“可互动的家具”后，当特定成员来访时，就会与家具产生交互动作！\n\n■ 更新时间\n 12月31日 14:00后\n\n■ 互动更新\n• 昴 & 点唱机\n只要投币就会播放音乐的机器。\n兴致所到时，把它当做伴奏，与它合奏一曲，\n在并不平稳的日子中，也算一些小小的慰藉。",
+      "url": "https://www.bilibili.com/opus/1286351297252950022",
+      "published_at": "2026-12-27T11:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/562129a7d7a22e641e5eb6d5296cba0a3493265644980448.gif",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/562129a7d7a22e641e5eb6d5296cba0a3493265644980448.gif",
+          "local": null
+        }
+      ],
+      "cover": null
+    },
     {
       "id": "1285980212108984340",
       "game_key": "bluearchive",

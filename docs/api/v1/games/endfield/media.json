@@ -1,14 +1,37 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-27T11:38:40+08:00",
-  "generated_at_utc": "2026-12-27T03:38:40.000Z",
-  "count": 29,
+  "generated_at": "2026-12-27T15:37:33+08:00",
+  "generated_at_utc": "2026-12-27T07:37:33.000Z",
+  "count": 30,
   "cdn": {
     "images": "/img",
     "api": "/api/v1"
   },
   "items": [
+    {
+      "id": "endfield:BV1ARS7zPELX",
+      "game_name": "明日方舟：终末地",
+      "game_key": "endfield",
+      "category": "preview_program",
+      "category_label": "版本前瞻",
+      "title": "构筑，推演，破局。《明日方舟：终末地》周年庆典&2.0版本前瞻特别节目即将于12月29日晚19:30播出。",
+      "description": "构筑，推演，破局。\n\n《明日方舟：终末地》周年庆典&2.0版本前瞻特别节目即将于12月29日晚19:30播出。",
+      "version": null,
+      "bvid": "BV1ARS7zPELX",
+      "published_at": "2026-12-26T18:01:45+08:00",
+      "duration": "00:12",
+      "url": "https://www.bilibili.com/video/BV1ARS7zPELX",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV1ARS7zPELX",
+      "poster_url": "https://i2.hdslb.com/bfs/archive/25978da1379e9104f03898c9e4a8be65fb084b84.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "1265652806",
+        "dynamic_url": "https://www.bilibili.com/video/BV1ARS7zPELX"
+      },
+      "poster_url_fallback": "https://i2.hdslb.com/bfs/archive/25978da1379e9104f03898c9e4a8be65fb084b84.jpg",
+      "poster_url_local": null
+    },
     {
       "id": "endfield:BV144C1zeE4X",
       "game_name": "明日方舟：终末地",

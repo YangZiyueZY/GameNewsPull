@@ -1,14 +1,32 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-27T11:38:40+08:00",
-  "generated_at_utc": "2026-12-27T03:38:40.000Z",
-  "count": 32,
+  "generated_at": "2026-12-27T15:37:33+08:00",
+  "generated_at_utc": "2026-12-27T07:37:33.000Z",
+  "count": 33,
   "cdn": {
     "images": "/img",
     "api": "/api/v1"
   },
   "items": [
+    {
+      "id": "1286351297241415683",
+      "game_key": "yh",
+      "game_name": "异环",
+      "title": "格赫罗斯岛传讯 | 夭夭",
+      "summary": "#异环夭夭# #异环#\n「您好，我是夭夭，初次见面，还请多多指教。」 \n\n超自然都市开放世界RPG《异环》全新版本「绯愿的终幕曲」现已开启！立刻下载>>>https://www.biligame.com/detail/?id=111795",
+      "url": "https://www.bilibili.com/opus/1286351297241415683",
+      "published_at": "2026-12-27T11:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/048f3b5202715e133bfd80fa47c51ca13546636978489848.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/048f3b5202715e133bfd80fa47c51ca13546636978489848.jpg",
+          "local": null
+        }
+      ],
+      "cover": null
+    },
     {
       "id": "1285980212117372936",
       "game_key": "yh",

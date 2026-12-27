@@ -1,14 +1,32 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-27T11:38:40+08:00",
-  "generated_at_utc": "2026-12-27T03:38:40.000Z",
-  "count": 33,
+  "generated_at": "2026-12-27T15:37:33+08:00",
+  "generated_at_utc": "2026-12-27T07:37:33.000Z",
+  "count": 32,
   "cdn": {
     "images": "/img",
     "api": "/api/v1"
   },
   "items": [
+    {
+      "id": "1286057521475223592",
+      "game_key": "arknights",
+      "game_name": "明日方舟",
+      "title": "【活动奖励家具】",
+      "summary": "【活动奖励家具】\n//“欢庆时分”气球\n工程部为了庆祝新的一年到来特制的气球，上面描绘着博士和可爱的兔兔。\n到了庆祝的时节，烘托气氛的装饰可是必不可少，就在它们的陪伴下和大家一起度过欢快的节日吧！",
+      "url": "https://www.bilibili.com/opus/1286057521475223592",
+      "published_at": "2026-12-26T16:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/86318beaaa2b137daba165adf8b9c341161775300.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/86318beaaa2b137daba165adf8b9c341161775300.jpg",
+          "local": null
+        }
+      ],
+      "cover": null
+    },
     {
       "id": "1285980212118421513",
       "game_key": "arknights",
@@ -754,57 +772,6 @@
         {
           "url": "https://i0.hdslb.com/bfs/new_dyn/66e83cbea0786a7f2d66469f085d1ec1161775300.jpg",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/66e83cbea0786a7f2d66469f085d1ec1161775300.jpg",
-          "local": null
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1277816338249678854",
-      "game_key": "arknights",
-      "game_name": "明日方舟",
-      "title": "12 月 4 日 星星不愿入睡OST 正式上架各音乐平台",
-      "summary": "12 月 4 日 星星不愿入睡OST 正式上架各音乐平台\n\n【专辑介绍】\n在那个不可思议的夜晚，梦与现实不再泾渭分明。\n\n【歌曲列表】\nFalling Down into Dreamland\nDing-Dong! The Witch Is Coming\nWhisper a Secret to Me\nIn a World of Our Own\nWe Can Fly! We Can Fly! We Can Fly!\nWhisper a Secret to Me (Instrumental)",
-      "url": "https://www.bilibili.com/opus/1277816338249678854",
-      "published_at": "2026-12-04T11:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/56ea3ae27cd55606e5a9edbade25daa2161775300.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/56ea3ae27cd55606e5a9edbade25daa2161775300.jpg",
-          "local": null
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1277808607294914566",
-      "game_key": "arknights",
-      "game_name": "明日方舟",
-      "title": "#123罗德岛！？##明日方舟# 明日方舟官方四格漫画《123罗德岛！？》",
-      "summary": "#123罗德岛！？##明日方舟#\n明日方舟官方四格漫画《123罗德岛！？》\n——「罗兰」篇",
-      "url": "https://www.bilibili.com/opus/1277808607294914566",
-      "published_at": "2026-12-04T10:30:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/67011faaad2bae7d4912e98a03c3dad4161775300.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/67011faaad2bae7d4912e98a03c3dad4161775300.png",
-          "local": null
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/53dfab8d2665fa7aacebde87d0802e5d161775300.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/53dfab8d2665fa7aacebde87d0802e5d161775300.jpg",
-          "local": null
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/dac24d19ba0b6277e2e031de76905e6e161775300.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/dac24d19ba0b6277e2e031de76905e6e161775300.jpg",
-          "local": null
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/0ccf9018ab320388597b70c42f16d1d0161775300.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/0ccf9018ab320388597b70c42f16d1d0161775300.jpg",
           "local": null
         }
       ],

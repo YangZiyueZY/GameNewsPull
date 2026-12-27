@@ -1,14 +1,30 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-27T11:38:40+08:00",
-  "generated_at_utc": "2026-12-27T03:38:40.000Z",
-  "count": 31,
+  "generated_at": "2026-12-27T15:37:33+08:00",
+  "generated_at_utc": "2026-12-27T07:37:33.000Z",
+  "count": 32,
   "cdn": {
     "images": "/img",
     "api": "/api/v1"
   },
   "items": [
+    {
+      "id": "1286397685080784965",
+      "game_key": "azurpromilia",
+      "game_name": "蓝色星原：旅谣",
+      "title": "星原吟游的图绘 | 丁香",
+      "summary": "从小镇一路追着潮流来到镜花洲的少女，如今已是吉逸楼响当当的金牌招待。\n\n✦《蓝色星原：旅谣》下载地址：https://www.biligame.com/detail/?id=111392&spm_id_from=333.1369.0.0",
+      "url": "https://www.bilibili.com/video/BV13r2GzdEt8",
+      "published_at": "2026-12-27T14:00:01+08:00",
+      "type": "video",
+      "images": [],
+      "cover": {
+        "url": "https://i1.hdslb.com/bfs/archive/9dcb8ffd384b46d8d38c9ab9f5d2b0128552b503.jpg",
+        "fallback": "https://i1.hdslb.com/bfs/archive/9dcb8ffd384b46d8d38c9ab9f5d2b0128552b503.jpg",
+        "local": null
+      }
+    },
     {
       "id": "1285717637135859737",
       "game_key": "azurpromilia",
