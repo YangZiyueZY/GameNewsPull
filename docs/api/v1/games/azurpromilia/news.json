@@ -1,14 +1,42 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-27T15:37:33+08:00",
-  "generated_at_utc": "2026-12-27T07:37:33.000Z",
-  "count": 32,
+  "generated_at": "2026-12-28T16:37:59+08:00",
+  "generated_at_utc": "2026-12-28T08:37:59.000Z",
+  "count": 33,
   "cdn": {
     "images": "/img",
     "api": "/api/v1"
   },
   "items": [
+    {
+      "id": "1286459530433003537",
+      "game_key": "azurpromilia",
+      "game_name": "蓝色星原：旅谣",
+      "title": "星原旅札 | 镜花洲",
+      "summary": "星原旅札 | 镜花洲\n\n全新地区「镜花洲」将于1月5日更新后开放！\n出发前，先翻翻这份「镜花洲」情报，看看这趟冒险有哪些新看点吧！\n———————————————————\n镜花洲，辰王朝的边陲之地，同时也是驰名普罗米利亚的怡人水乡。\n历经数百约光阴流转，镜花洲的景致依然保有旧时的意蕴。\n烟雨朦胧时，漫步镜花洲城，粉墙黛瓦间，过去的光景仿佛仍在眼前。 \n\n———————————————————\n《蓝色星原：旅谣》1.1版本马上开启！五星角色「丁香」即将登场！\n✦《蓝色星原：旅谣》下载地址：https://www.biligame.com/detail/?id=111392&spm_id_from=333.1369.0.0 \n#蓝色星原旅谣# #蓝色星原旅谣公测# #镜花洲#",
+      "url": "https://www.bilibili.com/opus/1286459530433003537",
+      "published_at": "2026-12-27T18:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/c57e6a09cd8cf14038ce18d06f97ecf43546569016085336.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/c57e6a09cd8cf14038ce18d06f97ecf43546569016085336.jpg",
+          "local": null
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/5254cb3b07cccf3adecca552846eec9b3546569016085336.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/5254cb3b07cccf3adecca552846eec9b3546569016085336.jpg",
+          "local": null
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/edd94b06599d94a570a794fd44c009c03546569016085336.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/edd94b06599d94a570a794fd44c009c03546569016085336.jpg",
+          "local": null
+        }
+      ],
+      "cover": null
+    },
     {
       "id": "1286397685080784965",
       "game_key": "azurpromilia",

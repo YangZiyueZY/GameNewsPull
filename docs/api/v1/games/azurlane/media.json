@@ -1,14 +1,37 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-27T15:37:33+08:00",
-  "generated_at_utc": "2026-12-27T07:37:33.000Z",
-  "count": 7,
+  "generated_at": "2026-12-28T16:37:59+08:00",
+  "generated_at_utc": "2026-12-28T08:37:59.000Z",
+  "count": 8,
   "cdn": {
     "images": "/img",
     "api": "/api/v1"
   },
   "items": [
+    {
+      "id": "azurlane:BV15427zrE4w",
+      "game_name": "碧蓝航线",
+      "game_key": "azurlane",
+      "category": "preview_program",
+      "category_label": "版本前瞻",
+      "title": "碧蓝航线 2026港区冬日快闪·广州站 精彩回顾",
+      "description": "◆2026港区冬日快闪·广州站Day3◆\n冬日篇章暂告段落，铃声里仍跃动着未尽的音符。 \n美好的回忆装进礼盒，留存心底。 \n指挥官，我们下次再见~",
+      "version": null,
+      "bvid": "BV15427zrE4w",
+      "published_at": "2026-12-27T19:00:15+08:00",
+      "duration": "01:21",
+      "url": "https://www.bilibili.com/video/BV15427zrE4w",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV15427zrE4w",
+      "poster_url": "https://i0.hdslb.com/bfs/archive/44cd3b6269c3b529e4130558554d3cf3dd376a2c.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "233114659",
+        "dynamic_url": "https://www.bilibili.com/video/BV15427zrE4w"
+      },
+      "poster_url_fallback": "https://i0.hdslb.com/bfs/archive/44cd3b6269c3b529e4130558554d3cf3dd376a2c.jpg",
+      "poster_url_local": null
+    },
     {
       "id": "azurlane:BV154SszvELj",
       "game_name": "碧蓝航线",

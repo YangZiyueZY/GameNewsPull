@@ -1,14 +1,37 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-27T15:37:33+08:00",
-  "generated_at_utc": "2026-12-27T07:37:33.000Z",
-  "count": 30,
+  "generated_at": "2026-12-28T16:37:59+08:00",
+  "generated_at_utc": "2026-12-28T08:37:59.000Z",
+  "count": 31,
   "cdn": {
     "images": "/img",
     "api": "/api/v1"
   },
   "items": [
+    {
+      "id": "endfield:BV1n82jzSEtW",
+      "game_name": "明日方舟：终末地",
+      "game_key": "endfield",
+      "category": "preview_program",
+      "category_label": "版本前瞻",
+      "title": "荒漠绝境，险象环生。《明日方舟：终末地》周年庆典&2.0版本前瞻特别节目即将于12月29日晚19:30播出。",
+      "description": "荒漠绝境，险象环生。\n\n《明日方舟：终末地》周年庆典&2.0版本前瞻特别节目即将于12月29日晚19:30播出。",
+      "version": null,
+      "bvid": "BV1n82jzSEtW",
+      "published_at": "2026-12-27T18:06:02+08:00",
+      "duration": "00:12",
+      "url": "https://www.bilibili.com/video/BV1n82jzSEtW",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV1n82jzSEtW",
+      "poster_url": "https://i2.hdslb.com/bfs/archive/bb43a12f5f0f8a755def911062dff3116ae8ad08.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "1265652806",
+        "dynamic_url": "https://www.bilibili.com/video/BV1n82jzSEtW"
+      },
+      "poster_url_fallback": "https://i2.hdslb.com/bfs/archive/bb43a12f5f0f8a755def911062dff3116ae8ad08.jpg",
+      "poster_url_local": null
+    },
     {
       "id": "endfield:BV1ARS7zPELX",
       "game_name": "明日方舟：终末地",

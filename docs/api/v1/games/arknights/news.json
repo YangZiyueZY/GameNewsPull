@@ -1,14 +1,30 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-27T15:37:33+08:00",
-  "generated_at_utc": "2026-12-27T07:37:33.000Z",
-  "count": 32,
+  "generated_at": "2026-12-28T16:37:59+08:00",
+  "generated_at_utc": "2026-12-28T08:37:59.000Z",
+  "count": 33,
   "cdn": {
     "images": "/img",
     "api": "/api/v1"
   },
   "items": [
+    {
+      "id": "1286739139288367125",
+      "game_key": "arknights",
+      "game_name": "明日方舟",
+      "title": "「中国中铁设计×鹰角网络」联动PV",
+      "summary": "「中国中铁设计×鹰角网络」联动PV公开！\n「中国中铁设计×鹰角网络」联动PV公开！\n联动预计于2027年1月7日正式开启，广州白云⇌深圳东主题专列即将上线。\n更多活动详情，请关注官方自媒体账号。\n「中国中铁设计×鹰角网络」联动PV公开！\n联动预计于2027年1月7日正式开启，广州白云⇌深圳东主题专列即将上线。\n更多活动详情，请关注官方自媒体账号。",
+      "url": "https://www.bilibili.com/video/BV1i5SuztE44",
+      "published_at": "2026-12-28T12:05:02+08:00",
+      "type": "forward",
+      "images": [],
+      "cover": {
+        "url": "https://i1.hdslb.com/bfs/archive/b264b5ff3ce2f7b092dda1c20dea1900e0f17e68.jpg",
+        "fallback": "https://i1.hdslb.com/bfs/archive/b264b5ff3ce2f7b092dda1c20dea1900e0f17e68.jpg",
+        "local": null
+      }
+    },
     {
       "id": "1286057521475223592",
       "game_key": "arknights",

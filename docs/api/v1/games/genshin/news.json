@@ -1,14 +1,42 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-27T15:37:33+08:00",
-  "generated_at_utc": "2026-12-27T07:37:33.000Z",
+  "generated_at": "2026-12-28T16:37:59+08:00",
+  "generated_at_utc": "2026-12-28T08:37:59.000Z",
   "count": 52,
   "cdn": {
     "images": "/img",
     "api": "/api/v1"
   },
   "items": [
+    {
+      "id": "1286459773098655745",
+      "game_key": "genshin",
+      "game_name": "原神",
+      "title": "#原神# #原神千星奇域# #暖冬欢趣乐园游# 旅行者好呀，「暖冬欢趣乐园游」活动将于12月28日正式开启~",
+      "summary": "亲爱的旅行者，「暖冬欢趣乐园游」活动即将开启~\n#原神# #原神千星奇域# #暖冬欢趣乐园游#\n\n旅行者好呀，「暖冬欢趣乐园游」活动将于12月28日正式开启~\n完成【暖冬任务】可获得限定动作【生气跺脚】和冬日氛围气泡表情，以及重现晶簇、奇丽凝晶等奖励。\n\n旅行者们，欢聚冬日，快来和朋友们一起畅享「暖冬」派对！",
+      "url": "https://www.bilibili.com/opus/1286459773098655745",
+      "published_at": "2026-12-27T18:00:57+08:00",
+      "type": "forward",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/c3258dec63af30e9c4b221bdc42269553546889200863460.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/c3258dec63af30e9c4b221bdc42269553546889200863460.png",
+          "local": null
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/25809374784f406bf09ffe5ee29e73313546889200863460.gif",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/25809374784f406bf09ffe5ee29e73313546889200863460.gif",
+          "local": null
+        },
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/8af2818b90bdd73b63b8e806f878319d3546889200863460.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/8af2818b90bdd73b63b8e806f878319d3546889200863460.png",
+          "local": null
+        }
+      ],
+      "cover": null
+    },
     {
       "id": "1285995673983909889",
       "game_key": "genshin",
@@ -1189,22 +1217,6 @@
       "cover": {
         "url": "https://i0.hdslb.com/bfs/archive/a5c087d747aca5de5a059408d50d00aceee0dc5e.jpg",
         "fallback": "https://i0.hdslb.com/bfs/archive/a5c087d747aca5de5a059408d50d00aceee0dc5e.jpg",
-        "local": null
-      }
-    },
-    {
-      "id": "1277967093727232041",
-      "game_key": "genshin",
-      "game_name": "原神",
-      "title": "瑞幸咖啡 × 原神联动PV — 「茶会启幕，有幸同路」",
-      "summary": "亲爱的旅行者，瑞幸咖啡 × 原神 全新联动将于12月14日正式上线，记得准时赴约～\n\n《原神》bilibili服下载地址： https://www.biligame.com/detail/?id=103496",
-      "url": "https://www.bilibili.com/video/BV1bLkWzBExi",
-      "published_at": "2026-12-04T20:45:01+08:00",
-      "type": "video",
-      "images": [],
-      "cover": {
-        "url": "https://i1.hdslb.com/bfs/archive/7bd1b635439a7e9596a88405b9e30894e4c9ca12.jpg",
-        "fallback": "https://i1.hdslb.com/bfs/archive/7bd1b635439a7e9596a88405b9e30894e4c9ca12.jpg",
         "local": null
       }
     }

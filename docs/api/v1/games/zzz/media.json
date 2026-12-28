@@ -1,14 +1,37 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-27T15:37:33+08:00",
-  "generated_at_utc": "2026-12-27T07:37:33.000Z",
-  "count": 17,
+  "generated_at": "2026-12-28T16:37:59+08:00",
+  "generated_at_utc": "2026-12-28T08:37:59.000Z",
+  "count": 18,
   "cdn": {
     "images": "/img",
     "api": "/api/v1"
   },
   "items": [
+    {
+      "id": "zzz:BV15gSjz5Eh5",
+      "game_name": "绝区零",
+      "game_key": "zzz",
+      "category": "character_pv",
+      "category_label": "角色 PV",
+      "title": "《绝区零》卡芙卡角色展示 | 蛛丝码迹",
+      "description": "「遗世独立的开篇、从容华丽的转折、藏锋于影的反差——如果这是一幕短剧，肯定能迷住所有的观众！」\n「可是——我们的那位主角，去哪里了？」\n\n卡芙卡CV\n中：徐慧\n日：伊藤静\n\n休琪·赫蒙德CV\n中：Sakula小舞\n日：铃代纱弓\n\n缪琪·赫蒙德CV\n中：葛子瑞\n日：稗田宁宁\n\n—— 欢迎来到罗斯凯利法！——\n▼《绝区零》3.4版本「长日终尽」现已上线！\n限定S级全新虚狩、首位结使代理人「挽昼」&「知更鸟」现已加入调频。\n版本期间，登录即领联动限定S级代理人「知更鸟」及其养成材料，参与签到即可领取加密母带×1",
+      "version": null,
+      "bvid": "BV15gSjz5Eh5",
+      "published_at": "2026-12-28T12:00:08+08:00",
+      "duration": "06:08",
+      "url": "https://www.bilibili.com/video/BV15gSjz5Eh5",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV15gSjz5Eh5",
+      "poster_url": "https://i1.hdslb.com/bfs/archive/44791e2500077526d71fd521274cace34b3df489.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "1636034895",
+        "dynamic_url": "https://www.bilibili.com/video/BV15gSjz5Eh5"
+      },
+      "poster_url_fallback": "https://i1.hdslb.com/bfs/archive/44791e2500077526d71fd521274cace34b3df489.jpg",
+      "poster_url_local": null
+    },
     {
       "id": "zzz:BV1QNSgzWE5p",
       "game_name": "绝区零",
