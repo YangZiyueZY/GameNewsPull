@@ -1,14 +1,60 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-28T16:37:59+08:00",
-  "generated_at_utc": "2026-12-28T08:37:59.000Z",
-  "count": 41,
+  "generated_at": "2026-12-29T16:42:10+08:00",
+  "generated_at_utc": "2026-12-29T08:42:10.000Z",
+  "count": 43,
   "cdn": {
     "images": "/img",
     "api": "/api/v1"
   },
   "items": [
+    {
+      "id": "wutheringwaves:BV16e2Nz7EDm",
+      "game_name": "鸣潮",
+      "game_key": "wutheringwaves",
+      "category": "other",
+      "category_label": "官方视频",
+      "title": "《██████：████》——哀莫西什",
+      "description": "“我目睹，荒原走向文明，我走向我。”",
+      "version": null,
+      "bvid": "BV16e2Nz7EDm",
+      "published_at": "2026-12-29T11:00:10+08:00",
+      "duration": "00:23",
+      "url": "https://www.bilibili.com/video/BV16e2Nz7EDm",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV16e2Nz7EDm",
+      "poster_url": "https://i2.hdslb.com/bfs/archive/da22755a25549892c432ea0798bb469c91032a9c.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "1955897084",
+        "dynamic_url": "https://www.bilibili.com/video/BV16e2Nz7EDm"
+      },
+      "poster_url_fallback": "https://i2.hdslb.com/bfs/archive/da22755a25549892c432ea0798bb469c91032a9c.jpg",
+      "poster_url_local": null
+    },
+    {
+      "id": "wutheringwaves:BV1WYSTzqEg9",
+      "game_name": "鸣潮",
+      "game_key": "wutheringwaves",
+      "category": "other",
+      "category_label": "官方视频",
+      "title": "《鸣潮》新联邦篇OST Vol.1《锈烬循路，旧邦以西 Rustbound Trail, Westbound》",
+      "description": "《鸣潮》新联邦篇OST Vol.1《锈烬循路，旧邦以西 Rustbound Trail, Westbound》现已正式上架QQ音乐、酷狗音乐、酷我音乐、网易云音乐等平台，欢迎漂泊者前往收听！",
+      "version": null,
+      "bvid": "BV1WYSTzqEg9",
+      "published_at": "2026-12-28T20:00:04+08:00",
+      "duration": "11:53",
+      "url": "https://www.bilibili.com/video/BV1WYSTzqEg9",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV1WYSTzqEg9",
+      "poster_url": "https://i2.hdslb.com/bfs/archive/56305309b28aef869c89c3997bdbab8749a83ab5.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "1955897084",
+        "dynamic_url": "https://www.bilibili.com/video/BV1WYSTzqEg9"
+      },
+      "poster_url_fallback": "https://i2.hdslb.com/bfs/archive/56305309b28aef869c89c3997bdbab8749a83ab5.jpg",
+      "poster_url_local": null
+    },
     {
       "id": "wutheringwaves:BV1sdSJzgEy1",
       "game_name": "鸣潮",

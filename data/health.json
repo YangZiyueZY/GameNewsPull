@@ -1,7 +1,7 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-28T16:40:17+08:00",
-  "checked_at_utc": "2026-12-28T08:40:17.708Z",
+  "checked_at": "2026-12-29T16:43:24+08:00",
+  "checked_at_utc": "2026-12-29T08:43:24.239Z",
   "stale_since": null,
   "reason": null,
   "bili_login": true,
@@ -10,11 +10,11 @@
       "name": "原神",
       "mid": "401742377",
       "pages": 2,
-      "fetched": 25,
-      "parsed": 25,
-      "inserted": 1,
+      "fetched": 24,
+      "parsed": 24,
+      "inserted": 5,
       "coverage": 100,
-      "opus": "17/17"
+      "opus": "16/16"
     },
     {
       "name": "绝区零",
@@ -22,7 +22,7 @@
       "pages": 2,
       "fetched": 24,
       "parsed": 24,
-      "inserted": 3,
+      "inserted": 2,
       "coverage": 100,
       "opus": "17/17"
     },
@@ -32,19 +32,19 @@
       "pages": 2,
       "fetched": 24,
       "parsed": 24,
-      "inserted": 1,
+      "inserted": 2,
       "coverage": 100,
       "opus": "13/13"
     },
     {
       "name": "星布谷地",
       "mid": "3546622923377024",
-      "pages": 1,
-      "fetched": 13,
-      "parsed": 13,
-      "inserted": 0,
+      "pages": 2,
+      "fetched": 25,
+      "parsed": 25,
+      "inserted": 1,
       "coverage": 100,
-      "opus": "5/5"
+      "opus": "14/14"
     },
     {
       "name": "崩坏：因缘精灵",
@@ -62,9 +62,9 @@
       "pages": 2,
       "fetched": 24,
       "parsed": 24,
-      "inserted": 1,
+      "inserted": 2,
       "coverage": 100,
-      "opus": "15/15"
+      "opus": "16/16"
     },
     {
       "name": "明日方舟：终末地",
@@ -72,7 +72,7 @@
       "pages": 2,
       "fetched": 24,
       "parsed": 24,
-      "inserted": 5,
+      "inserted": 3,
       "coverage": 100,
       "opus": "11/11"
     },
@@ -82,7 +82,7 @@
       "pages": 2,
       "fetched": 25,
       "parsed": 25,
-      "inserted": 3,
+      "inserted": 4,
       "coverage": 100,
       "opus": "10/10"
     },
@@ -94,7 +94,7 @@
       "parsed": 24,
       "inserted": 1,
       "coverage": 100,
-      "opus": "20/20"
+      "opus": "19/19"
     },
     {
       "name": "蓝色星原：旅谣",
@@ -102,9 +102,9 @@
       "pages": 2,
       "fetched": 25,
       "parsed": 25,
-      "inserted": 2,
+      "inserted": 3,
       "coverage": 100,
-      "opus": "11/11"
+      "opus": "12/12"
     },
     {
       "name": "白银之城",
@@ -112,35 +112,35 @@
       "pages": 2,
       "fetched": 24,
       "parsed": 24,
-      "inserted": 2,
+      "inserted": 1,
       "coverage": 100,
-      "opus": "9/9"
+      "opus": "8/8"
     },
     {
       "name": "碧蓝航线",
       "mid": "233114659",
-      "pages": 2,
-      "fetched": 24,
-      "parsed": 24,
-      "inserted": 1,
+      "pages": 1,
+      "fetched": 12,
+      "parsed": 12,
+      "inserted": 0,
       "coverage": 100,
-      "opus": "17/17"
+      "opus": "8/8"
     },
     {
       "name": "异环",
       "mid": "3546636978489848",
-      "pages": 2,
-      "fetched": 25,
-      "parsed": 25,
-      "inserted": 2,
+      "pages": 1,
+      "fetched": 13,
+      "parsed": 13,
+      "inserted": 0,
       "coverage": 100,
-      "opus": "8/8"
+      "opus": "6/6"
     }
   ],
   "failed_games": [],
   "endpoint_check": {},
-  "store_count": 2094,
-  "feed_generated_at": "2026-12-28T16:37:59+08:00",
+  "store_count": 2118,
+  "feed_generated_at": "2026-12-29T16:42:10+08:00",
   "banner_warnings": [
     "[wutheringwaves] 「但愿长圆如此夜」字典未收录（官方源，已保留）: 心",
     "[wutheringwaves] 「余心所向九死未悔」字典未收录（官方源，已保留）: 锁暝",
@@ -152,11 +152,14 @@
     "[wutheringwaves] 「雪色所映千般未来」字典未收录（官方源，已保留）: 绯雪",
     "[wutheringwaves] 「予明日以谎言」字典未收录（官方源，已保留）: 达妮娅",
     "[wutheringwaves] 「符文烁醒之刻」字典未收录（官方源，已保留）: 西格莉卡",
+    "[bluearchive] 「天高暑远 小筑独乐」字典未收录（官方源，已保留）: 忧",
+    "[bluearchive] 「波平浪止 息日余热」字典未收录（官方源，已保留）: 日向",
+    "[bluearchive] 「雪上屹立 三日天下」字典未收录（官方源，已保留）: 真里奈",
+    "[bluearchive] 「雪下绽放 二十一日」字典未收录（官方源，已保留）: 巴",
     "[azurpromilia] 角色字典覆盖不足(4 条)，已跳过名单校验并降级置信度",
     "[bluearchive] 「威震七海的温柔月光」字典未收录（官方源，已保留）: 日奈",
     "[bluearchive] 「扰乱夏日的无情艳阳」字典未收录（官方源，已保留）: 伊织",
     "[hsr] 「黄泉、丹恒•饮月、景元」字典未收录（官方源，已保留）: 丹恒•饮月、景元",
-    "[bluearchive] 「夏日炎炎 笑靥未改」字典未收录（官方源，已保留）: 野宫",
     "[bluearchive] 「威震七海的温柔月光」字典未收录（官方源，已保留）: 日奈",
     "[bluearchive] 「扰乱夏日的无情艳阳」字典未收录（官方源，已保留）: 伊织",
     "[arknights] 「常驻标准寻访」字典未收录（社区源，已保留并降级为 low）: 维娜·维多利亚、阿斯卡纶",
@@ -302,9 +305,9 @@
   "trigger": {
     "event": "schedule",
     "schedule": "30 1 * * *",
-    "at_utc": "2026-12-28T08:36:52Z",
-    "at_cst": "2026-12-28T16:36:52+08:00",
-    "expected_utc": "2026-12-28T01:30:00Z",
-    "offset_minutes": 427
+    "at_utc": "2026-12-29T08:40:59Z",
+    "at_cst": "2026-12-29T16:40:59+08:00",
+    "expected_utc": "2026-12-29T01:30:00Z",
+    "offset_minutes": 431
   }
 }

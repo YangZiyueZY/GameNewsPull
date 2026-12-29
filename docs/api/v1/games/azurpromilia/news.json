@@ -1,14 +1,48 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-28T16:37:59+08:00",
-  "generated_at_utc": "2026-12-28T08:37:59.000Z",
-  "count": 33,
+  "generated_at": "2026-12-29T16:42:10+08:00",
+  "generated_at_utc": "2026-12-29T08:42:10.000Z",
+  "count": 35,
   "cdn": {
     "images": "/img",
     "api": "/api/v1"
   },
   "items": [
+    {
+      "id": "1287101200735404049",
+      "game_key": "azurpromilia",
+      "game_name": "蓝色星原：旅谣",
+      "title": "《蓝色星原：旅谣》｜冬季特别 PV",
+      "summary": "即使到了冬天，咕咕也依然迈着忙碌的脚步，将心意传递到普罗米利亚的每一个角落！\n这份温暖的心意，也要送到星临者身边。\n\n✦《蓝色星原：旅谣》下载地址：https://www.biligame.com/detail/?id=111392&spm_id_from=333.1369.0.0",
+      "url": "https://www.bilibili.com/video/BV18P2czpEvT",
+      "published_at": "2026-12-29T11:30:01+08:00",
+      "type": "video",
+      "images": [],
+      "cover": {
+        "url": "https://i2.hdslb.com/bfs/archive/2f0b1b1391653b64d5a98dc71796059814125351.jpg",
+        "fallback": "https://i2.hdslb.com/bfs/archive/2f0b1b1391653b64d5a98dc71796059814125351.jpg",
+        "local": null
+      }
+    },
+    {
+      "id": "1286830615651418115",
+      "game_key": "azurpromilia",
+      "game_name": "蓝色星原：旅谣",
+      "title": "帕米巡记 | Vol.12 奇趣挑战",
+      "summary": "帕米巡记 | Vol.12 奇趣挑战\n \n奇妙的挑战，会让每次尝试都变成一场有趣的冒险。\n \n「哦？居然还有这样大道至简的机关！？」 \n\n———————————————————\n《蓝色星原：旅谣》1.1版本马上开启！五星角色「丁香」即将登场！ \n✦《蓝色星原：旅谣》下载地址：https://www.biligame.com/detail/?id=111392&spm_id_from=333.1369.0.0 \n#蓝色星原旅谣# #蓝色星原旅谣公测#",
+      "url": "https://www.bilibili.com/opus/1286830615651418115",
+      "published_at": "2026-12-28T18:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/12ab6aa674d6011266292887f5f972a93546569016085336.png",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/12ab6aa674d6011266292887f5f972a93546569016085336.png",
+          "local": null
+        }
+      ],
+      "cover": null
+    },
     {
       "id": "1286459530433003537",
       "game_key": "azurpromilia",

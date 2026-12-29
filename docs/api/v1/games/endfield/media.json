@@ -1,14 +1,37 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-28T16:37:59+08:00",
-  "generated_at_utc": "2026-12-28T08:37:59.000Z",
-  "count": 31,
+  "generated_at": "2026-12-29T16:42:10+08:00",
+  "generated_at_utc": "2026-12-29T08:42:10.000Z",
+  "count": 32,
   "cdn": {
     "images": "/img",
     "api": "/api/v1"
   },
   "items": [
+    {
+      "id": "endfield:BV1oP1ZzREXY",
+      "game_name": "明日方舟：终末地",
+      "game_key": "endfield",
+      "category": "preview_program",
+      "category_label": "版本前瞻",
+      "title": "“管理员，准备好了吗？看准时机，接下来就交给我们了！”《明日方舟：终末地》周年庆典&2.0版本前瞻特别节目即将于12月29日晚19:30播出。",
+      "description": "“管理员，准备好了吗？看准时机，接下来就交给我们了！”\n\n《明日方舟：终末地》周年庆典&2.0版本前瞻特别节目即将于12月29日晚19:30播出。",
+      "version": null,
+      "bvid": "BV1oP1ZzREXY",
+      "published_at": "2026-12-28T18:01:04+08:00",
+      "duration": "00:14",
+      "url": "https://www.bilibili.com/video/BV1oP1ZzREXY",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV1oP1ZzREXY",
+      "poster_url": "https://i1.hdslb.com/bfs/archive/f5b87c7c851c91193326cd86da7b34b4defa951b.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "1265652806",
+        "dynamic_url": "https://www.bilibili.com/video/BV1oP1ZzREXY"
+      },
+      "poster_url_fallback": "https://i1.hdslb.com/bfs/archive/f5b87c7c851c91193326cd86da7b34b4defa951b.jpg",
+      "poster_url_local": null
+    },
     {
       "id": "endfield:BV1n82jzSEtW",
       "game_name": "明日方舟：终末地",

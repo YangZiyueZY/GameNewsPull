@@ -1,8 +1,8 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-28T16:37:59+08:00",
-  "generated_at_utc": "2026-12-28T08:37:59.000Z",
+  "generated_at": "2026-12-29T16:42:10+08:00",
+  "generated_at_utc": "2026-12-29T08:42:10.000Z",
   "count": 1,
   "cdn": {
     "images": "/img",
@@ -82,10 +82,10 @@
     "next_version": "暂未公布",
     "next_version_at": null,
     "next_version_kind": null,
-    "next_node_at": "2026-12-31T13:59:00+08:00",
-    "next_node_label": "本期卡池结束（京极皋月绝不放弃）",
-    "next_node_kind": "pool_end",
-    "days_to_next_node": 3,
+    "next_node_at": "2026-12-31T14:00:00+08:00",
+    "next_node_label": "天高暑远 小筑独乐 开启",
+    "next_node_kind": "pool_start",
+    "days_to_next_node": 2,
     "next_content": [],
     "days_to_next_version": null,
     "preview_status": "尚未发布",
@@ -113,7 +113,7 @@
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1279671764124696577",
-            "fetched_at": "2026-12-28T16:37:42+08:00"
+            "fetched_at": "2026-12-29T16:41:45+08:00"
           },
           {
             "id": "bluearchive-site",
@@ -145,7 +145,7 @@
             "id": "bili-dynamics",
             "tier": "L0",
             "url": "https://www.bilibili.com/opus/1279671764124696577",
-            "fetched_at": "2026-12-28T16:37:42+08:00"
+            "fetched_at": "2026-12-29T16:41:45+08:00"
           },
           {
             "id": "bluearchive-site",
@@ -170,7 +170,7 @@
         "start_at": "2026-12-17T14:00:00+08:00",
         "end_at": "2026-12-31T13:59:00+08:00",
         "status": "进行中",
-        "days_remaining": 3,
+        "days_remaining": 2,
         "confidence": "high",
         "sources": [
           {
@@ -196,7 +196,7 @@
         "start_at": "2026-12-17T14:00:00+08:00",
         "end_at": "2026-12-31T13:59:00+08:00",
         "status": "进行中",
-        "days_remaining": 3,
+        "days_remaining": 2,
         "confidence": "high",
         "sources": [
           {
@@ -222,7 +222,7 @@
         "start_at": "2026-12-17T14:00:00+08:00",
         "end_at": "2026-12-31T13:59:00+08:00",
         "status": "进行中",
-        "days_remaining": 3,
+        "days_remaining": 2,
         "confidence": "high",
         "sources": [
           {
@@ -248,7 +248,7 @@
         "start_at": "2026-12-17T14:00:00+08:00",
         "end_at": "2026-12-31T13:59:00+08:00",
         "status": "进行中",
-        "days_remaining": 3,
+        "days_remaining": 2,
         "confidence": "high",
         "sources": [
           {
@@ -261,6 +261,110 @@
         "version": null,
         "note": "动态 ba-site:2045；起点按「维护结束后」当日 14:00 近似；招募时间原文 招募时间 12月17日 维护结束后 ~ 12月31日 13:59",
         "source": "bluearchive-site"
+      },
+      {
+        "label": "天高暑远 小筑独乐",
+        "phase": null,
+        "pool_name": "天高暑远 小筑独乐",
+        "pool_type": "rerun_character",
+        "pool_type_label": "复刻角色",
+        "characters": [
+          "忧"
+        ],
+        "start_at": "2026-12-31T14:00:00+08:00",
+        "end_at": "2027-01-07T13:59:00+08:00",
+        "status": "未开始",
+        "days_remaining": null,
+        "confidence": "high",
+        "sources": [
+          {
+            "id": "bili-dynamics",
+            "tier": "L0",
+            "url": "https://www.bilibili.com/opus/1286722382471364615",
+            "fetched_at": "2026-12-29T16:41:45+08:00"
+          }
+        ],
+        "version": null,
+        "note": "动态 1286722382471364615；招募时间原文 招募时间 12月31日 14:00 ~ 01月07日 13:59",
+        "source": "bili-dynamics"
+      },
+      {
+        "label": "波平浪止 息日余热",
+        "phase": null,
+        "pool_name": "波平浪止 息日余热",
+        "pool_type": "rerun_character",
+        "pool_type_label": "复刻角色",
+        "characters": [
+          "日向"
+        ],
+        "start_at": "2026-12-31T14:00:00+08:00",
+        "end_at": "2027-01-07T13:59:00+08:00",
+        "status": "未开始",
+        "days_remaining": null,
+        "confidence": "high",
+        "sources": [
+          {
+            "id": "bili-dynamics",
+            "tier": "L0",
+            "url": "https://www.bilibili.com/opus/1286722382471364615",
+            "fetched_at": "2026-12-29T16:41:45+08:00"
+          }
+        ],
+        "version": null,
+        "note": "动态 1286722382471364615；招募时间原文 招募时间 12月31日 14:00 ~ 01月07日 13:59",
+        "source": "bili-dynamics"
+      },
+      {
+        "label": "雪上屹立 三日天下",
+        "phase": null,
+        "pool_name": "雪上屹立 三日天下",
+        "pool_type": "rerun_character",
+        "pool_type_label": "复刻角色",
+        "characters": [
+          "真里奈"
+        ],
+        "start_at": "2026-12-31T14:00:00+08:00",
+        "end_at": "2027-01-07T13:59:00+08:00",
+        "status": "未开始",
+        "days_remaining": null,
+        "confidence": "high",
+        "sources": [
+          {
+            "id": "bili-dynamics",
+            "tier": "L0",
+            "url": "https://www.bilibili.com/opus/1286722382471364615",
+            "fetched_at": "2026-12-29T16:41:45+08:00"
+          }
+        ],
+        "version": null,
+        "note": "动态 1286722382471364615；招募时间原文 招募时间 12月31日 14:00 ~ 01月07日 13:59",
+        "source": "bili-dynamics"
+      },
+      {
+        "label": "雪下绽放 二十一日",
+        "phase": null,
+        "pool_name": "雪下绽放 二十一日",
+        "pool_type": "rerun_character",
+        "pool_type_label": "复刻角色",
+        "characters": [
+          "巴"
+        ],
+        "start_at": "2026-12-31T14:00:00+08:00",
+        "end_at": "2027-01-07T13:59:00+08:00",
+        "status": "未开始",
+        "days_remaining": null,
+        "confidence": "high",
+        "sources": [
+          {
+            "id": "bili-dynamics",
+            "tier": "L0",
+            "url": "https://www.bilibili.com/opus/1286722382471364615",
+            "fetched_at": "2026-12-29T16:41:45+08:00"
+          }
+        ],
+        "version": null,
+        "note": "动态 1286722382471364615；招募时间原文 招募时间 12月31日 14:00 ~ 01月07日 13:59",
+        "source": "bili-dynamics"
       }
     ],
     "current_up_characters": [
@@ -276,47 +380,47 @@
         "url": "https://www.bilibili.com/opus/1256680050429788165",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-28T16:37:59+08:00"
+        "checked_at": "2026-12-29T16:42:10+08:00"
       },
       {
         "title": "互动抽奖 #蔚蓝档案#",
         "url": "https://www.bilibili.com/opus/1256680067577151489",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-28T16:37:59+08:00"
+        "checked_at": "2026-12-29T16:42:10+08:00"
       },
       {
         "title": "#蔚蓝档案# 老师，限时复刻活动【-ive aLIVE! 】现已开启！",
         "url": "https://www.bilibili.com/opus/1256710868980203525",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-28T16:37:59+08:00"
+        "checked_at": "2026-12-29T16:42:10+08:00"
       },
       {
         "title": "互动抽奖 #蔚蓝档案#",
         "url": "https://www.bilibili.com/opus/1257136081464197252",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-28T16:37:59+08:00"
+        "checked_at": "2026-12-29T16:42:10+08:00"
       },
       {
         "title": "互动抽奖 #蔚蓝档案#",
         "url": "https://www.bilibili.com/opus/1257143821022527587",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-28T16:37:59+08:00"
+        "checked_at": "2026-12-29T16:42:10+08:00"
       },
       {
         "title": "#蔚蓝档案# “欢迎连接【什亭之箱】，老师。”",
         "url": "https://www.bilibili.com/opus/1258299944611086340",
         "type": "official_community",
         "claims": [],
-        "checked_at": "2026-12-28T16:37:59+08:00"
+        "checked_at": "2026-12-29T16:42:10+08:00"
       }
     ],
-    "facts_checked_at": "2026-12-28T16:37:59+08:00",
+    "facts_checked_at": "2026-12-29T16:42:10+08:00",
     "pact_banners": [],
-    "next_node_source": "bluearchive-site",
+    "next_node_source": "bili-dynamics",
     "icon_url_fallback": "/img/5420ec47013166fa.jpg",
     "icon_url_local": "img/5420ec47013166fa.jpg"
   }

@@ -1,14 +1,37 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-28T16:37:59+08:00",
-  "generated_at_utc": "2026-12-28T08:37:59.000Z",
-  "count": 21,
+  "generated_at": "2026-12-29T16:42:10+08:00",
+  "generated_at_utc": "2026-12-29T08:42:10.000Z",
+  "count": 22,
   "cdn": {
     "images": "/img",
     "api": "/api/v1"
   },
   "items": [
+    {
+      "id": "genshin:BV1QE1ZzLEP7",
+      "game_name": "原神",
+      "game_key": "genshin",
+      "category": "short_film",
+      "category_label": "动画短片",
+      "title": "《原神》安娜丝塔夏 动画MV -「雪落」",
+      "description": "本次特别EP《雪落 And the Snow Falls》，由HOYO-MiX音乐团队制作，由歌手polnalyubvi演唱。\n——————————————————\n \n音乐出品：HOYO-MiX\n作曲：李洋（HOYO-MiX）\n演唱：polnalyubvi\n动画制作：FLiiiP Design\n\nГде боль, где любовь? \n何处是苦痛，何处是爱？\n \nУвы, для бедной тени лишь печальный вздох. \n唯有一声叹息在我心里，为那个可怜的、凄苦的灵魂\n",
+      "version": null,
+      "bvid": "BV1QE1ZzLEP7",
+      "published_at": "2026-12-29T12:00:10+08:00",
+      "duration": "03:23",
+      "url": "https://www.bilibili.com/video/BV1QE1ZzLEP7",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV1QE1ZzLEP7",
+      "poster_url": "https://i1.hdslb.com/bfs/archive/018517a2e71de4efcfa6a798e4ce56b23ecb2d22.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "401742377",
+        "dynamic_url": "https://www.bilibili.com/video/BV1QE1ZzLEP7"
+      },
+      "poster_url_fallback": "https://i1.hdslb.com/bfs/archive/018517a2e71de4efcfa6a798e4ce56b23ecb2d22.jpg",
+      "poster_url_local": null
+    },
     {
       "id": "genshin:BV1WBUAz9ERF",
       "game_name": "原神",

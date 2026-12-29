@@ -1,14 +1,37 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-28T16:37:59+08:00",
-  "generated_at_utc": "2026-12-28T08:37:59.000Z",
-  "count": 40,
+  "generated_at": "2026-12-29T16:42:10+08:00",
+  "generated_at_utc": "2026-12-29T08:42:10.000Z",
+  "count": 41,
   "cdn": {
     "images": "/img",
     "api": "/api/v1"
   },
   "items": [
+    {
+      "id": "petitplanet:BV1Nb1ZzBErx",
+      "game_name": "星布谷地",
+      "game_key": "petitplanet",
+      "category": "other",
+      "category_label": "官方视频",
+      "title": "完 全 一 致",
+      "description": "我的眼睛本来长这样ovo\n回家看见友邻之后就变成了♡v♡\n\n⚝──✧─冬日得闲时─✧──⚝\n➤「沐雪季」现已开启，bilibili搜索《星布谷地》>>立即下载，共度暖冬~",
+      "version": null,
+      "bvid": "BV1Nb1ZzBErx",
+      "published_at": "2026-12-29T11:00:01+08:00",
+      "duration": "00:23",
+      "url": "https://www.bilibili.com/video/BV1Nb1ZzBErx",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV1Nb1ZzBErx",
+      "poster_url": "https://i2.hdslb.com/bfs/archive/ecd9d2c7a885d10e2bd005d54ea0cd8b48fa7236.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "3546622923377024",
+        "dynamic_url": "https://www.bilibili.com/video/BV1Nb1ZzBErx"
+      },
+      "poster_url_fallback": "https://i2.hdslb.com/bfs/archive/ecd9d2c7a885d10e2bd005d54ea0cd8b48fa7236.jpg",
+      "poster_url_local": null
+    },
     {
       "id": "petitplanet:BV11ZUSz4ES8",
       "game_name": "星布谷地",

@@ -1,14 +1,37 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-28T16:37:59+08:00",
-  "generated_at_utc": "2026-12-28T08:37:59.000Z",
-  "count": 17,
+  "generated_at": "2026-12-29T16:42:10+08:00",
+  "generated_at_utc": "2026-12-29T08:42:10.000Z",
+  "count": 18,
   "cdn": {
     "images": "/img",
     "api": "/api/v1"
   },
   "items": [
+    {
+      "id": "azurpromilia:BV18P2czpEvT",
+      "game_name": "蓝色星原：旅谣",
+      "game_key": "azurpromilia",
+      "category": "promotional_pv",
+      "category_label": "宣传影像",
+      "title": "《蓝色星原：旅谣》｜冬季特别 PV",
+      "description": "即使到了冬天，咕咕也依然迈着忙碌的脚步，将心意传递到普罗米利亚的每一个角落！\n这份温暖的心意，也要送到星临者身边。\n\n✦《蓝色星原：旅谣》下载地址：https://www.biligame.com/detail/?id=111392&spm_id_from=333.1369.0.0",
+      "version": null,
+      "bvid": "BV18P2czpEvT",
+      "published_at": "2026-12-29T11:30:01+08:00",
+      "duration": "01:57",
+      "url": "https://www.bilibili.com/video/BV18P2czpEvT",
+      "player_url": "https://player.bilibili.com/player.html?bvid=BV18P2czpEvT",
+      "poster_url": "https://i2.hdslb.com/bfs/archive/2f0b1b1391653b64d5a98dc71796059814125351.jpg",
+      "source": {
+        "platform": "bilibili",
+        "official_mid": "3546569016085336",
+        "dynamic_url": "https://www.bilibili.com/video/BV18P2czpEvT"
+      },
+      "poster_url_fallback": "https://i2.hdslb.com/bfs/archive/2f0b1b1391653b64d5a98dc71796059814125351.jpg",
+      "poster_url_local": null
+    },
     {
       "id": "azurpromilia:BV13r2GzdEt8",
       "game_name": "蓝色星原：旅谣",

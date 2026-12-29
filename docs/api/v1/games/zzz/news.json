@@ -1,14 +1,32 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-28T16:37:59+08:00",
-  "generated_at_utc": "2026-12-28T08:37:59.000Z",
+  "generated_at": "2026-12-29T16:42:10+08:00",
+  "generated_at_utc": "2026-12-29T08:42:10.000Z",
   "count": 18,
   "cdn": {
     "images": "/img",
     "api": "/api/v1"
   },
   "items": [
+    {
+      "id": "1287109043346735143",
+      "game_key": "zzz",
+      "game_name": "绝区零",
+      "title": "#绝区零# #绝区零世界观# 《绝区零》世界观PV发布预告",
+      "summary": "#绝区零# #绝区零世界观#  \n《绝区零》世界观PV发布预告\n\n《绝区零》世界观PV | 旧都重建计划，将于12月30日3.5版本前瞻特别节目中发布，欢迎各位绳匠锁定官方直播间！\n\n—— 欢迎来到罗斯凯利法！——\n▼《绝区零》3.4版本「长日终尽」现已上线！\n限定S级全新虚狩、首位结使代理人「挽昼」&「知更鸟」现已加入调频。\n版本期间，登录即领联动限定S级代理人「知更鸟」及其养成材料，参与签到即可领取加密母带×10、菲林×1840、配饰：「帕姆」趴趴等奖励，参与活动还可免费领取邦布「帕姆」。\nbilibili安卓端下载地址：https://www.biligame.com/detail/?id=108434\nbilibiliPC端下载地址：https://www.biligame.com/detail/?id=111210",
+      "url": "https://www.bilibili.com/opus/1287109043346735143",
+      "published_at": "2026-12-29T12:00:27+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://i0.hdslb.com/bfs/new_dyn/254d32b85dcf6212a18c5907cc7609eb1636034895.jpg",
+          "fallback": "https://i0.hdslb.com/bfs/new_dyn/254d32b85dcf6212a18c5907cc7609eb1636034895.jpg",
+          "local": null
+        }
+      ],
+      "cover": null
+    },
     {
       "id": "1286745575233945617",
       "game_key": "zzz",
@@ -350,22 +368,6 @@
         }
       ],
       "cover": null
-    },
-    {
-      "id": "1278205271180574721",
-      "game_key": "zzz",
-      "game_name": "绝区零",
-      "title": "《绝区零》挽昼高光展示 | 以『挽昼』之名",
-      "summary": "「我以『挽昼』之名，在此做出承诺——」\n「罗斯凯利法的灯火将照得更远…」\n「直至黑夜终尽，直至黎明到来！」\n \n—— 欢迎来到罗斯凯利法！——\n▼《绝区零》3.4版本「长日终尽」现已上线！\n限定S级全新虚狩、首位结使代理人「挽昼」&「知更鸟」现已加入调频。\n版本期间，登录即领联动限定S级代理人「知更鸟」及其养成材料，参与签到即可领取加密母带×10、菲林×1840、配饰：「帕姆」趴趴等奖励，参与活动还可免费领取邦布「帕姆」。\nbilibili安卓端下载地址：https://www.biligame.com/",
-      "url": "https://www.bilibili.com/video/BV1zDkaz2Eyc",
-      "published_at": "2026-12-05T12:09:16+08:00",
-      "type": "video",
-      "images": [],
-      "cover": {
-        "url": "https://i1.hdslb.com/bfs/archive/abe4525ec6ff2ae43aad36cac9c22fee72a9f6c7.jpg",
-        "fallback": "https://i1.hdslb.com/bfs/archive/abe4525ec6ff2ae43aad36cac9c22fee72a9f6c7.jpg",
-        "local": null
-      }
     }
   ]
 }
