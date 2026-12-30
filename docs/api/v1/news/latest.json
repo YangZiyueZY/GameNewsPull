@@ -1,14 +1,36 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-29T16:42:10+08:00",
-  "generated_at_utc": "2026-12-29T08:42:10.000Z",
+  "generated_at": "2026-12-30T16:18:22+08:00",
+  "generated_at_utc": "2026-12-30T08:18:22.000Z",
   "count": 50,
   "cdn": {
     "images": "/img",
     "api": "/api/v1"
   },
   "items": [
+    {
+      "id": "sp-site:55",
+      "game_key": "silverpalace",
+      "game_name": "白银之城",
+      "title": "违规账号处罚公示-2026/12/29",
+      "summary": "",
+      "url": "https://www.silverpalace.cn/zh-cn/newsDetail?id=55",
+      "published_at": "2026-12-29T19:55:59+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://tinystatic.happyelements.cn/official/image/20261218/b8a45c94e7db411b9d45d874322cf650.jpg",
+          "fallback": "https://tinystatic.happyelements.cn/official/image/20261218/b8a45c94e7db411b9d45d874322cf650.jpg",
+          "local": null
+        }
+      ],
+      "cover": {
+        "url": "https://tinystatic.happyelements.cn/official/image/20261218/b8a45c94e7db411b9d45d874322cf650.jpg",
+        "fallback": "https://tinystatic.happyelements.cn/official/image/20261218/b8a45c94e7db411b9d45d874322cf650.jpg",
+        "local": null
+      }
+    },
     {
       "id": "1287170903706173459",
       "game_key": "endfield",
@@ -1181,24 +1203,6 @@
         {
           "url": "https://i0.hdslb.com/bfs/new_dyn/cd5a467137d66614400b5af0863b6e95161775300.jpg",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/cd5a467137d66614400b5af0863b6e95161775300.jpg",
-          "local": null
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1285964750242447366",
-      "game_key": "zzz",
-      "game_name": "绝区零",
-      "title": "#绝区零# #长日终尽# #绝区零卡芙卡# 养成指南上新丨卡芙卡养成材料预告",
-      "summary": "#绝区零# #长日终尽# #绝区零卡芙卡#\n养成指南上新丨卡芙卡养成材料预告\n\n想要提前准备卡芙卡养成材料的绳匠们注意啦：\n前往养成指南，使用养成材料计算功能，可以提前了解卡芙卡所需养成材料的类型和总量，以及还需获取的数量。\n\n【养成前瞻材料计算说明】\n养成指南工具提供  [智能计算]  和 [自定义计算] 两种计算方式：\n[智能计算] ：根据游戏内培养建议，为绳匠计算养成所需材料； \n[自定义计算] ：绳匠可以自由设置代理人、音擎、技能的目标等级，计算养成所需材料。\n\n【养成指南入口】\n游戏内：ESC - 更多 - 养成指南\n游戏外：绝区零官方小程序 - 养成指南\n\n—— 欢迎来到罗斯凯利法！——\n▼《绝区零》3.4版本「长日终尽」现已上线！\n限定S级全新虚狩、首位结使代理人「挽昼」&「知更鸟」现已加入调频。\n版本期间，登录即领联动限定S级代理人「知更鸟」及其养成材料，参与签到即可领取加密母带×10、菲林×1840、配饰：「帕姆」趴趴等奖励，参与活动还可免费领取邦布「帕姆」。\nbilibili安卓端下载地址：https://www.biligame.com/detail/?id=10",
-      "url": "https://www.bilibili.com/opus/1285964750242447366",
-      "published_at": "2026-12-26T10:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/c65f5176306fc385836114cdf62c4bd01636034895.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/c65f5176306fc385836114cdf62c4bd01636034895.jpg",
           "local": null
         }
       ],

@@ -1,14 +1,36 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-29T16:42:10+08:00",
-  "generated_at_utc": "2026-12-29T08:42:10.000Z",
-  "count": 46,
+  "generated_at": "2026-12-30T16:18:22+08:00",
+  "generated_at_utc": "2026-12-30T08:18:22.000Z",
+  "count": 47,
   "cdn": {
     "images": "/img",
     "api": "/api/v1"
   },
   "items": [
+    {
+      "id": "sp-site:55",
+      "game_key": "silverpalace",
+      "game_name": "白银之城",
+      "title": "违规账号处罚公示-2026/12/29",
+      "summary": "",
+      "url": "https://www.silverpalace.cn/zh-cn/newsDetail?id=55",
+      "published_at": "2026-12-29T19:55:59+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://tinystatic.happyelements.cn/official/image/20261218/b8a45c94e7db411b9d45d874322cf650.jpg",
+          "fallback": "https://tinystatic.happyelements.cn/official/image/20261218/b8a45c94e7db411b9d45d874322cf650.jpg",
+          "local": null
+        }
+      ],
+      "cover": {
+        "url": "https://tinystatic.happyelements.cn/official/image/20261218/b8a45c94e7db411b9d45d874322cf650.jpg",
+        "fallback": "https://tinystatic.happyelements.cn/official/image/20261218/b8a45c94e7db411b9d45d874322cf650.jpg",
+        "local": null
+      }
+    },
     {
       "id": "sp-site:54",
       "game_key": "silverpalace",
