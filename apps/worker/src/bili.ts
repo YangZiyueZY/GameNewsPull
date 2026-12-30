@@ -605,7 +605,25 @@ async function handleStream(request: Request, url: URL, env: Env, deps: WorkerDe
  */
 export async function handleRequest(request: Request, env: Env, deps: WorkerDeps = {}): Promise<Response> {
   const url = new URL(request.url);
-  if (url.pathname === '/api/bili/play') return handlePlay(request, url, env, deps);
+  if (url.pathname === '/api/bili/play') {
+    // 允许第三方博客（如 ZZZBlog）跨域调用解析接口拿签名流地址；Cookie 仅在 Worker 内使用，绝不外泄。
+    // /api/bili/play 只读 GET、无凭证依赖，CORS 放行 * 安全；流接口本身已有 Access-Control-Allow-Origin: *。
+    if (request.method === 'OPTIONS') {
+      return new Response(null, {
+        status: 204,
+        headers: {
+          ...STREAM_CORS_HEADERS,
+          'Access-Control-Allow-Methods': 'GET, HEAD, OPTIONS',
+          'Access-Control-Allow-Headers': 'Content-Type',
+          'Access-Control-Max-Age': '86400',
+        },
+      });
+    }
+    const res = await handlePlay(request, url, env, deps);
+    const headers = new Headers(res.headers);
+    for (const [k, v] of Object.entries(STREAM_CORS_HEADERS)) headers.set(k, v);
+    return new Response(res.body, { status: res.status, headers });
+  }
   if (url.pathname === '/api/bili/stream') return handleStream(request, url, env, deps);
   if (url.pathname.startsWith('/api/bili/')) {
     return errorResponse(404, 'not_found', '未知的 /api/bili 接口');
