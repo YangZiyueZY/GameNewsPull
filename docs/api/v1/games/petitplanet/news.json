@@ -1,14 +1,36 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-30T16:18:22+08:00",
-  "generated_at_utc": "2026-12-30T08:18:22.000Z",
+  "generated_at": "2026-12-31T16:21:22+08:00",
+  "generated_at_utc": "2026-12-31T08:21:22.000Z",
   "count": 37,
   "cdn": {
     "images": "/img",
     "api": "/api/v1"
   },
   "items": [
+    {
+      "id": "planet-cms:168576",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "title": "违规行为处理公示（2026年12月24日~12月29日）",
+      "summary": "",
+      "url": "https://planet.mihoyo.com/news?tab=0&detail=168576",
+      "published_at": "2026-12-30T19:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://fastcdn.mihoyo.com/content-v2/hyg/168576/a04533aa7a1e235149b04632a32e15e3_3461652937327071133.png",
+          "fallback": "https://fastcdn.mihoyo.com/content-v2/hyg/168576/a04533aa7a1e235149b04632a32e15e3_3461652937327071133.png",
+          "local": null
+        }
+      ],
+      "cover": {
+        "url": "https://fastcdn.mihoyo.com/content-v2/hyg/168576/a04533aa7a1e235149b04632a32e15e3_3461652937327071133.png",
+        "fallback": "https://fastcdn.mihoyo.com/content-v2/hyg/168576/a04533aa7a1e235149b04632a32e15e3_3461652937327071133.png",
+        "local": null
+      }
+    },
     {
       "id": "1287093469737648193",
       "game_key": "petitplanet",
@@ -1227,64 +1249,6 @@
         {
           "url": "https://i0.hdslb.com/bfs/new_dyn/595d5c3ac5e9604396dfbea0b40a25e43546622923377024.jpg",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/595d5c3ac5e9604396dfbea0b40a25e43546622923377024.jpg",
-          "local": null
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1278280194747006996",
-      "game_key": "petitplanet",
-      "game_name": "星布谷地",
-      "title": "星海旅行指南：出发，探索更大的星海",
-      "summary": "欢迎来到《星布谷地》，种星人！ \n浩瀚无垠又包容万物的星海里，藏着数不清的神秘星屿与奇妙的新伙伴。\n翻开这份旅行指南，投下星锚，一起去探索更大的星海吧！ \n\n⚝──✧─居谷地，见繁星─✧──⚝\n➤前往https://www.biligame.com/detail/?id=116506&sourceType=adPut&sourceFrom=2000040011&spm_id_from=333.337.0.0&spm_id_from=333.1369.0.0 >>立即下载，期待与你相聚在繁星盛开处~\n#星布谷地# #星布谷地正式上线#",
-      "url": "https://www.bilibili.com/opus/1278280194747006996",
-      "published_at": "2026-12-05T17:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/008976d2771843bf3f9b93741a72faf73546622923377024.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/008976d2771843bf3f9b93741a72faf73546622923377024.png",
-          "local": null
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/c725fbfec35af1b6d7c41d6fd9fc0c1a3546622923377024.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/c725fbfec35af1b6d7c41d6fd9fc0c1a3546622923377024.png",
-          "local": null
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/a7808b49e9897b425f485b91c6f8080f3546622923377024.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/a7808b49e9897b425f485b91c6f8080f3546622923377024.png",
-          "local": null
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/ea93904cc6336c50d34c1f2014e216f23546622923377024.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/ea93904cc6336c50d34c1f2014e216f23546622923377024.png",
-          "local": null
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/4a6b37a6f6f2d94d3e15b124c93c772d3546622923377024.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/4a6b37a6f6f2d94d3e15b124c93c772d3546622923377024.png",
-          "local": null
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/15173c787f893898f5b0a63b53bb6eb13546622923377024.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/15173c787f893898f5b0a63b53bb6eb13546622923377024.png",
-          "local": null
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/62f4f08415bf0ebae628c1305eec85843546622923377024.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/62f4f08415bf0ebae628c1305eec85843546622923377024.png",
-          "local": null
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/1c7b4e2ff326c2d974d9d38853563da93546622923377024.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/1c7b4e2ff326c2d974d9d38853563da93546622923377024.png",
-          "local": null
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/e05999eb7c51288c63f0b50905348e853546622923377024.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/e05999eb7c51288c63f0b50905348e853546622923377024.png",
           "local": null
         }
       ],

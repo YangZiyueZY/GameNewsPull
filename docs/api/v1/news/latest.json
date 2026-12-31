@@ -1,14 +1,102 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-30T16:18:22+08:00",
-  "generated_at_utc": "2026-12-30T08:18:22.000Z",
+  "generated_at": "2026-12-31T16:21:22+08:00",
+  "generated_at_utc": "2026-12-31T08:21:22.000Z",
   "count": 50,
   "cdn": {
     "images": "/img",
     "api": "/api/v1"
   },
   "items": [
+    {
+      "id": "sp-site:54",
+      "game_key": "silverpalace",
+      "game_name": "白银之城",
+      "title": "修复与优化说明-2026/12/31",
+      "summary": "",
+      "url": "https://www.silverpalace.cn/zh-cn/newsDetail?id=54",
+      "published_at": "2026-12-31T15:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://tinystatic.happyelements.cn/official/image/20261224/a44f677cb178496aa57c7b8c7d041609.jpg",
+          "fallback": "https://tinystatic.happyelements.cn/official/image/20261224/a44f677cb178496aa57c7b8c7d041609.jpg",
+          "local": null
+        }
+      ],
+      "cover": {
+        "url": "https://tinystatic.happyelements.cn/official/image/20261224/a44f677cb178496aa57c7b8c7d041609.jpg",
+        "fallback": "https://tinystatic.happyelements.cn/official/image/20261224/a44f677cb178496aa57c7b8c7d041609.jpg",
+        "local": null
+      }
+    },
+    {
+      "id": "sp-site:59",
+      "game_key": "silverpalace",
+      "game_name": "白银之城",
+      "title": "1.0版本已知问题说明-2026/12/31",
+      "summary": "",
+      "url": "https://www.silverpalace.cn/zh-cn/newsDetail?id=59",
+      "published_at": "2026-12-31T15:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://tinystatic.happyelements.cn/official/image/20261231/4a566c10ff2345c097c8bd6585f7d06a.jpg",
+          "fallback": "https://tinystatic.happyelements.cn/official/image/20261231/4a566c10ff2345c097c8bd6585f7d06a.jpg",
+          "local": null
+        }
+      ],
+      "cover": {
+        "url": "https://tinystatic.happyelements.cn/official/image/20261231/4a566c10ff2345c097c8bd6585f7d06a.jpg",
+        "fallback": "https://tinystatic.happyelements.cn/official/image/20261231/4a566c10ff2345c097c8bd6585f7d06a.jpg",
+        "local": null
+      }
+    },
+    {
+      "id": "sp-site:56",
+      "game_key": "silverpalace",
+      "game_name": "白银之城",
+      "title": "「短途旅行指南」活动说明",
+      "summary": "「短途旅行指南」：完成任务获得奖励",
+      "url": "https://www.silverpalace.cn/zh-cn/newsDetail?id=56",
+      "published_at": "2026-12-31T04:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://tinystatic.happyelements.cn/official/image/20261230/ba24955f46544236a19fa639bf27cc53.jpg",
+          "fallback": "https://tinystatic.happyelements.cn/official/image/20261230/ba24955f46544236a19fa639bf27cc53.jpg",
+          "local": null
+        }
+      ],
+      "cover": {
+        "url": "https://tinystatic.happyelements.cn/official/image/20261230/ba24955f46544236a19fa639bf27cc53.jpg",
+        "fallback": "https://tinystatic.happyelements.cn/official/image/20261230/ba24955f46544236a19fa639bf27cc53.jpg",
+        "local": null
+      }
+    },
+    {
+      "id": "planet-cms:168576",
+      "game_key": "petitplanet",
+      "game_name": "星布谷地",
+      "title": "违规行为处理公示（2026年12月24日~12月29日）",
+      "summary": "",
+      "url": "https://planet.mihoyo.com/news?tab=0&detail=168576",
+      "published_at": "2026-12-30T19:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://fastcdn.mihoyo.com/content-v2/hyg/168576/a04533aa7a1e235149b04632a32e15e3_3461652937327071133.png",
+          "fallback": "https://fastcdn.mihoyo.com/content-v2/hyg/168576/a04533aa7a1e235149b04632a32e15e3_3461652937327071133.png",
+          "local": null
+        }
+      ],
+      "cover": {
+        "url": "https://fastcdn.mihoyo.com/content-v2/hyg/168576/a04533aa7a1e235149b04632a32e15e3_3461652937327071133.png",
+        "fallback": "https://fastcdn.mihoyo.com/content-v2/hyg/168576/a04533aa7a1e235149b04632a32e15e3_3461652937327071133.png",
+        "local": null
+      }
+    },
     {
       "id": "sp-site:55",
       "game_key": "silverpalace",
@@ -1101,108 +1189,6 @@
         {
           "url": "https://i0.hdslb.com/bfs/new_dyn/186ae6b9e8b9a5298e4afe2b790b51c2401742377.jpg",
           "fallback": "https://i0.hdslb.com/bfs/new_dyn/186ae6b9e8b9a5298e4afe2b790b51c2401742377.jpg",
-          "local": null
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1285980212108984325",
-      "game_key": "endfield",
-      "game_name": "明日方舟：终末地",
-      "title": "#明日方舟终末地# 「密境行者 - 菌类秘事」空间组更新说明",
-      "summary": "#明日方舟终末地#\n「密境行者 - 菌类秘事」空间组更新说明\n\n▼//活动时间\n2026/12/27 12:00（服务器时间）开放3个协议空间\n空间组开启后常驻开放\n\n▼//活动奖励\n活动开放期间，完成空间组挑战，累计可获得【嵌晶玉】【存续的痕迹】等活动奖励。\n\n▼//参与条件\n完成主线任务「第一章 - 进程Ⅱ - 开拓前路」\n\n▼//活动说明\n· 通关协议空间挑战，即可获取对应通关奖励。\n· 通关「菌类秘事」空间组的全部协议空间后，即可获取对应蚀刻章；达成该系列全部协议空间的附加目标，并开启所有储藏箱，即可对该蚀刻章进行镀层。\n\n▼//特别说明\n本次空间组更新为「密境行者」最后一次作为常驻活动更新。未来，「密境行者」将以新的形式和管理员见面。感谢管理员的理解与喜爱。\n\n※ 更多详细说明，请前往游戏内查看。",
-      "url": "https://www.bilibili.com/opus/1285980212108984325",
-      "published_at": "2026-12-26T11:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/f3616176906759390a59a846df5810201265652806.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/f3616176906759390a59a846df5810201265652806.jpg",
-          "local": null
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1285980212108984340",
-      "game_key": "bluearchive",
-      "game_name": "蔚蓝档案",
-      "title": "#蔚蓝档案# //////////档案启封//////////",
-      "summary": "#蔚蓝档案# \n//////////档案启封//////////\n■ 昴\n\n领导着阿里乌斯分院剩余学员的少女。\n是所有人眼中值得信赖的好前辈。能以亲切温和的态度，自然而然地获得他人的好感。然而，一旦到了必须要采取行动，特别是当她判定这是为了保护后辈时，她也随时做好了变脸的准备。\n\n“欢迎来到阿里乌斯。”",
-      "url": "https://www.bilibili.com/opus/1285980212108984340",
-      "published_at": "2026-12-26T11:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/03009aa0d310f402e8f86a3c709857043493265644980448.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/03009aa0d310f402e8f86a3c709857043493265644980448.jpg",
-          "local": null
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/855be2dc5f96078f0390bf2f41129b523493265644980448.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/855be2dc5f96078f0390bf2f41129b523493265644980448.jpg",
-          "local": null
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/72874e22a6c75bc4dd47fa94effa1f603493265644980448.gif",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/72874e22a6c75bc4dd47fa94effa1f603493265644980448.gif",
-          "local": null
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/564e9b874e18ea9e51668eb2a9a5e5d13493265644980448.gif",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/564e9b874e18ea9e51668eb2a9a5e5d13493265644980448.gif",
-          "local": null
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1285980212117372936",
-      "game_key": "yh",
-      "game_name": "异环",
-      "title": "格赫罗斯岛传讯 | 霓默",
-      "summary": "#异环# #异环霓默#\n「我是格赫罗斯岛的探墓人，霓默，请多指教。」 \n\n超自然都市开放世界RPG《异环》全新版本「绯愿的终幕曲」现已开启！立刻下载>>>https://www.biligame.com/detail/?id=111795",
-      "url": "https://www.bilibili.com/opus/1285980212117372936",
-      "published_at": "2026-12-26T11:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/87af0fcedeef89f6cf3ec860a1300c713546636978489848.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/87af0fcedeef89f6cf3ec860a1300c713546636978489848.jpg",
-          "local": null
-        }
-      ],
-      "cover": null
-    },
-    {
-      "id": "1285980212118421513",
-      "game_key": "arknights",
-      "game_name": "明日方舟",
-      "title": "#123罗德岛！？##明日方舟# 明日方舟官方四格漫画《123罗德岛！？》",
-      "summary": "#123罗德岛！？##明日方舟#\n明日方舟官方四格漫画《123罗德岛！？》\n——「熔泉」篇",
-      "url": "https://www.bilibili.com/opus/1285980212118421513",
-      "published_at": "2026-12-26T11:00:00+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/559933cea61baa73b01b41fa4781ceb2161775300.png",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/559933cea61baa73b01b41fa4781ceb2161775300.png",
-          "local": null
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/86e411b1570507456c0da7806f114993161775300.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/86e411b1570507456c0da7806f114993161775300.jpg",
-          "local": null
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/b5338ea4cf4325460d38f66d44397a91161775300.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/b5338ea4cf4325460d38f66d44397a91161775300.jpg",
-          "local": null
-        },
-        {
-          "url": "https://i0.hdslb.com/bfs/new_dyn/cd5a467137d66614400b5af0863b6e95161775300.jpg",
-          "fallback": "https://i0.hdslb.com/bfs/new_dyn/cd5a467137d66614400b5af0863b6e95161775300.jpg",
           "local": null
         }
       ],

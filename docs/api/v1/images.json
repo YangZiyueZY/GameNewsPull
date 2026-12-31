@@ -1,9 +1,9 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-30T16:18:22+08:00",
-  "generated_at_utc": "2026-12-30T08:18:22.000Z",
-  "count": 1264,
+  "generated_at": "2026-12-31T16:21:22+08:00",
+  "generated_at_utc": "2026-12-31T08:21:22.000Z",
+  "count": 1254,
   "cdn": {
     "images": "/img",
     "api": "/api/v1"
@@ -7945,21 +7945,6 @@
       ]
     },
     {
-      "url": "https://i0.hdslb.com/bfs/new_dyn/6f7984a6bcf4a75139892d773546434d3546569016085336.jpg",
-      "fallback": "https://i0.hdslb.com/bfs/new_dyn/6f7984a6bcf4a75139892d773546434d3546569016085336.jpg",
-      "local": null,
-      "kind": "news_image",
-      "game_key": "azurpromilia",
-      "game_name": "蓝色星原：旅谣",
-      "usages": [
-        {
-          "type": "news",
-          "id": "1278295656618786933",
-          "title": "✦ 奇波图鉴 | 阿玛尔蒂亚 ✦"
-        }
-      ]
-    },
-    {
       "url": "https://i0.hdslb.com/bfs/new_dyn/72e2d6f920bde339505f0b73a693f9ef22863497.jpg",
       "fallback": "https://i0.hdslb.com/bfs/new_dyn/72e2d6f920bde339505f0b73a693f9ef22863497.jpg",
       "local": null,
@@ -8106,21 +8091,6 @@
           "type": "news",
           "id": "1282641474200010755",
           "title": "《蓝色星原：旅谣》公测同人二创征集活动现已开启！"
-        }
-      ]
-    },
-    {
-      "url": "https://i0.hdslb.com/bfs/new_dyn/ba7176ce7bc1f408ea7585bbdc01b0673546569016085336.jpg",
-      "fallback": "https://i0.hdslb.com/bfs/new_dyn/ba7176ce7bc1f408ea7585bbdc01b0673546569016085336.jpg",
-      "local": null,
-      "kind": "news_image",
-      "game_key": "azurpromilia",
-      "game_name": "蓝色星原：旅谣",
-      "usages": [
-        {
-          "type": "news",
-          "id": "1278295656618786933",
-          "title": "✦ 奇波图鉴 | 阿玛尔蒂亚 ✦"
         }
       ]
     },
@@ -9665,21 +9635,6 @@
       ]
     },
     {
-      "url": "https://i0.hdslb.com/bfs/new_dyn/02d57ed844b5ccaaf033a8bc4f222067401742377.jpg",
-      "fallback": "https://i0.hdslb.com/bfs/new_dyn/02d57ed844b5ccaaf033a8bc4f222067401742377.jpg",
-      "local": null,
-      "kind": "news_image",
-      "game_key": "genshin",
-      "game_name": "原神",
-      "usages": [
-        {
-          "type": "news",
-          "id": "1278295656622981124",
-          "title": "#原神# #安娜丝塔夏# 有人说，女皇的眼眸里映着至冬每一寸苦寒的大地…她必须做出最正确的决断，哪怕显得冷酷，甚至凌厉。"
-        }
-      ]
-    },
-    {
       "url": "https://i0.hdslb.com/bfs/new_dyn/047d65e7f05fe087f3dcda65853311d0401742377.jpg",
       "fallback": "https://i0.hdslb.com/bfs/new_dyn/047d65e7f05fe087f3dcda65853311d0401742377.jpg",
       "local": null,
@@ -10596,21 +10551,6 @@
           "type": "news",
           "id": "1280522410305519639",
           "title": "#原神# #原神千星奇域# #角弈赛季# 旅行者好呀，欢迎来到千星奇域。"
-        }
-      ]
-    },
-    {
-      "url": "https://i0.hdslb.com/bfs/new_dyn/a7bc5532020d6d23a04f16fc149bf158401742377.jpg",
-      "fallback": "https://i0.hdslb.com/bfs/new_dyn/a7bc5532020d6d23a04f16fc149bf158401742377.jpg",
-      "local": null,
-      "kind": "news_image",
-      "game_key": "genshin",
-      "game_name": "原神",
-      "usages": [
-        {
-          "type": "news",
-          "id": "1278295656622981124",
-          "title": "#原神# #安娜丝塔夏# 有人说，女皇的眼眸里映着至冬每一寸苦寒的大地…她必须做出最正确的决断，哪怕显得冷酷，甚至凌厉。"
         }
       ]
     },
@@ -12345,8 +12285,8 @@
       ]
     },
     {
-      "url": "https://i0.hdslb.com/bfs/new_dyn/008976d2771843bf3f9b93741a72faf73546622923377024.png",
-      "fallback": "https://i0.hdslb.com/bfs/new_dyn/008976d2771843bf3f9b93741a72faf73546622923377024.png",
+      "url": "https://fastcdn.mihoyo.com/content-v2/hyg/168576/a04533aa7a1e235149b04632a32e15e3_3461652937327071133.png",
+      "fallback": "https://fastcdn.mihoyo.com/content-v2/hyg/168576/a04533aa7a1e235149b04632a32e15e3_3461652937327071133.png",
       "local": null,
       "kind": "news_image",
       "game_key": "petitplanet",
@@ -12354,8 +12294,8 @@
       "usages": [
         {
           "type": "news",
-          "id": "1278280194747006996",
-          "title": "星海旅行指南：出发，探索更大的星海"
+          "id": "planet-cms:168576",
+          "title": "违规行为处理公示（2026年12月24日~12月29日）"
         }
       ]
     },
@@ -12570,21 +12510,6 @@
       ]
     },
     {
-      "url": "https://i0.hdslb.com/bfs/new_dyn/15173c787f893898f5b0a63b53bb6eb13546622923377024.png",
-      "fallback": "https://i0.hdslb.com/bfs/new_dyn/15173c787f893898f5b0a63b53bb6eb13546622923377024.png",
-      "local": null,
-      "kind": "news_image",
-      "game_key": "petitplanet",
-      "game_name": "星布谷地",
-      "usages": [
-        {
-          "type": "news",
-          "id": "1278280194747006996",
-          "title": "星海旅行指南：出发，探索更大的星海"
-        }
-      ]
-    },
-    {
       "url": "https://i0.hdslb.com/bfs/new_dyn/16a456ba333bfa4b87cab5d91d4bd4c23546622923377024.jpg",
       "fallback": "https://i0.hdslb.com/bfs/new_dyn/16a456ba333bfa4b87cab5d91d4bd4c23546622923377024.jpg",
       "local": null,
@@ -12626,21 +12551,6 @@
           "type": "news",
           "id": "1279780175524921347",
           "title": "这颗星球，好热闹！"
-        }
-      ]
-    },
-    {
-      "url": "https://i0.hdslb.com/bfs/new_dyn/1c7b4e2ff326c2d974d9d38853563da93546622923377024.png",
-      "fallback": "https://i0.hdslb.com/bfs/new_dyn/1c7b4e2ff326c2d974d9d38853563da93546622923377024.png",
-      "local": null,
-      "kind": "news_image",
-      "game_key": "petitplanet",
-      "game_name": "星布谷地",
-      "usages": [
-        {
-          "type": "news",
-          "id": "1278280194747006996",
-          "title": "星海旅行指南：出发，探索更大的星海"
         }
       ]
     },
@@ -12915,21 +12825,6 @@
       ]
     },
     {
-      "url": "https://i0.hdslb.com/bfs/new_dyn/4a6b37a6f6f2d94d3e15b124c93c772d3546622923377024.png",
-      "fallback": "https://i0.hdslb.com/bfs/new_dyn/4a6b37a6f6f2d94d3e15b124c93c772d3546622923377024.png",
-      "local": null,
-      "kind": "news_image",
-      "game_key": "petitplanet",
-      "game_name": "星布谷地",
-      "usages": [
-        {
-          "type": "news",
-          "id": "1278280194747006996",
-          "title": "星海旅行指南：出发，探索更大的星海"
-        }
-      ]
-    },
-    {
       "url": "https://i0.hdslb.com/bfs/new_dyn/4b623f5a3da5b0cbcdb102eeaa67486e3546622923377024.jpg",
       "fallback": "https://i0.hdslb.com/bfs/new_dyn/4b623f5a3da5b0cbcdb102eeaa67486e3546622923377024.jpg",
       "local": null,
@@ -13136,21 +13031,6 @@
           "type": "news",
           "id": "1281890544234004482",
           "title": "「星礼节」活动说明"
-        }
-      ]
-    },
-    {
-      "url": "https://i0.hdslb.com/bfs/new_dyn/62f4f08415bf0ebae628c1305eec85843546622923377024.png",
-      "fallback": "https://i0.hdslb.com/bfs/new_dyn/62f4f08415bf0ebae628c1305eec85843546622923377024.png",
-      "local": null,
-      "kind": "news_image",
-      "game_key": "petitplanet",
-      "game_name": "星布谷地",
-      "usages": [
-        {
-          "type": "news",
-          "id": "1278280194747006996",
-          "title": "星海旅行指南：出发，探索更大的星海"
         }
       ]
     },
@@ -13710,21 +13590,6 @@
       ]
     },
     {
-      "url": "https://i0.hdslb.com/bfs/new_dyn/a7808b49e9897b425f485b91c6f8080f3546622923377024.png",
-      "fallback": "https://i0.hdslb.com/bfs/new_dyn/a7808b49e9897b425f485b91c6f8080f3546622923377024.png",
-      "local": null,
-      "kind": "news_image",
-      "game_key": "petitplanet",
-      "game_name": "星布谷地",
-      "usages": [
-        {
-          "type": "news",
-          "id": "1278280194747006996",
-          "title": "星海旅行指南：出发，探索更大的星海"
-        }
-      ]
-    },
-    {
       "url": "https://i0.hdslb.com/bfs/new_dyn/a88aa2ef68daa9af758628db078bdc5b3546622923377024.jpg",
       "fallback": "https://i0.hdslb.com/bfs/new_dyn/a88aa2ef68daa9af758628db078bdc5b3546622923377024.jpg",
       "local": null,
@@ -14040,21 +13905,6 @@
       ]
     },
     {
-      "url": "https://i0.hdslb.com/bfs/new_dyn/c725fbfec35af1b6d7c41d6fd9fc0c1a3546622923377024.png",
-      "fallback": "https://i0.hdslb.com/bfs/new_dyn/c725fbfec35af1b6d7c41d6fd9fc0c1a3546622923377024.png",
-      "local": null,
-      "kind": "news_image",
-      "game_key": "petitplanet",
-      "game_name": "星布谷地",
-      "usages": [
-        {
-          "type": "news",
-          "id": "1278280194747006996",
-          "title": "星海旅行指南：出发，探索更大的星海"
-        }
-      ]
-    },
-    {
       "url": "https://i0.hdslb.com/bfs/new_dyn/cb050c4fe046820a6836a7f1194223f93546622923377024.jpg",
       "fallback": "https://i0.hdslb.com/bfs/new_dyn/cb050c4fe046820a6836a7f1194223f93546622923377024.jpg",
       "local": null,
@@ -14310,21 +14160,6 @@
       ]
     },
     {
-      "url": "https://i0.hdslb.com/bfs/new_dyn/e05999eb7c51288c63f0b50905348e853546622923377024.png",
-      "fallback": "https://i0.hdslb.com/bfs/new_dyn/e05999eb7c51288c63f0b50905348e853546622923377024.png",
-      "local": null,
-      "kind": "news_image",
-      "game_key": "petitplanet",
-      "game_name": "星布谷地",
-      "usages": [
-        {
-          "type": "news",
-          "id": "1278280194747006996",
-          "title": "星海旅行指南：出发，探索更大的星海"
-        }
-      ]
-    },
-    {
       "url": "https://i0.hdslb.com/bfs/new_dyn/e862c9a98f6eccdc0baa562339552bd83546622923377024.png",
       "fallback": "https://i0.hdslb.com/bfs/new_dyn/e862c9a98f6eccdc0baa562339552bd83546622923377024.png",
       "local": null,
@@ -14366,21 +14201,6 @@
           "type": "news",
           "id": "1279780175524921347",
           "title": "这颗星球，好热闹！"
-        }
-      ]
-    },
-    {
-      "url": "https://i0.hdslb.com/bfs/new_dyn/ea93904cc6336c50d34c1f2014e216f23546622923377024.png",
-      "fallback": "https://i0.hdslb.com/bfs/new_dyn/ea93904cc6336c50d34c1f2014e216f23546622923377024.png",
-      "local": null,
-      "kind": "news_image",
-      "game_key": "petitplanet",
-      "game_name": "星布谷地",
-      "usages": [
-        {
-          "type": "news",
-          "id": "1278280194747006996",
-          "title": "星海旅行指南：出发，探索更大的星海"
         }
       ]
     },
@@ -15720,7 +15540,37 @@
         {
           "type": "news",
           "id": "sp-site:54",
-          "title": "修复与优化说明"
+          "title": "修复与优化说明-2026/12/31"
+        }
+      ]
+    },
+    {
+      "url": "https://tinystatic.happyelements.cn/official/image/20261230/ba24955f46544236a19fa639bf27cc53.jpg",
+      "fallback": "https://tinystatic.happyelements.cn/official/image/20261230/ba24955f46544236a19fa639bf27cc53.jpg",
+      "local": null,
+      "kind": "news_image",
+      "game_key": "silverpalace",
+      "game_name": "白银之城",
+      "usages": [
+        {
+          "type": "news",
+          "id": "sp-site:56",
+          "title": "「短途旅行指南」活动说明"
+        }
+      ]
+    },
+    {
+      "url": "https://tinystatic.happyelements.cn/official/image/20261231/4a566c10ff2345c097c8bd6585f7d06a.jpg",
+      "fallback": "https://tinystatic.happyelements.cn/official/image/20261231/4a566c10ff2345c097c8bd6585f7d06a.jpg",
+      "local": null,
+      "kind": "news_image",
+      "game_key": "silverpalace",
+      "game_name": "白银之城",
+      "usages": [
+        {
+          "type": "news",
+          "id": "sp-site:59",
+          "title": "1.0版本已知问题说明-2026/12/31"
         }
       ]
     },

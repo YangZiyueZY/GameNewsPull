@@ -1,14 +1,80 @@
 {
   "api_version": "v1",
   "schema_version": 4,
-  "generated_at": "2026-12-30T16:18:22+08:00",
-  "generated_at_utc": "2026-12-30T08:18:22.000Z",
-  "count": 47,
+  "generated_at": "2026-12-31T16:21:22+08:00",
+  "generated_at_utc": "2026-12-31T08:21:22.000Z",
+  "count": 49,
   "cdn": {
     "images": "/img",
     "api": "/api/v1"
   },
   "items": [
+    {
+      "id": "sp-site:54",
+      "game_key": "silverpalace",
+      "game_name": "白银之城",
+      "title": "修复与优化说明-2026/12/31",
+      "summary": "",
+      "url": "https://www.silverpalace.cn/zh-cn/newsDetail?id=54",
+      "published_at": "2026-12-31T15:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://tinystatic.happyelements.cn/official/image/20261224/a44f677cb178496aa57c7b8c7d041609.jpg",
+          "fallback": "https://tinystatic.happyelements.cn/official/image/20261224/a44f677cb178496aa57c7b8c7d041609.jpg",
+          "local": null
+        }
+      ],
+      "cover": {
+        "url": "https://tinystatic.happyelements.cn/official/image/20261224/a44f677cb178496aa57c7b8c7d041609.jpg",
+        "fallback": "https://tinystatic.happyelements.cn/official/image/20261224/a44f677cb178496aa57c7b8c7d041609.jpg",
+        "local": null
+      }
+    },
+    {
+      "id": "sp-site:59",
+      "game_key": "silverpalace",
+      "game_name": "白银之城",
+      "title": "1.0版本已知问题说明-2026/12/31",
+      "summary": "",
+      "url": "https://www.silverpalace.cn/zh-cn/newsDetail?id=59",
+      "published_at": "2026-12-31T15:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://tinystatic.happyelements.cn/official/image/20261231/4a566c10ff2345c097c8bd6585f7d06a.jpg",
+          "fallback": "https://tinystatic.happyelements.cn/official/image/20261231/4a566c10ff2345c097c8bd6585f7d06a.jpg",
+          "local": null
+        }
+      ],
+      "cover": {
+        "url": "https://tinystatic.happyelements.cn/official/image/20261231/4a566c10ff2345c097c8bd6585f7d06a.jpg",
+        "fallback": "https://tinystatic.happyelements.cn/official/image/20261231/4a566c10ff2345c097c8bd6585f7d06a.jpg",
+        "local": null
+      }
+    },
+    {
+      "id": "sp-site:56",
+      "game_key": "silverpalace",
+      "game_name": "白银之城",
+      "title": "「短途旅行指南」活动说明",
+      "summary": "「短途旅行指南」：完成任务获得奖励",
+      "url": "https://www.silverpalace.cn/zh-cn/newsDetail?id=56",
+      "published_at": "2026-12-31T04:00:00+08:00",
+      "type": "dynamic",
+      "images": [
+        {
+          "url": "https://tinystatic.happyelements.cn/official/image/20261230/ba24955f46544236a19fa639bf27cc53.jpg",
+          "fallback": "https://tinystatic.happyelements.cn/official/image/20261230/ba24955f46544236a19fa639bf27cc53.jpg",
+          "local": null
+        }
+      ],
+      "cover": {
+        "url": "https://tinystatic.happyelements.cn/official/image/20261230/ba24955f46544236a19fa639bf27cc53.jpg",
+        "fallback": "https://tinystatic.happyelements.cn/official/image/20261230/ba24955f46544236a19fa639bf27cc53.jpg",
+        "local": null
+      }
+    },
     {
       "id": "sp-site:55",
       "game_key": "silverpalace",
@@ -28,28 +94,6 @@
       "cover": {
         "url": "https://tinystatic.happyelements.cn/official/image/20261218/b8a45c94e7db411b9d45d874322cf650.jpg",
         "fallback": "https://tinystatic.happyelements.cn/official/image/20261218/b8a45c94e7db411b9d45d874322cf650.jpg",
-        "local": null
-      }
-    },
-    {
-      "id": "sp-site:54",
-      "game_key": "silverpalace",
-      "game_name": "白银之城",
-      "title": "修复与优化说明",
-      "summary": "",
-      "url": "https://www.silverpalace.cn/zh-cn/newsDetail?id=54",
-      "published_at": "2026-12-24T15:08:51+08:00",
-      "type": "dynamic",
-      "images": [
-        {
-          "url": "https://tinystatic.happyelements.cn/official/image/20261224/a44f677cb178496aa57c7b8c7d041609.jpg",
-          "fallback": "https://tinystatic.happyelements.cn/official/image/20261224/a44f677cb178496aa57c7b8c7d041609.jpg",
-          "local": null
-        }
-      ],
-      "cover": {
-        "url": "https://tinystatic.happyelements.cn/official/image/20261224/a44f677cb178496aa57c7b8c7d041609.jpg",
-        "fallback": "https://tinystatic.happyelements.cn/official/image/20261224/a44f677cb178496aa57c7b8c7d041609.jpg",
         "local": null
       }
     },
