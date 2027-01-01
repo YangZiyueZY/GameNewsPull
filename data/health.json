@@ -1,7 +1,7 @@
 {
   "status": "stale",
-  "checked_at": "2026-12-31T16:22:34+08:00",
-  "checked_at_utc": "2026-12-31T08:22:34.982Z",
+  "checked_at": "2027-01-01T16:47:28+08:00",
+  "checked_at_utc": "2027-01-01T08:47:28.407Z",
   "stale_since": "2026-12-29T16:43:24+08:00",
   "reason": "BILIBILI_COOKIE 已失效/未登录（nav isLogin=false）：请重新登录 B 站更新 GitHub Secret BILIBILI_COOKIE",
   "bili_login": false,
@@ -23,7 +23,7 @@
   ],
   "endpoint_check": {},
   "store_count": 2118,
-  "feed_generated_at": "2026-12-31T16:21:22+08:00",
+  "feed_generated_at": "2027-01-01T16:45:10+08:00",
   "banner_warnings": [
     "BILIBILI_COOKIE 已失效/未登录（nav isLogin=false）：本次用库存 + 多信源重建；请重新登录 B 站并更新 GitHub Secret BILIBILI_COOKIE",
     "[wutheringwaves] 「但愿长圆如此夜」字典未收录（官方源，已保留）: 心",
@@ -78,9 +78,8 @@
     "[hsr] 「其二」开始时间由 akasha(L2)补齐",
     "[zzz] 「3.4 版本」开始时间由 akasha(L2)补齐",
     "[genshin] 「7.2 版本」结束时间由 akasha(L2)补齐",
-    "[zzz] 「3.3 版本」开始时间由 akasha(L2)补齐",
-    "[zzz] 「3.3 版本」结束时间由 akasha(L2)补齐",
     "[hsr] 「其一」开始时间由 akasha(L2)补齐",
+    "[zzz] 卡池 id 冲突已去重: zzz:058hj2s",
     "[genshin] 卡池 id 冲突已去重: genshin:0pb6jwn",
     "[genshin] 卡池 id 冲突已去重: genshin:0jjq5kg",
     "[genshin] 丢弃无 UP 角色的卡池: 7.2 版本",
@@ -142,7 +141,7 @@
     },
     {
       "id": "akasha",
-      "candidates": 16,
+      "candidates": 14,
       "ok": true
     },
     {
@@ -196,9 +195,9 @@
   "trigger": {
     "event": "schedule",
     "schedule": "30 1 * * *",
-    "at_utc": "2026-12-31T08:20:55Z",
-    "at_cst": "2026-12-31T16:20:55+08:00",
-    "expected_utc": "2026-12-31T01:30:00Z",
-    "offset_minutes": 411
+    "at_utc": "2027-01-01T08:44:40Z",
+    "at_cst": "2027-01-01T16:44:40+08:00",
+    "expected_utc": "2027-01-01T01:30:00Z",
+    "offset_minutes": 435
   }
 }
